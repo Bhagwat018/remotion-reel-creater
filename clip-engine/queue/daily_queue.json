@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-20",
+  "operating_window": "12:00 PM - 08:20 PM IST",
+  "slots": [
+    {
+      "slot": 1,
+      "scheduled_time": "12:30",
+      "label": "Lunch Break Peak",
+      "creator": "CARRY MINATI",
+      "hook": "GTA 6 VICE CITY INSANE DETAILS",
+      "video_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/kPPOjfhNH_E_clip01_split4060_reel.mp4",
+      "cover_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/kPPOjfhNH_E_clip01_split4060_reel-cover.jpg",
+      "status": "posted",
+      "instagram_url": null,
+      "posted_at": "2026-11-20 12:31:24 IST"
+    },
+    {
+      "slot": 2,
+      "scheduled_time": "15:15",
+      "label": "Afternoon Chai & Scroll",
+      "creator": "CARRY MINATI",
+      "hook": "GTA 6 CRAZY REACTION",
+      "video_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/Ywtya3SHMvU_peak01_clip01_split4060_reel.mp4",
+      "cover_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/Ywtya3SHMvU_peak01_clip01_split4060_reel-cover.jpg",
+      "status": "posted",
+      "instagram_url": null,
+      "posted_at": "2026-11-20 15:16:58 IST"
+    },
+    {
+      "slot": 3,
+      "scheduled_time": "17:45",
+      "label": "Evening Commute Transit",
+      "creator": "TECHNO GAMERZ",
+      "hook": "GTA 6 FANMADE GAMEPLAY",
+      "video_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/dShzOTXnxqE_peak01_clip01_split4060_reel.mp4",
+      "cover_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/dShzOTXnxqE_peak01_clip01_split4060_reel-cover.jpg",
+      "status": "posted",
+      "instagram_url": null,
+      "posted_at": "2026-11-20 17:26:04 IST"
+    },
+    {
+      "slot": 4,
+      "scheduled_time": "17:45",
+      "label": "Evening Peak Horror Special",
+      "creator": "TECHNO GAMERZ",
+      "hook": "FEARS TO FATHOM JUMPSCARE",
+      "video_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/DB0eUrqULTY_peak01_clip01_split4060_reel.mp4",
+      "cover_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/DB0eUrqULTY_peak01_clip01_split4060_reel-cover.jpg",
+      "status": "posted",
+      "instagram_url": null,
+      "posted_at": "2026-11-20 17:43:50 IST"
+    },
+    {
+      "slot": 5,
+      "scheduled_time": "19:50",
+      "label": "Prime Evening Binge",
+      "creator": "ISHOWSPEED",
+      "hook": "GTA 6 WORKING OUT & KFC REACTION",
+      "video_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/mlguGHEeVO0_clip01_split4060_reel.mp4",
+      "cover_path": "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/clip-engine/output/mlguGHEeVO0_clip01_split4060_reel-cover.jpg",
+      "status": "ready",
+      "instagram_url": null,
+      "posted_at": null
+    }
+  ]
+}

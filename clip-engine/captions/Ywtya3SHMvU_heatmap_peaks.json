@@ -13,6 +13,26 @@
       "intensity": 1.0,
       "timestamp_str": "20:37 - 21:22",
       "section_syntax": "*1237-1282"
+    },
+    {
+      "rank": 2,
+      "center_sec": 1781.5,
+      "start_sec": 1763.5,
+      "end_sec": 1808.5,
+      "duration": 45.0,
+      "intensity": 0.584,
+      "timestamp_str": "29:23 - 30:08",
+      "section_syntax": "*1763-1808"
+    },
+    {
+      "rank": 3,
+      "center_sec": 827.5,
+      "start_sec": 809.5,
+      "end_sec": 854.5,
+      "duration": 45.0,
+      "intensity": 0.434,
+      "timestamp_str": "13:29 - 14:14",
+      "section_syntax": "*809-854"
     }
   ]
 }

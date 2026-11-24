@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KaraokeWord,Impact,58,&H00FFFFFF&,&H000000FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,2,0,1,6,3,2,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.36,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} ARE YOU DOING
+Dialogue: 0,0:00:00.36,0:00:00.63,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}ARE{\r} YOU DOING
+Dialogue: 0,0:00:00.63,0:00:00.90,KaraokeWord,,0,0,0,,WHAT ARE {\c&H0000FFFF&\fscx108\fscy108}YOU{\r} DOING
+Dialogue: 0,0:00:00.90,0:00:01.33,KaraokeWord,,0,0,0,,WHAT ARE YOU {\c&H0000FFFF&\fscx108\fscy108}DOING{\r}
+Dialogue: 0,0:00:01.33,0:00:01.52,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}UP{\r} THERE I 'LL
+Dialogue: 0,0:00:01.52,0:00:02.00,KaraokeWord,,0,0,0,,UP {\c&H0000FFFF&\fscx108\fscy108}THERE{\r} I 'LL
+Dialogue: 0,0:00:02.05,0:00:02.10,KaraokeWord,,0,0,0,,UP THERE {\c&H0000FFFF&\fscx108\fscy108}I{\r} 'LL
+Dialogue: 0,0:00:02.08,0:00:02.21,KaraokeWord,,0,0,0,,UP THERE I {\c&H0000FFFF&\fscx108\fscy108}'LL{\r}
+Dialogue: 0,0:00:02.21,0:00:02.41,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}JUST{\r} FIX IT SOME
+Dialogue: 0,0:00:02.50,0:00:02.58,KaraokeWord,,0,0,0,,JUST {\c&H0000FFFF&\fscx108\fscy108}FIX{\r} IT SOME
+Dialogue: 0,0:00:02.58,0:00:02.68,KaraokeWord,,0,0,0,,JUST FIX {\c&H0000FFFF&\fscx108\fscy108}IT{\r} SOME
+Dialogue: 0,0:00:02.68,0:00:02.89,KaraokeWord,,0,0,0,,JUST FIX IT {\c&H0000FFFF&\fscx108\fscy108}SOME{\r}
+Dialogue: 0,0:00:02.89,0:00:03.20,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WEEKS{\r} SERIOUSLY DUDE YOU
+Dialogue: 0,0:00:03.20,0:00:03.96,KaraokeWord,,0,0,0,,WEEKS {\c&H0000FFFF&\fscx108\fscy108}SERIOUSLY{\r} DUDE YOU
+Dialogue: 0,0:00:04.03,0:00:04.40,KaraokeWord,,0,0,0,,WEEKS SERIOUSLY {\c&H0000FFFF&\fscx108\fscy108}DUDE{\r} YOU
+Dialogue: 0,0:00:04.40,0:00:04.56,KaraokeWord,,0,0,0,,WEEKS SERIOUSLY DUDE {\c&H0000FFFF&\fscx108\fscy108}YOU{\r}
+Dialogue: 0,0:00:04.56,0:00:04.71,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GOT{\r} SOME TIME ON
+Dialogue: 0,0:00:04.72,0:00:04.87,KaraokeWord,,0,0,0,,GOT {\c&H0000FFFF&\fscx108\fscy108}SOME{\r} TIME ON
+Dialogue: 0,0:00:05.00,0:00:05.20,KaraokeWord,,0,0,0,,GOT SOME {\c&H0000FFFF&\fscx108\fscy108}TIME{\r} ON
+Dialogue: 0,0:00:05.20,0:00:05.44,KaraokeWord,,0,0,0,,GOT SOME TIME {\c&H0000FFFF&\fscx108\fscy108}ON{\r}
+Dialogue: 0,0:00:05.44,0:00:05.68,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}YOUR{\r} HANDS I GOT
+Dialogue: 0,0:00:05.68,0:00:05.99,KaraokeWord,,0,0,0,,YOUR {\c&H0000FFFF&\fscx108\fscy108}HANDS{\r} I GOT
+Dialogue: 0,0:00:06.00,0:00:06.07,KaraokeWord,,0,0,0,,YOUR HANDS {\c&H0000FFFF&\fscx108\fscy108}I{\r} GOT
+Dialogue: 0,0:00:06.12,0:00:06.25,KaraokeWord,,0,0,0,,YOUR HANDS I {\c&H0000FFFF&\fscx108\fscy108}GOT{\r}
+Dialogue: 0,0:00:06.35,0:00:06.59,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}SOME{\r} PROPERTIES WITH PAY
+Dialogue: 0,0:00:06.59,0:00:07.33,KaraokeWord,,0,0,0,,SOME {\c&H0000FFFF&\fscx108\fscy108}PROPERTIES{\r} WITH PAY
+Dialogue: 0,0:00:07.33,0:00:07.68,KaraokeWord,,0,0,0,,SOME PROPERTIES {\c&H0000FFFF&\fscx108\fscy108}WITH{\r} PAY
+Dialogue: 0,0:00:07.68,0:00:07.92,KaraokeWord,,0,0,0,,SOME PROPERTIES WITH {\c&H0000FFFF&\fscx108\fscy108}PAY{\r}
+Dialogue: 0,0:00:08.07,0:00:08.12,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}IN{\r} TENANTS WITH LOOKS
+Dialogue: 0,0:00:08.11,0:00:08.80,KaraokeWord,,0,0,0,,IN {\c&H0000FFFF&\fscx108\fscy108}TENANTS{\r} WITH LOOKS
+Dialogue: 0,0:00:08.80,0:00:09.04,KaraokeWord,,0,0,0,,IN TENANTS {\c&H0000FFFF&\fscx108\fscy108}WITH{\r} LOOKS
+Dialogue: 0,0:00:09.04,0:00:09.25,KaraokeWord,,0,0,0,,IN TENANTS WITH {\c&H0000FFFF&\fscx108\fscy108}LOOKS{\r}
+Dialogue: 0,0:00:09.52,0:00:09.60,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}NICE{\r}
+Dialogue: 0,0:00:10.72,0:00:10.77,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}JUST{\r} GO GET ME
+Dialogue: 0,0:00:10.72,0:00:10.77,KaraokeWord,,0,0,0,,JUST {\c&H0000FFFF&\fscx108\fscy108}GO{\r} GET ME
+Dialogue: 0,0:00:10.75,0:00:11.14,KaraokeWord,,0,0,0,,JUST GO {\c&H0000FFFF&\fscx108\fscy108}GET{\r} ME
+Dialogue: 0,0:00:11.14,0:00:11.48,KaraokeWord,,0,0,0,,JUST GO GET {\c&H0000FFFF&\fscx108\fscy108}ME{\r}
+Dialogue: 0,0:00:11.48,0:00:11.82,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}MY{\r} CHECKS SEE YOU
+Dialogue: 0,0:00:11.82,0:00:12.88,KaraokeWord,,0,0,0,,MY {\c&H0000FFFF&\fscx108\fscy108}CHECKS{\r} SEE YOU
+Dialogue: 0,0:00:12.88,0:00:13.05,KaraokeWord,,0,0,0,,MY CHECKS {\c&H0000FFFF&\fscx108\fscy108}SEE{\r} YOU
+Dialogue: 0,0:00:13.05,0:00:13.13,KaraokeWord,,0,0,0,,MY CHECKS SEE {\c&H0000FFFF&\fscx108\fscy108}YOU{\r}
+Dialogue: 0,0:00:13.22,0:00:13.52,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}BRIAN{\r} LOVE YOUR JASON
+Dialogue: 0,0:00:13.52,0:00:13.97,KaraokeWord,,0,0,0,,BRIAN {\c&H0000FFFF&\fscx108\fscy108}LOVE{\r} YOUR JASON
+Dialogue: 0,0:00:14.26,0:00:14.64,KaraokeWord,,0,0,0,,BRIAN LOVE {\c&H0000FFFF&\fscx108\fscy108}YOUR{\r} JASON
+Dialogue: 0,0:00:14.64,0:00:15.36,KaraokeWord,,0,0,0,,BRIAN LOVE YOUR {\c&H0000FFFF&\fscx108\fscy108}JASON{\r}
+Dialogue: 0,0:00:21.20,0:00:21.25,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}THAT{\r} LOOKS NICE
+Dialogue: 0,0:00:21.20,0:00:21.25,KaraokeWord,,0,0,0,,THAT {\c&H0000FFFF&\fscx108\fscy108}LOOKS{\r} NICE
+Dialogue: 0,0:00:21.23,0:00:23.02,KaraokeWord,,0,0,0,,THAT LOOKS {\c&H0000FFFF&\fscx108\fscy108}NICE{\r}
+Dialogue: 0,0:00:30.03,0:00:31.82,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}I{\r} 'M HERE FOR
+Dialogue: 0,0:00:32.07,0:00:32.17,KaraokeWord,,0,0,0,,I {\c&H0000FFFF&\fscx108\fscy108}'M{\r} HERE FOR
+Dialogue: 0,0:00:32.17,0:00:32.51,KaraokeWord,,0,0,0,,I 'M {\c&H0000FFFF&\fscx108\fscy108}HERE{\r} FOR
+Dialogue: 0,0:00:32.51,0:00:32.76,KaraokeWord,,0,0,0,,I 'M HERE {\c&H0000FFFF&\fscx108\fscy108}FOR{\r}
+Dialogue: 0,0:00:32.77,0:00:33.03,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}LUC{\r} ILLE CAM INOS
+Dialogue: 0,0:00:33.03,0:00:33.25,KaraokeWord,,0,0,0,,LUC {\c&H0000FFFF&\fscx108\fscy108}ILLE{\r} CAM INOS
+Dialogue: 0,0:00:33.53,0:00:33.63,KaraokeWord,,0,0,0,,LUC ILLE {\c&H0000FFFF&\fscx108\fscy108}CAM{\r} INOS
+Dialogue: 0,0:00:33.63,0:00:33.95,KaraokeWord,,0,0,0,,LUC ILLE CAM {\c&H0000FFFF&\fscx108\fscy108}INOS{\r}
+Dialogue: 0,0:00:34.03,0:00:34.43,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}SHE{\r} 'S SUPPOSED TO
+Dialogue: 0,0:00:34.45,0:00:34.71,KaraokeWord,,0,0,0,,SHE {\c&H0000FFFF&\fscx108\fscy108}'S{\r} SUPPOSED TO
+Dialogue: 0,0:00:34.81,0:00:35.91,KaraokeWord,,0,0,0,,SHE 'S {\c&H0000FFFF&\fscx108\fscy108}SUPPOSED{\r} TO
+Dialogue: 0,0:00:35.91,0:00:36.16,KaraokeWord,,0,0,0,,SHE 'S SUPPOSED {\c&H0000FFFF&\fscx108\fscy108}TO{\r}
+Dialogue: 0,0:00:36.20,0:00:36.48,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}BE{\r} GETTING
+Dialogue: 0,0:00:36.49,0:00:37.31,KaraokeWord,,0,0,0,,BE {\c&H0000FFFF&\fscx108\fscy108}GETTING{\r}
+Dialogue: 0,0:00:37.75,0:00:38.00,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}OUT{\r} I WISH YOU
+Dialogue: 0,0:00:38.03,0:00:38.13,KaraokeWord,,0,0,0,,OUT {\c&H0000FFFF&\fscx108\fscy108}I{\r} WISH YOU
+Dialogue: 0,0:00:38.16,0:00:38.71,KaraokeWord,,0,0,0,,OUT I {\c&H0000FFFF&\fscx108\fscy108}WISH{\r} YOU
+Dialogue: 0,0:00:38.71,0:00:39.13,KaraokeWord,,0,0,0,,OUT I WISH {\c&H0000FFFF&\fscx108\fscy108}YOU{\r}
+Dialogue: 0,0:00:39.13,0:00:39.34,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}'RE{\r} NOW
+Dialogue: 0,0:00:39.55,0:00:40.00,KaraokeWord,,0,0,0,,'RE {\c&H0000FFFF&\fscx108\fscy108}NOW{\r}

@@ -1,0 +1,38 @@
+{
+  "video_id": "wSrXafQhNAQ",
+  "title": "ROBBING A BIG BANK (HINDI DUBBED) | GTA 5 GAMEPLAY",
+  "uploader": "Total Gaming",
+  "duration": 2329,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 570.9,
+      "start_sec": 552.9,
+      "end_sec": 597.9,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "09:12 - 09:57",
+      "section_syntax": "*552-597"
+    },
+    {
+      "rank": 2,
+      "center_sec": 11.7,
+      "start_sec": 0,
+      "end_sec": 45,
+      "duration": 45,
+      "intensity": 0.696,
+      "timestamp_str": "00:00 - 00:45",
+      "section_syntax": "*0-45"
+    },
+    {
+      "rank": 3,
+      "center_sec": 1339.8,
+      "start_sec": 1321.8,
+      "end_sec": 1366.8,
+      "duration": 45.0,
+      "intensity": 0.476,
+      "timestamp_str": "22:01 - 22:46",
+      "section_syntax": "*1321-1366"
+    }
+  ]
+}

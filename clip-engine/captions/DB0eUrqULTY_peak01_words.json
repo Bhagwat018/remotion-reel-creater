@@ -1,0 +1,270 @@
+{
+  "words": [
+    {
+      "word": "Maine",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "word": "ek",
+      "start": 0.4,
+      "end": 0.6
+    },
+    {
+      "word": "baari",
+      "start": 0.6,
+      "end": 0.9
+    },
+    {
+      "word": "gate",
+      "start": 0.9,
+      "end": 1.3
+    },
+    {
+      "word": "pe",
+      "start": 1.3,
+      "end": 1.5
+    },
+    {
+      "word": "dekh",
+      "start": 1.5,
+      "end": 1.9
+    },
+    {
+      "word": "hi",
+      "start": 1.9,
+      "end": 2.1
+    },
+    {
+      "word": "leta",
+      "start": 2.1,
+      "end": 2.5
+    },
+    {
+      "word": "hu...",
+      "start": 2.5,
+      "end": 3.2
+    },
+    {
+      "word": "Abhi",
+      "start": 4.3,
+      "end": 4.7
+    },
+    {
+      "word": "pata",
+      "start": 4.7,
+      "end": 5.0
+    },
+    {
+      "word": "chal",
+      "start": 5.0,
+      "end": 5.3
+    },
+    {
+      "word": "jayega",
+      "start": 5.3,
+      "end": 5.7
+    },
+    {
+      "word": "doodh",
+      "start": 5.7,
+      "end": 6.1
+    },
+    {
+      "word": "ka",
+      "start": 6.1,
+      "end": 6.3
+    },
+    {
+      "word": "doodh",
+      "start": 6.3,
+      "end": 6.7
+    },
+    {
+      "word": "paani",
+      "start": 6.7,
+      "end": 7.2
+    },
+    {
+      "word": "ka",
+      "start": 7.2,
+      "end": 7.4
+    },
+    {
+      "word": "paani!",
+      "start": 7.4,
+      "end": 8.0
+    },
+    {
+      "word": "Kaun",
+      "start": 8.4,
+      "end": 8.7
+    },
+    {
+      "word": "aaya",
+      "start": 8.7,
+      "end": 9.1
+    },
+    {
+      "word": "ghar",
+      "start": 9.1,
+      "end": 9.4
+    },
+    {
+      "word": "mein",
+      "start": 9.4,
+      "end": 9.6
+    },
+    {
+      "word": "bata?!",
+      "start": 9.6,
+      "end": 10.0
+    },
+    {
+      "word": "O",
+      "start": 10.4,
+      "end": 10.6
+    },
+    {
+      "word": "teri!",
+      "start": 10.6,
+      "end": 11.0
+    },
+    {
+      "word": "4",
+      "start": 11.0,
+      "end": 11.4
+    },
+    {
+      "word": "messages",
+      "start": 11.4,
+      "end": 11.8
+    },
+    {
+      "word": "aaye",
+      "start": 11.8,
+      "end": 12.1
+    },
+    {
+      "word": "mom",
+      "start": 12.1,
+      "end": 12.4
+    },
+    {
+      "word": "ke!",
+      "start": 12.4,
+      "end": 12.8
+    },
+    {
+      "word": "Gate",
+      "start": 13.2,
+      "end": 13.6
+    },
+    {
+      "word": "lock",
+      "start": 13.6,
+      "end": 14.0
+    },
+    {
+      "word": "hai...",
+      "start": 14.0,
+      "end": 14.5
+    },
+    {
+      "word": "Ghar",
+      "start": 14.7,
+      "end": 15.0
+    },
+    {
+      "word": "ke",
+      "start": 15.0,
+      "end": 15.2
+    },
+    {
+      "word": "bahar",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "word": "kaun",
+      "start": 15.6,
+      "end": 15.9
+    },
+    {
+      "word": "hai?!",
+      "start": 15.9,
+      "end": 16.4
+    },
+    {
+      "word": "AAAAAHHHH!!",
+      "start": 16.6,
+      "end": 17.5
+    },
+    {
+      "word": "BHAI",
+      "start": 17.5,
+      "end": 18.0
+    },
+    {
+      "word": "RE!!",
+      "start": 18.0,
+      "end": 18.6
+    },
+    {
+      "word": "GAME",
+      "start": 30.5,
+      "end": 31.0
+    },
+    {
+      "word": "HI",
+      "start": 31.0,
+      "end": 31.3
+    },
+    {
+      "word": "BAND",
+      "start": 31.3,
+      "end": 31.7
+    },
+    {
+      "word": "HO",
+      "start": 31.7,
+      "end": 32.0
+    },
+    {
+      "word": "GAYA?!",
+      "start": 32.0,
+      "end": 32.5
+    },
+    {
+      "word": "Game",
+      "start": 33.0,
+      "end": 33.4
+    },
+    {
+      "word": "apne",
+      "start": 33.4,
+      "end": 33.7
+    },
+    {
+      "word": "aap",
+      "start": 33.7,
+      "end": 34.0
+    },
+    {
+      "word": "band",
+      "start": 34.0,
+      "end": 34.4
+    },
+    {
+      "word": "hua",
+      "start": 34.4,
+      "end": 34.7
+    },
+    {
+      "word": "bhai!",
+      "start": 34.7,
+      "end": 35.5
+    }
+  ],
+  "source": "verified-hinglish"
+}

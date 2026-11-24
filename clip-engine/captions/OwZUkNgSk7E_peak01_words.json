@@ -1,0 +1,902 @@
+{
+  "words": [
+    {
+      "word": "(",
+      "start": 0.0,
+      "end": 0.11
+    },
+    {
+      "word": "speaking",
+      "start": 0.11,
+      "end": 1.04
+    },
+    {
+      "word": "in",
+      "start": 1.04,
+      "end": 1.27
+    },
+    {
+      "word": "foreign",
+      "start": 1.27,
+      "end": 2.08
+    },
+    {
+      "word": "language",
+      "start": 2.08,
+      "end": 3.01
+    },
+    {
+      "word": ")",
+      "start": 3.01,
+      "end": 3.16
+    },
+    {
+      "word": "-",
+      "start": 7.84,
+      "end": 7.84
+    },
+    {
+      "word": "Just",
+      "start": 7.84,
+      "end": 7.84
+    },
+    {
+      "word": "the",
+      "start": 7.84,
+      "end": 7.84
+    },
+    {
+      "word": "way",
+      "start": 7.84,
+      "end": 7.84
+    },
+    {
+      "word": "people",
+      "start": 7.84,
+      "end": 7.84
+    },
+    {
+      "word": "consume",
+      "start": 7.84,
+      "end": 8.53
+    },
+    {
+      "word": "it",
+      "start": 8.73,
+      "end": 9.04
+    },
+    {
+      "word": "is",
+      "start": 9.05,
+      "end": 9.14
+    },
+    {
+      "word": "gonna",
+      "start": 9.14,
+      "end": 9.39
+    },
+    {
+      "word": "get",
+      "start": 9.39,
+      "end": 9.5
+    },
+    {
+      "word": "different",
+      "start": 9.6,
+      "end": 10.0
+    },
+    {
+      "word": ".",
+      "start": 10.0,
+      "end": 10.02
+    },
+    {
+      "word": "And",
+      "start": 10.02,
+      "end": 10.3
+    },
+    {
+      "word": "I",
+      "start": 10.3,
+      "end": 10.4
+    },
+    {
+      "word": "mean",
+      "start": 10.4,
+      "end": 10.75
+    },
+    {
+      "word": ",",
+      "start": 10.91,
+      "end": 10.98
+    },
+    {
+      "word": "it",
+      "start": 10.98,
+      "end": 11.14
+    },
+    {
+      "word": "'s",
+      "start": 11.23,
+      "end": 11.36
+    },
+    {
+      "word": "a",
+      "start": 11.36,
+      "end": 11.45
+    },
+    {
+      "word": "great",
+      "start": 11.45,
+      "end": 11.98
+    },
+    {
+      "word": "blow",
+      "start": 11.98,
+      "end": 12.42
+    },
+    {
+      "word": "job",
+      "start": 12.42,
+      "end": 12.76
+    },
+    {
+      "word": "to",
+      "start": 12.76,
+      "end": 12.86
+    },
+    {
+      "word": "everyone",
+      "start": 12.86,
+      "end": 13.21
+    },
+    {
+      "word": "'s",
+      "start": 13.3,
+      "end": 13.36
+    },
+    {
+      "word": "ego",
+      "start": 13.36,
+      "end": 13.5
+    },
+    {
+      "word": "that",
+      "start": 13.52,
+      "end": 13.71
+    },
+    {
+      "word": "you",
+      "start": 13.78,
+      "end": 13.94
+    },
+    {
+      "word": "know",
+      "start": 13.94,
+      "end": 14.18
+    },
+    {
+      "word": ",",
+      "start": 14.18,
+      "end": 14.25
+    },
+    {
+      "word": "that",
+      "start": 14.41,
+      "end": 14.46
+    },
+    {
+      "word": "you",
+      "start": 14.46,
+      "end": 14.56
+    },
+    {
+      "word": "'re",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "word": "the",
+      "start": 14.73,
+      "end": 14.75
+    },
+    {
+      "word": "star",
+      "start": 14.77,
+      "end": 14.92
+    },
+    {
+      "word": ",",
+      "start": 14.92,
+      "end": 14.97
+    },
+    {
+      "word": "you",
+      "start": 14.97,
+      "end": 15.04
+    },
+    {
+      "word": "know",
+      "start": 15.04,
+      "end": 15.13
+    },
+    {
+      "word": ",",
+      "start": 15.13,
+      "end": 15.18
+    },
+    {
+      "word": "that",
+      "start": 15.28,
+      "end": 15.92
+    },
+    {
+      "word": ".",
+      "start": 15.92,
+      "end": 15.96
+    },
+    {
+      "word": "But",
+      "start": 15.96,
+      "end": 16.07
+    },
+    {
+      "word": "eventually",
+      "start": 16.07,
+      "end": 16.45
+    },
+    {
+      "word": ",",
+      "start": 16.45,
+      "end": 16.53
+    },
+    {
+      "word": "when",
+      "start": 16.53,
+      "end": 16.68
+    },
+    {
+      "word": "people",
+      "start": 16.85,
+      "end": 16.91
+    },
+    {
+      "word": "are",
+      "start": 16.91,
+      "end": 17.02
+    },
+    {
+      "word": "watching",
+      "start": 17.02,
+      "end": 17.38
+    },
+    {
+      "word": "cinema",
+      "start": 17.38,
+      "end": 17.6
+    },
+    {
+      "word": ",",
+      "start": 17.7,
+      "end": 17.7
+    },
+    {
+      "word": "they",
+      "start": 17.7,
+      "end": 17.98
+    },
+    {
+      "word": "just",
+      "start": 17.98,
+      "end": 18.26
+    },
+    {
+      "word": "wanna",
+      "start": 18.29,
+      "end": 18.61
+    },
+    {
+      "word": "be",
+      "start": 18.61,
+      "end": 18.75
+    },
+    {
+      "word": "entity",
+      "start": 18.75,
+      "end": 19.17
+    },
+    {
+      "word": ",",
+      "start": 19.17,
+      "end": 19.31
+    },
+    {
+      "word": "that",
+      "start": 19.32,
+      "end": 19.52
+    },
+    {
+      "word": "'s",
+      "start": 19.52,
+      "end": 19.62
+    },
+    {
+      "word": "it",
+      "start": 19.62,
+      "end": 19.72
+    },
+    {
+      "word": ",",
+      "start": 19.72,
+      "end": 19.82
+    },
+    {
+      "word": "you",
+      "start": 19.82,
+      "end": 19.97
+    },
+    {
+      "word": "know",
+      "start": 19.97,
+      "end": 20.17
+    },
+    {
+      "word": ".",
+      "start": 20.17,
+      "end": 20.36
+    },
+    {
+      "word": "(",
+      "start": 20.36,
+      "end": 20.48
+    },
+    {
+      "word": "laughing",
+      "start": 20.48,
+      "end": 21.47
+    },
+    {
+      "word": ")",
+      "start": 21.57,
+      "end": 21.59
+    },
+    {
+      "word": "(",
+      "start": 21.6,
+      "end": 21.72
+    },
+    {
+      "word": "speaking",
+      "start": 21.72,
+      "end": 22.72
+    },
+    {
+      "word": "in",
+      "start": 22.81,
+      "end": 22.97
+    },
+    {
+      "word": "foreign",
+      "start": 22.97,
+      "end": 23.85
+    },
+    {
+      "word": "language",
+      "start": 23.85,
+      "end": 24.78
+    },
+    {
+      "word": ")",
+      "start": 24.88,
+      "end": 25.0
+    },
+    {
+      "word": "(",
+      "start": 25.0,
+      "end": 25.19
+    },
+    {
+      "word": "laughing",
+      "start": 25.9,
+      "end": 27.36
+    },
+    {
+      "word": ")",
+      "start": 27.36,
+      "end": 27.64
+    },
+    {
+      "word": "(",
+      "start": 27.64,
+      "end": 27.72
+    },
+    {
+      "word": "speaking",
+      "start": 27.72,
+      "end": 28.35
+    },
+    {
+      "word": "in",
+      "start": 28.53,
+      "end": 28.57
+    },
+    {
+      "word": "foreign",
+      "start": 28.57,
+      "end": 29.17
+    },
+    {
+      "word": "language",
+      "start": 29.17,
+      "end": 29.85
+    },
+    {
+      "word": ")",
+      "start": 29.85,
+      "end": 29.96
+    },
+    {
+      "word": "(",
+      "start": 29.96,
+      "end": 30.15
+    },
+    {
+      "word": "laughing",
+      "start": 30.56,
+      "end": 31.89
+    },
+    {
+      "word": ")",
+      "start": 31.89,
+      "end": 32.12
+    },
+    {
+      "word": "-",
+      "start": 32.12,
+      "end": 32.17
+    },
+    {
+      "word": "Good",
+      "start": 32.17,
+      "end": 32.31
+    },
+    {
+      "word": "job",
+      "start": 32.38,
+      "end": 32.56
+    },
+    {
+      "word": "to",
+      "start": 32.56,
+      "end": 32.67
+    },
+    {
+      "word": "you",
+      "start": 32.67,
+      "end": 32.84
+    },
+    {
+      "word": ".",
+      "start": 33.01,
+      "end": 33.04
+    },
+    {
+      "word": "-",
+      "start": 33.04,
+      "end": 33.08
+    },
+    {
+      "word": "Did",
+      "start": 33.08,
+      "end": 33.21
+    },
+    {
+      "word": "anyone",
+      "start": 33.21,
+      "end": 33.47
+    },
+    {
+      "word": "point",
+      "start": 33.47,
+      "end": 33.7
+    },
+    {
+      "word": "it",
+      "start": 33.7,
+      "end": 33.78
+    },
+    {
+      "word": "out",
+      "start": 33.93,
+      "end": 33.96
+    },
+    {
+      "word": "to",
+      "start": 33.96,
+      "end": 34.04
+    },
+    {
+      "word": "you",
+      "start": 34.04,
+      "end": 34.15
+    },
+    {
+      "word": "later",
+      "start": 34.25,
+      "end": 34.48
+    },
+    {
+      "word": "?",
+      "start": 34.48,
+      "end": 34.5
+    },
+    {
+      "word": "-",
+      "start": 34.5,
+      "end": 34.59
+    },
+    {
+      "word": "No",
+      "start": 34.59,
+      "end": 34.78
+    },
+    {
+      "word": ",",
+      "start": 34.78,
+      "end": 34.97
+    },
+    {
+      "word": "I",
+      "start": 34.97,
+      "end": 35.06
+    },
+    {
+      "word": "feel",
+      "start": 35.09,
+      "end": 35.45
+    },
+    {
+      "word": "John",
+      "start": 35.45,
+      "end": 35.84
+    },
+    {
+      "word": "V",
+      "start": 35.84,
+      "end": 35.93
+    },
+    {
+      "word": "ee",
+      "start": 35.93,
+      "end": 36.11
+    },
+    {
+      "word": "'s",
+      "start": 36.12,
+      "end": 36.31
+    },
+    {
+      "word": "reaction",
+      "start": 36.31,
+      "end": 37.02
+    },
+    {
+      "word": "made",
+      "start": 37.12,
+      "end": 37.49
+    },
+    {
+      "word": "it",
+      "start": 37.49,
+      "end": 37.68
+    },
+    {
+      "word": "worse",
+      "start": 37.68,
+      "end": 38.25
+    },
+    {
+      "word": ".",
+      "start": 38.3,
+      "end": 38.38
+    },
+    {
+      "word": "(",
+      "start": 38.38,
+      "end": 38.46
+    },
+    {
+      "word": "laughing",
+      "start": 38.46,
+      "end": 39.09
+    },
+    {
+      "word": ")",
+      "start": 39.22,
+      "end": 39.22
+    },
+    {
+      "word": "-",
+      "start": 39.22,
+      "end": 39.26
+    },
+    {
+      "word": "He",
+      "start": 39.26,
+      "end": 39.35
+    },
+    {
+      "word": "didn",
+      "start": 39.35,
+      "end": 39.5
+    },
+    {
+      "word": "'t",
+      "start": 39.53,
+      "end": 39.62
+    },
+    {
+      "word": "even",
+      "start": 39.62,
+      "end": 39.79
+    },
+    {
+      "word": "react",
+      "start": 39.8,
+      "end": 39.95
+    },
+    {
+      "word": "like",
+      "start": 40.11,
+      "end": 40.21
+    },
+    {
+      "word": "that",
+      "start": 40.21,
+      "end": 40.34
+    },
+    {
+      "word": ".",
+      "start": 40.43,
+      "end": 40.56
+    },
+    {
+      "word": "-",
+      "start": 40.56,
+      "end": 40.61
+    },
+    {
+      "word": "It",
+      "start": 40.61,
+      "end": 40.71
+    },
+    {
+      "word": "'s",
+      "start": 40.71,
+      "end": 40.75
+    },
+    {
+      "word": "her",
+      "start": 40.82,
+      "end": 40.97
+    },
+    {
+      "word": "reaction",
+      "start": 40.97,
+      "end": 41.27
+    },
+    {
+      "word": "and",
+      "start": 41.45,
+      "end": 41.45
+    },
+    {
+      "word": "I",
+      "start": 41.45,
+      "end": 41.46
+    },
+    {
+      "word": "used",
+      "start": 41.46,
+      "end": 41.5
+    },
+    {
+      "word": "to",
+      "start": 41.5,
+      "end": 41.54
+    },
+    {
+      "word": "mind",
+      "start": 41.54,
+      "end": 41.96
+    },
+    {
+      "word": "the",
+      "start": 41.96,
+      "end": 42.09
+    },
+    {
+      "word": "reaction",
+      "start": 42.09,
+      "end": 42.44
+    },
+    {
+      "word": "which",
+      "start": 42.44,
+      "end": 42.63
+    },
+    {
+      "word": "ruined",
+      "start": 42.7,
+      "end": 42.99
+    },
+    {
+      "word": "me",
+      "start": 42.99,
+      "end": 43.09
+    },
+    {
+      "word": "action",
+      "start": 43.33,
+      "end": 43.39
+    },
+    {
+      "word": ".",
+      "start": 43.39,
+      "end": 43.56
+    },
+    {
+      "word": "-",
+      "start": 43.56,
+      "end": 43.61
+    },
+    {
+      "word": "I",
+      "start": 43.61,
+      "end": 43.66
+    },
+    {
+      "word": "used",
+      "start": 43.66,
+      "end": 43.84
+    },
+    {
+      "word": "to",
+      "start": 43.85,
+      "end": 43.96
+    },
+    {
+      "word": "not",
+      "start": 43.96,
+      "end": 44.11
+    },
+    {
+      "word": "say",
+      "start": 44.11,
+      "end": 44.25
+    },
+    {
+      "word": "I",
+      "start": 44.26,
+      "end": 44.3
+    },
+    {
+      "word": "could",
+      "start": 44.45,
+      "end": 44.56
+    },
+    {
+      "word": "do",
+      "start": 44.56,
+      "end": 44.66
+    },
+    {
+      "word": "it",
+      "start": 44.66,
+      "end": 44.67
+    },
+    {
+      "word": ".",
+      "start": 44.77,
+      "end": 44.96
+    }
+  ],
+  "segments": [
+    {
+      "text": "(speaking in foreign language)",
+      "start": 0.0,
+      "end": 3.16
+    },
+    {
+      "text": "- Just the way people consume it is gonna get different.",
+      "start": 7.84,
+      "end": 10.02
+    },
+    {
+      "text": "And I mean, it's a great blowjob to everyone's ego",
+      "start": 10.02,
+      "end": 13.52
+    },
+    {
+      "text": "that you know, that you're the star, you know, that.",
+      "start": 13.52,
+      "end": 15.96
+    },
+    {
+      "text": "But eventually, when people are watching cinema,",
+      "start": 15.96,
+      "end": 17.7
+    },
+    {
+      "text": "they just wanna be entity, that's it, you know.",
+      "start": 17.7,
+      "end": 20.36
+    },
+    {
+      "text": "(laughing)",
+      "start": 20.36,
+      "end": 21.6
+    },
+    {
+      "text": "(speaking in foreign language)",
+      "start": 21.6,
+      "end": 25.0
+    },
+    {
+      "text": "(laughing)",
+      "start": 25.0,
+      "end": 27.64
+    },
+    {
+      "text": "(speaking in foreign language)",
+      "start": 27.64,
+      "end": 29.96
+    },
+    {
+      "text": "(laughing)",
+      "start": 29.96,
+      "end": 32.12
+    },
+    {
+      "text": "- Good job to you.",
+      "start": 32.12,
+      "end": 33.04
+    },
+    {
+      "text": "- Did anyone point it out to you later?",
+      "start": 33.04,
+      "end": 34.5
+    },
+    {
+      "text": "- No, I feel John Vee's reaction made it worse.",
+      "start": 34.5,
+      "end": 38.38
+    },
+    {
+      "text": "(laughing)",
+      "start": 38.38,
+      "end": 39.22
+    },
+    {
+      "text": "- He didn't even react like that.",
+      "start": 39.22,
+      "end": 40.56
+    },
+    {
+      "text": "- It's her reaction and I used to mind the reaction",
+      "start": 40.56,
+      "end": 42.44
+    },
+    {
+      "text": "which ruined me action.",
+      "start": 42.44,
+      "end": 43.56
+    },
+    {
+      "text": "- I used to not say I could do it.",
+      "start": 43.56,
+      "end": 44.96
+    }
+  ],
+  "source": "whisper-cli"
+}

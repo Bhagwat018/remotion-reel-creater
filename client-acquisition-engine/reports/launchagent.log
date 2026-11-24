@@ -596,3 +596,340 @@ Would it be alright if I dropped a quick 30-second interactive prototype link bu
 ⏰ Time Check: Active window is 12:00 to 20:00 IST
 📊 Today's Status: 12/12 DMs sent. Remaining Quota: 0
 🛡️ Daily safe DM limit (12) reached for today! Stopping to protect account.
+[dotenv@17.3.1] injecting env (7) from ../.env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+======================================================
+🚀 [Client Acquisition Engine] Launching Daily Pipeline
+⏰ Time Check: Active window is 12:00 to 20:00 IST
+📊 Today's Status: 0/12 DMs sent. Remaining Quota: 12
+🔍 Pending queue is low (9 available). Launching discovery for fresh local businesses...
+[Discover] Launching Chrome session from: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/.instagram-session
+
+[Discover] Scanning niche: Gyms & Fitness Centers
+[Discover] Exploring hashtag: #hyderabadfitness...
+[Discover] Found 0 posts for #hyderabadfitness
+[Discover] Exploring hashtag: #punegym...
+[Discover] Found 12 posts for #punegym
+[Discover] Evaluating author: @shree___flexfluencer
+[Discover] Evaluating author: @pragatilandge
+[Discover] Evaluating author: @golds__gym__dehugaon
+[Discover] Evaluating author: @urbounce_pimplesaudagar
+[Discover] Evaluating author: @pcmcexplorer
+[Discover] Evaluating author: @akshaymane____
+[Discover] Evaluating author: @nutritionwithshreyaa
+[Discover] Evaluating author: @24sfitnessclub_official
+[Discover] Evaluating author: @snehujare_02
+[Discover] Evaluating author: @warriorfitnesshandewadi
+
+[Discover] Scanning niche: Doctors, Dentists & Clinics
+[Discover] Exploring hashtag: #bangaloredoc...
+[Discover] Found 0 posts for #bangaloredoc
+[Discover] Exploring hashtag: #indoreclinic...
+[Discover] Found 0 posts for #indoreclinic
+
+[Discover] Scanning niche: Real Estate Brokers & Realtors
+[Discover] Exploring hashtag: #delhirealestate...
+[Discover] Found 12 posts for #delhirealestate
+[Discover] Evaluating author: @airanrealty
+[Discover] Evaluating author: @casarthakahuja
+[Discover] Evaluating author: @_abix_
+[Discover] Evaluating author: @financewithsharan
+[Discover] Evaluating author: @notjustabroker
+[Discover] Evaluating author: @rahulrohatginfd
+[Discover] Evaluating author: @monishababbar20
+[Discover] Evaluating author: @jimmy_mistry
+[Discover] Evaluating author: @99acresindia
+[Discover] Exploring hashtag: #indorerealestate...
+[Discover] Found 0 posts for #indorerealestate
+
+[Discover] Scanning niche: Cafes & Dining Lounges
+[Discover] Exploring hashtag: #delhicafe...
+[Discover] Found 0 posts for #delhicafe
+[Discover] Exploring hashtag: #mumbaicafe...
+[Discover] Found 0 posts for #mumbaicafe
+
+[Discover] Scanning niche: Coaching Classes & Tutors
+[Discover] Exploring hashtag: #delhicoaching...
+[Discover] Found 0 posts for #delhicoaching
+[Discover] Exploring hashtag: #neetcoaching...
+[Discover] Found 0 posts for #neetcoaching
+
+[Discover] Completed! Found 0 new qualified local business prospects.
+📋 Total Pending Prospects Ready: 9
+
+[1/9] Processing outreach to @rohinidental...
+
+======================================================
+[DM Engine] Initiating outreach to: @rohinidental (Rohini Dental, NABH Accredited Dental Clinic)
+[DM Engine] Category: doctors_clinics | Website: https://www.threads.com/@rohinidental?xmt=AQG0ZkKn-SSlEwzlk66CSp_F1blUO9n4xFKvorcBfBzXebk
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hello Rohini Dental team, huge respect for your NABH accreditation and the wonderful smile transformations you are delivering right here in Sector 16, Rohini. We build sleek custom clinic websites with 1-click appointment booking alongside your own official Android app on the Google Play Store, helping you bypass high aggregator commissions and look exceptionally premium. We handle everything with a remarkably fast turnaround at a very founder-friendly, low rate that fits clinic budgets effortlessly. Would it be alright if I share a quick 30-second interactive prototype link built specifically for your practice?"
+
+[DM Engine] Navigating to https://www.instagram.com/rohinidental/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @rohinidental's profile. Marking SKIPPED.
+☕ Human pause: Waiting 76s before next outreach...
+
+[2/9] Processing outreach to @dentistrybeyondsmiles...
+
+======================================================
+[DM Engine] Initiating outreach to: @dentistrybeyondsmiles (SwayamDentalClinic |SmileMakeovers|PainlessDental Procedures)
+[DM Engine] Category: doctors_clinics | Website: None
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hi Dr. Prakshi, it’s incredible seeing your 10+ years of experience and over 7,000 smiles transformed across your Paschim Vihar and Vivek Vihar clinics. We build custom websites with 1-click booking alongside your own official Android app on the Google Play Store, helping reduce front-desk call load while making your practice look 10x more premium. We deliver these fully custom solutions remarkably fast at very budget-friendly rates. Would you be open to checking out a quick 30-second interactive demo we put together for a dental clinic?"
+
+[DM Engine] Navigating to https://www.instagram.com/dentistrybeyondsmiles/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @dentistrybeyondsmiles's profile. Marking SKIPPED.
+☕ Human pause: Waiting 102s before next outreach...
+
+[3/9] Processing outreach to @modidentalclinic...
+
+======================================================
+[DM Engine] Initiating outreach to: @modidentalclinic (32 facts Modi’s Dental Clinic)
+[DM Engine] Category: doctors_clinics | Website: https://www.facebook.com/234273073581706?ref=NONE_xav_ig_profile_page_web
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hello Dr. Modi, congratulations on an incredible 25 years of dental excellence and half a million happy patients across Delhi. Having a custom clinic website with 1-click appointment booking, alongside your own official Android app on the Play Store, would make your practice look 10x more premium and eliminate those busy reception lines. We handle the entire build in just 7 days at an extremely budget-friendly, founder-friendly rate. Would you be open to checking out a quick 30-second interactive prototype we put together for your clinic?"
+
+[DM Engine] Navigating to https://www.instagram.com/modidentalclinic/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @modidentalclinic's profile. Marking SKIPPED.
+☕ Human pause: Waiting 108s before next outreach...
+
+[4/9] Processing outreach to @dr__rahemeen...
+
+======================================================
+[DM Engine] Initiating outreach to: @dr__rahemeen (Dr_Rahemeen)
+[DM Engine] Category: doctors_clinics | Website: None
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hi Dr. Rahemeen, love the focus on gentle dental care and modern treatments like lasers and aligners at your Okhla clinic. We help practices elevate their presence with a custom website featuring 1-click booking, alongside your very own Android app on the Google Play Store to stop losing patients to busy phone lines. We handle everything with a lightning-fast turnaround at an extremely budget-friendly founder rate. Would it be alright if I share a quick 30-second interactive demo we built for dental clinics?"
+
+[DM Engine] Navigating to https://www.instagram.com/dr__rahemeen/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @dr__rahemeen's profile. Marking SKIPPED.
+☕ Human pause: Waiting 61s before next outreach...
+
+[5/9] Processing outreach to @mmdcharitabledentalcentre...
+
+======================================================
+[DM Engine] Initiating outreach to: @mmdcharitabledentalcentre (MMD Charitable Dental Centre)
+[DM Engine] Category: doctors_clinics | Website: https://www.threads.com/@mmdcharitabledentalcentre?xmt=AQG0nYRzYA8XFa7MbiQgrGIlfV5_Cb25B3wiuM40-Sgy6oU
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hello team at MMD Charitable Dental Centre, it’s wonderful to see the expert dental care you provide across your 7 locations in Delhi and Panipat. Having a custom clinic website with 1-click appointment booking, alongside your very own official Android app on the Google Play Store, would make your practice look ten times more premium while helping you save heavily on aggregator commissions. We specialize in building these high-performance solutions extremely fast at very budget-friendly rates. Would it be alright if I share a quick 30-second interactive visual demo link built specifically for multi-location dental clinics?"
+
+[DM Engine] Navigating to https://www.instagram.com/mmdcharitabledentalcentre/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @mmdcharitabledentalcentre's profile. Marking SKIPPED.
+☕ Human pause: Waiting 104s before next outreach...
+
+[6/9] Processing outreach to @drrajatdentist...
+
+======================================================
+[DM Engine] Initiating outreach to: @drrajatdentist (Rajat Sachdeva)
+[DM Engine] Category: doctors_clinics | Website: https://www.threads.com/@drrajatdentist?xmt=AQG0u6yckWfRmfGFPLuyZjs3IQMAVh231Bl9HgxFcF2p1ss
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hello Dr. Rajat, massive respect for your 22+ years of expertise and TMJ specialization here in Delhi. With a dedicated custom website featuring 1-click appointment booking and your own official Android app on the Play Store, you can effortlessly bypass aggregator commissions while making your practice look 10x more premium. We build these complete systems rapidly at exceptionally budget-friendly, founder-friendly rates. Would it be alright if I share a quick 30-second interactive prototype we built for dental clinics?"
+
+[DM Engine] Navigating to https://www.instagram.com/drrajatdentist/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @drrajatdentist's profile. Marking SKIPPED.
+☕ Human pause: Waiting 106s before next outreach...
+
+[7/9] Processing outreach to @dr.ram.orthodontist...
+
+======================================================
+[DM Engine] Initiating outreach to: @dr.ram.orthodontist (Dr Ram)
+[DM Engine] Category: doctors_clinics | Website: https://www.threads.com/@dr.ram.orthodontist?xmt=AQG0XpMfj3-YUt2wH-v0v1hKQSSCQnbwvy-dxiGGPs9eUUM
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hi Dr. Ram, loved seeing your top-ranker background from MAIDS and the work you're doing at your Shahdara clinic. We build custom clinic websites with 1-click booking systems and official Android apps on the Play Store that let patients book easily while cutting out high aggregator commissions. Everything is delivered surprisingly fast at an extremely budget-friendly rate for independent specialists. Would you be open to checking out a quick 30-second interactive demo we put together for a dental practice?"
+
+[DM Engine] Navigating to https://www.instagram.com/dr.ram.orthodontist/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @dr.ram.orthodontist's profile. Marking SKIPPED.
+☕ Human pause: Waiting 67s before next outreach...
+
+[8/9] Processing outreach to @specialityaesthetics...
+
+======================================================
+[DM Engine] Initiating outreach to: @specialityaesthetics (Speciality Aesthetics)
+[DM Engine] Category: doctors_clinics | Website: https://www.threads.com/@specialityaesthetics?xmt=AQG0vpVlTMzFbuHMx7n0b3O10tsLTV2UK2-uqhI8xMnMUoE
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hi Speciality Aesthetics, incredible work transforming smiles with your dental implants and hair transplants! Having a custom website with 1-click booking and your very own official Android app on the Google Play Store would make your clinic look 10x more premium while stopping aggregator apps from eating your margins. We build these complete, high-performance systems with automated patient WhatsApp reminders in just 7 days at extremely budget-friendly rates. Would you be open to checking out a quick 30-second interactive demo we built for a clinic like yours?"
+
+[DM Engine] Navigating to https://www.instagram.com/specialityaesthetics/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @specialityaesthetics's profile. Marking SKIPPED.
+☕ Human pause: Waiting 72s before next outreach...
+
+[9/9] Processing outreach to @sparkle_beauty_aesthetic...
+
+======================================================
+[DM Engine] Initiating outreach to: @sparkle_beauty_aesthetic (Sparkle Beauty Aesthetic)
+[DM Engine] Category: doctors_clinics | Website: https://www.threads.com/@sparkle_beauty_aesthetic?xmt=AQG0N-n8QdChmbcMhqRI87c60f2HeuYWS08TbhP0WN2KPpo
+[DM Engine] Generating tailored Gemini pitch...
+
+💬 Generated Pitch:
+"Hi Sparkle Beauty Aesthetic, your glowing transformations in Bhandup West with advanced treatments like Hydra Facials and laser care are truly impressive. Having a custom clinic website with 1-click booking and your own official Android app on the Google Play Store would instantly elevate your brand to look ten times more premium while helping you capture more patients without aggregator commissions. We handle the entire build in just a quick 7-day turnaround at an extremely budget-friendly rate designed for founders. Would it be alright if I dropped a quick 30-second interactive visual demo link built specifically for aesthetic clinics?"
+
+[DM Engine] Navigating to https://www.instagram.com/sparkle_beauty_aesthetic/
+[DM Engine] Performing human warmup behavior...
+[DM Engine] No Message button found on @sparkle_beauty_aesthetic's profile. Marking SKIPPED.
+📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-11-20.md
+
+🎉 [Pipeline Completed] Processed 9 outreaches successfully!
+[dotenv@17.3.1] injecting env (7) from ../.env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+======================================================
+🚀 [Client Acquisition Engine] Launching Daily Pipeline
+⏰ Time Check: Active window is 12:00 to 20:00 IST
+📊 Today's Status: 0/12 DMs sent. Remaining Quota: 12
+🔍 Pending queue is low (0 available). Launching discovery for fresh local businesses...
+[Discover] Launching Chrome session from: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/.instagram-session
+
+[Discover] Scanning niche: Gyms & Fitness Centers
+[Discover] Exploring hashtag: #indoregym...
+[Discover] Found 12 posts for #indoregym
+[Discover] Evaluating author: @d8gym_indore
+[Discover] Evaluating author: @about_you_fitness_ayf
+[Discover] Exploring hashtag: #bangalorefitness...
+[Discover] Found 0 posts for #bangalorefitness
+
+[Discover] Scanning niche: Doctors, Dentists & Clinics
+[Discover] Exploring hashtag: #delhidentist...
+[Discover] Found 0 posts for #delhidentist
+[Discover] Exploring hashtag: #bangaloredoc...
+[Discover] Found 0 posts for #bangaloredoc
+
+[Discover] Scanning niche: Real Estate Brokers & Realtors
+[Discover] Exploring hashtag: #gurgaonproperties...
+[Discover] Found 0 posts for #gurgaonproperties
+[Discover] Exploring hashtag: #indorerealestate...
+[Discover] Found 0 posts for #indorerealestate
+
+[Discover] Scanning niche: Cafes & Dining Lounges
+[Discover] Exploring hashtag: #delhicafe...
+[Discover] Found 0 posts for #delhicafe
+[Discover] Exploring hashtag: #mumbaicafe...
+[Discover] Found 0 posts for #mumbaicafe
+
+[Discover] Scanning niche: Coaching Classes & Tutors
+[Discover] Exploring hashtag: #delhicoaching...
+[Discover] Found 0 posts for #delhicoaching
+[Discover] Exploring hashtag: #punecoaching...
+[Discover] Found 0 posts for #punecoaching
+
+[Discover] Completed! Found 0 new qualified local business prospects.
+📋 Total Pending Prospects Ready: 0
+📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-11-20.md
+
+🎉 [Pipeline Completed] Processed 0 outreaches successfully!
+[dotenv@17.3.1] injecting env (7) from ../.env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+
+======================================================
+🚀 [Client Acquisition Engine] Launching Daily Pipeline
+⏰ Time Check: Active window is 12:00 to 20:00 IST
+📊 Today's Status: 0/12 DMs sent. Remaining Quota: 12
+🔍 Pending queue is low (0 available). Launching discovery for fresh local businesses...
+[Discover] Launching Chrome session from: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/.instagram-session
+
+[Discover] Scanning niche: Gyms & Fitness Centers
+[Discover] Exploring hashtag: #bangalorefitness...
+[Discover] Found 12 posts for #bangalorefitness
+[Discover] Evaluating author: @thekarandesai
+[Discover] Evaluating author: @sneha_u5614
+[Discover] Evaluating author: @sanya.tanejaa
+[Discover] Evaluating author: @ascend__fitness__
+[Discover] Evaluating author: @fitwithdeee__
+[Discover] Evaluating author: @inchara.irl
+[Discover] Evaluating author: @mileswithmancha
+[Discover] Evaluating author: @supriya_reddy____
+[Discover] Evaluating author: @thetarugarg
+[Discover] Exploring hashtag: #delhigym...
+[Discover] Found 12 posts for #delhigym
+[Discover] Evaluating author: @mfitclub2025
+[Discover] Evaluating author: @_afreen_khan_15_
+[Discover] Evaluating author: @chiselpdvihar
+[Discover] Evaluating author: @imkavy
+[Discover] Evaluating author: @thegymcollective__
+[Discover] Evaluating author: @muscleandmusic.india
+[Discover] Evaluating author: @theangryindian.in
+[Discover] Evaluating author: @eliza_withluv
+[Discover] Evaluating author: @nutriobox
+
+[Discover] Scanning niche: Doctors, Dentists & Clinics
+[Discover] Exploring hashtag: #indoreclinic...
+[Discover] Found 0 posts for #indoreclinic
+[Discover] Exploring hashtag: #punedental...
+[Discover] Found 0 posts for #punedental
+
+[Discover] Scanning niche: Real Estate Brokers & Realtors
+[Discover] Exploring hashtag: #gurgaonproperties...
+[Discover] Found 12 posts for #gurgaonproperties
+[Discover] Evaluating author: @aangan_estates
+[Discover] Evaluating author: @southdelhifarmsandfloors
+[Discover] Evaluating author: @gargrealty
+[Discover] Evaluating author: @urbanheights_in
+[Discover] Evaluating author: @niwas_homes_
+[Discover] Evaluating author: @larisarealtechofficial
+[Discover] Evaluating author: @liveingurgaon05
+[Discover] Evaluating author: @urbanturbanrealtors
+[Discover] Evaluating author: @properties.with.pragya
+[Discover] Evaluating author: @rentout.homes
+[Discover] Exploring hashtag: #puneproperties...
+[Discover] Found 12 posts for #puneproperties
+[Discover] Evaluating author: @thepropertist
+[Discover] Evaluating author: @pune.properties.4150
+
+[Discover] Scanning niche: Cafes & Dining Lounges
+[Discover] Exploring hashtag: #delhicafe...
+[Discover] Found 12 posts for #delhicafe
+[Discover] Evaluating author: @annuvlogz
+[Discover] Evaluating author: @iisradoe
+[Discover] Evaluating author: @ramss_foodie
+[Discover] Evaluating author: @aesthetics.by.khwaish
+[Discover] Evaluating author: @thecountless_calories
+[Discover] Evaluating author: @clumsyjournal
+[Discover] Evaluating author: @veelogss_
+[Discover] Evaluating author: @deliciouscapital
+[Discover] Evaluating author: @street.of.delhi
+[Discover] Evaluating author: @thisisdelhi
+[Discover] Exploring hashtag: #mumbaicafe...
+[Discover] Found 12 posts for #mumbaicafe
+[Discover] Evaluating author: @pretty.littleblog
+[Discover] Evaluating author: @sherryshroff
+[Discover] Evaluating author: @archanagautamm
+[Discover] Evaluating author: @makeupbynayanika
+[Discover] Evaluating author: @curly.tales
+[Discover] Evaluating author: @littlemisschatterbox28
+[Discover] Evaluating author: @bhumika_t
+[Discover] Evaluating author: @payalvarmatheofficial
+[Discover] Evaluating author: @tvaramehta
+[Discover] Evaluating author: @pinkvillalifestyle
+
+[Discover] Scanning niche: Coaching Classes & Tutors
+[Discover] Exploring hashtag: #indoreeducation...
+[Discover] Found 0 posts for #indoreeducation
+[Discover] Exploring hashtag: #iitjeeprep...
+[Discover] Found 0 posts for #iitjeeprep
+
+[Discover] Completed! Found 0 new qualified local business prospects.
+📋 Total Pending Prospects Ready: 0
+📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-11-24.md
+
+🎉 [Pipeline Completed] Processed 0 outreaches successfully!

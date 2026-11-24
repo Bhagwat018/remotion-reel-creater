@@ -8,12 +8,10 @@ This repository (`remotion-reel`) produces viral, broadcast-grade vertical reels
 
 Every single new video MUST strictly follow and be validated against these 10 universal rules before publishing:
 
-
 ### 1. Script-Relevant Background Footage & Presenter Hook Anchor (The Visual Hook)
 
 - **First 3 Seconds**: The opening scene MUST feature the **Real Human Presenter Anchor** speaking directly to camera with active hand gestures (`public/broll/presenter/presenter_hook_speaking.mp4`), immediately establishing human connection, trust, and stopping the user's scroll. Alternatively, when a physical macro-financial event is introduced, show the exact physical asset paired with the presenter.
 - **Cinematic Continuity**: Maintain moving video background across 100% of the reel scenes (`brollVideo`). Never abruptly drop to a flat light-grey or paper background.
-
 
 ### 2. Granular Scene-by-Scene B-Roll Switching & Abstract Fallback (Zero Video Looping)
 
@@ -229,19 +227,53 @@ node scripts/post-reel-browser.mjs out/<slug>.mp4 "<Caption with Hashtags>"
 
 This repository also houses **`clip-engine/`**, a dedicated, isolated curation and clipping engine for **`@viralpod.in`** (Gaming, GTA 6, Reality TV, Bigg Boss, Podcasts, and Indian Pop-Culture).
 
-### The 8 Mandatory ViralPod Rules:
-1. **Transformative 3-Zone 9:16 Layout**: Zero raw reuploads. Always 1080x1920 with Top Black Header (White Creator Name + Electric Red Neon Hook), Centered 16:9 Video, and Bottom Attribution Pill.
-2. **Optimal 30–55s Climax Window**: Start 3–5s before the reaction/punchline moment; cut within 2s after climax.
-3. **Mandatory Copyright Armor in Caption**:
+### The 10 Mandatory ViralPod Rules:
+
+1. **Transformative 40/60 Split-Screen Meta Layout (`--layout split4060` - 77% Screen Fill)**:
+   - Zero raw reuploads.
+   - _Top Padding Buffer (0-160px) [USER MANDATE]_: Clean 160px dark padding giving maximum breathing room for UI headers.
+   - _Top 40% (160-800px, 640px height)_: Streamer webcam cropped tightly (2.8x face width) with 60px side vignette. Clean and unobstructed (zero text over the streamer's head).
+   - _Middle Text Banner (800-920px, 120px height) [USER MANDATE]_: Solid dark middle bar with **Simple Crisp White Text, ZERO SHADOW, ZERO NEON GLOW** (`fill=(255, 255, 255)`). Clean typography positioned in the exact middle of the reel between webcam and gameplay.
+   - _Bottom 60% (920-1640px, 720px height) [USER MANDATE - 10% ZOOM]_: **10% Zoomed 1080x720 Gameplay** to eliminate dead black voids below the video and fill 75%–80% of screen. Zero character or action cut-offs!
+   - _Lower-Third Subtitles (1640-1920px, 280px height)_: Kinetic karaoke subtitles in pop yellow (`#FFE500`) with zero gameplay collision + single clean attribution pill at `y = 1840px` (zero duplicate pills).
+   - _Outro Retention Card (Last 2.8s)_: Interactive community poll (`GTA 6 WORTH THE 12-YEAR WAIT? 👇`) + follow button (`FOLLOW @viralpod.in`).
+1. **Optimal 30–55s Climax Window**: Start 3–5s before the reaction/punchline moment; cut within 2s after climax.
+1. **Mandatory Copyright Armor in Caption**:
    - Creator credit: `🎥 Video Credit: Original gameplay/stream belongs to @[creator_handle]`
    - Fair use notice: `⚖️ Fair Use Notice: Content curated for entertainment, reaction & commentary purposes.`
    - 1-Hour takedown promise: `📩 DM for credit or removal. Prompt removal guaranteed within 1 hour!`
-4. **Creator Tagging Protocol**: Always tag the creator's official Instagram handle in upload metadata.
-5. **Strict Source Safety Tiering**:
+1. **Creator Tagging Protocol**: Always tag the creator's official Instagram handle in upload metadata.
+1. **Strict Source Safety Tiering**:
    - Tier 1 & 2: Independent YouTubers, Streamers, Podcasters (🟢 95% SAFE).
    - Tier 3: Reality TV (Bigg Boss, Shark Tank) (🟡 Max 35s, masked watermarks).
    - Tier 4: Live Cricket / IPL, Full Bollywood Songs, OTT Movies (🔴 FORBIDDEN - Automated Strike Risk).
-6. **High-CTR Custom Cover**: Always extract custom cover at 1.5s with bold readable typography.
-7. **Immediate 1-Hour Removal Guarantee**: If any creator/agency DMs to remove a clip, delete permanently within 1 hour with zero argument.
-8. **Pre-Publish Verification**: Verify video resolution (1080x1920), clean 192k audio, correct creator name, and caption legal armor before running `npm run post:viralpod`.
+1. **High-CTR Custom Cover Guarantee**: Always extract custom cover at 1.5s with bold readable typography and upload it explicitly in Instagram publishing.
+1. **Immediate 1-Hour Removal Guarantee**: If any creator/agency DMs to remove a clip, delete permanently within 1 hour with zero argument.
+1. **Mandatory Post-Render Video Review & Auto-Fix Quality Loop (The Iron Gate)**:
+   - **Immediately upon render completion**: Extract 5s interval review frames (`ffmpeg -y -i out.mp4 -vf "fps=1/5" /tmp/review/frame_%02d.jpg`) AND open video in desktop player (`open out.mp4`).
+   - Audit: (1) Character 100% un-cropped in bottom gameplay; (2) Facecam tightly framed with zero background leak; (3) Subtitles completely in lower-third black zone; (4) Outro poll and CTA active in last 2.8s; (5) Audio broadcast normalized (-14 LUFS).
+   - **THE AUTO-FIX LOOP**: If ANY defect, cut-off, or collision is detected -> **DO NOT POST** -> Refactor code/crops -> Re-render -> Re-audit -> Only publish when certified 100% flawless!
+1. **Strict Operating Window & 4-Reel Daily Cadence (12:00 PM – 8:20 PM IST)**:
+   - System is **ONLY ACTIVE between 12:00 PM and 8:20 PM IST** (100% dormant from 8:20 PM to 12:00 PM next day).
+   - Daily 4-Reels Distribution:
+     - Reel 1: `12:30 PM IST` (Lunch Peak)
+     - Reel 2: `03:15 PM IST` (Afternoon Break)
+     - Reel 3: `05:45 PM IST` (Evening Commute Peak)
+     - Reel 4: `07:50 PM IST` (Prime Pre-Dinner Binge Window)
+   - Daily Account Audit & Performance Scrape: Runs at `08:10 PM IST` right before the 8:20 PM cutoff.
+1. **Curated "OG / GOAT" Meme Stinger Cutaways (`--meme-insert`)**:
+   - Trigger 1.2s–1.8s iconic meme reaction cutaways at climax/glitch timestamps (`clip-engine/assets/memes/`): CJ "here we go again", FlightReacts scream, IShowSpeed serious/bark, GTA Wasted screen.
+   - Spliced seamlessly into the top 40% window to lock viewer retention and eliminate drop-off.
+1. **Multi-Game Peak Gameplay & Streamer Moments Mandate (Beyond GTA: Minecraft, Horror, Simulators & Story Games) [USER MANDATE]**:
+   - **Expanded Game Diversity**: Content is not restricted to GTA alone. Diverse viral games from top creators are actively curated:
+     - *Minecraft Epic Moments & Fails*: Warden scares, Wither/Ender Dragon battles, hilarious deaths, redstone traps.
+     - *Horror Games & Jumpscares*: Fears to Fathom, Poppy Playtime, Granny, Resident Evil, Resident horror indie games with peak streamer screams.
+     - *Simulator & Comedy Games*: Internet Cafe Simulator, Ranch Sim, Supermarket Sim, funny NPC glitches.
+     - *AAA Story Games & RPGs*: Spider-Man, God of War, Hitman, RDR2 crazy action and fails.
+     - *GTA Universe Gameplay*: Stunts, high-speed chases, modded races, funny roleplay.
+   - Every reel MUST showcase **active playable video game action in the bottom 60%** with genuine streamer excitement/reaction in top 40%!
+1. **Zero Duplicate & Re-Upload Mandate (100% Unique & Fresh Content Every Reel) [USER MANDATE]**:
+   - Strictly FORBIDDEN to re-upload, re-queue, or re-render previously published clips or video moments. Every single reel MUST be completely fresh, unseen, and unique.
+   - Maintain `clip-engine/data/posted_history.json` as the single source of truth for all historical Instagram posts on `@viralpod.in`.
+   - Before scouting, rendering, or queuing, cross-check against `posted_history.json` and automatically block any duplicated video IDs or timestamps.
 

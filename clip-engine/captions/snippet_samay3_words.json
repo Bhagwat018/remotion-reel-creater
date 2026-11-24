@@ -1,0 +1,32 @@
+{
+  "words": [
+    {
+      "word": "(",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "word": "audience",
+      "start": 0.16,
+      "end": 1.49
+    },
+    {
+      "word": "laughing",
+      "start": 1.49,
+      "end": 2.82
+    },
+    {
+      "word": ")",
+      "start": 2.82,
+      "end": 3.0
+    }
+  ],
+  "segments": [
+    {
+      "text": "(audience laughing)",
+      "start": 0.0,
+      "end": 3.0
+    }
+  ],
+  "source": "whisper-cli"
+}

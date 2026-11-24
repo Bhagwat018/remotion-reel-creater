@@ -1,0 +1,647 @@
+{
+  "words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "are",
+      "start": 0.38,
+      "end": 0.56
+    },
+    {
+      "word": "you",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "word": "talking",
+      "start": 0.8,
+      "end": 1.35
+    },
+    {
+      "word": "about",
+      "start": 1.35,
+      "end": 1.75
+    },
+    {
+      "word": "?",
+      "start": 1.75,
+      "end": 2.0
+    },
+    {
+      "word": "How",
+      "start": 2.0,
+      "end": 2.34
+    },
+    {
+      "word": "are",
+      "start": 2.38,
+      "end": 2.69
+    },
+    {
+      "word": "you",
+      "start": 2.75,
+      "end": 3.05
+    },
+    {
+      "word": "doing",
+      "start": 3.05,
+      "end": 3.63
+    },
+    {
+      "word": "?",
+      "start": 3.63,
+      "end": 4.0
+    },
+    {
+      "word": "Explain",
+      "start": 4.0,
+      "end": 4.53
+    },
+    {
+      "word": "this",
+      "start": 4.53,
+      "end": 4.82
+    },
+    {
+      "word": "to",
+      "start": 4.83,
+      "end": 4.97
+    },
+    {
+      "word": "all",
+      "start": 4.98,
+      "end": 5.21
+    },
+    {
+      "word": "the",
+      "start": 5.21,
+      "end": 5.44
+    },
+    {
+      "word": "players",
+      "start": 5.44,
+      "end": 6.0
+    },
+    {
+      "word": ".",
+      "start": 6.0,
+      "end": 6.0
+    },
+    {
+      "word": "Get",
+      "start": 6.0,
+      "end": 6.4
+    },
+    {
+      "word": "out",
+      "start": 6.4,
+      "end": 6.8
+    },
+    {
+      "word": "of",
+      "start": 6.8,
+      "end": 7.06
+    },
+    {
+      "word": "here",
+      "start": 7.06,
+      "end": 7.59
+    },
+    {
+      "word": "!",
+      "start": 7.59,
+      "end": 8.0
+    },
+    {
+      "word": "Get",
+      "start": 8.0,
+      "end": 8.4
+    },
+    {
+      "word": "out",
+      "start": 8.4,
+      "end": 8.8
+    },
+    {
+      "word": "of",
+      "start": 8.8,
+      "end": 9.06
+    },
+    {
+      "word": "here",
+      "start": 9.06,
+      "end": 9.59
+    },
+    {
+      "word": "!",
+      "start": 9.59,
+      "end": 10.0
+    },
+    {
+      "word": "Get",
+      "start": 10.0,
+      "end": 10.66
+    },
+    {
+      "word": "out",
+      "start": 10.66,
+      "end": 11.32
+    },
+    {
+      "word": "!",
+      "start": 11.32,
+      "end": 12.0
+    },
+    {
+      "word": "What",
+      "start": 12.0,
+      "end": 12.53
+    },
+    {
+      "word": "happened",
+      "start": 12.53,
+      "end": 13.59
+    },
+    {
+      "word": "?",
+      "start": 13.59,
+      "end": 14.0
+    },
+    {
+      "word": "What",
+      "start": 14.0,
+      "end": 14.53
+    },
+    {
+      "word": "happened",
+      "start": 14.53,
+      "end": 15.59
+    },
+    {
+      "word": "?",
+      "start": 15.59,
+      "end": 16.0
+    },
+    {
+      "word": "What",
+      "start": 18.0,
+      "end": 18.0
+    },
+    {
+      "word": "happened",
+      "start": 18.01,
+      "end": 19.19
+    },
+    {
+      "word": "?",
+      "start": 19.19,
+      "end": 20.0
+    },
+    {
+      "word": "What",
+      "start": 20.0,
+      "end": 20.53
+    },
+    {
+      "word": "happened",
+      "start": 20.53,
+      "end": 21.59
+    },
+    {
+      "word": "?",
+      "start": 21.59,
+      "end": 22.0
+    },
+    {
+      "word": "What",
+      "start": 22.0,
+      "end": 22.53
+    },
+    {
+      "word": "happened",
+      "start": 22.53,
+      "end": 23.59
+    },
+    {
+      "word": "?",
+      "start": 23.59,
+      "end": 24.0
+    },
+    {
+      "word": "What",
+      "start": 24.0,
+      "end": 24.53
+    },
+    {
+      "word": "happened",
+      "start": 24.53,
+      "end": 25.59
+    },
+    {
+      "word": "?",
+      "start": 25.59,
+      "end": 26.0
+    },
+    {
+      "word": "I",
+      "start": 26.0,
+      "end": 26.11
+    },
+    {
+      "word": "didn",
+      "start": 26.11,
+      "end": 26.58
+    },
+    {
+      "word": "'t",
+      "start": 26.58,
+      "end": 26.81
+    },
+    {
+      "word": "call",
+      "start": 26.81,
+      "end": 27.28
+    },
+    {
+      "word": "you",
+      "start": 27.28,
+      "end": 27.63
+    },
+    {
+      "word": ".",
+      "start": 27.63,
+      "end": 28.0
+    },
+    {
+      "word": "Hey",
+      "start": 28.0,
+      "end": 28.35
+    },
+    {
+      "word": ",",
+      "start": 28.38,
+      "end": 28.61
+    },
+    {
+      "word": "hey",
+      "start": 28.61,
+      "end": 28.97
+    },
+    {
+      "word": ",",
+      "start": 28.98,
+      "end": 29.22
+    },
+    {
+      "word": "hey",
+      "start": 29.22,
+      "end": 29.59
+    },
+    {
+      "word": "!",
+      "start": 29.59,
+      "end": 30.0
+    },
+    {
+      "word": "Stop",
+      "start": 30.0,
+      "end": 30.42
+    },
+    {
+      "word": ",",
+      "start": 30.42,
+      "end": 30.63
+    },
+    {
+      "word": "stop",
+      "start": 30.63,
+      "end": 31.05
+    },
+    {
+      "word": ",",
+      "start": 31.05,
+      "end": 31.26
+    },
+    {
+      "word": "stop",
+      "start": 31.26,
+      "end": 31.68
+    },
+    {
+      "word": "!",
+      "start": 31.68,
+      "end": 32.0
+    },
+    {
+      "word": "Hey",
+      "start": 32.0,
+      "end": 32.35
+    },
+    {
+      "word": ",",
+      "start": 32.38,
+      "end": 32.61
+    },
+    {
+      "word": "hey",
+      "start": 32.61,
+      "end": 32.97
+    },
+    {
+      "word": ",",
+      "start": 32.98,
+      "end": 33.22
+    },
+    {
+      "word": "hey",
+      "start": 33.22,
+      "end": 33.59
+    },
+    {
+      "word": "!",
+      "start": 33.59,
+      "end": 34.0
+    },
+    {
+      "word": "The",
+      "start": 34.0,
+      "end": 34.15
+    },
+    {
+      "word": "game",
+      "start": 34.15,
+      "end": 34.35
+    },
+    {
+      "word": "is",
+      "start": 34.38,
+      "end": 34.46
+    },
+    {
+      "word": "going",
+      "start": 34.46,
+      "end": 34.68
+    },
+    {
+      "word": "on",
+      "start": 34.75,
+      "end": 34.82
+    },
+    {
+      "word": "in",
+      "start": 34.82,
+      "end": 34.92
+    },
+    {
+      "word": "the",
+      "start": 34.92,
+      "end": 35.07
+    },
+    {
+      "word": "capital",
+      "start": 35.07,
+      "end": 35.43
+    },
+    {
+      "word": "of",
+      "start": 35.43,
+      "end": 35.52
+    },
+    {
+      "word": "Mot",
+      "start": 35.53,
+      "end": 35.68
+    },
+    {
+      "word": "el",
+      "start": 35.68,
+      "end": 35.78
+    },
+    {
+      "word": ".",
+      "start": 35.78,
+      "end": 36.0
+    },
+    {
+      "word": "Mot",
+      "start": 36.0,
+      "end": 36.69
+    },
+    {
+      "word": "el",
+      "start": 36.75,
+      "end": 37.24
+    },
+    {
+      "word": ".",
+      "start": 37.24,
+      "end": 38.0
+    },
+    {
+      "word": "Mot",
+      "start": 40.0,
+      "end": 40.0
+    },
+    {
+      "word": "el",
+      "start": 40.0,
+      "end": 40.0
+    },
+    {
+      "word": ",",
+      "start": 40.0,
+      "end": 40.0
+    },
+    {
+      "word": "Mot",
+      "start": 40.0,
+      "end": 40.0
+    },
+    {
+      "word": "el",
+      "start": 40.0,
+      "end": 40.26
+    },
+    {
+      "word": ",",
+      "start": 40.38,
+      "end": 40.66
+    },
+    {
+      "word": "J",
+      "start": 40.66,
+      "end": 40.85
+    },
+    {
+      "word": "od",
+      "start": 40.85,
+      "end": 41.23
+    },
+    {
+      "word": "h",
+      "start": 41.23,
+      "end": 41.42
+    },
+    {
+      "word": "!",
+      "start": 41.42,
+      "end": 42.0
+    },
+    {
+      "word": "Come",
+      "start": 42.0,
+      "end": 42.26
+    },
+    {
+      "word": "on",
+      "start": 42.34,
+      "end": 42.4
+    },
+    {
+      "word": ",",
+      "start": 42.4,
+      "end": 42.53
+    },
+    {
+      "word": "let",
+      "start": 42.53,
+      "end": 42.68
+    },
+    {
+      "word": "'s",
+      "start": 42.75,
+      "end": 42.86
+    },
+    {
+      "word": "go",
+      "start": 42.86,
+      "end": 42.99
+    },
+    {
+      "word": "to",
+      "start": 42.99,
+      "end": 43.12
+    },
+    {
+      "word": "the",
+      "start": 43.12,
+      "end": 43.32
+    },
+    {
+      "word": "temple",
+      "start": 43.32,
+      "end": 43.73
+    },
+    {
+      "word": ".",
+      "start": 43.73,
+      "end": 44.0
+    }
+  ],
+  "segments": [
+    {
+      "text": "What are you talking about?",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "text": "How are you doing?",
+      "start": 2.0,
+      "end": 4.0
+    },
+    {
+      "text": "Explain this to all the players.",
+      "start": 4.0,
+      "end": 6.0
+    },
+    {
+      "text": "Get out of here!",
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "text": "Get out of here!",
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "text": "Get out!",
+      "start": 10.0,
+      "end": 12.0
+    },
+    {
+      "text": "What happened?",
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "text": "What happened?",
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "text": "What happened?",
+      "start": 18.0,
+      "end": 20.0
+    },
+    {
+      "text": "What happened?",
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "text": "What happened?",
+      "start": 22.0,
+      "end": 24.0
+    },
+    {
+      "text": "What happened?",
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "text": "I didn't call you.",
+      "start": 26.0,
+      "end": 28.0
+    },
+    {
+      "text": "Hey, hey, hey!",
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "text": "Stop, stop, stop!",
+      "start": 30.0,
+      "end": 32.0
+    },
+    {
+      "text": "Hey, hey, hey!",
+      "start": 32.0,
+      "end": 34.0
+    },
+    {
+      "text": "The game is going on in the capital of Motel.",
+      "start": 34.0,
+      "end": 36.0
+    },
+    {
+      "text": "Motel.",
+      "start": 36.0,
+      "end": 38.0
+    },
+    {
+      "text": "Motel, Motel, Jodh!",
+      "start": 40.0,
+      "end": 42.0
+    },
+    {
+      "text": "Come on, let's go to the temple.",
+      "start": 42.0,
+      "end": 44.0
+    }
+  ],
+  "source": "whisper-cli"
+}

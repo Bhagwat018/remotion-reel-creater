@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KaraokeHinglish,Impact,56,&H00FFFFFF&,&H0000FFFF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,2,0,1,6,3,2,50,50,195,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.80,KaraokeHinglish,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}DR. ANDREW{\r} HUBERMAN KA
+Dialogue: 0,0:00:01.80,0:00:03.90,KaraokeHinglish,,0,0,0,,EK {\c&H0000FFFF&\fscx108\fscy108}SCIENTIFIC RULE{\r} HAI
+Dialogue: 0,0:00:03.90,0:00:06.80,KaraokeHinglish,,0,0,0,,JO AAPKI {\c&H0000FFFF&\fscx108\fscy108}THAKAN KO{\r} KHATAM KAREGA
+Dialogue: 0,0:00:06.80,0:00:09.80,KaraokeHinglish,,0,0,0,,SUBAH UTHTE HI {\c&H0000FFFF&\fscx108\fscy108}BISTAR ME{\r} PHONE
+Dialogue: 0,0:00:09.80,0:00:12.80,KaraokeHinglish,,0,0,0,,SCROLL KARNA AAPKE {\c&H0000FFFF&\fscx108\fscy108}CORTISOL AUR{\r}
+Dialogue: 0,0:00:12.80,0:00:16.20,KaraokeHinglish,,0,0,0,,DOPAMINE BASELINE KO {\c&H0000FFFF&\fscx108\fscy108}CRASH{\r} KARTA HAI
+Dialogue: 0,0:00:16.20,0:00:19.40,KaraokeHinglish,,0,0,0,,HAMARI AANKHON ME {\c&H0000FFFF&\fscx108\fscy108}SPECIAL RETINAL{\r}
+Dialogue: 0,0:00:19.40,0:00:22.80,KaraokeHinglish,,0,0,0,,GANGLION CELLS {\c&H0000FFFF&\fscx108\fscy108}NATURAL SUNLIGHT{\r} SE
+Dialogue: 0,0:00:22.80,0:00:26.50,KaraokeHinglish,,0,0,0,,HI {\c&H0000FFFF&\fscx108\fscy108}ACTIVATE{\r} HOTE HAIN
+Dialogue: 0,0:00:26.50,0:00:29.20,KaraokeHinglish,,0,0,0,,PHONE KI SCREEN {\c&H0000FFFF&\fscx108\fscy108}SIRF 300 LUX{\r} HAI
+Dialogue: 0,0:00:29.20,0:00:32.40,KaraokeHinglish,,0,0,0,,JABKI SUNLIGHT {\c&H0000FFFF&\fscx108\fscy108}10,000 LUX SE ZYADA{\r}
+Dialogue: 0,0:00:32.40,0:00:35.20,KaraokeHinglish,,0,0,0,,PHOTONS {\c&H0000FFFF&\fscx108\fscy108}RELEASE{\r} KARTI HAI
+Dialogue: 0,0:00:35.20,0:00:38.20,KaraokeHinglish,,0,0,0,,BAS SUBAH KE {\c&H0000FFFF&\fscx108\fscy108}10 MINUTE DIRECT{\r}
+Dialogue: 0,0:00:38.20,0:00:41.40,KaraokeHinglish,,0,0,0,,OUTDOOR {\c&H0000FFFF&\fscx108\fscy108}SUNLIGHT LIJIYE{\r}
+Dialogue: 0,0:00:41.40,0:00:45.00,KaraokeHinglish,,0,0,0,,YE DEGA {\c&H0000FFFF&\fscx108\fscy108}DIN BHAR LASER FOCUS{\r}!

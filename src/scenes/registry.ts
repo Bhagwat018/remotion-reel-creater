@@ -58,6 +58,13 @@ import {
   PsuGmpTrapLicScene,
   MahanadiOutroCtaScene,
 } from "./mahanadiCoalfieldsIpo";
+import {
+  NtpcHookScene,
+  NtpcCleanGridScene,
+  NtpcFreshIssueScene,
+  NtpcGmpValuationScene,
+  NtpcOutroCtaScene,
+} from "./ntpcGreenIpo";
 
 type SceneComponent = React.FC<
   SceneData & { durationInFrames: number; sceneIndex?: number; slug?: string }
@@ -184,6 +191,24 @@ export const getSceneComponent = (type: string): SceneComponent => {
       }
       if (props.id === "s5-outro" || props.sceneIndex === 4) {
         return React.createElement(MahanadiOutroCtaScene, { ...props });
+      }
+    }
+
+    if (props.slug === "ntpc-green-energy-ipo" || props.slug?.includes("ntpc")) {
+      if (props.id === "s1-hook" || props.sceneIndex === 0) {
+        return React.createElement(NtpcHookScene, { ...props });
+      }
+      if (props.id === "s2-clean-grid" || props.sceneIndex === 1) {
+        return React.createElement(NtpcCleanGridScene, { ...props });
+      }
+      if (props.id === "s3-fresh-issue" || props.sceneIndex === 2) {
+        return React.createElement(NtpcFreshIssueScene, { ...props });
+      }
+      if (props.id === "s4-gmp-pe" || props.sceneIndex === 3) {
+        return React.createElement(NtpcGmpValuationScene, { ...props });
+      }
+      if (props.id === "s5-outro" || props.sceneIndex === 4) {
+        return React.createElement(NtpcOutroCtaScene, { ...props });
       }
     }
     return React.createElement(component, props);

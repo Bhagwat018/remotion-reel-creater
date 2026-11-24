@@ -1,0 +1,38 @@
+{
+  "video_id": "ftOAikxrZl8",
+  "title": "GTA 6 Ne DIMAAG HILA DIYA \ud83e\udd2f (Grand Theft Auto 6 Gameplay Trailer)",
+  "uploader": "Mythpat",
+  "duration": 1020,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 872.1,
+      "start_sec": 854.1,
+      "end_sec": 899.1,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "14:14 - 14:59",
+      "section_syntax": "*854-899"
+    },
+    {
+      "rank": 2,
+      "center_sec": 555.9,
+      "start_sec": 537.9,
+      "end_sec": 582.9,
+      "duration": 45.0,
+      "intensity": 0.402,
+      "timestamp_str": "08:57 - 09:42",
+      "section_syntax": "*537-582"
+    },
+    {
+      "rank": 3,
+      "center_sec": 657.9,
+      "start_sec": 639.9,
+      "end_sec": 684.9,
+      "duration": 45.0,
+      "intensity": 0.337,
+      "timestamp_str": "10:39 - 11:24",
+      "section_syntax": "*639-684"
+    }
+  ]
+}

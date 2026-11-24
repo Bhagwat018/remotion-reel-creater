@@ -1,0 +1,117 @@
+[2026-11-24 15:52:59] =======================================================
+[2026-11-24 15:52:59] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-11-24 15:52:59] ⏰ Current IST: 2026-11-24 03:52:59 PM (15:52)
+[2026-11-24 15:52:59] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-11-24 15:52:59] =======================================================
+[2026-11-24 15:52:59] 📊 Today's Progress: 0/2 reels posted
+[2026-11-24 15:52:59] 🎯 Selected next reel: ntpc-green-energy-ipo
+[2026-11-24 15:52:59]    Title: NTPC Green Energy IPO: ₹10,000 Cr Mega PSU Trap ya Wealth Gem?
+[2026-11-24 15:52:59]    Lead-in: ⚡ ₹10,000 CR MEGA PSU IPO • 2026
+[2026-11-24 15:52:59] 🔍 [DRY RUN] Would render and publish this reel now. Exiting.
+[2026-11-24 15:53:46] =======================================================
+[2026-11-24 15:53:46] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-11-24 15:53:46] ⏰ Current IST: 2026-11-24 03:53:46 PM (15:53)
+[2026-11-24 15:53:46] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-11-24 15:53:46] =======================================================
+[2026-11-24 15:53:46] 📊 Today's Progress: 0/2 reels posted
+[2026-11-24 15:53:46] 🎯 Selected next reel: ntpc-green-energy-ipo
+[2026-11-24 15:53:46]    Title: NTPC Green Energy IPO: ₹10,000 Cr Mega PSU Trap ya Wealth Gem?
+[2026-11-24 15:53:46]    Lead-in: ⚡ ₹10,000 CR MEGA PSU IPO • 2026
+[2026-11-24 15:53:46] ✅ Video already rendered: ntpc-green-energy-ipo.mp4 (17 MB)
+[2026-11-24 15:53:46] 🚀 Publishing ntpc-green-energy-ipo to Instagram @techwith.genz...
+[2026-11-24 15:53:46]   [UPLOADER] =======================================================
+[2026-11-24 15:53:46]   [UPLOADER] 🎬 Target Reel: ntpc-green-energy-ipo
+[2026-11-24 15:53:46]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/ntpc-green-energy-ipo.mp4
+[2026-11-24 15:53:46]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-11-24 15:53:46]   [UPLOADER] 📝 Caption:
+[2026-11-24 15:53:46]   [UPLOADER] NTPC Green Energy ka ₹10,000 Crore mega IPO aa chuka hai! Lekin kya ye India ka agla green multibagger hai ya LIC jaisa PSU trap? 👇
+[2026-11-24 15:53:46]   [UPLOADER] Key Breakdown:
+[2026-11-24 15:53:46]   [UPLOADER] ⚡ 3,300 MW se 60,000 MW Target: India ki sabse badi power PSU, NTPC, apni green subsidiary ko list kar rahi hai 60 GW clean energy capacity ke saath!
+[2026-11-24 15:53:46]   [UPLOADER] 🛡️ 100% Fresh Issue: Pura ₹10,000 Cr company ke paas aayega! Jisme se ₹7,500 Cr karza chukta hoga aur ₹2,500 Cr green capex me lagega!
+[2026-11-24 15:53:46]   [UPLOADER] ⚠️ Cold ₹3 GMP & 100x P/E: Listing par lottery nahi lagne wali! Sirf ₹3 GMP (~2.5% gain) ke chakkar me 1-day retail investors ka paisa phans sakta hai!
+[2026-11-24 15:53:46]   [UPLOADER] Verdict: 1-Day Listing Gain ke liye STRICT AVOID! Lekin 3 se 5 saal ke clean energy play ke liye ek solid PSU compounder ban sakta hai. Kya aap apply karoge? Comments me batao! 👇
+[2026-11-24 15:53:46]   [UPLOADER] 👉 Share market aur IPOs ki unbiased reality ke liye follow karo @techwith.genz !
+[2026-11-24 15:53:46]   [UPLOADER] #ntpcgreenenergy #ntpc #ipo #greenenergy #renewableenergy #psustocks #sharemarket #stockmarketindia #nifty50 #stockanalysis #investing #businessnews #techwithgenz #viralreels #reelsindia #wealthbuilding
+[2026-11-24 15:53:46]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-11-24 15:53:46]   [UPLOADER] =======================================================
+[2026-11-24 15:53:46]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-11-24 15:53:54]   [UPLOADER] ✅ [2/6] Logged into Instagram successfully.
+[2026-11-24 15:53:58]   [UPLOADER] 📸 [3/6] Opening Create Post modal...
+[2026-11-24 15:53:59]   [UPLOADER] 📤 [4/6] Uploading video file...
+[2026-11-24 15:54:29]   [UPLOADER] ❌ Upload failed: locator.setInputFiles: Timeout 30000ms exceeded.
+[2026-11-24 15:54:29]   [UPLOADER] Call log:
+[2026-11-24 15:54:29]   [UPLOADER] - waiting for locator('input[type=\'file\']')
+[2026-11-24 15:54:29]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-11-24 15:54:29]   [UPLOADER] npm run post:reel:browser -- ntpc-green-energy-ipo --headed
+[2026-11-24 15:54:32] ❌ Upload finished with returncode=0, success=False
+[2026-11-24 15:54:32] ❌ Publishing failed. Check logs for details.
+[2026-11-24 15:57:01] =======================================================
+[2026-11-24 15:57:01] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-11-24 15:57:01] ⏰ Current IST: 2026-11-24 03:57:01 PM (15:57)
+[2026-11-24 15:57:01] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-11-24 15:57:01] =======================================================
+[2026-11-24 15:57:01] 📊 Today's Progress: 0/2 reels posted
+[2026-11-24 15:57:01] 🎯 Selected next reel: ntpc-green-energy-ipo
+[2026-11-24 15:57:01]    Title: NTPC Green Energy IPO: ₹10,000 Cr Mega PSU Trap ya Wealth Gem?
+[2026-11-24 15:57:01]    Lead-in: ⚡ ₹10,000 CR MEGA PSU IPO • 2026
+[2026-11-24 15:57:01] ✅ Video already rendered: ntpc-green-energy-ipo.mp4 (17 MB)
+[2026-11-24 15:57:01] 🚀 Publishing ntpc-green-energy-ipo to Instagram @techwith.genz...
+[2026-11-24 15:57:01]   [UPLOADER] =======================================================
+[2026-11-24 15:57:01]   [UPLOADER] 🎬 Target Reel: ntpc-green-energy-ipo
+[2026-11-24 15:57:01]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/ntpc-green-energy-ipo.mp4
+[2026-11-24 15:57:01]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-11-24 15:57:01]   [UPLOADER] 📝 Caption:
+[2026-11-24 15:57:01]   [UPLOADER] NTPC Green Energy ka ₹10,000 Crore mega IPO aa chuka hai! Lekin kya ye India ka agla green multibagger hai ya LIC jaisa PSU trap? 👇
+[2026-11-24 15:57:01]   [UPLOADER] Key Breakdown:
+[2026-11-24 15:57:01]   [UPLOADER] ⚡ 3,300 MW se 60,000 MW Target: India ki sabse badi power PSU, NTPC, apni green subsidiary ko list kar rahi hai 60 GW clean energy capacity ke saath!
+[2026-11-24 15:57:01]   [UPLOADER] 🛡️ 100% Fresh Issue: Pura ₹10,000 Cr company ke paas aayega! Jisme se ₹7,500 Cr karza chukta hoga aur ₹2,500 Cr green capex me lagega!
+[2026-11-24 15:57:01]   [UPLOADER] ⚠️ Cold ₹3 GMP & 100x P/E: Listing par lottery nahi lagne wali! Sirf ₹3 GMP (~2.5% gain) ke chakkar me 1-day retail investors ka paisa phans sakta hai!
+[2026-11-24 15:57:01]   [UPLOADER] Verdict: 1-Day Listing Gain ke liye STRICT AVOID! Lekin 3 se 5 saal ke clean energy play ke liye ek solid PSU compounder ban sakta hai. Kya aap apply karoge? Comments me batao! 👇
+[2026-11-24 15:57:01]   [UPLOADER] 👉 Share market aur IPOs ki unbiased reality ke liye follow karo @techwith.genz !
+[2026-11-24 15:57:01]   [UPLOADER] #ntpcgreenenergy #ntpc #ipo #greenenergy #renewableenergy #psustocks #sharemarket #stockmarketindia #nifty50 #stockanalysis #investing #businessnews #techwithgenz #viralreels #reelsindia #wealthbuilding
+[2026-11-24 15:57:01]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-11-24 15:57:01]   [UPLOADER] =======================================================
+[2026-11-24 15:57:01]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-11-24 15:57:10]   [UPLOADER] ✅ [2/6] Logged into Instagram successfully.
+[2026-11-24 15:57:14]   [UPLOADER] 📸 [3/6] Opening Create Post modal...
+[2026-11-24 15:57:16]   [UPLOADER] 📤 [4/6] Uploading video file...
+[2026-11-24 15:57:19]   [UPLOADER] 📐 [5a] Ensuring 9:16 Reel aspect ratio...
+[2026-11-24 15:57:20]   [UPLOADER] ✅ 9:16 Aspect Ratio locked!
+[2026-11-24 15:57:20]   [UPLOADER] ➡️ Proceeding through edit screens...
+[2026-11-24 15:57:23]   [UPLOADER] 🖼️ [5b] Setting high-CTR cover photo (no blank frame)...
+[2026-11-24 15:57:24]   [UPLOADER] 📤 Uploading custom cover image: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/ntpc-green-energy-ipo-cover.jpg
+[2026-11-24 15:57:26]   [UPLOADER] ⏱️ Clicked filmstrip at 20% mark to select frame with UI
+[2026-11-24 15:57:27]   [UPLOADER] ✅ Cover photo configured successfully.
+[2026-11-24 15:57:29]   [UPLOADER] ✍️ [5/6] Adding caption and hashtags...
+[2026-11-24 15:57:44]   [UPLOADER] 🤖 [6/6] Enabling official Instagram 'AI Label'...
+[2026-11-24 15:57:46]   [UPLOADER] ✅ Official Instagram 'AI Label' enabled!
+[2026-11-24 15:57:46]   [UPLOADER] 🚀 Clicking 'Share' button...
+[2026-11-24 15:57:46]   [UPLOADER] ⏳ Monitoring post status every 2 seconds...
+[2026-11-24 15:57:50]   [UPLOADER] ⏳ [2s] Uploading & Processing...
+[2026-11-24 15:57:52]   [UPLOADER] ⏳ [4s] Uploading & Processing...
+[2026-11-24 15:57:54]   [UPLOADER] ⏳ [6s] Uploading & Processing...
+[2026-11-24 15:57:56]   [UPLOADER] ⏳ [8s] Uploading & Processing...
+[2026-11-24 15:57:58]   [UPLOADER] ⏳ [10s] Uploading & Processing...
+[2026-11-24 15:58:00]   [UPLOADER] ⏳ [12s] Uploading & Processing...
+[2026-11-24 15:58:02]   [UPLOADER] ⏳ [14s] Uploading & Processing...
+[2026-11-24 15:58:04]   [UPLOADER] ⏳ [16s] Uploading & Processing...
+[2026-11-24 15:58:06]   [UPLOADER] ⏳ [18s] Uploading & Processing...
+[2026-11-24 15:58:08]   [UPLOADER] ⏳ [20s] Uploading & Processing...
+[2026-11-24 15:58:10]   [UPLOADER] ⏳ [22s] Uploading & Processing...
+[2026-11-24 15:58:12]   [UPLOADER] ⏳ [24s] Uploading & Processing...
+[2026-11-24 15:58:14]   [UPLOADER] ⏳ [26s] Uploading & Processing...
+[2026-11-24 15:58:16]   [UPLOADER] ⏳ [28s] Uploading & Processing...
+[2026-11-24 15:58:18]   [UPLOADER] ⏳ [30s] Uploading & Processing...
+[2026-11-24 15:58:20]   [UPLOADER] ⏳ [32s] Uploading & Processing...
+[2026-11-24 15:58:22]   [UPLOADER] ⏳ [34s] Uploading & Processing...
+[2026-11-24 15:58:24]   [UPLOADER] ⏳ [36s] Uploading & Processing...
+[2026-11-24 15:58:26]   [UPLOADER] ⏳ [38s] Uploading & Processing...
+[2026-11-24 15:58:26]   [UPLOADER] ✅ [40s] Instagram Confirmation: "Your reel has been shared."
+[2026-11-24 15:58:26]   [UPLOADER] =======================================================
+[2026-11-24 15:58:26]   [UPLOADER] 🎉 SUCCESS! Reel has been posted to @techwith.genz !
+[2026-11-24 15:58:26]   [UPLOADER] 🔍 Fetching new reel link from profile...
+[2026-11-24 15:58:36]   [UPLOADER] 🔗 LIVE REEL LINK: https://www.instagram.com/techwith.genz/reel/DfCqzySOHD6/
+[2026-11-24 15:58:36]   [UPLOADER] =======================================================
+[2026-11-24 15:58:39] 💾 Saved upload record to techwithgenz_posted_history.json (Deduplication Locked)
+[2026-11-24 15:58:39] 🎉 PUBLISHED SUCCESSFULLY: ntpc-green-energy-ipo
+[2026-11-24 15:58:39] 🎉 Slot Complete! Total posted today: 1/2

@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "slug": "ntpc-green-energy-ipo",
+    "title": "NTPC Green Energy IPO: ₹10,000 Cr Mega PSU Trap ya Wealth Gem?",
+    "handle": "@techwith.genz",
+    "fps": 30,
+    "durationInFrames": 1050,
+    "width": 1080,
+    "height": 1920,
+    "voiceFile": "reels/ntpc-green-energy-ipo/voice.mp3",
+    "wordsFile": "reels/ntpc-green-energy-ipo/words.json",
+    "bgm": false,
+    "voiceVolume": 1,
+    "accentColor": "#10b981",
+    "leadIn": "⚡ ₹10,000 CR MEGA PSU IPO • 2026",
+    "avatar": {
+      "enabled": true,
+      "position": "left"
+    },
+    "captionStyle": "bubble",
+    "instagramCaption": "NTPC Green Energy ka ₹10,000 Crore mega IPO aa chuka hai! Lekin kya ye India ka agla green multibagger hai ya LIC jaisa PSU trap? 👇\n\nKey Breakdown:\n⚡ 3,300 MW se 60,000 MW Target: India ki sabse badi power PSU, NTPC, apni green subsidiary ko list kar rahi hai 60 GW clean energy capacity ke saath!\n🛡️ 100% Fresh Issue: Pura ₹10,000 Cr company ke paas aayega! Jisme se ₹7,500 Cr karza chukta hoga aur ₹2,500 Cr green capex me lagega!\n⚠️ Cold ₹3 GMP & 100x P/E: Listing par lottery nahi lagne wali! Sirf ₹3 GMP (~2.5% gain) ke chakkar me 1-day retail investors ka paisa phans sakta hai!\n\nVerdict: 1-Day Listing Gain ke liye STRICT AVOID! Lekin 3 se 5 saal ke clean energy play ke liye ek solid PSU compounder ban sakta hai. Kya aap apply karoge? Comments me batao! 👇\n\n👉 Share market aur IPOs ki unbiased reality ke liye follow karo @techwith.genz !\n\n#ntpcgreenenergy #ntpc #ipo #greenenergy #renewableenergy #psustocks #sharemarket #stockmarketindia #nifty50 #stockanalysis #investing #businessnews #techwithgenz #viralreels #reelsindia #wealthbuilding",
+    "durationSec": 40
+  },
+  "scenes": [
+    {
+      "id": "s1-hook",
+      "type": "title",
+      "startSec": 0,
+      "endSec": 8.01,
+      "leadIn": "⚡ ₹10,000 CR MEGA PSU IPO • 2026",
+      "headline": "NTPC GREEN ENERGY IPO! *₹10,000 CR TRAP YA WEALTH GEM?*",
+      "sub": "India's Biggest Sovereign Clean Energy Play",
+      "brollVideo": "broll/presenter/presenter_hook_speaking.mp4",
+      "voice": "NTPC Green Energy ka 10,000 Crore mega IPO aa chuka hai! Lekin kya ye wealth gem hai ya LIC jaisa trap?"
+    },
+    {
+      "id": "s2-clean-grid",
+      "type": "chart",
+      "startSec": 8.01,
+      "endSec": 16.33,
+      "leadIn": "🔋 60 GW SOVEREIGN GREEN CAPACITY",
+      "headline": "3,300 MW TO 60,000 MW! *INDIA KI LARGEST CLEAN ENERGY PSU*",
+      "sub": "Targeting 60 Gigawatt Renewable Energy by 2032",
+      "brollVideo": "broll/thermal_power_plant_electricity.mp4",
+      "voice": "India ki sabse badi power PSU apni green subsidiary list kar rahi hai 60 Gigawatt target ke saath!"
+    },
+    {
+      "id": "s3-fresh-issue",
+      "type": "stat",
+      "startSec": 16.33,
+      "endSec": 25.35,
+      "leadIn": "🛡️ 100% PURE FRESH ISSUE // ZERO OFS",
+      "headline": "100% FRESH ISSUE! *₹7,500 CR KARZA KHATAM HOGA*",
+      "sub": "Zero Promoter Selling + De-leveraged Balance Sheet",
+      "brollVideo": "broll/gold_bank_vault_door_tijori.mp4",
+      "voice": "Sabse achhi baat: 100% Fresh Issue hai! Jisme se 7,500 Crore karza chukta hoga aur baaki solar capex me!"
+    },
+    {
+      "id": "s4-gmp-pe",
+      "type": "gmp-gauge",
+      "startSec": 25.35,
+      "endSec": 32.55,
+      "leadIn": "⚠️ RISK-REWARD ASYMMETRY // GMP X-RAY",
+      "headline": "GMP SIRF ₹3! *100x P/E PAR LISTING GAIN EXPECT MAT KARNA*",
+      "sub": "Frozen 2.5% Gain vs High Valuation Multiplier",
+      "brollVideo": "broll/presenter/presenter_rule_explaining.mp4",
+      "voice": "Lekin warning: GMP sirf 3 rupaye hai! 100 ke P/E par listing gain expect mat karna!"
+    },
+    {
+      "id": "s5-outro",
+      "type": "cta",
+      "startSec": 32.55,
+      "endSec": 39.57,
+      "leadIn": "🎯 ACTIONABLE PLAYBOOK // FINAL VERDICT",
+      "headline": "FINAL VERDICT! *LONG TERM COMPOUNDER YA STRICT AVOID?*",
+      "sub": "Strict Avoid for Listing Gain • Solid for 3-5 Years",
+      "brollVideo": "broll/trading_floor_screens.mp4",
+      "voice": "Verdict: Listing gain avoid karo, lekin 3 saal ke liye solid compounder hai! Follow karo techwith genz!",
+      "buttonText": "FOLLOW NOW 🔥",
+      "handle": "@techwith.genz"
+    }
+  ]
+}

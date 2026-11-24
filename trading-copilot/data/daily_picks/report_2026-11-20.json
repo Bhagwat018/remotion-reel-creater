@@ -1,0 +1,372 @@
+{
+  "date": "2026-11-20",
+  "generatedAt": "2026-11-20T10:59:02.630Z",
+  "topPicks": [
+    {
+      "stock": {
+        "symbol": "JSWSTEEL.NS",
+        "cleanName": "JSWSTEEL",
+        "currency": "INR",
+        "currentPrice": 1337,
+        "prevClose": 1170,
+        "dayChangePct": 14.27,
+        "technicals": {
+          "ema20": 1312.33,
+          "ema50": 1286.55,
+          "ema200": 1243.73,
+          "rsi14": 59.6,
+          "atr14": 31.24,
+          "lastVolume": 2343834,
+          "avg20Vol": 2188460,
+          "volumeExpansionRatio": 1.07,
+          "high52w": 1370,
+          "low52w": 1073.2,
+          "distanceTo52wHighPct": 2.4,
+          "resistance20d": 1370,
+          "isBreakingOut20d": false,
+          "isStrongUptrend": true,
+          "isAbove200EMA": true
+        },
+        "score": 85,
+        "signals": [
+          "Strong Uptrend: Price > EMA20 > EMA50",
+          "Bullish Long-term: Above 200 EMA",
+          "Optimal RSI (59.6): Strong buying pressure without overbought risk",
+          "Healthy Volume: 1.07x above 20d avg",
+          "Near 52-Week High (-2.4% from ₹1370)"
+        ]
+      },
+      "setup": {
+        "symbol": "JSWSTEEL.NS",
+        "cleanName": "JSWSTEEL",
+        "currentPrice": 1337,
+        "buyZone": {
+          "min": 1330.32,
+          "max": 1347.7
+        },
+        "stopLoss": {
+          "price": 1293.26,
+          "pct": 3.27
+        },
+        "target1": {
+          "price": 1433.22,
+          "pct": 7.2,
+          "action": "Book 50% Profit & Move SL to Cost"
+        },
+        "target2": {
+          "price": 1490.08,
+          "pct": 11.45,
+          "action": "Book Remaining 50% / Trail Stop-Loss"
+        },
+        "riskRewardRatio": 2.2,
+        "maxAllocationPct": 15,
+        "orderType": "Limit / Regular Delivery (Cash)",
+        "holdingPeriod": "3 to 15 Days (Swing Momentum)"
+      },
+      "aiResearch": {
+        "purchaseDecision": "BUY_NOW",
+        "decisionBadge": "🟢 ABHI KHAREED SAKTE HAIN (BUY IN ZONE)",
+        "simpleCompanyIntro": "JSWSTEEL India ki ek bohot badi aur established company hai jo NSE par actively trade hoti hai.",
+        "whyBuyHinglish": [
+          "Stock apne 20 EMA (₹1312.33) ke upar hai aur trading volume normal se 1.07x badh raha hai.",
+          "Technical chart par breakout bana hai, aage 6% se 10% tak fast recovery dikh sakti hai."
+        ],
+        "riskHinglish": [
+          "Agar poora Nifty market girta hai, toh ye stock bhi thoda neeche aa sakta hai.",
+          "₹1293.26 ka Stop-Loss pakka lagana, agar iske neeche jaye toh bina soche exit kar lena."
+        ],
+        "growwStepByStep": "Groww me Delivery (Cash) select karein aur ₹1330.32 se ₹1347.7 ke beech Limit order lagayein.",
+        "conviction": "HIGH",
+        "finalVerdict": "Safe swing trade hai jisme downside sirf -3.27% tak lock hai aur upside +7.2% hai.",
+        "analyzedAt": "2026-11-20T10:58:20.616Z",
+        "modelUsed": "deterministic-rules"
+      }
+    },
+    {
+      "stock": {
+        "symbol": "HDFCBANK.NS",
+        "cleanName": "HDFCBANK",
+        "currency": "INR",
+        "currentPrice": 846,
+        "prevClose": 1008.85,
+        "dayChangePct": -16.14,
+        "technicals": {
+          "ema20": 777.19,
+          "ema50": 748.94,
+          "ema200": 799.34,
+          "rsi14": 78,
+          "atr14": 17.74,
+          "lastVolume": 70096849,
+          "avg20Vol": 38455544,
+          "volumeExpansionRatio": 1.82,
+          "high52w": 1017.5,
+          "low52w": 669.2,
+          "distanceTo52wHighPct": 16.9,
+          "resistance20d": 822,
+          "isBreakingOut20d": true,
+          "isStrongUptrend": true,
+          "isAbove200EMA": true
+        },
+        "score": 80,
+        "signals": [
+          "Strong Uptrend: Price > EMA20 > EMA50",
+          "Bullish Long-term: Above 200 EMA",
+          "Institutional Volume Spike: 1.82x above 20d avg",
+          "20-Day Range Breakout (Resistance @ ₹822)"
+        ]
+      },
+      "setup": {
+        "symbol": "HDFCBANK.NS",
+        "cleanName": "HDFCBANK",
+        "currentPrice": 846,
+        "buyZone": {
+          "min": 841.77,
+          "max": 852.77
+        },
+        "stopLoss": {
+          "price": 821.16,
+          "pct": 2.94
+        },
+        "target1": {
+          "price": 900.64,
+          "pct": 6.46,
+          "action": "Book 50% Profit & Move SL to Cost"
+        },
+        "target2": {
+          "price": 932.93,
+          "pct": 10.27,
+          "action": "Book Remaining 50% / Trail Stop-Loss"
+        },
+        "riskRewardRatio": 2.2,
+        "maxAllocationPct": 15,
+        "orderType": "Limit / Regular Delivery (Cash)",
+        "holdingPeriod": "3 to 15 Days (Swing Momentum)"
+      },
+      "aiResearch": {
+        "purchaseDecision": "BUY_NOW",
+        "decisionBadge": "🟢 ABHI KHAREED SAKTE HAIN (BUY IN ZONE)",
+        "simpleCompanyIntro": "HDFCBANK India ki ek bohot badi aur established company hai jo NSE par actively trade hoti hai.",
+        "whyBuyHinglish": [
+          "Stock apne 20 EMA (₹777.19) ke upar hai aur trading volume normal se 1.82x badh raha hai.",
+          "Technical chart par breakout bana hai, aage 6% se 10% tak fast recovery dikh sakti hai."
+        ],
+        "riskHinglish": [
+          "Agar poora Nifty market girta hai, toh ye stock bhi thoda neeche aa sakta hai.",
+          "₹821.16 ka Stop-Loss pakka lagana, agar iske neeche jaye toh bina soche exit kar lena."
+        ],
+        "growwStepByStep": "Groww me Delivery (Cash) select karein aur ₹841.77 se ₹852.77 ke beech Limit order lagayein.",
+        "conviction": "HIGH",
+        "finalVerdict": "Safe swing trade hai jisme downside sirf -2.94% tak lock hai aur upside +6.46% hai.",
+        "analyzedAt": "2026-11-20T10:58:41.623Z",
+        "modelUsed": "deterministic-rules"
+      }
+    },
+    {
+      "stock": {
+        "symbol": "ICICIBANK.NS",
+        "cleanName": "ICICIBANK",
+        "currency": "INR",
+        "currentPrice": 1640,
+        "prevClose": 1383,
+        "dayChangePct": 18.58,
+        "technicals": {
+          "ema20": 1524.59,
+          "ema50": 1454.37,
+          "ema200": 1382.87,
+          "rsi14": 81,
+          "atr14": 31.06,
+          "lastVolume": 17972748,
+          "avg20Vol": 16553745,
+          "volumeExpansionRatio": 1.09,
+          "high52w": 1645,
+          "low52w": 1187.6,
+          "distanceTo52wHighPct": 0.3,
+          "resistance20d": 1616,
+          "isBreakingOut20d": true,
+          "isStrongUptrend": true,
+          "isAbove200EMA": true
+        },
+        "score": 70,
+        "signals": [
+          "Strong Uptrend: Price > EMA20 > EMA50",
+          "Bullish Long-term: Above 200 EMA",
+          "Healthy Volume: 1.09x above 20d avg",
+          "20-Day Range Breakout (Resistance @ ₹1616)"
+        ]
+      },
+      "setup": {
+        "symbol": "ICICIBANK.NS",
+        "cleanName": "ICICIBANK",
+        "currentPrice": 1640,
+        "buyZone": {
+          "min": 1631.8,
+          "max": 1653.12
+        },
+        "stopLoss": {
+          "price": 1596.52,
+          "pct": 2.65
+        },
+        "target1": {
+          "price": 1735.66,
+          "pct": 5.83,
+          "action": "Book 50% Profit & Move SL to Cost"
+        },
+        "target2": {
+          "price": 1792.19,
+          "pct": 9.28,
+          "action": "Book Remaining 50% / Trail Stop-Loss"
+        },
+        "riskRewardRatio": 2.2,
+        "maxAllocationPct": 15,
+        "orderType": "Limit / Regular Delivery (Cash)",
+        "holdingPeriod": "3 to 15 Days (Swing Momentum)"
+      },
+      "aiResearch": {
+        "purchaseDecision": "BUY_NOW",
+        "decisionBadge": "🟢 ABHI KHAREED SAKTE HAIN (BUY IN ZONE)",
+        "simpleCompanyIntro": "ICICIBANK India ki ek bohot badi aur established company hai jo NSE par actively trade hoti hai.",
+        "whyBuyHinglish": [
+          "Stock apne 20 EMA (₹1524.59) ke upar hai aur trading volume normal se 1.09x badh raha hai.",
+          "Technical chart par breakout bana hai, aage 6% se 10% tak fast recovery dikh sakti hai."
+        ],
+        "riskHinglish": [
+          "Agar poora Nifty market girta hai, toh ye stock bhi thoda neeche aa sakta hai.",
+          "₹1596.52 ka Stop-Loss pakka lagana, agar iske neeche jaye toh bina soche exit kar lena."
+        ],
+        "growwStepByStep": "Groww me Delivery (Cash) select karein aur ₹1631.8 se ₹1653.12 ke beech Limit order lagayein.",
+        "conviction": "HIGH",
+        "finalVerdict": "Safe swing trade hai jisme downside sirf -2.65% tak lock hai aur upside +5.83% hai.",
+        "analyzedAt": "2026-11-20T10:59:02.627Z",
+        "modelUsed": "deterministic-rules"
+      }
+    }
+  ],
+  "ipos": [
+    {
+      "name": "Integris Medtech",
+      "rawName": "Integris Medtech IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "100",
+      "issueSize": "₹50 Cr",
+      "lotSize": "100",
+      "gmpPrice": "--",
+      "gmpPercent": 0,
+      "subscription": "1x",
+      "openDate": "27-Nov",
+      "closeDate": "1-Dec",
+      "listingDate": "4-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 27-Nov",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Monomark Engineering",
+      "rawName": "Monomark Engineering IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "100",
+      "issueSize": "-",
+      "lotSize": "100",
+      "gmpPrice": "--",
+      "gmpPercent": 0,
+      "subscription": "1x",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Upcoming (Dates TBA)",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Foodlink F&B Holdings",
+      "rawName": "Foodlink F&B Holdings IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "0",
+      "issueSize": "₹50 Cr",
+      "lotSize": "100",
+      "gmpPrice": "--",
+      "gmpPercent": 0,
+      "subscription": "1x",
+      "openDate": "26-Nov",
+      "closeDate": "30-Nov",
+      "listingDate": "3-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 26-Nov",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Shree Siddhivinayak Greentech Industries",
+      "rawName": "Shree Siddhivinayak Greentech Industries NSE SMEU",
+      "category": "SME IPO",
+      "priceBand": "142",
+      "issueSize": "₹93.66 Cr",
+      "lotSize": "1,000",
+      "gmpPrice": "--",
+      "gmpPercent": 0,
+      "subscription": "1x",
+      "openDate": "25-Nov",
+      "closeDate": "27-Nov",
+      "listingDate": "2-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 25-Nov",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Watrana Rentals",
+      "rawName": "Watrana Rentals NSE SMEO",
+      "category": "SME IPO",
+      "priceBand": "245",
+      "issueSize": "₹120.10 Cr",
+      "lotSize": "600",
+      "gmpPrice": "₹67",
+      "gmpPercent": 27.35,
+      "subscription": "9.88x",
+      "openDate": "19-Nov",
+      "closeDate": "23-Nov",
+      "listingDate": "27-Nov",
+      "status": "OPEN_NOW",
+      "statusLabel": "🔥 OPEN NOW (Closes 23-Nov)",
+      "verdict": "APPLY WITH CAUTION (DECENT GAIN)",
+      "conviction": "MODERATE"
+    },
+    {
+      "name": "Mahanadi Coalfields",
+      "rawName": "Mahanadi Coalfields IPOO",
+      "category": "Mainboard IPO",
+      "priceBand": "136",
+      "issueSize": "₹8981.12 Cr",
+      "lotSize": "110",
+      "gmpPrice": "₹1.25",
+      "gmpPercent": 0.92,
+      "subscription": "0.47x",
+      "openDate": "19-Nov",
+      "closeDate": "23-Nov",
+      "listingDate": "27-Nov",
+      "status": "OPEN_NOW",
+      "statusLabel": "🔥 OPEN NOW (Closes 23-Nov)",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Crystal Crop Protection",
+      "rawName": "Crystal Crop Protection IPOCT",
+      "category": "Mainboard IPO",
+      "priceBand": "272",
+      "issueSize": "₹455.49 Cr",
+      "lotSize": "55",
+      "gmpPrice": "₹14.5",
+      "gmpPercent": 5.33,
+      "subscription": "12.74x",
+      "openDate": "18-Nov",
+      "closeDate": "20-Nov",
+      "listingDate": "26-Nov",
+      "status": "OPEN_NOW",
+      "statusLabel": "🔥 OPEN NOW (Closes 20-Nov)",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    }
+  ]
+}

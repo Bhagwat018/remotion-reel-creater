@@ -1,0 +1,38 @@
+{
+  "video_id": "8lO_GYI8K4o",
+  "title": "LIVING IN A FOREST AT NIGHT GONE WRONG!",
+  "uploader": "Techno Gamerz",
+  "duration": 3922,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 3040.3,
+      "start_sec": 3022.3,
+      "end_sec": 3067.3,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "50:22 - 51:07",
+      "section_syntax": "*3022-3067"
+    },
+    {
+      "rank": 2,
+      "center_sec": 725.8,
+      "start_sec": 707.8,
+      "end_sec": 752.8,
+      "duration": 45.0,
+      "intensity": 0.837,
+      "timestamp_str": "11:47 - 12:32",
+      "section_syntax": "*707-752"
+    },
+    {
+      "rank": 3,
+      "center_sec": 2491.1,
+      "start_sec": 2473.1,
+      "end_sec": 2518.1,
+      "duration": 45.0,
+      "intensity": 0.707,
+      "timestamp_str": "41:13 - 41:58",
+      "section_syntax": "*2473-2518"
+    }
+  ]
+}

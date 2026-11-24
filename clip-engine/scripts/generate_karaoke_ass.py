@@ -60,6 +60,7 @@ def generate_karaoke_ass(
     font_size: int = 52,
     margin_v: int = 210,
     time_offset: float = 0.0,
+    clip_duration: float = None,
 ) -> Path:
     """
     Takes an array of word objects: [{"word": "HELLO", "start": 1.2, "end": 1.5}, ...]
@@ -78,14 +79,24 @@ def generate_karaoke_ass(
         if not raw_text or raw_text.startswith("[") or raw_text.startswith("<"):
             continue
         
-        # If it's purely punctuation and we already have a previous word, attach it
+        # If it's purely punctuation and we already have a previous word, attach at most one punctuation mark
         if re.fullmatch(r"[,.!?:;\"'-]+", raw_text):
-            if valid_words:
-                valid_words[-1]["word"] += raw_text
+            if valid_words and not any(valid_words[-1]["word"].endswith(p) for p in ",.!?:;"):
+                valid_words[-1]["word"] += raw_text[0]
             continue
 
-        start = max(0.0, float(w.get("start", 0)) - time_offset)
-        end = max(start + 0.05, float(w.get("end", start + 0.3)) - time_offset)
+        # Clean repetitive punctuation inside words
+        raw_text = re.sub(r'[,.!?:;\'"-]{2,}', lambda m: m.group(0)[0], raw_text)
+
+        orig_start = float(w.get("start", 0))
+        orig_end = float(w.get("end", orig_start + 0.3))
+        if orig_end <= time_offset:
+            continue
+        if clip_duration is not None and orig_start >= time_offset + clip_duration:
+            continue
+
+        start = max(0.0, orig_start - time_offset)
+        end = max(start + 0.05, orig_end - time_offset)
         valid_words.append({
             "word": raw_text,
             "start": start,
@@ -156,6 +167,7 @@ def main():
     parser.add_argument("--words-json", help="Direct path to words JSON file")
     parser.add_argument("--output", help="Path to output .ass file")
     parser.add_argument("--offset", type=float, default=0.0, help="Time offset in seconds (e.g. clip start second)")
+    parser.add_argument("--duration", type=float, default=None, help="Clip duration in seconds")
     parser.add_argument("--font-size", type=int, default=58, help="Font size in px (default: 58)")
     args = parser.parse_args()
 
@@ -176,7 +188,7 @@ def main():
         words = data
 
     out_path = Path(args.output) if args.output else CAPTIONS_DIR / f"{words_file.stem}_karaoke.ass"
-    generate_karaoke_ass(words, out_path, time_offset=args.offset, font_size=args.font_size)
+    generate_karaoke_ass(words, out_path, time_offset=args.offset, clip_duration=args.duration, font_size=args.font_size)
 
 if __name__ == "__main__":
     main()

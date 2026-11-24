@@ -1,0 +1,38 @@
+{
+  "video_id": "jbcZwy3CuIQ",
+  "title": "GTA PARAMPARA BEGINS | NO PROMOTION",
+  "uploader": "CarryisLive",
+  "duration": 12156,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 8083.7,
+      "start_sec": 8065.7,
+      "end_sec": 8110.7,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "134:25 - 135:10",
+      "section_syntax": "*8065-8110"
+    },
+    {
+      "rank": 2,
+      "center_sec": 11001.2,
+      "start_sec": 10983.2,
+      "end_sec": 11028.2,
+      "duration": 45.0,
+      "intensity": 0.998,
+      "timestamp_str": "183:03 - 183:48",
+      "section_syntax": "*10983-11028"
+    },
+    {
+      "rank": 3,
+      "center_sec": 10393.4,
+      "start_sec": 10375.4,
+      "end_sec": 10420.4,
+      "duration": 45.0,
+      "intensity": 0.726,
+      "timestamp_str": "172:55 - 173:40",
+      "section_syntax": "*10375-10420"
+    }
+  ]
+}

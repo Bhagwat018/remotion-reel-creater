@@ -1,0 +1,18 @@
+{
+  "video_id": "DB0eUrqULTY",
+  "title": "I AM HOME ALONE, BUT ?",
+  "uploader": "Techno Gamerz",
+  "duration": 1174,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 909.9,
+      "start_sec": 891.9,
+      "end_sec": 936.9,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "14:51 - 15:36",
+      "section_syntax": "*891-936"
+    }
+  ]
+}

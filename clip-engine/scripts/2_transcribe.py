@@ -24,6 +24,9 @@ CAPTIONS_DIR.mkdir(exist_ok=True)
 
 WHISPER_CLI = "/opt/homebrew/bin/whisper-cli"   # from existing remotion-reel setup
 WHISPER_MODEL = Path.home() / ".cache" / "whisper" / "ggml-base.bin"
+FFMPEG_BIN = "/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg"
+if not os.path.exists(FFMPEG_BIN):
+    FFMPEG_BIN = "ffmpeg"
 
 # ── Extract Audio ──────────────────────────────────────────────────────────────
 def extract_audio(video_path: Path) -> Path:
@@ -36,7 +39,7 @@ def extract_audio(video_path: Path) -> Path:
 
     print(f"\n🔊 Extracting audio from: {video_path.name}")
     cmd = [
-        "ffmpeg", "-y",
+        FFMPEG_BIN, "-y",
         "-i", str(video_path),
         "-ar", "16000",       # 16kHz sample rate (Whisper requirement)
         "-ac", "1",           # Mono

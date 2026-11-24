@@ -515,7 +515,9 @@
     "hasWebsite": true,
     "currentLink": "https://www.threads.com/@rohinidental?xmt=AQG0ZkKn-SSlEwzlk66CSp_F1blUO9n4xFKvorcBfBzXebk",
     "discoveredAt": "2026-11-18T07:04:04.700Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:03:25.132Z"
   },
   {
     "username": "dentistrybeyondsmiles",
@@ -526,7 +528,9 @@
     "hasWebsite": false,
     "currentLink": null,
     "discoveredAt": "2026-11-18T07:04:15.905Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:04:52.829Z"
   },
   {
     "username": "modidentalclinic",
@@ -537,7 +541,9 @@
     "hasWebsite": false,
     "currentLink": "https://www.facebook.com/234273073581706?ref=NONE_xav_ig_profile_page_web",
     "discoveredAt": "2026-11-18T07:04:26.850Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:06:45.903Z"
   },
   {
     "username": "dr__rahemeen",
@@ -548,7 +554,9 @@
     "hasWebsite": false,
     "currentLink": null,
     "discoveredAt": "2026-11-18T07:04:37.764Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:08:46.572Z"
   },
   {
     "username": "mmdcharitabledentalcentre",
@@ -559,7 +567,9 @@
     "hasWebsite": true,
     "currentLink": "https://www.threads.com/@mmdcharitabledentalcentre?xmt=AQG0nYRzYA8XFa7MbiQgrGIlfV5_Cb25B3wiuM40-Sgy6oU",
     "discoveredAt": "2026-11-18T07:04:49.052Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:09:58.694Z"
   },
   {
     "username": "drrajatdentist",
@@ -570,7 +580,9 @@
     "hasWebsite": true,
     "currentLink": "https://www.threads.com/@drrajatdentist?xmt=AQG0u6yckWfRmfGFPLuyZjs3IQMAVh231Bl9HgxFcF2p1ss",
     "discoveredAt": "2026-11-18T07:05:00.315Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:20:27.910Z"
   },
   {
     "username": "dr.ram.orthodontist",
@@ -581,7 +593,9 @@
     "hasWebsite": true,
     "currentLink": "https://www.threads.com/@dr.ram.orthodontist?xmt=AQG0XpMfj3-YUt2wH-v0v1hKQSSCQnbwvy-dxiGGPs9eUUM",
     "discoveredAt": "2026-11-18T07:05:11.224Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:22:26.083Z"
   },
   {
     "username": "specialityaesthetics",
@@ -592,7 +606,9 @@
     "hasWebsite": true,
     "currentLink": "https://www.threads.com/@specialityaesthetics?xmt=AQG0vpVlTMzFbuHMx7n0b3O10tsLTV2UK2-uqhI8xMnMUoE",
     "discoveredAt": "2026-11-18T07:05:22.045Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:31:35.389Z"
   },
   {
     "username": "sparkle_beauty_aesthetic",
@@ -603,6 +619,8 @@
     "hasWebsite": true,
     "currentLink": "https://www.threads.com/@sparkle_beauty_aesthetic?xmt=AQG0N-n8QdChmbcMhqRI87c60f2HeuYWS08TbhP0WN2KPpo",
     "discoveredAt": "2026-11-18T07:05:58.591Z",
-    "status": "PENDING"
+    "status": "SKIPPED",
+    "statusNote": "No message button",
+    "lastActionAt": "2026-11-20T07:32:58.971Z"
   }
 ]

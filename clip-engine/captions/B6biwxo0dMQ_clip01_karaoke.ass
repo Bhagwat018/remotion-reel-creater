@@ -1,0 +1,86 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KaraokeWord,Impact,58,&H00FFFFFF&,&H000000FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,2,0,1,6,3,2,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:00.22,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENS, OKAY? HERE
+Dialogue: 0,0:00:00.22,0:00:00.57,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENS,{\r} OKAY? HERE
+Dialogue: 0,0:00:00.67,0:00:00.87,KaraokeWord,,0,0,0,,WHAT HAPPENS, {\c&H0000FFFF&\fscx108\fscy108}OKAY?{\r} HERE
+Dialogue: 0,0:00:01.11,0:00:01.40,KaraokeWord,,0,0,0,,WHAT HAPPENS, OKAY? {\c&H0000FFFF&\fscx108\fscy108}HERE{\r}
+Dialogue: 0,0:00:01.40,0:00:01.58,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WE{\r} GO. OH MY
+Dialogue: 0,0:00:01.58,0:00:01.76,KaraokeWord,,0,0,0,,WE {\c&H0000FFFF&\fscx108\fscy108}GO.{\r} OH MY
+Dialogue: 0,0:00:02.11,0:00:02.23,KaraokeWord,,0,0,0,,WE GO. {\c&H0000FFFF&\fscx108\fscy108}OH{\r} MY
+Dialogue: 0,0:00:02.23,0:00:02.42,KaraokeWord,,0,0,0,,WE GO. OH {\c&H0000FFFF&\fscx108\fscy108}MY{\r}
+Dialogue: 0,0:00:02.42,0:00:02.70,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GOD,{\r} I 'M SCARED.
+Dialogue: 0,0:00:02.89,0:00:02.96,KaraokeWord,,0,0,0,,GOD, {\c&H0000FFFF&\fscx108\fscy108}I{\r} 'M SCARED.
+Dialogue: 0,0:00:02.97,0:00:03.17,KaraokeWord,,0,0,0,,GOD, I {\c&H0000FFFF&\fscx108\fscy108}'M{\r} SCARED.
+Dialogue: 0,0:00:03.17,0:00:03.64,KaraokeWord,,0,0,0,,GOD, I 'M {\c&H0000FFFF&\fscx108\fscy108}SCARED.{\r}
+Dialogue: 0,0:00:04.11,0:00:04.16,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}I{\r} 'M NERVOUS. I
+Dialogue: 0,0:00:04.11,0:00:04.25,KaraokeWord,,0,0,0,,I {\c&H0000FFFF&\fscx108\fscy108}'M{\r} NERVOUS. I
+Dialogue: 0,0:00:04.30,0:00:04.79,KaraokeWord,,0,0,0,,I 'M {\c&H0000FFFF&\fscx108\fscy108}NERVOUS.{\r} I
+Dialogue: 0,0:00:05.08,0:00:05.13,KaraokeWord,,0,0,0,,I 'M NERVOUS. {\c&H0000FFFF&\fscx108\fscy108}I{\r}
+Dialogue: 0,0:00:05.11,0:00:05.17,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}'M{\r} NERVOUS, LOCK IN.
+Dialogue: 0,0:00:05.17,0:00:05.50,KaraokeWord,,0,0,0,,'M {\c&H0000FFFF&\fscx108\fscy108}NERVOUS,{\r} LOCK IN.
+Dialogue: 0,0:00:05.66,0:00:05.78,KaraokeWord,,0,0,0,,'M NERVOUS, {\c&H0000FFFF&\fscx108\fscy108}LOCK{\r} IN.
+Dialogue: 0,0:00:05.78,0:00:05.86,KaraokeWord,,0,0,0,,'M NERVOUS, LOCK {\c&H0000FFFF&\fscx108\fscy108}IN.{\r}
+Dialogue: 0,0:00:06.11,0:00:06.16,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}I{\r} 'M NERVOUS. I
+Dialogue: 0,0:00:06.11,0:00:06.25,KaraokeWord,,0,0,0,,I {\c&H0000FFFF&\fscx108\fscy108}'M{\r} NERVOUS. I
+Dialogue: 0,0:00:06.30,0:00:06.79,KaraokeWord,,0,0,0,,I 'M {\c&H0000FFFF&\fscx108\fscy108}NERVOUS.{\r} I
+Dialogue: 0,0:00:07.11,0:00:07.16,KaraokeWord,,0,0,0,,I 'M NERVOUS. {\c&H0000FFFF&\fscx108\fscy108}I{\r}
+Dialogue: 0,0:00:07.11,0:00:07.25,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}'M{\r} NERVOUS. I DID
+Dialogue: 0,0:00:07.30,0:00:07.79,KaraokeWord,,0,0,0,,'M {\c&H0000FFFF&\fscx108\fscy108}NERVOUS.{\r} I DID
+Dialogue: 0,0:00:08.08,0:00:08.13,KaraokeWord,,0,0,0,,'M NERVOUS. {\c&H0000FFFF&\fscx108\fscy108}I{\r} DID
+Dialogue: 0,0:00:08.11,0:00:08.20,KaraokeWord,,0,0,0,,'M NERVOUS. I {\c&H0000FFFF&\fscx108\fscy108}DID{\r}
+Dialogue: 0,0:00:08.20,0:00:08.32,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}THE{\r} HIGHEST QUALITY. 4
+Dialogue: 0,0:00:08.32,0:00:08.59,KaraokeWord,,0,0,0,,THE {\c&H0000FFFF&\fscx108\fscy108}HIGHEST{\r} QUALITY. 4
+Dialogue: 0,0:00:08.66,0:00:08.90,KaraokeWord,,0,0,0,,THE HIGHEST {\c&H0000FFFF&\fscx108\fscy108}QUALITY.{\r} 4
+Dialogue: 0,0:00:09.11,0:00:09.79,KaraokeWord,,0,0,0,,THE HIGHEST QUALITY. {\c&H0000FFFF&\fscx108\fscy108}4{\r}
+Dialogue: 0,0:00:09.79,0:00:10.04,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}K.{\r} I GOT SOME
+Dialogue: 0,0:00:10.11,0:00:10.20,KaraokeWord,,0,0,0,,K. {\c&H0000FFFF&\fscx108\fscy108}I{\r} GOT SOME
+Dialogue: 0,0:00:10.20,0:00:10.68,KaraokeWord,,0,0,0,,K. I {\c&H0000FFFF&\fscx108\fscy108}GOT{\r} SOME
+Dialogue: 0,0:00:10.68,0:00:11.33,KaraokeWord,,0,0,0,,K. I GOT {\c&H0000FFFF&\fscx108\fscy108}SOME{\r}
+Dialogue: 0,0:00:11.33,0:00:12.42,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}TROUBLE{\r} IN THE ARMY.
+Dialogue: 0,0:00:12.47,0:00:12.78,KaraokeWord,,0,0,0,,TROUBLE {\c&H0000FFFF&\fscx108\fscy108}IN{\r} THE ARMY.
+Dialogue: 0,0:00:12.85,0:00:13.26,KaraokeWord,,0,0,0,,TROUBLE IN {\c&H0000FFFF&\fscx108\fscy108}THE{\r} ARMY.
+Dialogue: 0,0:00:13.26,0:00:13.91,KaraokeWord,,0,0,0,,TROUBLE IN THE {\c&H0000FFFF&\fscx108\fscy108}ARMY.{\r}
+Dialogue: 0,0:00:14.51,0:00:14.84,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}DIDN{\r} 'T LEAVE ON
+Dialogue: 0,0:00:14.84,0:00:14.98,KaraokeWord,,0,0,0,,DIDN {\c&H0000FFFF&\fscx108\fscy108}'T{\r} LEAVE ON
+Dialogue: 0,0:00:15.06,0:00:15.54,KaraokeWord,,0,0,0,,DIDN 'T {\c&H0000FFFF&\fscx108\fscy108}LEAVE{\r} ON
+Dialogue: 0,0:00:15.54,0:00:15.74,KaraokeWord,,0,0,0,,DIDN 'T LEAVE {\c&H0000FFFF&\fscx108\fscy108}ON{\r}
+Dialogue: 0,0:00:15.74,0:00:16.04,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}THE{\r} BEST OF TERMS.
+Dialogue: 0,0:00:16.04,0:00:16.44,KaraokeWord,,0,0,0,,THE {\c&H0000FFFF&\fscx108\fscy108}BEST{\r} OF TERMS.
+Dialogue: 0,0:00:16.44,0:00:16.56,KaraokeWord,,0,0,0,,THE BEST {\c&H0000FFFF&\fscx108\fscy108}OF{\r} TERMS.
+Dialogue: 0,0:00:16.66,0:00:17.14,KaraokeWord,,0,0,0,,THE BEST OF {\c&H0000FFFF&\fscx108\fscy108}TERMS.{\r}
+Dialogue: 0,0:00:17.55,0:00:17.76,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}THEY{\r} DON 'T GIVE
+Dialogue: 0,0:00:17.76,0:00:17.97,KaraokeWord,,0,0,0,,THEY {\c&H0000FFFF&\fscx108\fscy108}DON{\r} 'T GIVE
+Dialogue: 0,0:00:17.97,0:00:18.11,KaraokeWord,,0,0,0,,THEY DON {\c&H0000FFFF&\fscx108\fscy108}'T{\r} GIVE
+Dialogue: 0,0:00:18.11,0:00:18.39,KaraokeWord,,0,0,0,,THEY DON 'T {\c&H0000FFFF&\fscx108\fscy108}GIVE{\r}
+Dialogue: 0,0:00:18.39,0:00:18.74,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}LOANS{\r} OR ANYTHING TO
+Dialogue: 0,0:00:18.74,0:00:18.88,KaraokeWord,,0,0,0,,LOANS {\c&H0000FFFF&\fscx108\fscy108}OR{\r} ANYTHING TO
+Dialogue: 0,0:00:18.88,0:00:19.44,KaraokeWord,,0,0,0,,LOANS OR {\c&H0000FFFF&\fscx108\fscy108}ANYTHING{\r} TO
+Dialogue: 0,0:00:19.44,0:00:19.58,KaraokeWord,,0,0,0,,LOANS OR ANYTHING {\c&H0000FFFF&\fscx108\fscy108}TO{\r}
+Dialogue: 0,0:00:19.58,0:00:19.96,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}PEOPLE{\r} LIKE ME. THIS
+Dialogue: 0,0:00:20.03,0:00:20.24,KaraokeWord,,0,0,0,,PEOPLE {\c&H0000FFFF&\fscx108\fscy108}LIKE{\r} ME. THIS
+Dialogue: 0,0:00:20.29,0:00:20.42,KaraokeWord,,0,0,0,,PEOPLE LIKE {\c&H0000FFFF&\fscx108\fscy108}ME.{\r} THIS
+Dialogue: 0,0:00:20.71,0:00:21.51,KaraokeWord,,0,0,0,,PEOPLE LIKE ME. {\c&H0000FFFF&\fscx108\fscy108}THIS{\r}
+Dialogue: 0,0:00:21.54,0:00:21.97,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}IS{\r} A FREE CALL
+Dialogue: 0,0:00:22.01,0:00:22.21,KaraokeWord,,0,0,0,,IS {\c&H0000FFFF&\fscx108\fscy108}A{\r} FREE CALL
+Dialogue: 0,0:00:22.21,0:00:23.08,KaraokeWord,,0,0,0,,IS A {\c&H0000FFFF&\fscx108\fscy108}FREE{\r} CALL
+Dialogue: 0,0:00:23.12,0:00:24.01,KaraokeWord,,0,0,0,,IS A FREE {\c&H0000FFFF&\fscx108\fscy108}CALL{\r}
+Dialogue: 0,0:00:24.01,0:00:24.91,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}FROM{\r} LU CIA CAM
+Dialogue: 0,0:00:24.91,0:00:25.36,KaraokeWord,,0,0,0,,FROM {\c&H0000FFFF&\fscx108\fscy108}LU{\r} CIA CAM
+Dialogue: 0,0:00:25.36,0:00:26.02,KaraokeWord,,0,0,0,,FROM LU {\c&H0000FFFF&\fscx108\fscy108}CIA{\r} CAM
+Dialogue: 0,0:00:26.02,0:00:26.70,KaraokeWord,,0,0,0,,FROM LU CIA {\c&H0000FFFF&\fscx108\fscy108}CAM{\r}
+Dialogue: 0,0:00:26.70,0:00:27.64,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}INOS.{\r}
+Dialogue: 0,0:00:36.03,0:00:36.75,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WAIT,{\r} WAS THAT LU
+Dialogue: 0,0:00:37.13,0:00:37.73,KaraokeWord,,0,0,0,,WAIT, {\c&H0000FFFF&\fscx108\fscy108}WAS{\r} THAT LU
+Dialogue: 0,0:00:37.73,0:00:38.52,KaraokeWord,,0,0,0,,WAIT, WAS {\c&H0000FFFF&\fscx108\fscy108}THAT{\r} LU
+Dialogue: 0,0:00:38.52,0:00:38.91,KaraokeWord,,0,0,0,,WAIT, WAS THAT {\c&H0000FFFF&\fscx108\fscy108}LU{\r}
+Dialogue: 0,0:00:38.91,0:00:39.49,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}CIA?{\r}

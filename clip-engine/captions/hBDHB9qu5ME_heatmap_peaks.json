@@ -1,0 +1,38 @@
+{
+  "video_id": "hBDHB9qu5ME",
+  "title": "The Most Hilarious BGMI Video Ever \ud83e\udd23\ud83e\udd23",
+  "uploader": "MortaL",
+  "duration": 852,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 140.6,
+      "start_sec": 122.6,
+      "end_sec": 167.6,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "02:02 - 02:47",
+      "section_syntax": "*122-167"
+    },
+    {
+      "rank": 2,
+      "center_sec": 319.5,
+      "start_sec": 301.5,
+      "end_sec": 346.5,
+      "duration": 45.0,
+      "intensity": 0.616,
+      "timestamp_str": "05:01 - 05:46",
+      "section_syntax": "*301-346"
+    },
+    {
+      "rank": 3,
+      "center_sec": 788.1,
+      "start_sec": 770.1,
+      "end_sec": 815.1,
+      "duration": 45.0,
+      "intensity": 0.55,
+      "timestamp_str": "12:50 - 13:35",
+      "section_syntax": "*770-815"
+    }
+  ]
+}

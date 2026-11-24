@@ -44,6 +44,28 @@ if (!fs.existsSync(userDataDir)) {
   process.exit(1);
 }
 
+// Deduplication Guard: Never upload a reel that has already been posted!
+const historyFile = path.join(rootDir, "data", "posted_history.json");
+const videoFileName = path.basename(videoPath);
+
+if (fs.existsSync(historyFile)) {
+  try {
+    const historyData = JSON.parse(fs.readFileSync(historyFile, "utf-8"));
+    const postedList = historyData.posted_reels || [];
+    const isDuplicate = postedList.some(item => 
+      (item.video_filename && item.video_filename === videoFileName) ||
+      (item.video_path && path.basename(item.video_path) === videoFileName)
+    );
+    if (isDuplicate) {
+      console.error(`❌ DUPLICATE BLOCKED: '${videoFileName}' has already been posted to @viralpod.in!`);
+      console.error(`Strict Deduplication Mandate: Refusing to re-upload duplicate content.`);
+      process.exit(1);
+    }
+  } catch (e) {
+    console.warn("⚠️ Could not verify posted history:", e.message);
+  }
+}
+
 // Auto-derive caption from .txt file if present
 let caption = "";
 const txtCaptionPath = videoPath.replace(/\.mp4$/, "-caption.txt");
@@ -271,6 +293,27 @@ async function main() {
       ) {
         console.log(`\n🎉 SUCCESS! Your Reel is 100% LIVE on @viralpod.in (completed at ${sec}s)!`);
         shared = true;
+
+        // Record in posted_history.json for strict deduplication
+        try {
+          let hist = { posted_reels: [] };
+          if (fs.existsSync(historyFile)) {
+            hist = JSON.parse(fs.readFileSync(historyFile, "utf-8"));
+          }
+          hist.last_synced = new Date().toISOString();
+          hist.posted_reels = hist.posted_reels || [];
+          hist.posted_reels.unshift({
+            video_filename: videoFileName,
+            video_path: videoPath,
+            posted_date: new Date().toISOString().split("T")[0],
+            posted_at: new Date().toISOString(),
+            caption_preview: caption.slice(0, 100)
+          });
+          fs.writeFileSync(historyFile, JSON.stringify(hist, null, 2));
+          console.log("💾 Saved upload record to posted_history.json (Deduplication Locked)");
+        } catch (e) {
+          console.warn("⚠️ Could not update posted_history.json:", e.message);
+        }
         break;
       }
     }
