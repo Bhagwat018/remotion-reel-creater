@@ -25,6 +25,7 @@ export const VALID_SCENE_TYPES = [
   "valuation-battle",
   "evidence",
   "visual-broll",
+  "refstyle",
 ] as const;
 
 export type SceneType = (typeof VALID_SCENE_TYPES)[number];
@@ -480,6 +481,40 @@ export const visualBrollSceneSchema = baseSceneSchema
     leadIn: data.leadIn || data.subtitle,
   }));
 
+export const refCaptionSchema = z.object({
+  text: z.string().min(1),
+  tone: z.string().optional(),
+  tilt: z.number().optional(),
+  startSec: z.number().optional(),
+  endSec: z.number().optional(),
+  y: z.number().optional(),
+});
+
+export const refstyleSceneSchema = z.object({
+  id: z.string().min(1, "Scene id is required"),
+  type: z.literal("refstyle"),
+  startSec: z.number().min(0).optional(),
+  endSec: z.number().min(0).optional(),
+  voice: z.string().optional(),
+  startWord: z
+    .union([
+      z.string(),
+      z.object({
+        word: z.string(),
+        nth: z.number().optional(),
+        offset: z.number().optional(),
+      }),
+    ])
+    .optional(),
+  caption: refCaptionSchema.optional(),
+  caption2: refCaptionSchema.optional(),
+  captions: z.array(refCaptionSchema).optional(),
+  elements: z.array(z.record(z.string(), z.any())).min(1, "RefStyle scene requires at least one element"),
+  brollVideo: z.string().optional(),
+  leadIn: z.string().optional(),
+  headline: z.string().optional(),
+});
+
 export const sceneSchema = z.discriminatedUnion("type", [
   titleSceneSchema,
   pillsSceneSchema,
@@ -505,6 +540,7 @@ export const sceneSchema = z.discriminatedUnion("type", [
   valuationBattleSceneSchema,
   evidenceSceneSchema,
   visualBrollSceneSchema,
+  refstyleSceneSchema,
 ]);
 
 export type TitleSceneProps = z.infer<typeof titleSceneSchema>;
@@ -531,6 +567,7 @@ export type SubscriptionXraySceneProps = z.infer<typeof subscriptionXraySceneSch
 export type ValuationBattleSceneProps = z.infer<typeof valuationBattleSceneSchema>;
 export type EvidenceSceneProps = z.infer<typeof evidenceSceneSchema>;
 export type VisualBrollSceneProps = z.infer<typeof visualBrollSceneSchema>;
+export type RefstyleSceneProps = z.infer<typeof refstyleSceneSchema>;
 
 export type SceneData =
   | TitleSceneProps
@@ -556,7 +593,8 @@ export type SceneData =
   | SubscriptionXraySceneProps
   | ValuationBattleSceneProps
   | EvidenceSceneProps
-  | VisualBrollSceneProps;
+  | VisualBrollSceneProps
+  | RefstyleSceneProps;
 
 export const avatarSchema = z.object({
   enabled: z.boolean().default(true),
@@ -592,6 +630,16 @@ export const metaSchema = z
     coverIntro: z.boolean().optional().default(false),
     voice: z.string().optional(),
     voiceSpeed: z.number().optional(),
+    theme: z.enum(["dark", "refstyle"]).optional(),
+    broll: z
+      .object({
+        enabled: z.boolean().default(false),
+        explicit: z.boolean().optional(),
+        overlayOpacity: z.number().min(0).max(0.95).optional(),
+      })
+      .optional(),
+    voiceover: z.object({ text: z.string() }).optional(),
+    instagramCaption: z.string().optional(),
   })
   .transform((meta) => {
     const slug = meta.slug;

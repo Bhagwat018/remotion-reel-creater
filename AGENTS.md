@@ -185,6 +185,75 @@ Every single new video MUST strictly follow and be validated against these 10 un
 
 ---
 
+### 21. Reference-Style Hybrid Reels (Default Look — Overrides Dark/B-Roll Rules)
+
+- **Default theme = `"refstyle"`** (light sage-grey background `#C0CDC9 -> #E2E6E0 -> #CCD5D0`, cream paper `#ECE5D1` tilted caption card, pastel sticky tags, clean 3D-ish vector objects, animated SVG charts). See [HYBRID_PLAN.md](reels/_style/HYBRID_PLAN.md) sections 3-4.
+- **Do NOT use** B-roll (`yt-dlp`), presenter/avatar, dark navy cards, or one-off bespoke React scenes unless the user explicitly asks (`broll.enabled` / `avatar.enabled` default `false`). Missing visuals => add a reusable component to `src/theme/refstyle/`, never inline one-offs.
+- **Order of work**: master plan (table in sec. 5) -> voiceover + whisper `words.json` -> `node scripts/snap-timing.mjs <slug>` -> `reel.json` (word-anchored) -> `validate` -> `render` -> frame audit (max 4 loops) -> upload.
+- Every on-screen element must be anchored to a spoken word (`at.word`) so visuals land with the voice, with an initial element near scene start so zero frames feel empty.
+- Use only numbers and facts that appear in the script. Never invent figures.
+- Captions: Hinglish (Roman), max 8 words, one per scene (two sequential allowed in CTA), in tone colour. Caption centre `y=1515px` at `1080x1920`, `>=260px` bottom safe zone.
+- Voiceover text must not contain `@` or `.`; closing line says `techwith genz`. On-screen handle is `@techwith.genz`.
+- Max 6 elements per scene, 7-10 scenes per reel, hard cuts between scenes.
+- Last scene must contain a poll/comment prompt and the follow CTA (`FollowButton` + `Cursor`).
+- Never declare done before looking at extracted frames (`fps=1/3` plus `start+1.5s` and `end-0.2s` per scene).
+
+---
+
+### 22. Mandatory Hinglish Voice & MP3 Mastering Protocol (Supersedes Legacy Whisper for Hinglish)
+
+Every MP3 voiceover generated for `@techwith.genz` reels (`node scripts/generate-voice.mjs <slug> --force`) MUST follow this exact verified standard:
+
+1. **Default Voice (`en-in-commercial-1`)**:
+   - Always use `gemini-3.8-flash-tts` with **`"en-in-commercial-1"`** (`meta.voice: "en-in-commercial-1"`, `meta.voiceSpeed: 1.0`), which is the default when `GEMINI_API_KEY` is configured. Never switch to Sarvam/Edge/generic voices unless explicitly requested via `--voice=...`.
+2. **Script Fidelity & Phonetic Handle Rule**:
+   - Store clean Roman Hinglish in `voiceover.text` (`reel.json`) with **zero `@` or `.`** and closing handle **`techwith genz!`** (`normalizeHinglishPhonetics` keeps financial units/acronyms natural).
+3. **LLM Delivery Engineering (`prepareGeminiDeliveryBeats`)**:
+   - Run the resilient Flash pre-pass (`callGeminiWithModelFallback`: `gemini-3.6-flash` → `gemini-3.5-flash-lite` → `gemini-3.8-flash` with `503/429` retry) to split `voiceover.text` into 5–8 beats:
+     - Convert conversational Hindi grammar/verbs to **Devanagari**, keep English nouns, acronyms (`PAN`, `IPO`, `SEBI`, `Demat`, `HNI`, `QIB`, `NII`), numbers, and `techwith genz` in **Latin script**.
+     - Preserve words **1:1 verbatim** (validated `0.78x–1.25x` word count check, no filler words, no `@`/`.`).
+     - Apply selective **ALL-CAPS** on 1–2 punch words per beat, max `2–3` `<short pause>` tags before big pivots/CTAs, and per-beat `speech_metadata.style` cues.
+4. **Single Continuous Synthesis Call (`24 kHz` WAV)**:
+   - Synthesize ALL beats in **one continuous `gemini-3.8-flash-tts` Interactions request** (`response_format: { type: "audio", mime_type: "audio/wav", sample_rate: 24000 }`)—never stitch separate sentence MP3s with `adelay` in continuous Hinglish mode.
+5. **Conservative Silence Tightening (`tightenSilenceGaps`)**:
+   - Use `silencedetect=noise=-38dB:d=0.35` and clamp ONLY long internal pauses (`> 0.36s`) down to `~0.16s` breathing gaps (`0.08s` safety tails on both sides so consonants and natural flow are never clipped). Do NOT add unrequested `atempo` speedups or aggressive `<0.25s` cutting.
+6. **Broadcast Studio EQ & 2-Pass `-14 LUFS` Mastering (`masterBroadcastClean14`)**:
+   - Encode mono `44100 Hz`, `192 kbps` MP3 using the exact verified filter chain:
+     - `highpass=f=80`
+     - `equalizer=f=160:width_type=o:width=1.4:g=1.8` (chest warmth)
+     - `equalizer=f=3200:width_type=o:width=1.4:g=1.5` (articulation clarity)
+     - `equalizer=f=6500:width_type=o:width=0.9:g=-3.0` (gentle de-esser notch)
+     - `compand=attacks=0.02:decays=0.22:points=-80/-80|-45/-30|-20/-15|0/-10:soft-knee=6`
+     - 2-pass `loudnorm=I=-14:TP=-1.0:LRA=11` (`linear=true` using pass-1 measurements).
+   - Do NOT add `aexciter` artificial air boost or `deesser` / de-box EQ shifts unless explicitly requested.
+7. **Audio-Locked Hinglish Alignment (`alignWordsWithGeminiTranscribe`)**:
+   - Transcribe the final `voice.mp3` with `gemini-3.5-transcribe` (`verbatim`, `timestamp_granularities: ["word"]`, `language_codes: ["hi-IN", "en-IN"]`) and map every canonical Roman token onto acoustic `word_info` offsets via `callGeminiWithModelFallback` (`1:1` direct ASR fallback + monotonic bounds & interpolation), writing identical synced `voice.mp3` and `words.json` into both `reels/<slug>/` and `public/reels/<slug>/`.
+8. **Mandatory Pre-Render Audio Verification Gate**:
+   - Before running `snap-timing.mjs` and rendering:
+     1. Confirm `ffprobe` duration + `ebur128` loudness (`I ≈ -14.0` to `-14.9 LUFS`, True Peak `<= -1.0 dBFS`).
+     2. Confirm `words.json` has `nonMono === 0`, `badBounds === 0`, and 100% Roman token match.
+     3. Listen directly to `voice.mp3` via `read_file` to verify crisp Indian acronyms (`SEBI`, `PAN`, `Demat`, `HNI`, `techwith genz!`) and smooth natural cadence.
+
+---
+
+### 23. Pre-Made MP3 & Rich-Component RefStyle Production Standard (Zero Background Videos) [USER MANDATE]
+
+Whenever the user provides a pre-made `voice.mp3` path (or requests a new `@techwith.genz` reel under the default non-video look), ALWAYS strictly follow these mandatory rules:
+
+1. **Pre-Made MP3 Reuse & Audio Integrity**:
+   - **Never overwrite or re-synthesize** a user-supplied `voice.mp3` (e.g., `public/reels/<slug>/voice.mp3`). Sync `reels/<slug>/voice.mp3` and `public/reels/<slug>/voice.mp3`.
+   - Listen directly to the supplied `voice.mp3` (`read_file`) and inspect its `words.json` timestamps (`public/reels/<slug>/words.json`). Only run alignment/transcription if `words.json` does not exist yet.
+   - Ensure `voiceover.text` in `reel.json` matches the actual spoken words in `voice.mp3` / `words.json` cleanly (zero `@` or `.`, closing `techwith genz`).
+2. **Strict Pure RefStyle Aesthetic (`broll.enabled: false`, `avatar.enabled: false`, Zero Images/Videos)**:
+   - **Do NOT put background videos OR generated/raster images** in reels unless explicitly requested. Keep the pure clean `refstyle` light sage-grey gradient background (`theme: "refstyle"`, `#C0CDC9 -> #E2E6E0 -> #CCD5D0`) shown to be most aesthetic.
+3. **Pure Vector Components Only & Per-Video Bespoke Vector Components ("Jayda se Jayda Components" Standard)**:
+   - Avoid sparse scenes with only 1–2 tags AND avoid raster picture boxes. Every scene MUST combine **4 to 6 rich, pure-vector `refstyle` components** from `src/theme/refstyle/` (`StickyTag`, `PriceCard`, `ChartCard` + `LineChart`, `PieBar3D`, `GaugeMeter`, `OrderBookTower`, `ClientGrid`, `CompareRows`, `WarningSign`, `Stamp`, `HeroGlyph`, `Arrow`, `Coin` / `CoinFlow`, `Icon`, plus `FollowButton` + `Cursor` on CTA).
+   - **Build New Topic-Compatible Components for Each Video**: Whenever a video's scenes have unique financial or operational concepts, create new reusable pure-vector components inside `src/theme/refstyle/` (exported via `index.ts`, wired in `RefSceneRenderer.tsx`, bbox-registered in `validate-reel.mjs`) so every reel looks bespoke, fresh, and crystal clear even on mute.
+4. **Word-Anchored Pipeline Verification**:
+   - Master Plan artifact (`<slug>_hybrid_master_plan.md`) -> word-anchored `reel.json` -> `node scripts/snap-timing.mjs <slug>` -> `node scripts/validate-reel.mjs <slug>` -> `node scripts/render-reel.mjs <slug>` -> Rule 10 frame audit (`fps=1/3`) -> zero clipping/overlap confirmed before delivery.
+
+---
+
 ## 🛠️ Step-by-Step Production Protocol
 
 ```bash
@@ -203,8 +272,8 @@ Every single new video MUST strictly follow and be validated against these 10 un
 # reels/<slug>/reel.json
 # Ensure Scene 1 uses "broll/presenter/presenter_hook_speaking.mp4"
 
-# 4. Generate or sync voiceover & millisecond timestamps
-node scripts/generate-voice.mjs <slug> --force
+# 4. Generate voiceover (Gemini 3.8 TTS en-in-commercial-1 + 2-pass -14 LUFS + Gemini 3.5 Transcribe)
+node scripts/generate-voice.mjs <slug> --force && node scripts/snap-timing.mjs <slug>
 
 # 5. Validate schema and timing
 node scripts/validate-reel.mjs <slug>
@@ -277,3 +346,12 @@ This repository also houses **`clip-engine/`**, a dedicated, isolated curation a
    - Maintain `clip-engine/data/posted_history.json` as the single source of truth for all historical Instagram posts on `@viralpod.in`.
    - Before scouting, rendering, or queuing, cross-check against `posted_history.json` and automatically block any duplicated video IDs or timestamps.
 
+
+
+---
+
+### 24. Baked-In Frame 0–3 Cover Thumbnail Standard (All Future Reels) [USER MANDATE]
+
+- **Bake Cover Into Frame 0–3 (`0.13s`)**: Do NOT generate or carry a separate `-cover.jpg` thumbnail file. Instead, set `"coverIntro": true` in `meta` so `Reel.tsx` renders the `CoverThumbnail` at **Frame 0–3 (`0.13s`)** directly inside the MP4 — zero impact on audio/viewing flow, and Instagram/YouTube Shorts automatically extract it as the cover.
+- **Data-Packed Hero-Title Cover**: Every future reel MUST populate `meta.coverHeroTitle` (the IPO/topic name in **large, bold, highlighted uppercase letters** in the center), `meta.coverBadge`, `meta.coverAlert`, and `meta.coverFooter` (no generic `"Important Investing Rule"` placeholders).
+- **Vary Style & Position Per Reel**: Adapt highlight colors, badge placement, tilt, and visual hierarchy per topic so every reel's opening cover frame looks fresh and distinct.

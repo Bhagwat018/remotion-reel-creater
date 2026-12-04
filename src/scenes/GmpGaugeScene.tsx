@@ -19,6 +19,8 @@ export interface GmpGaugeSceneProps {
   durationInFrames: number;
   direction?: MotionDirection;
   brand?: string;
+  brollVideo?: string;
+  bgImage?: string;
 }
 
 export const GmpGaugeScene: React.FC<GmpGaugeSceneProps> = ({
@@ -34,6 +36,8 @@ export const GmpGaugeScene: React.FC<GmpGaugeSceneProps> = ({
   profitPerLot,
   sentiment,
   brand,
+  brollVideo,
+  bgImage,
   durationInFrames,
 }) => {
   const frame = useCurrentFrame();
@@ -92,6 +96,8 @@ export const GmpGaugeScene: React.FC<GmpGaugeSceneProps> = ({
       headline={headline}
       brand={brand}
       durationInFrames={durationInFrames}
+      brollVideo={brollVideo}
+      bgImage={bgImage}
     >
       <div
         style={{

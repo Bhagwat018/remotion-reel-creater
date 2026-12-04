@@ -24,6 +24,7 @@ import { SubscriptionXrayScene } from "./SubscriptionXrayScene";
 import { ValuationBattleScene } from "./ValuationBattleScene";
 import { EvidenceScene } from "./EvidenceScene";
 import { VisualBrollScene } from "./VisualBrollScene";
+import { RefSceneRenderer } from "../theme/refstyle/RefSceneRenderer";
 import {
   CodeEngineHookScene,
   CodePipelineScene,
@@ -95,6 +96,12 @@ export const sceneRegistry: Record<SceneType, SceneComponent> = {
   "valuation-battle": ValuationBattleScene as unknown as SceneComponent,
   evidence: EvidenceScene as unknown as SceneComponent,
   "visual-broll": VisualBrollScene as unknown as SceneComponent,
+  refstyle: ((props: any) =>
+    React.createElement(RefSceneRenderer, {
+      scene: props,
+      sceneIndex: props.sceneIndex ?? 0,
+      durationInFrames: props.durationInFrames,
+    })) as unknown as SceneComponent,
 };
 
 export const getSceneComponent = (type: string): SceneComponent => {

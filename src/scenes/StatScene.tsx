@@ -26,6 +26,8 @@ export const StatScene: React.FC<
     direction?: MotionDirection;
     id?: string;
     slug?: string;
+    brollVideo?: string;
+    bgImage?: string;
   }
 > = ({
   id,
@@ -43,6 +45,8 @@ export const StatScene: React.FC<
   durationInFrames,
   slug,
   evidence,
+  brollVideo,
+  bgImage,
 }) => {
   const frame = useCurrentFrame();
 
@@ -125,6 +129,8 @@ export const StatScene: React.FC<
       leadIn={leadIn || "OFFICIAL DATA"}
       headline={headline}
       durationInFrames={durationInFrames}
+      brollVideo={brollVideo}
+      bgImage={bgImage}
     >
       {/* Crisp ding notification audio when counter locks in */}
       {frame === 24 && <Audio src={ding} volume={0.65} />}

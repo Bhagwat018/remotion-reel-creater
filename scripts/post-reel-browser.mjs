@@ -97,7 +97,9 @@ async function postReel() {
     await page.waitForTimeout(3000);
 
     // Check if logged in
-    const isLoginScreen = await page.$("input[name='username']");
+    const isLoginScreen =
+      page.url().includes("/accounts/login") ||
+      (await page.$("input[name='username'], input[name='email'], input[type='password']"));
     if (isLoginScreen) {
       throw new Error(
         "Instagram session expired or not logged in! Run: npm run instagram:login"
@@ -118,7 +120,7 @@ async function postReel() {
     // 1. Click Create / New post
     console.log("📸 [3/6] Opening Create Post modal...");
     const createBtn = await page.waitForSelector(
-      "svg[aria-label='New post'], svg[aria-label='Create'], span:has-text('Create')",
+      "svg[aria-label='New post'], svg[aria-label='Create'], span:text-is('Create')",
       { timeout: 15000 }
     );
     await createBtn.click();

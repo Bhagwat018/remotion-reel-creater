@@ -24,8 +24,10 @@ export const TitleScene: React.FC<
     direction?: MotionDirection;
     id?: string;
     slug?: string;
+    brollVideo?: string;
+    bgImage?: string;
   }
-> = ({ id, direction, leadIn, subtitle, headline, items, tags, durationInFrames, slug, evidence }) => {
+> = ({ id, direction, leadIn, subtitle, headline, items, tags, durationInFrames, slug, evidence, brollVideo, bgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -92,11 +94,11 @@ export const TitleScene: React.FC<
   const brand = findBrandInText(`${headline} ${leadIn || ""} ${subtitle || ""}`);
 
   // Dynamic tags from props or fallback to high-energy hooks
-  const displayTags = items && items.length > 0 
+  const displayTags = items && items.length > 0
     ? items.slice(0, 3)
     : tags && tags.length > 0
-    ? tags.slice(0, 3)
-    : ["⚡ SPECIAL REPORT", "🔥 DEEP DIVE", "💎 DATA BACKED"];
+      ? tags.slice(0, 3)
+      : ["⚡ SPECIAL REPORT", "🔥 DEEP DIVE", "💎 DATA BACKED"];
 
   return (
     <SceneLayout
@@ -105,6 +107,8 @@ export const TitleScene: React.FC<
       leadIn={leadIn || "EXCLUSIVE REPORT"}
       headline={headline}
       durationInFrames={durationInFrames}
+      brollVideo={brollVideo}
+      bgImage={bgImage}
     >
       <div
         style={{

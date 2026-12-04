@@ -220,3 +220,10 @@ npm run schedule:daemon
 TIP
 
 Agar aap system se recurring background triggers chahte hain, toh aap chat me /schedule command ka use kar sakte hain.
+
+MP3
+with proper reseach
+ok make two very intersting and viral voiceover not the mp3
+
+FOR MP$
+make a proper viral Reel wiht the new componeta most engaging compoents as per the scitpt

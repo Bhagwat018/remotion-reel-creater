@@ -24,6 +24,7 @@ async function main() {
 
   // Launch browser in HEADED mode (visible to user) with persistent profile
   const context = await chromium.launchPersistentContext(userDataDir, {
+    channel: "chrome",
     headless: false,
     viewport: { width: 1280, height: 800 },
     userAgent:

@@ -57,7 +57,11 @@ export const calculateReelMetadata: CalculateMetadataFunction<RootReelProps> = a
     fps,
     effectiveProps.words
   );
-  const durationInFrames = computeReelDurationInFrames(resolvedScenes, fps);
+  const durationInFrames = computeReelDurationInFrames(
+    resolvedScenes,
+    fps,
+    effectiveProps.meta?.theme === "refstyle" ? 0.0 : 0.5
+  );
 
   return {
     durationInFrames,

@@ -1,0 +1,560 @@
+{
+  "meta": {
+    "slug": "tmc-transformers-ipo",
+    "title": "TMC Transformers India IPO — ₹550 Cr 100% Fresh Issue, Phir Bhi ₹40 GMP!",
+    "coverHeroTitle": "TMC\nTRANSFORMERS",
+    "coverIntro": true,
+    "coverBadge": "₹550 CR • 100% FRESH • ZERO OFS",
+    "coverAlert": "₹673 CR ORDER BOOK, PAR ₹40 GMP!",
+    "coverFooter": "₹642 Price • ₹14,766 Lot • Apply?",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "100 percent fresh issue aur 673 crore rupaye ka order book — phir bhi is IPO ka GMP sirf 40 rupaye kyun chal raha hai? Baat ho rahi hai TMC Transformers India ke 550 crore rupaye wale Mainboard IPO ki! Yahan 642 rupaye ka upper price hai aur ek retail lot ke liye 14,766 rupaye lagenge. Sabse acchi baat yeh hai ki promoter apna ek bhi share nahi bech rahe, poora 550 crore rupaye Gujarat ke Halol mein naya EHV transformer plant lagane aur working capital mein use hoga! Numbers dekho, FY26 mein sales 53 percent badh kar 417 crore pahunch gayi aur net profit 95 crore ke paar hai! Bas abhi grey market mein GMP lagbhag 6 percent hai. Toh aap apply karoge ya wait? Comment mein batao aur follow karo techwith genz!"
+    },
+    "instagramCaption": "100% Fresh Issue + ₹673 Crore Order Book — phir bhi GMP sirf ₹40 kyun? ⚡🔌\n\nTMC Transformers India IPO ka Full 42-Second X-Ray:\n✅ Issue Size: ₹550 Crore (100% Fresh Issue — ZERO OFS!)\n✅ Price: ₹642 | Min Lot: ₹14,766 (23 Shares)\n✅ Expansion: Halol, Gujarat mein naya EHV Transformer Plant!\n✅ FY26 Numbers: Sales ₹417 Cr (+53% YoY) | PAT ₹95 Cr+ | Order Book ₹673 Cr!\n⚠️ GMP abhi ~₹40 (~6%) chal raha hai!\n\nAap apply karoge ya wait? Comment mein batao! 👇\nFollow @techwith.genz daily IPO breakdowns ke liye! 🔔\n\n#tmctransformers #ipo #iponews #sharemarket #stockmarketindia #nifty50 #investing #stockanalysis #techwithgenz #viralreels #reelsindia #fintech #moneytips",
+    "durationSec": 49.21,
+    "voiceFile": "reels/tmc-transformers-ipo/voice.mp3",
+    "wordsFile": "reels/tmc-transformers-ipo/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook-tmc-ipo",
+      "type": "refstyle",
+      "startWord": {
+        "word": "100",
+        "nth": 1
+      },
+      "caption": {
+        "text": "TMC Transformers: 100% Fresh, ₹40 GMP?",
+        "tone": "red",
+        "tilt": -1.2
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "TMC TRANSFORMERS IPO",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 0.5,
+          "y": 0.11,
+          "tilt": -1.3,
+          "size": 46,
+          "startSec": 0,
+          "at": {
+            "word": "100",
+            "nth": 1,
+            "offset": -5
+          },
+          "endSec": 11.18
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "₹550 Cr · 100% FRESH ISSUE",
+          "pods": [
+            {
+              "value": "0%",
+              "label": "OFS",
+              "sub": "No Exit",
+              "color": "green",
+              "fill": "pgreen"
+            },
+            {
+              "value": "₹673Cr",
+              "label": "ORDER BOOK",
+              "sub": "Strong Pipeline",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "₹40",
+              "label": "GMP",
+              "sub": "Sirf ~6%?",
+              "color": "red",
+              "fill": "ppink"
+            }
+          ],
+          "x": 0.5,
+          "y": 0.36,
+          "startSec": 0,
+          "at": {
+            "word": "fresh",
+            "nth": 1,
+            "offset": -5
+          },
+          "endSec": 11.18
+        },
+        {
+          "type": "Stamp",
+          "text": "GMP SIRF ₹40 KYUN?",
+          "color": "red",
+          "x": 0.5,
+          "y": 0.61,
+          "tilt": -3,
+          "at": {
+            "word": "40",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 10.85,
+          "endSec": 11.18
+        }
+      ],
+      "startSec": 0,
+      "endSec": 11.18
+    },
+    {
+      "id": "ipo-terms",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Baat",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹642 Price | ₹14,766 Retail Lot!",
+        "tone": "navy",
+        "tilt": 1.1
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MAINBOARD IPO SNAPSHOT",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.11,
+          "tilt": -1.2,
+          "size": 44,
+          "at": {
+            "word": "Baat",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 11.18,
+          "endSec": 21.15
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 0.28,
+          "rowGap": 0.095,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "ISSUE SIZE: ₹550 CRORE",
+              "fill": "pblue",
+              "color": "navy",
+              "tilt": -1.2
+            },
+            {
+              "icon": "check",
+              "text": "PRICE BAND: ₹642",
+              "fill": "pyellow",
+              "color": "ink",
+              "tilt": 1.4
+            },
+            {
+              "icon": "check",
+              "text": "MIN LOT: ₹14,766",
+              "fill": "pgreen",
+              "color": "green",
+              "tilt": -1.4
+            }
+          ],
+          "at": {
+            "word": "550",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 11.55,
+          "endSec": 21.15
+        },
+        {
+          "type": "Stamp",
+          "text": "₹14,766 LOT!",
+          "color": "navy",
+          "x": 0.5,
+          "y": 0.62,
+          "tilt": 3,
+          "at": {
+            "word": "14,766",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 18.25,
+          "endSec": 21.15
+        }
+      ],
+      "startSec": 11.18,
+      "endSec": 21.15
+    },
+    {
+      "id": "zero-ofs-halol",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Sabse",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Zero OFS — Halol Gujarat Mein Naya Plant!",
+        "tone": "green",
+        "tilt": -1.1
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ZERO PROMOTER SELLING!",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 0.5,
+          "y": 0.11,
+          "tilt": -1.3,
+          "size": 44,
+          "at": {
+            "word": "Sabse",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 21.15,
+          "endSec": 31.55
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "₹550 Cr CAPEX PLAN",
+          "pods": [
+            {
+              "value": "0%",
+              "label": "OFS",
+              "sub": "No Promoter Exit",
+              "color": "green",
+              "fill": "pgreen"
+            },
+            {
+              "value": "HALOL",
+              "label": "EHV PLANT",
+              "sub": "Gujarat Expansion",
+              "color": "navy",
+              "fill": "pblue"
+            }
+          ],
+          "x": 0.5,
+          "y": 0.36,
+          "at": {
+            "word": "promoter",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 22.65,
+          "endSec": 31.55
+        },
+        {
+          "type": "Stamp",
+          "text": "100% GROWTH CAPEX!",
+          "color": "green",
+          "x": 0.5,
+          "y": 0.61,
+          "tilt": -3,
+          "at": {
+            "word": "Halol",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 27.45,
+          "endSec": 31.55
+        }
+      ],
+      "startSec": 21.15,
+      "endSec": 31.55
+    },
+    {
+      "id": "fy26-numbers",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Numbers",
+        "nth": 1
+      },
+      "caption": {
+        "text": "FY26 Sales +53% (₹417Cr) & PAT ₹95Cr+!",
+        "tone": "green",
+        "tilt": 1.1
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FY26 FIRE NUMBERS!",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 0.5,
+          "y": 0.11,
+          "tilt": -1.2,
+          "size": 46,
+          "at": {
+            "word": "Numbers",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 31.55,
+          "endSec": 40.65
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "STRONG FINANCIALS",
+          "pods": [
+            {
+              "value": "+53%",
+              "label": "SALES JUMP",
+              "sub": "₹417 Cr FY26",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "₹95Cr+",
+              "label": "NET PROFIT",
+              "sub": "High Margin",
+              "color": "green",
+              "fill": "pgreen"
+            }
+          ],
+          "x": 0.5,
+          "y": 0.36,
+          "at": {
+            "word": "53",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 34.15,
+          "endSec": 40.65
+        },
+        {
+          "type": "Stamp",
+          "text": "PAT ₹95 CRORE+!",
+          "color": "green",
+          "x": 0.5,
+          "y": 0.61,
+          "tilt": 3,
+          "at": {
+            "word": "95",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 38.85,
+          "endSec": 40.65
+        }
+      ],
+      "startSec": 31.55,
+      "endSec": 40.65
+    },
+    {
+      "id": "gmp-reality",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Bas",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Grey Market Mein Abhi ~6% GMP!",
+        "tone": "orange",
+        "tilt": -1.1
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GREY MARKET CHECK",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.11,
+          "tilt": -1.2,
+          "size": 44,
+          "at": {
+            "word": "Bas",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 40.65,
+          "endSec": 43.75
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "GREY MARKET PREMIUM",
+          "value": 6,
+          "decimals": 0,
+          "max": 40,
+          "prefix": "~+",
+          "suffix": "%",
+          "sublabel": "~₹40 GMP SIGNAL!",
+          "color": "orange",
+          "x": 0.5,
+          "y": 0.35,
+          "at": {
+            "word": "GMP",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 42.05,
+          "endSec": 43.75
+        },
+        {
+          "type": "Stamp",
+          "text": "~6% LISTING SIGNAL!",
+          "color": "orange",
+          "x": 0.5,
+          "y": 0.61,
+          "tilt": -3,
+          "at": {
+            "word": "6",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 42.95,
+          "endSec": 43.75
+        }
+      ],
+      "startSec": 40.65,
+      "endSec": 43.75
+    },
+    {
+      "id": "cta",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Toh",
+        "nth": 1
+      },
+      "captions": [
+        {
+          "text": "Apply Ya Wait? Comment Karo!",
+          "tone": "navy",
+          "tilt": -1,
+          "startSec": 39,
+          "endSec": 41.2
+        },
+        {
+          "text": "Follow @techwith.genz Daily IPO X-Ray!",
+          "tone": "green",
+          "tilt": 1.1,
+          "startSec": 41.2,
+          "endSec": 44
+        }
+      ],
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "AAPKA FAISLA?",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 0.5,
+          "y": 0.12,
+          "tilt": -1.2,
+          "size": 46,
+          "at": {
+            "word": "Toh",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 43.75,
+          "endSec": 49.21
+        },
+        {
+          "type": "StickyTag",
+          "text": "APPLY ✅",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 0.28,
+          "y": 0.26,
+          "tilt": -2.5,
+          "size": 48,
+          "at": {
+            "word": "apply",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 44.45,
+          "endSec": 49.21
+        },
+        {
+          "type": "StickyTag",
+          "text": "WAIT ⏳",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.72,
+          "y": 0.26,
+          "tilt": 2.5,
+          "size": 48,
+          "at": {
+            "word": "wait?",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 45.35,
+          "endSec": 49.21
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT MEIN BATAO 👇",
+          "fill": "ppink",
+          "color": "red",
+          "x": 0.5,
+          "y": 0.42,
+          "tilt": 0,
+          "size": 42,
+          "at": {
+            "word": "Comment",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 45.75,
+          "endSec": 49.21
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 0.57,
+          "switchAt": 42.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 46.95,
+          "endSec": 49.21
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 0.76,
+              "y": 0.68,
+              "t": 0
+            },
+            {
+              "x": 0.58,
+              "y": 0.59,
+              "t": 0.7
+            }
+          ],
+          "clickAt": 42.25,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0.05
+          },
+          "startSec": 47.05,
+          "endSec": 49.21
+        }
+      ],
+      "startSec": 43.75,
+      "endSec": 49.21
+    }
+  ]
+}

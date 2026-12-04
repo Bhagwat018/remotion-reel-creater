@@ -58,6 +58,24 @@ try {
   process.exit(1);
 }
 
+// Normalize shorthand Sec. 6 refstyle schema when meta wrapper is omitted
+if (!rawData.meta && (rawData.slug || rawData.theme === "refstyle")) {
+  rawData.meta = {
+    slug: rawData.slug || inputSlug,
+    handle: rawData.handle || "@techwith.genz",
+    theme: rawData.theme || "refstyle",
+    avatar: rawData.avatar || { enabled: false },
+    broll: rawData.broll || { enabled: false },
+    voiceover: rawData.voiceover,
+  };
+}
+if (rawData.meta && !rawData.meta.theme && rawData.theme) {
+  rawData.meta.theme = rawData.theme;
+}
+if (rawData.meta && !rawData.meta.voiceover && rawData.voiceover) {
+  rawData.meta.voiceover = rawData.voiceover;
+}
+
 export const VALID_SCENE_TYPES = [
   "title",
   "pills",
@@ -83,13 +101,14 @@ export const VALID_SCENE_TYPES = [
   "valuation-battle",
   "evidence",
   "visual-broll",
+  "refstyle",
 ];
 
 const baseSceneSchema = z.object({
   id: z.string().min(1, "Scene id is required"),
   startSec: z.number().min(0).optional(),
   endSec: z.number().min(0).optional(),
-  voice: z.string().min(1, "Scene voice line is required"),
+  voice: z.string().min(1, "Scene voice line is required").optional(),
   leadIn: z.string().optional(),
   subtitle: z.string().optional(),
   evidence: z.any().optional(),
@@ -304,6 +323,14 @@ const sceneTypeMap = {
     pillColor: z.string().optional(),
     glowColor: z.string().optional(),
   }),
+  refstyle: baseSceneSchema.extend({
+    type: z.literal("refstyle"),
+    voice: z.string().optional(),
+    caption: z.any().optional(),
+    caption2: z.any().optional(),
+    captions: z.array(z.any()).optional(),
+    elements: z.array(z.record(z.string(), z.any())).min(1, "At least 1 element is required"),
+  }),
 };
 
 const metaSchema = z.object({
@@ -495,13 +522,286 @@ if (Array.isArray(rawData.scenes)) {
     }
   }
 
-  // Check Total Duration (Optimal: 30 - 35 seconds for Instagram viral retention)
+  // Check Total Duration (Optimal: 30-35s for dark reels, up to 45s for refstyle explainers)
+  const isRefStyle =
+    rawData.meta?.theme === "refstyle" ||
+    rawData.scenes.some((s) => s.type === "refstyle");
   const lastScene = rawData.scenes[rawData.scenes.length - 1];
   const totalSec = lastScene?.endSec || rawData.meta?.durationSec || 0;
-  if (totalSec > 35) {
+  const maxRecommendedSec = isRefStyle ? 45 : 35;
+  if (totalSec > maxRecommendedSec) {
     warnings.push(
-      `Total duration is ${totalSec}s. Optimal Instagram viral sweet-spot is 30-35s max. Longer reels suffer from lower completion rate.`
+      `Total duration is ${totalSec}s (>${maxRecommendedSec}s). Consider tightening pacing for higher completion rate.`
     );
+  }
+
+  // Hybrid Plan Sec. 9.1 Strict Validation for RefStyle reels
+  if (isRefStyle) {
+    const VALID_REF_TOKENS = new Set([
+      "red", "orange", "navy", "green", "ink", "cream",
+      "ppink", "pastelpink", "pgreen", "pastelgreen", "pblue", "pastelblue",
+      "pyellow", "yellow", "pastelyellow", "offwhite", "chartcard",
+      "#C0CDC9", "#E2E6E0", "#CCD5D0", "#687472", "#D64028", "#E8623E",
+      "#1C2E82", "#1E6E3C", "#222222", "#ECE5D1", "#F6CAC0", "#C6E2C0",
+      "#CED8F2", "#FADF70", "#FAF8F0", "#F8F5EC", "#E0A62A", "#F7D66C",
+      "#B27C12", "#B8BFC6", "#E4E8EB", "#868E96",
+    ]);
+
+    const checkPalette = (val, label) => {
+      if (!val || typeof val !== "string") return;
+      const norm = val.startsWith("#") ? val.toUpperCase() : val.toLowerCase().replace(/[\s_-]/g, "");
+      if (!VALID_REF_TOKENS.has(norm)) {
+        hasErrors = true;
+        console.error(`❌ RefStyle Palette error (${label}): "${val}" is not in Section 3.2 RefStyle palette.`);
+      }
+    };
+
+    if (rawData.meta?.avatar?.enabled === true) {
+      hasErrors = true;
+      console.error(`❌ RefStyle Rule 21: avatar.enabled must be false unless explicitly requested.`);
+    }
+    if (rawData.meta?.broll?.enabled === true) {
+      if (rawData.meta?.broll?.explicit !== true) {
+        hasErrors = true;
+        console.error(`❌ RefStyle Rule 21: broll.enabled must be false unless explicitly requested (set broll.explicit: true).`);
+      } else {
+        rawData.scenes.forEach((sc, idx) => {
+          if (!sc.brollVideo) {
+            hasErrors = true;
+            console.error(`❌ RefStyle Explicit B-Roll Scene #${idx + 1} (${sc.id}): missing brollVideo path.`);
+          } else {
+            const vp = path.join(rootDir, "public", sc.brollVideo.replace(/^\/?public\//, "").replace(/^\//, ""));
+            if (!fs.existsSync(vp)) {
+              hasErrors = true;
+              console.error(`❌ RefStyle B-Roll missing file: ${vp}`);
+            }
+          }
+        });
+      }
+    }
+
+    const fullVo =
+      rawData.meta?.voiceover?.text ||
+      rawData.voiceover?.text ||
+      rawData.scenes.map((s) => s.voice || "").join(" ");
+    if (/@/.test(fullVo) || /[a-z0-9]\.[a-z]{2,}/i.test(fullVo)) {
+      hasErrors = true;
+      console.error(`❌ RefStyle Voice error: Voiceover text must NOT contain '@' or domain '.' (say "techwith genz").`);
+    }
+
+    const estimateBBox = (el) => {
+      const cx = (el.x ?? 0.5) <= 1.05 ? (el.x ?? 0.5) * 1080 : el.x;
+      const cy = (el.y ?? 0.4) <= 1.05 ? (el.y ?? 0.4) * 1920 : el.y;
+      let w = 240;
+      let h = 110;
+      if (el.type === "StickyTag") {
+        const lines = String(el.text || "").split("\n");
+        const longest = Math.max(...lines.map((l) => l.length), 4);
+        const fs = el.size || 46;
+        w = Math.min(880, longest * fs * 0.56 + 84);
+        h = lines.length * fs * 1.28 + 50;
+      } else if (el.type === "Ingot") {
+        w = 380 * (el.scaleFactor || 1);
+        h = 195 * (el.scaleFactor || 1);
+      } else if (el.type === "WarningSign") {
+        w = el.size || 240;
+        h = (el.size || 240) * 0.9;
+      } else if (el.type === "PriceCard") {
+        w = 890;
+        h = 285;
+      } else if (el.type === "ChartCard" || el.type === "LineChart") {
+        w = el.w || 880;
+        h = el.h || 450;
+      } else if (el.type === "Stamp") {
+        w = Math.max(320, String(el.text || "").length * 40 + 92);
+        h = 116;
+      } else if (el.type === "Arrow") {
+        w = el.size || 155;
+        h = (el.size || 155) * 0.68;
+      } else if (el.type === "Icon" || el.type === "Coin") {
+        w = el.size || 100;
+        h = el.size || 100;
+      } else if (el.type === "HeroGlyph") {
+        w = 340;
+        h = (el.size || 580) * 0.85;
+      } else if (el.type === "FollowButton") {
+        w = 640;
+        h = 104;
+      } else if (el.type === "CompareRows") {
+        w = 820;
+        h = Math.max(1, (el.rows || []).length) * ((el.rowGap || 0.09) * 1920);
+      } else if (el.type === "PieBar3D") {
+        w = 860;
+        h = 410;
+      } else if (el.type === "GaugeMeter") {
+        w = 780;
+        h = 360;
+      } else if (el.type === "OrderBookTower") {
+        w = 860;
+        h = 460;
+      } else if (el.type === "ClientGrid") {
+        w = 880;
+        h = 360;
+      } else if (el.type === "MarginLadder") {
+        w = 860;
+        h = 440;
+      } else if (el.type === "ConcentrationBar") {
+        w = 860;
+        h = 240;
+      } else if (el.type === "PharmaMoatCard") {
+        w = 920;
+        h = 410;
+      } else if (el.type === "MetricTrioCard") {
+        w = 890;
+        h = 360;
+      } else if (el.type === "NetworkGearCard") {
+        w = 920;
+        h = 420;
+      } else if (el.type === "RivalryRiskBoard") {
+        w = 920;
+        h = 460;
+      } else if (el.type === "TinCanSupplyChainCard") {
+        w = 920;
+        h = 420;
+      } else if (el.type === "MarginClientRiskCard") {
+        w = 920;
+        h = 450;
+      } else if (el.type === "ProfitMultiplierCard") {
+        w = 920;
+        h = 430;
+      } else if (el.type === "SingleClientTrapCard") {
+        w = 920;
+        h = 450;
+      } else if (el.type === "FreshIssueSplitCard") {
+        w = 920;
+        h = 410;
+      } else if (el.type === "YellowFlagMetalCard") {
+        w = 920;
+        h = 430;
+      } else if (el.type === "RocketExpectationCard") {
+        w = 920;
+        h = 430;
+      } else if (el.type === "MarginSqueezeCurveCard") {
+        w = 920;
+        h = 440;
+      } else if (el.type === "OfsRuleBreakerCard") {
+        w = 920;
+        h = 430;
+      } else if (el.type === "SmeLotJumpCard") {
+        w = 920;
+        h = 430;
+      } else if (el.type === "CookingOilBrandsCard") {
+        w = 920;
+        h = 420;
+      } else if (el.type === "RevenueVsProfitTrapCard") {
+        w = 920;
+        h = 430;
+      } else if (el.type === "CrudeGmpRiskCard") {
+        w = 920;
+        h = 420;
+      } else if (el.type === "SceneImage") {
+        w = el.width || 400;
+        h = el.height || 280;
+      }
+      return { x1: cx - w / 2, y1: cy - h / 2, x2: cx + w / 2, y2: cy + h / 2 };
+    };
+
+    const allowedOverlapPair = (a, b) => {
+      const types = new Set([a.type, b.type]);
+      if (types.has("ChartCard") && types.has("LineChart")) return true;
+      if ((types.has("ChartCard") || types.has("LineChart")) && types.has("Stamp")) return true;
+      if (types.has("PriceCard") && types.has("StickyTag")) return true; // Corner -30% delta badge
+      if (types.has("Cursor") && (types.has("FollowButton") || types.has("StickyTag"))) return true;
+      if (types.has("CoinFlow")) return true;
+      if (types.has("Arrow") && types.has("StickyTag")) return true;
+      return false;
+    };
+
+    rawData.scenes.forEach((sc, sIdx) => {
+      const prefix = `RefStyle Scene #${sIdx + 1} (${sc.id})`;
+      if (typeof sc.startSec === "number" && typeof sc.endSec === "number" && sc.endSec - sc.startSec < 0.35) {
+        hasErrors = true;
+        console.error(`❌ ${prefix}: Duration too short (${(sc.endSec - sc.startSec).toFixed(2)}s). Check timing snap.`);
+      }
+      const caps = Array.isArray(sc.captions)
+        ? sc.captions
+        : [sc.caption, sc.caption2].filter(Boolean);
+      if (caps.length === 0) {
+        hasErrors = true;
+        console.error(`❌ ${prefix}: Missing caption object.`);
+      }
+      caps.forEach((c, cIdx) => {
+        checkPalette(c.tone || "ink", `${prefix}.caption[${cIdx}].tone`);
+        const capWords = String(c.text || "").trim().split(/\s+/).filter(Boolean).length;
+        if (capWords > 8) {
+          warnings.push(`${prefix}: caption[${cIdx}] has ${capWords} words (target <= 8 words).`);
+        }
+        const cy = c.y ?? 1515;
+        if (cy + 135 > 1660) {
+          hasErrors = true;
+          console.error(`❌ ${prefix}: caption[${cIdx}] encroaches on bottom 260px safe zone (y=${cy}).`);
+        }
+      });
+
+      const els = sc.elements || [];
+      if (els.length === 0) {
+        hasErrors = true;
+        console.error(`❌ ${prefix}: Needs >= 1 visual element.`);
+      }
+      if (els.length > 8) {
+        warnings.push(`${prefix}: Has ${els.length} elements (keep scenes focused <= 6 elements).`);
+      }
+
+      const boxes = [];
+      els.forEach((el, eIdx) => {
+        if (el.size && el.size < 36) {
+          hasErrors = true;
+          console.error(`❌ ${prefix} el[${eIdx}] (${el.type}): font size ${el.size}px < 36px minimum.`);
+        }
+        checkPalette(el.fill, `${prefix}.el[${eIdx}].fill`);
+        checkPalette(el.color, `${prefix}.el[${eIdx}].color`);
+
+        if (el.type === "CompareRows" && Array.isArray(el.rows)) {
+          el.rows.forEach((r, rIdx) => {
+            checkPalette(r.fill, `${prefix}.CompareRows[${rIdx}].fill`);
+            checkPalette(r.color, `${prefix}.CompareRows[${rIdx}].color`);
+          });
+        }
+
+        const box = estimateBBox(el);
+        if (box.x1 < -15 || box.x2 > 1095 || box.y1 < 105 || box.y2 > 1660) {
+          if (el.type !== "Cursor") {
+            hasErrors = true;
+            console.error(
+              `❌ ${prefix} el[${eIdx}] (${el.type}) out of stage bounds/safe zone: x=[${Math.round(box.x1)},${Math.round(box.x2)}] y=[${Math.round(box.y1)},${Math.round(box.y2)}] (valid x:0..1080, y:105..1660).`
+            );
+          }
+        }
+        boxes.push({ el, box, idx: eIdx });
+      });
+
+      for (let a = 0; a < boxes.length; a++) {
+        for (let b = a + 1; b < boxes.length; b++) {
+          if (allowedOverlapPair(boxes[a].el, boxes[b].el)) continue;
+          const B1 = boxes[a].box;
+          const B2 = boxes[b].box;
+          const ox = Math.min(B1.x2, B2.x2) - Math.max(B1.x1, B2.x1);
+          const oy = Math.min(B1.y2, B2.y2) - Math.max(B1.y1, B2.y1);
+          if (ox > 18 && oy > 18) {
+            warnings.push(
+              `${prefix}: Elements [${boxes[a].idx}:${boxes[a].el.type}] and [${boxes[b].idx}:${boxes[b].el.type}] estimated bounding boxes overlap by ${Math.round(ox)}x${Math.round(oy)}px.`
+            );
+          }
+        }
+      }
+    });
+
+    const lastRef = rawData.scenes[rawData.scenes.length - 1];
+    const hasFollow = (lastRef?.elements || []).some((e) => e.type === "FollowButton");
+    if (!hasFollow) {
+      hasErrors = true;
+      console.error(`❌ RefStyle Rule 21: Last scene (${lastRef?.id}) must include FollowButton.`);
+    }
   }
 
   // Check Headline Lengths

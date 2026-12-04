@@ -1,0 +1,391 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T09:25:44.113Z",
+  "topPicks": [
+    {
+      "stock": {
+        "symbol": "BEL.NS",
+        "cleanName": "BEL",
+        "currency": "INR",
+        "currentPrice": 411.45,
+        "prevClose": 413.05,
+        "dayChangePct": -0.39,
+        "technicals": {
+          "ema20": 396.41,
+          "ema50": 392.61,
+          "ema200": 406.75,
+          "rsi14": 64.9,
+          "atr14": 8.31,
+          "lastVolume": 15540366,
+          "avg20Vol": 10301447,
+          "volumeExpansionRatio": 1.51,
+          "high52w": 473.45,
+          "low52w": 354.55,
+          "distanceTo52wHighPct": 13.1,
+          "resistance20d": 410,
+          "isBreakingOut20d": true,
+          "isStrongUptrend": true,
+          "isAbove200EMA": true
+        },
+        "score": 100,
+        "signals": [
+          "Strong Uptrend: Price > EMA20 > EMA50",
+          "Bullish Long-term: Above 200 EMA",
+          "Optimal RSI (64.9): Strong buying pressure without overbought risk",
+          "Institutional Volume Spike: 1.51x above 20d avg",
+          "20-Day Range Breakout (Resistance @ ₹410)"
+        ]
+      },
+      "setup": {
+        "symbol": "BEL.NS",
+        "cleanName": "BEL",
+        "currentPrice": 411.45,
+        "buyZone": {
+          "min": 409.39,
+          "max": 414.74
+        },
+        "stopLoss": {
+          "price": 399.82,
+          "pct": 2.83
+        },
+        "target1": {
+          "price": 437.04,
+          "pct": 6.22,
+          "action": "Book 50% Profit & Move SL to Cost"
+        },
+        "target2": {
+          "price": 452.17,
+          "pct": 9.9,
+          "action": "Book Remaining 50% / Trail Stop-Loss"
+        },
+        "riskRewardRatio": 2.2,
+        "maxAllocationPct": 15,
+        "orderType": "Limit / Regular Delivery (Cash)",
+        "holdingPeriod": "3 to 15 Days (Swing Momentum)"
+      },
+      "aiResearch": {
+        "purchaseDecision": "BUY_NOW",
+        "decisionBadge": "🟢 ABHI KHAREED SAKTE HAIN (BUY IN ZONE)",
+        "simpleCompanyIntro": "BEL (Bharat Electronics) ek aisi government company hai jo desh ke liye defense equipment aur radar banati hai.",
+        "whyBuyHinglish": [
+          "Stock abhi apne 20 aur 50 EMA (importants moving averages) ke upar safe trend me chal raha hai.",
+          "1.51x volume expansion dikha raha hai, matlab bade buyers stock me dubara active ho rahe hain."
+        ],
+        "riskHinglish": [
+          "Agar market me koi sudden bad news aayi aur price ₹399.82 ke neeche gaya, toh bina emotion ke loss book karke nikal jana hai.",
+          "Lalach mat karna; jaise hi Target 1 (₹437) aaye, apna profit lock kar lena."
+        ],
+        "growwStepByStep": "Groww app kholo, BEL search karo, current price par 'Buy' order lagao aur GTT feature me ₹399.82 ka Stop Loss aur ₹437 ka Target set kardo.",
+        "conviction": "HIGH",
+        "finalVerdict": "Setup bilkul clear aur safe hai, strict stop loss ke sath BEL me entry le sakte hain!",
+        "analyzedAt": "2026-11-29T09:25:37.748Z",
+        "modelUsed": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "stock": {
+        "symbol": "HAL.NS",
+        "cleanName": "HAL",
+        "currency": "INR",
+        "currentPrice": 5074,
+        "prevClose": 4483.2,
+        "dayChangePct": 13.18,
+        "technicals": {
+          "ema20": 4869.77,
+          "ema50": 4838.38,
+          "ema200": 4559.35,
+          "rsi14": 61.9,
+          "atr14": 127.82,
+          "lastVolume": 2412050,
+          "avg20Vol": 804605,
+          "volumeExpansionRatio": 3,
+          "high52w": 5149.9,
+          "low52w": 3479.1,
+          "distanceTo52wHighPct": 1.5,
+          "resistance20d": 5119,
+          "isBreakingOut20d": false,
+          "isStrongUptrend": true,
+          "isAbove200EMA": true
+        },
+        "score": 95,
+        "signals": [
+          "Strong Uptrend: Price > EMA20 > EMA50",
+          "Bullish Long-term: Above 200 EMA",
+          "Optimal RSI (61.9): Strong buying pressure without overbought risk",
+          "Institutional Volume Spike: 3x above 20d avg",
+          "Near 52-Week High (-1.5% from ₹5149.9)"
+        ]
+      },
+      "setup": {
+        "symbol": "HAL.NS",
+        "cleanName": "HAL",
+        "currentPrice": 5074,
+        "buyZone": {
+          "min": 5048.63,
+          "max": 5114.59
+        },
+        "stopLoss": {
+          "price": 4896.41,
+          "pct": 3.5
+        },
+        "target1": {
+          "price": 5464.7,
+          "pct": 7.7,
+          "action": "Book 50% Profit & Move SL to Cost"
+        },
+        "target2": {
+          "price": 5695.57,
+          "pct": 12.25,
+          "action": "Book Remaining 50% / Trail Stop-Loss"
+        },
+        "riskRewardRatio": 2.2,
+        "maxAllocationPct": 15,
+        "orderType": "Limit / Regular Delivery (Cash)",
+        "holdingPeriod": "3 to 15 Days (Swing Momentum)"
+      },
+      "aiResearch": {
+        "purchaseDecision": "BUY_NOW",
+        "decisionBadge": "🟢 ABHI KHAREED SAKTE HAIN (BUY IN ZONE)",
+        "simpleCompanyIntro": "Hindustan Aeronautics (HAL) Bharat ki sabse badi defense company hai jo fighter jets, helicopters aur defense equipment banati hai.",
+        "whyBuyHinglish": [
+          "Stock mein 3x volume ka dhamakedaar breakout aaya hai, matlab bade investors aur funds heavy buying kar rahe hain.",
+          "Price apne strong 20 aur 50 EMA support se upar aur 52-week high ke paas mazbooti se khada hai."
+        ],
+        "riskHinglish": [
+          "Agar market girta hai aur price ₹4896.41 ke neeche gaya, toh bina kisi lalach ke turant exit karna hai.",
+          "Target 1 aate hi apna 50% profit book kar lena safe trading ke liye behad zaroori hai."
+        ],
+        "growwStepByStep": "Groww app kholen, HAL search karein, Limit Order lagakar ₹5048 se ₹5114 ke beech buy karein aur GTT order laga kar Stop Loss ₹4896 par fix kar dein.",
+        "conviction": "HIGH",
+        "finalVerdict": "Sirf profit banana hai, loss strictly rokna hai—isliye strict stop loss ke sath entry lo aur bina dare target hit hone ka wait karo!",
+        "analyzedAt": "2026-11-29T09:25:39.907Z",
+        "modelUsed": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "stock": {
+        "symbol": "ICICIBANK.NS",
+        "cleanName": "ICICIBANK",
+        "currency": "INR",
+        "currentPrice": 1593.4,
+        "prevClose": 1392.2,
+        "dayChangePct": 14.45,
+        "technicals": {
+          "ema20": 1551.88,
+          "ema50": 1477.01,
+          "ema200": 1391.36,
+          "rsi14": 61.3,
+          "atr14": 35.84,
+          "lastVolume": 8937833,
+          "avg20Vol": 17693141,
+          "volumeExpansionRatio": 0.51,
+          "high52w": 1652,
+          "low52w": 1187.6,
+          "distanceTo52wHighPct": 3.5,
+          "resistance20d": 1652,
+          "isBreakingOut20d": false,
+          "isStrongUptrend": true,
+          "isAbove200EMA": true
+        },
+        "score": 70,
+        "signals": [
+          "Strong Uptrend: Price > EMA20 > EMA50",
+          "Bullish Long-term: Above 200 EMA",
+          "Optimal RSI (61.3): Strong buying pressure without overbought risk",
+          "Near 52-Week High (-3.5% from ₹1652)"
+        ]
+      },
+      "setup": {
+        "symbol": "ICICIBANK.NS",
+        "cleanName": "ICICIBANK",
+        "currentPrice": 1593.4,
+        "buyZone": {
+          "min": 1585.43,
+          "max": 1606.15
+        },
+        "stopLoss": {
+          "price": 1543.22,
+          "pct": 3.15
+        },
+        "target1": {
+          "price": 1703.79,
+          "pct": 6.93,
+          "action": "Book 50% Profit & Move SL to Cost"
+        },
+        "target2": {
+          "price": 1769.02,
+          "pct": 11.02,
+          "action": "Book Remaining 50% / Trail Stop-Loss"
+        },
+        "riskRewardRatio": 2.2,
+        "maxAllocationPct": 15,
+        "orderType": "Limit / Regular Delivery (Cash)",
+        "holdingPeriod": "3 to 15 Days (Swing Momentum)"
+      },
+      "aiResearch": {
+        "purchaseDecision": "BUY_NOW",
+        "decisionBadge": "🟢 ABHI KHAREED SAKTE HAIN (BUY IN ZONE)",
+        "simpleCompanyIntro": "ICICI Bank desh ka ek bada aur bharosemand private bank hai, jo loan, saving account aur credit card jaisi financial services deta hai.",
+        "whyBuyHinglish": [
+          "Stock apne 20 aur 50 EMA ke upar chal raha hai, jiska matlab hai ki trend strong bullish hai.",
+          "RSI 61.3 par hai jo ki ek healthy zone hai, yaani abhi bhi stock mein aur upar jaane ki jagah hai."
+        ],
+        "riskHinglish": [
+          "Agar market ya stock me achanak girawat aaye aur ye ₹1543.22 ka strict stop loss tod de, toh bina lalach ke turant bech kar nikal jana hai.",
+          "Volume thoda kam (0.51x) hai, isliye bade size ki jagah chhota ya normal investment hi karein."
+        ],
+        "growwStepByStep": "Groww app kholen, ICICIBANK search karein, Buy button dabayein, aur limit order ₹1585.43 se ₹1606.15 ke beech lagakar Stop Loss ₹1543.22 set kar dein.",
+        "conviction": "HIGH",
+        "finalVerdict": "Setup badhiya hai aur risk control mein hai, safe tareeqe se buy zone mein entry le sakte hain.",
+        "analyzedAt": "2026-11-29T09:25:44.110Z",
+        "modelUsed": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "ipos": [
+    {
+      "name": "Integris Medtech",
+      "rawName": "Integris Medtech IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "100",
+      "issueSize": "₹50 Cr",
+      "lotSize": "100",
+      "gmpPrice": "--",
+      "gmpPercent": 0,
+      "subscription": "1x",
+      "openDate": "4-Dec",
+      "closeDate": "8-Dec",
+      "listingDate": "11-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 4-Dec",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Vishwas Refoils & Consumer",
+      "rawName": "Vishwas Refoils & Consumer BSE SMEU",
+      "category": "SME IPO",
+      "priceBand": "90",
+      "issueSize": "₹25.78 Cr",
+      "lotSize": "1,600",
+      "gmpPrice": "₹5",
+      "gmpPercent": 5.56,
+      "subscription": "1x",
+      "openDate": "3-Dec",
+      "closeDate": "7-Dec",
+      "listingDate": "10-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 3-Dec",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Monomark Engineering",
+      "rawName": "Monomark Engineering IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "65",
+      "issueSize": "₹175.50 Cr",
+      "lotSize": "225",
+      "gmpPrice": "₹18",
+      "gmpPercent": 27.69,
+      "subscription": "1x",
+      "openDate": "2-Dec",
+      "closeDate": "4-Dec",
+      "listingDate": "9-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 2-Dec",
+      "verdict": "NEUTRAL / WATCH",
+      "conviction": "MODERATE"
+    },
+    {
+      "name": "Swara Baby Products",
+      "rawName": "Swara Baby Products IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "111",
+      "issueSize": "₹799.88 Cr",
+      "lotSize": "135",
+      "gmpPrice": "₹1.5",
+      "gmpPercent": 1.35,
+      "subscription": "1x",
+      "openDate": "2-Dec",
+      "closeDate": "4-Dec",
+      "listingDate": "9-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 2-Dec",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "A J Packaging",
+      "rawName": "A J Packaging NSE SMEU",
+      "category": "SME IPO",
+      "priceBand": "180",
+      "issueSize": "₹54.00 Cr",
+      "lotSize": "800",
+      "gmpPrice": "₹24",
+      "gmpPercent": 13.33,
+      "subscription": "1x",
+      "openDate": "1-Dec",
+      "closeDate": "3-Dec",
+      "listingDate": "8-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 1-Dec",
+      "verdict": "NEUTRAL / WATCH",
+      "conviction": "MODERATE"
+    },
+    {
+      "name": "Matangi Rubber",
+      "rawName": "Matangi Rubber IPOU",
+      "category": "Mainboard IPO",
+      "priceBand": "172",
+      "issueSize": "₹125.16 Cr",
+      "lotSize": "87",
+      "gmpPrice": "₹30",
+      "gmpPercent": 17.44,
+      "subscription": "1x",
+      "openDate": "1-Dec",
+      "closeDate": "3-Dec",
+      "listingDate": "8-Dec",
+      "status": "UPCOMING",
+      "statusLabel": "⏳ Opens on 1-Dec",
+      "verdict": "NEUTRAL / WATCH",
+      "conviction": "MODERATE"
+    },
+    {
+      "name": "Airpro Technology",
+      "rawName": "Airpro Technology NSE SMEO",
+      "category": "SME IPO",
+      "priceBand": "99",
+      "issueSize": "₹35.64 Cr",
+      "lotSize": "1,200",
+      "gmpPrice": "₹3",
+      "gmpPercent": 3.03,
+      "subscription": "0.8x",
+      "openDate": "27-Nov",
+      "closeDate": "1-Dec",
+      "listingDate": "4-Dec",
+      "status": "OPEN_NOW",
+      "statusLabel": "🔥 OPEN NOW (Closes 1-Dec)",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    },
+    {
+      "name": "Foodlink F&B Holdings",
+      "rawName": "Foodlink F&B Holdings IPOO",
+      "category": "Mainboard IPO",
+      "priceBand": "191",
+      "issueSize": "₹360.76 Cr",
+      "lotSize": "78",
+      "gmpPrice": "₹3.5",
+      "gmpPercent": 1.83,
+      "subscription": "1.49x",
+      "openDate": "26-Nov",
+      "closeDate": "30-Nov",
+      "listingDate": "3-Dec",
+      "status": "OPEN_NOW",
+      "statusLabel": "🔥 OPEN NOW (Closes 30-Nov)",
+      "verdict": "AVOID / TRAP RISK (LOW LISTING GAIN)",
+      "conviction": "HIGH"
+    }
+  ]
+}

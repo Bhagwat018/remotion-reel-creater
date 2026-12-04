@@ -14,6 +14,8 @@ import { CoverThumbnail } from "./components/CoverThumbnail";
 import { CinematicCamera } from "./components/CinematicCamera";
 import { AudioWaveformSpectrogram } from "./components/AudioWaveformSpectrogram";
 import { MarketTickerTape } from "./components/MarketTickerTape";
+import { RefSceneRenderer } from "./theme/refstyle/RefSceneRenderer";
+import { REF_COLORS } from "./theme/refstyle/tokens";
 import { getSceneComponent } from "./scenes/registry";
 import { framesToSec, getSceneWords, resolveSceneTimings } from "./lib/timing";
 
@@ -72,9 +74,14 @@ export const Reel: React.FC<ReelProps> = ({ meta, scenes, words }) => {
   }, [meta.bgm]);
 
   // Avatar config: Default to false (clean viral style) unless explicitly enabled in meta
-  const avatarEnabled = meta.avatar?.enabled === true;
+  const isRefStyle =
+    meta.theme === "refstyle" ||
+    resolvedScenes.some((s) => (s.data as any).type === "refstyle");
+  const avatarEnabled = isRefStyle ? meta.avatar?.enabled === true : meta.avatar?.enabled === true;
   const avatarPosition = meta.avatar?.position || "left";
-  const captionStyle = meta.captionStyle || (avatarEnabled ? "bubble" : "kinetic");
+  const captionStyle = isRefStyle
+    ? "none"
+    : meta.captionStyle || (avatarEnabled ? "bubble" : "kinetic");
 
   return (
     <ThemeProvider theme={activeTheme}>
@@ -83,15 +90,15 @@ export const Reel: React.FC<ReelProps> = ({ meta, scenes, words }) => {
           position: "relative",
           width: activeTheme.layout.width,
           height: activeTheme.layout.height,
-          backgroundColor: activeTheme.colors.bg,
+          backgroundColor: isRefStyle
+            ? (meta.broll?.enabled ? "#0a0e16" : REF_COLORS.bgMid)
+            : activeTheme.colors.bg,
           overflow: "hidden",
         }}
       >
-        {/* Subtle grid background that constantly drifts */}
-        <Background />
-
-        {/* Sharp spiky corner stars rotating slowly */}
-        <Stars sceneId={activeScene?.data.id} />
+        {/* Dark grid + corner stars only for non-refstyle reels */}
+        {!isRefStyle && <Background />}
+        {!isRefStyle && <Stars sceneId={activeScene?.data.id} />}
 
         {/* Audio voice track */}
         {voiceSrc && <Audio src={voiceSrc} />}
@@ -117,14 +124,16 @@ export const Reel: React.FC<ReelProps> = ({ meta, scenes, words }) => {
 
         {/* Scene sequences with dynamic SFX */}
         {resolvedScenes.map((scene, sceneIndex) => {
+          const isSceneRef = isRefStyle || (scene.data as any).type === "refstyle";
           const SceneComponent = getSceneComponent(scene.data.type);
-          // Add crossfade frames to duration so scenes blend smoothly
-          const crossfadeFrames = activeTheme.motion.sceneCrossfadeFrames;
+          // Hard cuts in refstyle (0 crossfade overlap), smooth blend in legacy reels
+          const crossfadeFrames = isSceneRef ? 0 : activeTheme.motion.sceneCrossfadeFrames;
           const sequenceDuration = scene.durationInFrames + crossfadeFrames;
 
           // Smart context-aware sound effect
-          const sfxFile =
-            scene.data.type === "chart" || scene.data.type === "stat"
+          const sfxFile = isSceneRef
+            ? "sfx/pop.mp3"
+            : scene.data.type === "chart" || scene.data.type === "stat"
               ? "sfx/ding.mp3"
               : scene.data.type === "code" || scene.data.type === "flow" || scene.data.type === "bot"
                 ? "sfx/pop.mp3"
@@ -139,16 +148,27 @@ export const Reel: React.FC<ReelProps> = ({ meta, scenes, words }) => {
             >
               {/* Subtle Scene Transition SFX */}
               {sceneIndex > 0 && (
-                <Audio src={staticFile(sfxFile)} volume={0.22} />
+                <Audio src={staticFile(sfxFile)} volume={isSceneRef ? 0.14 : 0.22} />
               )}
-              <CinematicCamera sceneType={scene.data.type} durationInFrames={sequenceDuration}>
-                <SceneComponent
-                  {...scene.data}
+              {isSceneRef ? (
+                <RefSceneRenderer
+                  scene={scene.data as any}
                   sceneIndex={sceneIndex}
-                  slug={meta.slug}
                   durationInFrames={sequenceDuration}
+                  handle={meta.handle}
+                  brollEnabled={meta.broll?.enabled === true}
+                  overlayOpacity={(meta.broll as any)?.overlayOpacity}
                 />
-              </CinematicCamera>
+              ) : (
+                <CinematicCamera sceneType={scene.data.type} durationInFrames={sequenceDuration}>
+                  <SceneComponent
+                    {...scene.data}
+                    sceneIndex={sceneIndex}
+                    slug={meta.slug}
+                    durationInFrames={sequenceDuration}
+                  />
+                </CinematicCamera>
+              )}
             </Sequence>
           );
         })}
@@ -171,10 +191,10 @@ export const Reel: React.FC<ReelProps> = ({ meta, scenes, words }) => {
         )}
 
         {/* Fixed bottom handle pill (only when explicitly requested) */}
-        {meta.showHandle && <HandlePill handle={meta.handle} />}
+        {!isRefStyle && meta.showHandle && <HandlePill handle={meta.handle} />}
 
         {/* Live Scrolling Financial Market Ticker (Bloomberg / CNBC Style) */}
-        {meta.showTicker === true && (
+        {!isRefStyle && meta.showTicker === true && (
           <MarketTickerTape
             position={meta.tickerPosition ?? "bottom"}
             bottomOffset={meta.tickerBottomOffset ?? 130}
@@ -182,25 +202,27 @@ export const Reel: React.FC<ReelProps> = ({ meta, scenes, words }) => {
         )}
 
         {/* Real-time Speech-reactive Audio Waveform Spectrogram */}
-        <AudioWaveformSpectrogram
-          isTalking={
-            words && words.length > 0
-              ? words.some((w) => currentTimeSec >= w.startSec - 0.1 && currentTimeSec <= w.endSec + 0.1)
-              : true
-          }
-          style={{
-            position: "absolute",
-            bottom: 38,
-            right: 48,
-          }}
-        />
+        {!isRefStyle && (
+          <AudioWaveformSpectrogram
+            isTalking={
+              words && words.length > 0
+                ? words.some((w) => currentTimeSec >= w.startSec - 0.1 && currentTimeSec <= w.endSec + 0.1)
+                : true
+            }
+            style={{
+              position: "absolute",
+              bottom: 38,
+              right: 48,
+            }}
+          />
+        )}
 
         {/* Social Safe Zone Overlay (Instagram & YouTube Shorts UI Guides) */}
         <SafeZoneOverlay visible={Boolean(meta.showSafeZone)} />
 
-        {/* Frame 0 Poster Injection (guarantees platform thumbnail is cover image) */}
-        {frame === 0 && meta.coverIntro && (
-          <Sequence durationInFrames={1}>
+        {/* Frame 0-3 Poster Injection (0.13s — guarantees platform thumbnail is cover image) */}
+        {frame < 4 && meta.coverIntro && (
+          <Sequence durationInFrames={4}>
             <CoverThumbnail meta={meta} scenes={scenes} />
           </Sequence>
         )}

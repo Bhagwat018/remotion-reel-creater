@@ -81,13 +81,40 @@ if (fs.existsSync(pubVoiceFile) && !fs.existsSync(reelVoiceFile)) {
   fs.copyFileSync(reelVoiceFile, pubVoiceFile);
 }
 
+// Check resolved timing for refstyle reels (auto-run snap-timing if needed)
+const rawCheckData = JSON.parse(fs.readFileSync(reelJsonPath, "utf-8"));
+const isRefStyle =
+  rawCheckData.theme === "refstyle" ||
+  rawCheckData.meta?.theme === "refstyle" ||
+  (rawCheckData.scenes || []).some((s) => s.type === "refstyle");
+const resolvedJsonPath = path.join(rootDir, "reels", slug, "reel.resolved.json");
+
+if (isRefStyle && !process.argv.includes("--no-snap")) {
+  const needsSnap =
+    !fs.existsSync(resolvedJsonPath) ||
+    fs.statSync(reelJsonPath).mtimeMs > fs.statSync(resolvedJsonPath).mtimeMs ||
+    process.argv.includes("--force-voice");
+  if (needsSnap) {
+    console.log(`⏱️  Running auto timing snap for "${slug}"...`);
+    const snapRes = spawnSync("node", [path.join(rootDir, "scripts", "snap-timing.mjs"), slug], {
+      stdio: "inherit",
+      cwd: rootDir,
+    });
+    if (snapRes.status !== 0) {
+      console.error(`❌ snap-timing.mjs failed for "${slug}".`);
+      process.exit(1);
+    }
+  }
+}
+
 // 2. Run Validation
 console.log(`\n=======================================================`);
 console.log(`🎬 1/3 Validating Reel: "${slug}"`);
 console.log(`=======================================================`);
 
 const validateScript = path.join(rootDir, "scripts", "validate-reel.mjs");
-const valRes = spawnSync("node", [validateScript, slug], {
+const valTarget = isRefStyle && fs.existsSync(resolvedJsonPath) ? resolvedJsonPath : slug;
+const valRes = spawnSync("node", [validateScript, valTarget], {
   stdio: "inherit",
   cwd: rootDir,
 });
@@ -137,7 +164,8 @@ if (!fs.existsSync(pubWordsFile) && !fs.existsSync(reelWordsFile)) {
 }
 
 // 3. Prepare resolved props with word timestamps & auto-heal BGM
-const reelData = JSON.parse(fs.readFileSync(reelJsonPath, "utf-8"));
+const sourceReelPath = isRefStyle && fs.existsSync(resolvedJsonPath) ? resolvedJsonPath : reelJsonPath;
+const reelData = JSON.parse(fs.readFileSync(sourceReelPath, "utf-8"));
 
 // Sanitize & Auto-heal BGM to guarantee no 404 MediaError crashes render
 if (reelData.meta) {

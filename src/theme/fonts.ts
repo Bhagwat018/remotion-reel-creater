@@ -3,6 +3,7 @@ import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
 import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
 import { loadFont as loadMono } from "@remotion/google-fonts/JetBrainsMono";
 import { loadFont as loadDevanagari } from "@remotion/google-fonts/NotoSansDevanagari";
+import { loadFont as loadPoppins } from "@remotion/google-fonts/Poppins";
 
 // Load Google Fonts
 const antonFont = loadAnton("normal", {
@@ -23,6 +24,11 @@ const devanagariFont = loadDevanagari("normal", {
   subsets: ["devanagari", "latin"],
   ignoreTooManyRequestsWarning: true,
 });
+const poppinsFont = loadPoppins("normal", {
+  weights: ["600", "700", "800"],
+  subsets: ["latin"],
+  ignoreTooManyRequestsWarning: true,
+});
 
 export const fontFamilies = {
   headline: `${antonFont.fontFamily}, 'Noto Sans Devanagari', -apple-system, sans-serif`,
@@ -30,6 +36,7 @@ export const fontFamilies = {
   ui: `${interFont.fontFamily}, 'Noto Sans Devanagari', -apple-system, sans-serif`,
   mono: `${monoFont.fontFamily}, monospace`,
   devanagari: `${devanagariFont.fontFamily}, sans-serif`,
+  poppins: `${poppinsFont.fontFamily}, 'Inter', 'Noto Sans Devanagari', sans-serif`,
 };
 
 // Regex to detect Devanagari Unicode characters (Hindi, Marathi, Nepali, Sanskrit, etc.) and Rupee symbol \u20B9
@@ -74,6 +81,7 @@ export const ensureFontsLoaded = (): void => {
       interFont.waitUntilDone(),
       monoFont.waitUntilDone(),
       devanagariFont.waitUntilDone(),
+      poppinsFont.waitUntilDone(),
     ])
       .then(() => {
         continueRender(handle);
