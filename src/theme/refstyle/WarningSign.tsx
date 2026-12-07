@@ -9,6 +9,7 @@ export interface WarningSignProps {
   startSec: number;
   endSec: number;
   size?: number;
+  text?: string;
 }
 
 export const WarningSign: React.FC<WarningSignProps> = ({
@@ -16,7 +17,8 @@ export const WarningSign: React.FC<WarningSignProps> = ({
   y,
   startSec,
   endSec,
-  size = 240,
+  size = 280,
+  text,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -57,6 +59,24 @@ export const WarningSign: React.FC<WarningSignProps> = ({
           !
         </text>
       </svg>
+      {text ? (
+        <div
+          style={{
+            marginTop: 14,
+            backgroundColor: REF_COLORS.red,
+            color: REF_COLORS.offwhite,
+            fontFamily: REF_FONT,
+            fontWeight: 800,
+            fontSize: Math.round(size * 0.17),
+            padding: "10px 26px",
+            borderRadius: 14,
+            textAlign: "center",
+            whiteSpace: "nowrap",
+          }}
+        >
+          {text}
+        </div>
+      ) : null}
     </div>
   );
 };

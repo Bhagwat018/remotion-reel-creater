@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "slug": "gujarat-victory-forging-ipo",
+    "title": "Gujarat Victory Forging IPO — Profit Double, Par 65% OFS!",
+    "coverHeroTitle": "GUJARAT VICTORY\nFORGING IPO",
+    "coverIntro": true,
+    "coverBadge": "₹152 PRICE • ₹14,896 LOT • ₹281 CR",
+    "coverAlert": "2X PROFIT, PAR 65% OFS CHHUPA HAI!",
+    "coverFooter": "6–7% GMP • Apply ya Skip? 30s X-Ray!",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Profit double ho gaya aur EV copper boom chal raha hai — par is IPO mein 182 crore ka OFS chhupa hai! Baat ho rahi hai Gujarat Victory Forging ke 281 crore wale IPO ki! 152 rupaye ka price hai aur 14,896 rupaye ka lot. Company EVs aur renewables ke liye copper cathodes banati hai aur profit double se zyada jump hua hai! Par asli twist suno — 65 percent hissa existing investors bech rahe hain, aur grey market mein GMP abhi 6 se 7 percent chal raha hai! Apne IPO dost ko share karo aur follow karo techwith genz!"
+    },
+    "instagramCaption": "Profit DOUBLE + EV Copper Boom — par is IPO mein ₹182 Crore ka OFS chhupa hai! ⚡🪙\n\nGujarat Victory Forging IPO ka 30-Second X-Ray:\n✅ Price: ₹152 | 1 Lot: ₹14,896 | Issue: ₹281 Cr\n✅ Business: EVs & Renewables ke liye Copper Cathodes (2x+ Profit Jump!)\n\n⚠️ ASLI TWIST:\n• 65% Hissa (₹182 Cr) Existing Investors bech rahe hain (OFS)\n• Grey Market GMP abhi ~6–7% chal raha hai\n\nApne IPO dost ko share karo! 📩👇\nFollow @techwith.genz daily IPO breakdowns ke liye! 🔔\n\n#gujaratvictoryforging #ipo #iponews #sharemarket #stockmarketindia #nifty50 #investing #evstocks #stockanalysis #techwithgenz #viralreels #reelsindia #fintech #moneytips",
+    "voiceFile": "reels/gujarat-victory-forging-ipo/voice.mp3",
+    "wordsFile": "reels/gujarat-victory-forging-ipo/words.json",
+    "durationSec": 31.89
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Profit",
+        "nth": 1
+      },
+      "caption": {
+        "text": "2X Profit — Par ₹182 Cr OFS!",
+        "tone": "ink",
+        "tilt": -1.2,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EV COPPER BOOM",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.19,
+          "tilt": -2,
+          "at": {
+            "word": "EV",
+            "offset": 0.02
+          },
+          "startSec": 1.82,
+          "endSec": 6.95
+        },
+        {
+          "type": "BigNumber",
+          "label": "PROFIT GROWTH",
+          "value": "2X+",
+          "sub": "Double Se Zyada",
+          "x": 0.5,
+          "y": 0.39,
+          "at": {
+            "word": "Profit",
+            "offset": 0
+          },
+          "startSec": 0.1,
+          "endSec": 6.95
+        },
+        {
+          "type": "Stamp",
+          "text": "₹182 CR OFS!",
+          "tone": "red",
+          "x": 0.5,
+          "y": 0.61,
+          "tilt": -5,
+          "at": {
+            "word": "182",
+            "offset": 0.05
+          },
+          "startSec": 4.65,
+          "endSec": 6.95
+        }
+      ],
+      "startSec": 0,
+      "endSec": 6.95
+    },
+    {
+      "id": "ipo-details",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Baat",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹152 Price • ₹14,896 Lot • ₹281 Cr",
+        "tone": "blue",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GUJARAT VICTORY FORGING",
+          "fill": "blue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": -1.5,
+          "at": {
+            "word": "Gujarat",
+            "offset": 0.02
+          },
+          "startSec": 7.82,
+          "endSec": 15.35
+        },
+        {
+          "type": "PriceCard",
+          "label": "UPPER PRICE",
+          "value": "₹152",
+          "sub": "₹281 Cr IPO",
+          "x": 0.29,
+          "y": 0.44,
+          "at": {
+            "word": "152",
+            "offset": 0.05
+          },
+          "startSec": 11.55,
+          "endSec": 15.35
+        },
+        {
+          "type": "PriceCard",
+          "label": "1 RETAIL LOT",
+          "value": "₹14,896",
+          "sub": "Minimum Investment",
+          "x": 0.71,
+          "y": 0.46,
+          "at": {
+            "word": "14,896",
+            "offset": 0.05
+          },
+          "startSec": 13.25,
+          "endSec": 15.35
+        }
+      ],
+      "startSec": 6.95,
+      "endSec": 15.35
+    },
+    {
+      "id": "business-ev",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Company",
+        "nth": 1
+      },
+      "caption": {
+        "text": "EVs & Renewables: Copper Cathodes!",
+        "tone": "green",
+        "tilt": -0.9,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "COPPER CATHODES",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": 2,
+          "at": {
+            "word": "copper",
+            "nth": 2,
+            "offset": 0.02
+          },
+          "startSec": 17.02,
+          "endSec": 20
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "HIGH-GROWTH SECTORS",
+          "items": [
+            {
+              "label": "Sector",
+              "value": "EVs",
+              "tone": "green"
+            },
+            {
+              "label": "Clean",
+              "value": "Renewables",
+              "tone": "blue"
+            },
+            {
+              "label": "Profit",
+              "value": "2X+ Jump",
+              "tone": "green"
+            }
+          ],
+          "x": 0.5,
+          "y": 0.46,
+          "at": {
+            "word": "EVs",
+            "offset": 0.05
+          },
+          "startSec": 15.95,
+          "endSec": 20
+        }
+      ],
+      "startSec": 15.35,
+      "endSec": 20
+    },
+    {
+      "id": "ofs-gmp",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Par",
+        "nth": 2
+      },
+      "caption": {
+        "text": "65% OFS Exit & 6–7% GMP!",
+        "tone": "red",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "OfsSplitCard",
+          "title": "₹281 CR ISSUE SPLIT",
+          "freshLabel": "Fresh",
+          "freshValue": "35%",
+          "freshPct": 35,
+          "ofsLabel": "OFS (Exit)",
+          "ofsValue": "65%",
+          "ofsPct": 65,
+          "x": 0.5,
+          "y": 0.32,
+          "at": {
+            "word": "65",
+            "offset": 0.02
+          },
+          "startSec": 22.22,
+          "endSec": 28.05
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "GREY MARKET GMP",
+          "value": 6.5,
+          "max": 30,
+          "unit": "%",
+          "tone": "amber",
+          "x": 0.5,
+          "y": 0.58,
+          "at": {
+            "word": "GMP",
+            "offset": 0.05
+          },
+          "startSec": 26.15,
+          "endSec": 28.05
+        }
+      ],
+      "startSec": 20,
+      "endSec": 28.05
+    },
+    {
+      "id": "send-cta",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Apne",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Share To IPO Dost & Follow!",
+        "tone": "ink",
+        "tilt": 0.8,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE TO IPO DOST 📩",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.24,
+          "tilt": -2,
+          "at": {
+            "word": "share",
+            "offset": 0.02
+          },
+          "startSec": 29.02,
+          "endSec": 31.89
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 0.48,
+          "at": {
+            "word": "follow",
+            "offset": 0.02
+          },
+          "startSec": 29.72,
+          "endSec": 31.89
+        },
+        {
+          "type": "Cursor",
+          "x": 0.6,
+          "y": 0.54,
+          "at": {
+            "word": "techwith",
+            "offset": 0.05
+          },
+          "startSec": 30.35,
+          "endSec": 31.89
+        }
+      ],
+      "startSec": 28.05,
+      "endSec": 31.89
+    }
+  ]
+}

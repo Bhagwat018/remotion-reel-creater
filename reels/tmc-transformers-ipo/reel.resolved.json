@@ -20,10 +20,10 @@
       "enabled": false
     },
     "voiceover": {
-      "text": "100 percent fresh issue aur 673 crore rupaye ka order book — phir bhi is IPO ka GMP sirf 40 rupaye kyun chal raha hai? Baat ho rahi hai TMC Transformers India ke 550 crore rupaye wale Mainboard IPO ki! Yahan 642 rupaye ka upper price hai aur ek retail lot ke liye 14,766 rupaye lagenge. Sabse acchi baat yeh hai ki promoter apna ek bhi share nahi bech rahe, poora 550 crore rupaye Gujarat ke Halol mein naya EHV transformer plant lagane aur working capital mein use hoga! Numbers dekho, FY26 mein sales 53 percent badh kar 417 crore pahunch gayi aur net profit 95 crore ke paar hai! Bas abhi grey market mein GMP lagbhag 6 percent hai. Toh aap apply karoge ya wait? Comment mein batao aur follow karo techwith genz!"
+      "text": "100 percent fresh issue aur 673 crore rupaye ka order book — phir bhi is IPO ka GMP sirf 40 rupaye kyun atka hai? Baat ho rahi hai TMC Transformers India ke 550 crore wale IPO ki! 642 rupaye ka price hai aur 14,766 rupaye ka lot. Sabse bada green flag — promoter ek bhi share nahi bech rahe, poora paisa Gujarat ke naye plant mein lagega! FY26 mein sales 417 crore aur profit 95 crore ke paar pahunch gaya, bas abhi GMP lagbhag 6 percent chal raha hai! Apply karne se pehle yeh reel save karo aur follow karo techwith genz!"
     },
     "instagramCaption": "100% Fresh Issue + ₹673 Crore Order Book — phir bhi GMP sirf ₹40 kyun? ⚡🔌\n\nTMC Transformers India IPO ka Full 42-Second X-Ray:\n✅ Issue Size: ₹550 Crore (100% Fresh Issue — ZERO OFS!)\n✅ Price: ₹642 | Min Lot: ₹14,766 (23 Shares)\n✅ Expansion: Halol, Gujarat mein naya EHV Transformer Plant!\n✅ FY26 Numbers: Sales ₹417 Cr (+53% YoY) | PAT ₹95 Cr+ | Order Book ₹673 Cr!\n⚠️ GMP abhi ~₹40 (~6%) chal raha hai!\n\nAap apply karoge ya wait? Comment mein batao! 👇\nFollow @techwith.genz daily IPO breakdowns ke liye! 🔔\n\n#tmctransformers #ipo #iponews #sharemarket #stockmarketindia #nifty50 #investing #stockanalysis #techwithgenz #viralreels #reelsindia #fintech #moneytips",
-    "durationSec": 49.21,
+    "durationSec": 31.39,
     "voiceFile": "reels/tmc-transformers-ipo/voice.mp3",
     "wordsFile": "reels/tmc-transformers-ipo/words.json"
   },
@@ -56,7 +56,7 @@
             "nth": 1,
             "offset": -5
           },
-          "endSec": 11.18
+          "endSec": 11.06
         },
         {
           "type": "MetricTrioCard",
@@ -92,7 +92,7 @@
             "nth": 1,
             "offset": -5
           },
-          "endSec": 11.18
+          "endSec": 11.06
         },
         {
           "type": "Stamp",
@@ -106,12 +106,12 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 10.85,
-          "endSec": 11.18
+          "startSec": 10.76,
+          "endSec": 11.06
         }
       ],
       "startSec": 0,
-      "endSec": 11.18
+      "endSec": 11.06
     },
     {
       "id": "ipo-terms",
@@ -140,8 +140,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 11.18,
-          "endSec": 21.15
+          "startSec": 11.06,
+          "endSec": 14.75
         },
         {
           "type": "CompareRows",
@@ -176,8 +176,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 11.55,
-          "endSec": 21.15
+          "startSec": 11.52,
+          "endSec": 14.75
         },
         {
           "type": "Stamp",
@@ -191,12 +191,12 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 18.25,
-          "endSec": 21.15
+          "startSec": 12.85,
+          "endSec": 14.75
         }
       ],
-      "startSec": 11.18,
-      "endSec": 21.15
+      "startSec": 11.06,
+      "endSec": 14.75
     },
     {
       "id": "zero-ofs-halol",
@@ -225,8 +225,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 21.15,
-          "endSec": 31.55
+          "startSec": 14.75,
+          "endSec": 16.13
         },
         {
           "type": "MetricTrioCard",
@@ -254,8 +254,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 22.65,
-          "endSec": 31.55
+          "startSec": 15.83,
+          "endSec": 16.13
         },
         {
           "type": "Stamp",
@@ -269,12 +269,12 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 27.45,
-          "endSec": 31.55
+          "startSec": 15.35,
+          "endSec": 16.13
         }
       ],
-      "startSec": 21.15,
-      "endSec": 31.55
+      "startSec": 14.75,
+      "endSec": 16.13
     },
     {
       "id": "fy26-numbers",
@@ -303,8 +303,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 31.55,
-          "endSec": 40.65
+          "startSec": 16.13,
+          "endSec": 24.75
         },
         {
           "type": "MetricTrioCard",
@@ -332,8 +332,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 34.15,
-          "endSec": 40.65
+          "startSec": 16.43,
+          "endSec": 24.75
         },
         {
           "type": "Stamp",
@@ -347,12 +347,12 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 38.85,
-          "endSec": 40.65
+          "startSec": 23.15,
+          "endSec": 24.75
         }
       ],
-      "startSec": 31.55,
-      "endSec": 40.65
+      "startSec": 16.13,
+      "endSec": 24.75
     },
     {
       "id": "gmp-reality",
@@ -381,8 +381,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 40.65,
-          "endSec": 43.75
+          "startSec": 24.75,
+          "endSec": 26.61
         },
         {
           "type": "GaugeMeter",
@@ -401,8 +401,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 42.05,
-          "endSec": 43.75
+          "startSec": 25.45,
+          "endSec": 26.61
         },
         {
           "type": "Stamp",
@@ -416,12 +416,12 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 42.95,
-          "endSec": 43.75
+          "startSec": 26.31,
+          "endSec": 26.61
         }
       ],
-      "startSec": 40.65,
-      "endSec": 43.75
+      "startSec": 24.75,
+      "endSec": 26.61
     },
     {
       "id": "cta",
@@ -461,8 +461,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 43.75,
-          "endSec": 49.21
+          "startSec": 26.61,
+          "endSec": 31.39
         },
         {
           "type": "StickyTag",
@@ -478,8 +478,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 44.45,
-          "endSec": 49.21
+          "startSec": 27.45,
+          "endSec": 31.39
         },
         {
           "type": "StickyTag",
@@ -495,8 +495,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 45.35,
-          "endSec": 49.21
+          "startSec": 27.21,
+          "endSec": 31.39
         },
         {
           "type": "StickyTag",
@@ -512,8 +512,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 45.75,
-          "endSec": 49.21
+          "startSec": 27.51,
+          "endSec": 31.39
         },
         {
           "type": "FollowButton",
@@ -526,8 +526,8 @@
             "nth": 1,
             "offset": -0.05
           },
-          "startSec": 46.95,
-          "endSec": 49.21
+          "startSec": 29.55,
+          "endSec": 31.39
         },
         {
           "type": "Cursor",
@@ -549,12 +549,12 @@
             "nth": 1,
             "offset": 0.05
           },
-          "startSec": 47.05,
-          "endSec": 49.21
+          "startSec": 29.65,
+          "endSec": 31.39
         }
       ],
-      "startSec": 43.75,
-      "endSec": 49.21
+      "startSec": 26.61,
+      "endSec": 31.39
     }
   ]
 }

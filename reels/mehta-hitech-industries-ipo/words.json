@@ -1,0 +1,482 @@
+[
+  {
+    "word": "Zero",
+    "startSec": 0,
+    "endSec": 0.38
+  },
+  {
+    "word": "OFS,",
+    "startSec": 0.38,
+    "endSec": 0.66
+  },
+  {
+    "word": "100",
+    "startSec": 0.66,
+    "endSec": 0.94
+  },
+  {
+    "word": "percent",
+    "startSec": 0.94,
+    "endSec": 1.6
+  },
+  {
+    "word": "fresh",
+    "startSec": 1.6,
+    "endSec": 2.07
+  },
+  {
+    "word": "issue",
+    "startSec": 2.07,
+    "endSec": 2.54
+  },
+  {
+    "word": "aur",
+    "startSec": 2.54,
+    "endSec": 2.82
+  },
+  {
+    "word": "laser",
+    "startSec": 2.82,
+    "endSec": 3.29
+  },
+  {
+    "word": "machinery",
+    "startSec": 3.29,
+    "endSec": 4.14
+  },
+  {
+    "word": "ka",
+    "startSec": 4.14,
+    "endSec": 4.33
+  },
+  {
+    "word": "dhandha",
+    "startSec": 4.33,
+    "endSec": 4.99
+  },
+  {
+    "word": "—",
+    "startSec": 4.99,
+    "endSec": 5.18
+  },
+  {
+    "word": "par",
+    "startSec": 5.18,
+    "endSec": 5.46
+  },
+  {
+    "word": "35",
+    "startSec": 5.46,
+    "endSec": 5.65
+  },
+  {
+    "word": "ka",
+    "startSec": 5.65,
+    "endSec": 5.83
+  },
+  {
+    "word": "PE",
+    "startSec": 5.83,
+    "endSec": 6.02
+  },
+  {
+    "word": "sasta",
+    "startSec": 6.02,
+    "endSec": 6.49
+  },
+  {
+    "word": "hai",
+    "startSec": 6.49,
+    "endSec": 6.78
+  },
+  {
+    "word": "ya",
+    "startSec": 6.78,
+    "endSec": 6.96
+  },
+  {
+    "word": "mehenga?",
+    "startSec": 6.96,
+    "endSec": 7.62
+  },
+  {
+    "word": "Baat",
+    "startSec": 7.62,
+    "endSec": 8
+  },
+  {
+    "word": "ho",
+    "startSec": 8,
+    "endSec": 8.19
+  },
+  {
+    "word": "rahi",
+    "startSec": 8.19,
+    "endSec": 8.56
+  },
+  {
+    "word": "hai",
+    "startSec": 8.56,
+    "endSec": 8.85
+  },
+  {
+    "word": "Mehta",
+    "startSec": 8.85,
+    "endSec": 9.32
+  },
+  {
+    "word": "Hitech",
+    "startSec": 9.32,
+    "endSec": 9.88
+  },
+  {
+    "word": "Industries",
+    "startSec": 9.88,
+    "endSec": 10.82
+  },
+  {
+    "word": "ke",
+    "startSec": 10.82,
+    "endSec": 11.01
+  },
+  {
+    "word": "153",
+    "startSec": 11.01,
+    "endSec": 11.29
+  },
+  {
+    "word": "crore",
+    "startSec": 11.29,
+    "endSec": 11.76
+  },
+  {
+    "word": "wale",
+    "startSec": 11.76,
+    "endSec": 12.14
+  },
+  {
+    "word": "IPO",
+    "startSec": 12.14,
+    "endSec": 12.42
+  },
+  {
+    "word": "ki!",
+    "startSec": 12.42,
+    "endSec": 12.61
+  },
+  {
+    "word": "240",
+    "startSec": 12.61,
+    "endSec": 12.89
+  },
+  {
+    "word": "rupaye",
+    "startSec": 12.89,
+    "endSec": 13.46
+  },
+  {
+    "word": "ka",
+    "startSec": 13.46,
+    "endSec": 13.65
+  },
+  {
+    "word": "price",
+    "startSec": 13.65,
+    "endSec": 14.12
+  },
+  {
+    "word": "hai",
+    "startSec": 14.12,
+    "endSec": 14.4
+  },
+  {
+    "word": "aur",
+    "startSec": 14.4,
+    "endSec": 14.68
+  },
+  {
+    "word": "ek",
+    "startSec": 14.68,
+    "endSec": 14.87
+  },
+  {
+    "word": "retail",
+    "startSec": 14.87,
+    "endSec": 15.43
+  },
+  {
+    "word": "lot",
+    "startSec": 15.43,
+    "endSec": 15.72
+  },
+  {
+    "word": "ke",
+    "startSec": 15.72,
+    "endSec": 15.9
+  },
+  {
+    "word": "liye",
+    "startSec": 15.9,
+    "endSec": 16.28
+  },
+  {
+    "word": "14,400",
+    "startSec": 16.28,
+    "endSec": 16.75
+  },
+  {
+    "word": "rupaye",
+    "startSec": 16.75,
+    "endSec": 17.32
+  },
+  {
+    "word": "lagenge.",
+    "startSec": 17.32,
+    "endSec": 17.97
+  },
+  {
+    "word": "Company",
+    "startSec": 17.97,
+    "endSec": 18.63
+  },
+  {
+    "word": "industrial",
+    "startSec": 18.63,
+    "endSec": 19.57
+  },
+  {
+    "word": "laser",
+    "startSec": 19.57,
+    "endSec": 20.05
+  },
+  {
+    "word": "systems",
+    "startSec": 20.05,
+    "endSec": 20.7
+  },
+  {
+    "word": "aur",
+    "startSec": 20.7,
+    "endSec": 20.99
+  },
+  {
+    "word": "CNC",
+    "startSec": 20.99,
+    "endSec": 21.27
+  },
+  {
+    "word": "routers",
+    "startSec": 21.27,
+    "endSec": 21.93
+  },
+  {
+    "word": "banati",
+    "startSec": 21.93,
+    "endSec": 22.49
+  },
+  {
+    "word": "hai,",
+    "startSec": 22.49,
+    "endSec": 22.77
+  },
+  {
+    "word": "aur",
+    "startSec": 22.77,
+    "endSec": 23.06
+  },
+  {
+    "word": "sales",
+    "startSec": 23.06,
+    "endSec": 23.53
+  },
+  {
+    "word": "195",
+    "startSec": 23.53,
+    "endSec": 23.81
+  },
+  {
+    "word": "crore",
+    "startSec": 23.81,
+    "endSec": 24.28
+  },
+  {
+    "word": "se",
+    "startSec": 24.28,
+    "endSec": 24.47
+  },
+  {
+    "word": "badh",
+    "startSec": 24.47,
+    "endSec": 24.84
+  },
+  {
+    "word": "kar",
+    "startSec": 24.84,
+    "endSec": 25.13
+  },
+  {
+    "word": "329",
+    "startSec": 25.13,
+    "endSec": 25.41
+  },
+  {
+    "word": "crore",
+    "startSec": 25.41,
+    "endSec": 25.88
+  },
+  {
+    "word": "pahunch",
+    "startSec": 25.88,
+    "endSec": 26.54
+  },
+  {
+    "word": "gayi!",
+    "startSec": 26.54,
+    "endSec": 26.92
+  },
+  {
+    "word": "Sabse",
+    "startSec": 26.92,
+    "endSec": 27.39
+  },
+  {
+    "word": "interesting",
+    "startSec": 27.39,
+    "endSec": 28.42
+  },
+  {
+    "word": "baat",
+    "startSec": 28.42,
+    "endSec": 28.8
+  },
+  {
+    "word": "—",
+    "startSec": 28.8,
+    "endSec": 28.99
+  },
+  {
+    "word": "peer",
+    "startSec": 28.99,
+    "endSec": 29.36
+  },
+  {
+    "word": "average",
+    "startSec": 29.36,
+    "endSec": 30.02
+  },
+  {
+    "word": "66",
+    "startSec": 30.02,
+    "endSec": 30.21
+  },
+  {
+    "word": "PE",
+    "startSec": 30.21,
+    "endSec": 30.4
+  },
+  {
+    "word": "ke",
+    "startSec": 30.4,
+    "endSec": 30.59
+  },
+  {
+    "word": "saamne",
+    "startSec": 30.59,
+    "endSec": 31.15
+  },
+  {
+    "word": "yeh",
+    "startSec": 31.15,
+    "endSec": 31.43
+  },
+  {
+    "word": "sirf",
+    "startSec": 31.43,
+    "endSec": 31.81
+  },
+  {
+    "word": "35",
+    "startSec": 31.81,
+    "endSec": 32
+  },
+  {
+    "word": "PE",
+    "startSec": 32,
+    "endSec": 32.19
+  },
+  {
+    "word": "par",
+    "startSec": 32.19,
+    "endSec": 32.47
+  },
+  {
+    "word": "aa",
+    "startSec": 32.47,
+    "endSec": 32.66
+  },
+  {
+    "word": "raha",
+    "startSec": 32.66,
+    "endSec": 33.03
+  },
+  {
+    "word": "hai!",
+    "startSec": 33.03,
+    "endSec": 33.31
+  },
+  {
+    "word": "Apply",
+    "startSec": 33.31,
+    "endSec": 33.79
+  },
+  {
+    "word": "karne",
+    "startSec": 33.79,
+    "endSec": 34.26
+  },
+  {
+    "word": "se",
+    "startSec": 34.26,
+    "endSec": 34.44
+  },
+  {
+    "word": "pehle",
+    "startSec": 34.44,
+    "endSec": 34.91
+  },
+  {
+    "word": "save",
+    "startSec": 34.91,
+    "endSec": 35.29
+  },
+  {
+    "word": "karo",
+    "startSec": 35.29,
+    "endSec": 35.67
+  },
+  {
+    "word": "aur",
+    "startSec": 35.67,
+    "endSec": 35.95
+  },
+  {
+    "word": "follow",
+    "startSec": 35.95,
+    "endSec": 36.51
+  },
+  {
+    "word": "karo",
+    "startSec": 36.51,
+    "endSec": 36.89
+  },
+  {
+    "word": "techwith",
+    "startSec": 36.89,
+    "endSec": 37.64
+  },
+  {
+    "word": "genz!",
+    "startSec": 37.64,
+    "endSec": 38.02
+  }
+]

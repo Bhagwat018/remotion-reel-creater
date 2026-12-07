@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "slug": "gold-fed-reference",
+    "title": "Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "coverIntro": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Bank of America ne Gold par ek bada signal diya hai, aur 10 December ko US Fed ka sabse bada decision aane wala hai! Ab samjho iska seedha asar Gold pe kya hoga. Agar Fed ne koi rate hike nahi kiya ya rate cut ka signal diya, toh dollar kamzor hoga aur Gold 1,32,000 rupaye ke strong resistance ko tod kar naya breakout de sakta hai! Lekin agar Fed hawkish raha, toh thodi profit booking bhi aa sakti hai. Yeh sirf real market news hai, koi financial advice nahi. Isse us dost ko bhejo jo Gold mein invest karta hai, aur follow karo techwith genz!"
+    },
+    "instagramCaption": "Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡\n\nAgar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈\n\n(Not financial advice • Illustrative visuals)\n\nIsse us dost ko bhejo jo Gold mein invest karta hai! 📩👇\nFollow @techwith.genz daily market signals ke liye! 🔔\n\n#gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth",
+    "voiceFile": "reels/gold-fed-reference/voice.mp3",
+    "wordsFile": "reels/gold-fed-reference/words.json",
+    "durationSec": 28
+  },
+  "scenes": [
+    {
+      "id": "hook-gold",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Bank",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Bank of America Ka Bada Gold Signal!",
+        "tone": "ink",
+        "tilt": -1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BANK OF AMERICA",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": -1.5,
+          "at": {
+            "word": "Bank",
+            "offset": 0
+          }
+        },
+        {
+          "type": "Ingot",
+          "metal": "gold",
+          "x": 0.5,
+          "y": 0.42,
+          "at": {
+            "word": "Gold",
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "BIG SIGNAL",
+          "tone": "green",
+          "x": 0.5,
+          "y": 0.62,
+          "tilt": -4,
+          "at": {
+            "word": "signal",
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fed-dec-10",
+      "type": "refstyle",
+      "startWord": {
+        "word": "aur",
+        "nth": 1
+      },
+      "caption": {
+        "text": "10 December: US Fed Decision Day!",
+        "tone": "blue",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "BigNumber",
+          "label": "DEC 10",
+          "value": "10",
+          "sub": "US FED DECISION",
+          "x": 0.5,
+          "y": 0.38,
+          "at": {
+            "word": "10",
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "NO RATE HIKE?",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.62,
+          "tilt": 2,
+          "at": {
+            "word": "rate",
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "gold-resistance",
+      "type": "refstyle",
+      "startWord": {
+        "word": "toh",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Resistance: ₹1,32,000 Breakout?",
+        "tone": "green",
+        "tilt": -1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "ChartCard",
+          "title": "RESISTANCE ₹1,32,000",
+          "subtitle": "Gold Breakout Watch",
+          "x": 0.5,
+          "y": 0.4,
+          "at": {
+            "word": "1,32,000",
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "BREAKOUT?",
+          "tone": "green",
+          "x": 0.5,
+          "y": 0.63,
+          "tilt": -4,
+          "at": {
+            "word": "breakout",
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hawkish-risk",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Lekin",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Fed Hawkish Raha Toh Profit Booking!",
+        "tone": "red",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "WarningSign",
+          "text": "HAWKISH FED = DIP RISK",
+          "x": 0.5,
+          "y": 0.38,
+          "at": {
+            "word": "hawkish",
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "PROFIT BOOKING",
+          "fill": "pink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.6,
+          "tilt": -2,
+          "at": {
+            "word": "profit",
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta-disclaimer",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Yeh",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Not Financial Advice • Send To Dost!",
+        "tone": "ink",
+        "tilt": 0.8,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "REAL MARKET NEWS",
+          "fill": "blue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.22,
+          "tilt": -1.5,
+          "at": {
+            "word": "real",
+            "offset": 0
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 0.44,
+          "at": {
+            "word": "follow",
+            "offset": 0
+          }
+        },
+        {
+          "type": "Cursor",
+          "x": 0.6,
+          "y": 0.5,
+          "at": {
+            "word": "techwith",
+            "offset": 0.05
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -48,7 +48,7 @@ export const MarginSqueezeCurveCard: React.FC<MarginSqueezeCurveCardProps> = ({
         transform: `translate(-50%, -50%) scale(${scale * Math.max(ex, 0.01)})`,
         opacity: opacity * ex,
         width: 920,
-        height: 440,
+        height: 520,
         backgroundColor: REF_COLORS.chartcard,
         borderRadius: 24,
         boxShadow: "0 20px 34px rgba(28, 40, 38, 0.22)",
@@ -61,7 +61,7 @@ export const MarginSqueezeCurveCard: React.FC<MarginSqueezeCurveCardProps> = ({
     >
       {/* Top Row: Sales Green Pill */}
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <span style={{ fontFamily: REF_FONT, fontWeight: 800, fontSize: 32, color: REF_COLORS.ink }}>
+        <span style={{ fontFamily: REF_FONT, fontWeight: 800, fontSize: 36, color: REF_COLORS.ink }}>
           {title}
         </span>
         <span
@@ -84,7 +84,7 @@ export const MarginSqueezeCurveCard: React.FC<MarginSqueezeCurveCardProps> = ({
         style={{
           backgroundColor: "#EFECE0",
           borderRadius: 18,
-          padding: "20px 36px",
+          padding: "20px 28px",
           flex: 1,
           marginTop: 16,
           marginBottom: 14,
@@ -95,19 +95,19 @@ export const MarginSqueezeCurveCard: React.FC<MarginSqueezeCurveCardProps> = ({
       >
         {/* Start Point: 18.3% */}
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
-          <span style={{ fontFamily: REF_FONT, fontWeight: 800, fontSize: 26, color: "#57554E" }}>
+          <span style={{ fontFamily: REF_FONT, fontWeight: 800, fontSize: 32, color: "#57554E" }}>
             PEHLE
           </span>
-          <span style={{ fontFamily: REF_FONT, fontWeight: 900, fontSize: 52, color: REF_COLORS.navy }}>
+          <span style={{ fontFamily: REF_FONT, fontWeight: 900, fontSize: 92, color: REF_COLORS.navy }}>
             {fromPct.toFixed(1)}%
           </span>
-          <span style={{ fontFamily: REF_FONT, fontWeight: 700, fontSize: 24, color: REF_COLORS.navy }}>
+          <span style={{ fontFamily: REF_FONT, fontWeight: 700, fontSize: 30, color: REF_COLORS.navy }}>
             EBITDA
           </span>
         </div>
 
         {/* Animated Descending Red Arrow Curve */}
-        <svg width="260" height="120" viewBox="0 0 260 120">
+        <svg width="190" height="140" viewBox="0 0 260 120" preserveAspectRatio="none">
           <line x1="16" y1="22" x2="244" y2="22" stroke="#DCD8C9" strokeWidth="2" strokeDasharray="6 6" />
           <line x1="16" y1="98" x2="244" y2="98" stroke="#DCD8C9" strokeWidth="2" strokeDasharray="6 6" />
           <path
@@ -130,17 +130,17 @@ export const MarginSqueezeCurveCard: React.FC<MarginSqueezeCurveCardProps> = ({
               color: REF_COLORS.red,
               fontFamily: REF_FONT,
               fontWeight: 800,
-              fontSize: 24,
-              padding: "4px 12px",
+              fontSize: 28,
+              padding: "6px 14px",
               borderRadius: 8,
             }}
           >
             AB Q1 MEIN
           </span>
-          <span style={{ fontFamily: REF_FONT, fontWeight: 900, fontSize: 54, color: REF_COLORS.red }}>
+          <span style={{ fontFamily: REF_FONT, fontWeight: 900, fontSize: 100, color: REF_COLORS.red }}>
             {curTo.toFixed(1)}%
           </span>
-          <span style={{ fontFamily: REF_FONT, fontWeight: 800, fontSize: 24, color: REF_COLORS.red }}>
+          <span style={{ fontFamily: REF_FONT, fontWeight: 800, fontSize: 30, color: REF_COLORS.red }}>
             NEARLY HALF!
           </span>
         </div>
@@ -152,10 +152,10 @@ export const MarginSqueezeCurveCard: React.FC<MarginSqueezeCurveCardProps> = ({
           backgroundColor: REF_COLORS.red,
           color: REF_COLORS.offwhite,
           borderRadius: 12,
-          padding: "10px 20px",
+          padding: "16px 20px",
           fontFamily: REF_FONT,
           fontWeight: 800,
-          fontSize: 27,
+          fontSize: 34,
           textAlign: "center",
         }}
       >

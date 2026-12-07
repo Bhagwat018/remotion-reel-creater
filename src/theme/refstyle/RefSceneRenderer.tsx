@@ -41,6 +41,10 @@ import { CookingOilBrandsCard } from "./CookingOilBrandsCard";
 import { RevenueVsProfitTrapCard } from "./RevenueVsProfitTrapCard";
 import { CrudeGmpRiskCard } from "./CrudeGmpRiskCard";
 import { SceneImage } from "./SceneImage";
+import { BigNumber } from "./BigNumber";
+import { OfsSplitCard } from "./OfsSplitCard";
+import { ChecklistCard } from "./ChecklistCard";
+import { REF_SLOTS } from "./tokens";
 
 export interface RefElementData {
   type: string;
@@ -126,6 +130,7 @@ function renderRefElement(
           startSec={s}
           endSec={e}
           size={el.size}
+          text={el.text}
         />
       );
     case "Stamp":
@@ -139,13 +144,15 @@ function renderRefElement(
           endSec={e}
           tilt={el.tilt ?? 5}
           color={el.color || "red"}
+          size={el.size}
         />
       );
     case "HeroGlyph":
       return (
         <HeroGlyph
           key={idx}
-          glyph={el.glyph || "?"}
+          glyph={el.glyph}
+          text={el.text}
           color={el.color || "navy"}
           x={el.x ?? 0.5}
           y={el.y ?? 0.34}
@@ -203,6 +210,7 @@ function renderRefElement(
           startSec={s}
           endSec={e}
           y={el.y ?? 0.35}
+          coinSize={el.coinSize}
         />
       );
     case "PriceCard":
@@ -621,6 +629,48 @@ function renderRefElement(
           endSec={e}
         />
       );
+    case "BigNumber":
+      return (
+        <BigNumber
+          key={idx}
+          value={el.value ?? 0}
+          prefix={el.prefix}
+          suffix={el.suffix}
+          decimals={el.decimals}
+          from={el.from}
+          label={el.label}
+          color={el.color}
+          size={el.size}
+          countDur={el.countDur}
+          x={el.x}
+          y={el.y}
+          startSec={s}
+          endSec={e}
+        />
+      );
+    case "OfsSplitCard":
+      return (
+        <OfsSplitCard
+          key={idx}
+          title={el.title}
+          ofsPct={el.ofsPct}
+          freshPct={el.freshPct}
+          ofsValue={el.ofsValue}
+          freshValue={el.freshValue}
+          ofsLabel={el.ofsLabel}
+          freshLabel={el.freshLabel}
+          stripText={el.stripText}
+          stripAt={el.stripAt}
+          x={el.x}
+          y={el.y}
+          startSec={s}
+          endSec={e}
+        />
+      );
+    case "ChecklistCard":
+      return (
+        <ChecklistCard key={idx} rows={el.rows || []} x={el.x} y={el.y} startSec={s} endSec={e} />
+      );
     case "SceneImage":
       return (
         <SceneImage
@@ -693,8 +743,13 @@ export const RefSceneRenderer: React.FC<RefSceneRendererProps> = ({
           ? Math.max(0, el.verdictAt - absStart)
           : el.verdictAt
         : undefined;
+    const slotY =
+      el.y === undefined && typeof el.slot === "string" && el.slot in REF_SLOTS
+        ? REF_SLOTS[el.slot as keyof typeof REF_SLOTS]
+        : undefined;
     return {
       ...el,
+      ...(slotY !== undefined ? { y: slotY } : {}),
       startSec: localStart,
       endSec: localElEnd,
       ...(localSwitchAt !== undefined ? { switchAt: localSwitchAt } : {}),
@@ -742,9 +797,29 @@ export const RefSceneRenderer: React.FC<RefSceneRendererProps> = ({
       )}
       <Handle text={handle} overVideo={Boolean(cleanBrollPath)} />
 
-      {(scene.elements || []).map((rawEl, idx) =>
-        renderRefElement(normalizeEl(rawEl), idx, 0, localEnd, handle)
-      )}
+      {(scene.elements || []).length > 0 && (() => {
+        const localFrame = frame;
+        const camPush = interpolate(localFrame, [0, Math.max(1, durationInFrames)], [1.0, 1.05], { extrapolateRight: "clamp" });
+        const isRedFlag =
+          scene.caption?.tone === "red" ||
+          (scene.elements || []).some((e) => e.type === "WarningSign");
+        const shakeX = isRedFlag && localFrame < 14 ? Math.sin(localFrame * 2.2) * (14 - localFrame) * 0.7 : 0;
+        const shakeY = isRedFlag && localFrame < 14 ? Math.cos(localFrame * 2.7) * (14 - localFrame) * 0.45 : 0;
+        return (
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              transform: `scale(${camPush}) translate(${shakeX}px, ${shakeY}px)`,
+              transformOrigin: "center center",
+            }}
+          >
+            {(scene.elements || []).map((rawEl, idx) =>
+              renderRefElement(normalizeEl(rawEl), idx, 0, localEnd, handle)
+            )}
+          </div>
+        );
+      })()}
 
       {capList.map((cap, idx) => {
         const defaultTilt = (sceneIndex + idx) % 2 === 0 ? -1.2 : 1.0;

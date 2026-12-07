@@ -1,0 +1,440 @@
+{
+  "Ingot": {
+    "props": [
+      "customColors",
+      "label",
+      "metal",
+      "scaleFactor",
+      "x",
+      "y"
+    ]
+  },
+  "StickyTag": {
+    "props": [
+      "color",
+      "fill",
+      "size",
+      "text",
+      "tilt",
+      "x",
+      "y"
+    ]
+  },
+  "WarningSign": {
+    "props": [
+      "size",
+      "text",
+      "x",
+      "y"
+    ]
+  },
+  "Stamp": {
+    "props": [
+      "color",
+      "size",
+      "text",
+      "tilt",
+      "x",
+      "y"
+    ]
+  },
+  "HeroGlyph": {
+    "props": [
+      "color",
+      "glyph",
+      "size",
+      "text",
+      "x",
+      "y"
+    ]
+  },
+  "Arrow": {
+    "props": [
+      "color",
+      "dir",
+      "size",
+      "x",
+      "y"
+    ]
+  },
+  "Icon": {
+    "props": [
+      "kind",
+      "size",
+      "x",
+      "y"
+    ]
+  },
+  "Coin": {
+    "props": [
+      "size",
+      "symbol",
+      "variant",
+      "x",
+      "y"
+    ]
+  },
+  "CoinFlow": {
+    "props": [
+      "coinSize",
+      "from",
+      "fromSymbol",
+      "to",
+      "toSymbol",
+      "y"
+    ]
+  },
+  "PriceCard": {
+    "props": [
+      "countDur",
+      "currency",
+      "decimals",
+      "label",
+      "new",
+      "newValue",
+      "old",
+      "oldValue",
+      "unit",
+      "x",
+      "y"
+    ]
+  },
+  "ChartCard": {
+    "props": [
+      "badge",
+      "h",
+      "w",
+      "x",
+      "y"
+    ]
+  },
+  "LineChart": {
+    "props": [
+      "color",
+      "dots",
+      "drawDur",
+      "dur",
+      "h",
+      "points",
+      "w",
+      "x",
+      "y"
+    ]
+  },
+  "CompareRows": {
+    "props": [
+      "rowGap",
+      "rows",
+      "x",
+      "y"
+    ]
+  },
+  "FollowButton": {
+    "props": [
+      "handle",
+      "switchAt",
+      "x",
+      "y"
+    ]
+  },
+  "Cursor": {
+    "props": [
+      "clickAt",
+      "path"
+    ]
+  },
+  "PieBar3D": {
+    "props": [
+      "data",
+      "x",
+      "y"
+    ]
+  },
+  "GaugeMeter": {
+    "props": [
+      "color",
+      "decimals",
+      "label",
+      "max",
+      "prefix",
+      "sublabel",
+      "suffix",
+      "value",
+      "x",
+      "y"
+    ]
+  },
+  "OrderBookTower": {
+    "props": [
+      "leftColor",
+      "leftLabel",
+      "leftValue",
+      "multiplierLabel",
+      "rightColor",
+      "rightLabel",
+      "rightValue",
+      "x",
+      "y"
+    ]
+  },
+  "ClientGrid": {
+    "props": [
+      "clients",
+      "repeatLabel",
+      "repeatPct",
+      "x",
+      "y"
+    ]
+  },
+  "MarginLadder": {
+    "props": [
+      "steps",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "ConcentrationBar": {
+    "props": [
+      "color",
+      "primaryLabel",
+      "primaryPct",
+      "secondaryLabel",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "PharmaMoatCard": {
+    "props": [
+      "badge",
+      "items",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "MetricTrioCard": {
+    "props": [
+      "pods",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "NetworkGearCard": {
+    "props": [
+      "badge",
+      "items",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "RivalryRiskBoard": {
+    "props": [
+      "challenger",
+      "chipLabel",
+      "chipStatus",
+      "rivals",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "TinCanSupplyChainCard": {
+    "props": [
+      "badge",
+      "productLabel",
+      "profitLabel",
+      "profitSub",
+      "supplierLabel",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "MarginClientRiskCard": {
+    "props": [
+      "clientPct",
+      "marginPct",
+      "title",
+      "topClientsCount",
+      "x",
+      "y"
+    ]
+  },
+  "ProfitMultiplierCard": {
+    "props": [
+      "badge",
+      "endVal",
+      "multiplierText",
+      "startVal",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "SingleClientTrapCard": {
+    "props": [
+      "clientName",
+      "maxPct",
+      "minPct",
+      "title",
+      "warningText",
+      "x",
+      "y"
+    ]
+  },
+  "FreshIssueSplitCard": {
+    "props": [
+      "freshLabel",
+      "issueSizeCr",
+      "ofsLabel",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "YellowFlagMetalCard": {
+    "props": [
+      "marginLabel",
+      "marginPct",
+      "sectorLabel",
+      "sectorPct",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "RocketExpectationCard": {
+    "props": [
+      "backer",
+      "company",
+      "expectText",
+      "verdictAt",
+      "verdictText",
+      "x",
+      "y"
+    ]
+  },
+  "MarginSqueezeCurveCard": {
+    "props": [
+      "bottomText",
+      "fromPct",
+      "salesText",
+      "title",
+      "toPct",
+      "x",
+      "y"
+    ]
+  },
+  "OfsRuleBreakerCard": {
+    "props": [
+      "breakerLabel",
+      "breakerText",
+      "brokeAt",
+      "ruleLabel",
+      "ruleText",
+      "x",
+      "y"
+    ]
+  },
+  "SmeLotJumpCard": {
+    "props": [
+      "retailAmount",
+      "smePrice",
+      "smeShares",
+      "smeTotal",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "CookingOilBrandsCard": {
+    "props": [
+      "badge",
+      "brand1",
+      "brand1Sub",
+      "brand2",
+      "brand2Sub",
+      "region",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "RevenueVsProfitTrapCard": {
+    "props": [
+      "marginPct",
+      "profitCr",
+      "revenueCr",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "CrudeGmpRiskCard": {
+    "props": [
+      "crudeLabel",
+      "crudeStatus",
+      "gmpLabel",
+      "gmpStatus",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "BigNumber": {
+    "props": [
+      "color",
+      "countDur",
+      "decimals",
+      "from",
+      "label",
+      "prefix",
+      "size",
+      "suffix",
+      "value",
+      "x",
+      "y"
+    ]
+  },
+  "OfsSplitCard": {
+    "props": [
+      "freshLabel",
+      "freshPct",
+      "freshValue",
+      "ofsLabel",
+      "ofsPct",
+      "ofsValue",
+      "stripAt",
+      "stripText",
+      "title",
+      "x",
+      "y"
+    ]
+  },
+  "ChecklistCard": {
+    "props": [
+      "rows",
+      "x",
+      "y"
+    ]
+  },
+  "SceneImage": {
+    "props": [
+      "border",
+      "fit",
+      "height",
+      "radius",
+      "shadow",
+      "src",
+      "tilt",
+      "width",
+      "x",
+      "y",
+      "zIndex"
+    ]
+  }
+}

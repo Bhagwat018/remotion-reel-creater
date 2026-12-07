@@ -11,6 +11,7 @@ export interface StampProps {
   endSec: number;
   tilt?: number;
   color?: string;
+  size?: number;
 }
 
 export const Stamp: React.FC<StampProps> = ({
@@ -21,6 +22,7 @@ export const Stamp: React.FC<StampProps> = ({
   endSec,
   tilt = 5,
   color = "red",
+  size = 72,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -44,7 +46,7 @@ export const Stamp: React.FC<StampProps> = ({
         backgroundColor: "rgba(255, 244, 240, 0.94)",
         border: `8px solid ${ink}`,
         borderRadius: 16,
-        padding: "16px 46px",
+        padding: "18px 52px",
         boxShadow: "0 18px 30px rgba(28, 40, 38, 0.25)",
         zIndex: 32,
       }}
@@ -53,7 +55,7 @@ export const Stamp: React.FC<StampProps> = ({
         style={{
           fontFamily: REF_FONT,
           fontWeight: 800,
-          fontSize: 66,
+          fontSize: size,
           letterSpacing: "0.03em",
           color: ink,
           whiteSpace: "nowrap",

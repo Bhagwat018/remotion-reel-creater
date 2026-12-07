@@ -76,6 +76,7 @@ export interface CoinFlowProps {
   startSec: number;
   endSec: number;
   y?: number;
+  coinSize?: number;
 }
 
 export const CoinFlow: React.FC<CoinFlowProps> = ({
@@ -86,6 +87,7 @@ export const CoinFlow: React.FC<CoinFlowProps> = ({
   startSec,
   endSec,
   y = 0.36,
+  coinSize = 88,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -103,7 +105,7 @@ export const CoinFlow: React.FC<CoinFlowProps> = ({
       : { x: resolveFracX(0.68), y: resolveFracY(y) };
 
   const ctrlX = (p0.x + p2.x) / 2;
-  const ctrlY = Math.min(p0.y, p2.y) - 115;
+  const ctrlY = Math.min(p0.y, p2.y) - coinSize * 1.3;
 
   const symA = fromSymbol || (from === "silver" ? "S" : "G");
   const symB = toSymbol || (to === "dollar" ? "$" : "$");
@@ -138,7 +140,7 @@ export const CoinFlow: React.FC<CoinFlowProps> = ({
           zIndex: 25,
         }}
       >
-        <svg width={88} height={88} viewBox="0 0 100 100">
+        <svg width={coinSize} height={coinSize} viewBox="0 0 100 100">
           <circle cx="50" cy="50" r="44" fill={fill} stroke={rim} strokeWidth="7" />
           <text
             x="50"

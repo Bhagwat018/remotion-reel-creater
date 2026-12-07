@@ -355,3 +355,10 @@ This repository also houses **`clip-engine/`**, a dedicated, isolated curation a
 - **Bake Cover Into Frame 0–3 (`0.13s`)**: Do NOT generate or carry a separate `-cover.jpg` thumbnail file. Instead, set `"coverIntro": true` in `meta` so `Reel.tsx` renders the `CoverThumbnail` at **Frame 0–3 (`0.13s`)** directly inside the MP4 — zero impact on audio/viewing flow, and Instagram/YouTube Shorts automatically extract it as the cover.
 - **Data-Packed Hero-Title Cover**: Every future reel MUST populate `meta.coverHeroTitle` (the IPO/topic name in **large, bold, highlighted uppercase letters** in the center), `meta.coverBadge`, `meta.coverAlert`, and `meta.coverFooter` (no generic `"Important Investing Rule"` placeholders).
 - **Vary Style & Position Per Reel**: Adapt highlight colors, badge placement, tilt, and visual hierarchy per topic so every reel's opening cover frame looks fresh and distinct.
+
+
+---
+
+### 25. Minimum 30–40 Second Informative Runtime (All Future Reels) [USER MANDATE]
+
+- **Minimum Duration**: Every future reel MUST be **at least 30–40 seconds** long (~90–125 spoken words) so the viewer gets genuine, actionable information and context — never rush a reel into 18–22 seconds.

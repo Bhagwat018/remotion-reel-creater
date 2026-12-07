@@ -9,6 +9,12 @@ export const REF_CANVAS = {
   handleY: 75,
 } as const;
 
+// Safe canvas for content (Instagram UI covers the top ~14% and bottom ~35% - verify with an overlay test).
+export const REF_SAFE = { top: 270, bottom: 1250 } as const;
+// Vertical anchors (px, element CENTER). Use `slot` in reel.json instead of hand-tuned y values.
+export const REF_SLOTS = { tag: 335, hero: 680, stamp: 935, caption: 1140 } as const;
+export type RefSlot = keyof typeof REF_SLOTS;
+
 export const REF_COLORS = {
   red: "#D64028",
   orange: "#E8623E",

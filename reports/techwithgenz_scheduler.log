@@ -10553,3 +10553,235 @@ The response body was:
 [2026-12-04 12:45:01] =======================================================
 [2026-12-04 12:45:01] 📊 Today's Progress: 0/2 reels posted
 [2026-12-04 12:45:01] ⚠️ No pending unposted reels found in reels/! Please add more reels.
+[2026-12-04 17:45:05] =======================================================
+[2026-12-04 17:45:05] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-04 17:45:05] ⏰ Current IST: 2026-12-04 05:45:05 PM (17:45)
+[2026-12-04 17:45:05] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-04 17:45:05] =======================================================
+[2026-12-04 17:45:05] 📊 Today's Progress: 0/2 reels posted
+[2026-12-04 17:45:05] 🎯 Selected next reel: gold-fed-reference
+[2026-12-04 17:45:05]    Title: Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!
+[2026-12-04 17:45:05]    Lead-in: None
+[2026-12-04 17:45:05] ✅ Video already rendered: gold-fed-reference.mp4 (3 MB)
+ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers
+  built with Apple clang version 21.0.0 (clang-2100.3.34.2)
+  configuration: --prefix=/opt/homebrew/Cellar/ffmpeg/9.0.2_1 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gpl --enable-libsvtav1 --enable-libopus --enable-libx264 --enable-libmp3lame --enable-libdav1d --enable-libvmaf --enable-libvpx --enable-libx265 --enable-openssl --enable-videotoolbox --enable-audiotoolbox --enable-neon
+  libavutil      61.  1.102 / 61.  1.102
+  libavcodec     63.  1.102 / 63.  1.102
+  libavformat    63.  1.102 / 63.  1.102
+  libavdevice    63.  1.102 / 63.  1.102
+  libavfilter    12.  1.102 / 12.  1.102
+  libswscale     10.  1.102 / 10.  1.102
+  libswresample   7.  1.102 /  7.  1.102
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+    comment         : Made with Remotion 4.0.538
+  Duration: 00:00:28.07, start: 0.000000, bitrate: 1065 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 739 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to '/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference-cover.jpg':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.538
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 mjpeg
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x7b1cc17700] The specified filename '/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference-cover.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x7b1cc17700] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x7b1d0089c0] video:75KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=2.0 Lsize=N/A time=00:00:00.03 bitrate=N/A speed=0.893x elapsed=0:00:00.03    
+[2026-12-04 17:45:05] 🚀 Publishing gold-fed-reference to Instagram @techwith.genz...
+[2026-12-04 17:45:05]   [UPLOADER] =======================================================
+[2026-12-04 17:45:05]   [UPLOADER] 🎬 Target Reel: gold-fed-reference
+[2026-12-04 17:45:05]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4
+[2026-12-04 17:45:05]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-12-04 17:45:05]   [UPLOADER] 📝 Caption:
+[2026-12-04 17:45:05]   [UPLOADER] Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡
+[2026-12-04 17:45:05]   [UPLOADER] Agar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈
+[2026-12-04 17:45:05]   [UPLOADER] (Not financial advice • Illustrative visuals)
+[2026-12-04 17:45:05]   [UPLOADER] Isse us dost ko bhejo jo Gold mein invest karta hai! 📩👇
+[2026-12-04 17:45:05]   [UPLOADER] Follow @techwith.genz daily market signals ke liye! 🔔
+[2026-12-04 17:45:05]   [UPLOADER] #gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth
+[2026-12-04 17:45:05]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-12-04 17:45:05]   [UPLOADER] =======================================================
+[2026-12-04 17:45:05]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-12-04 17:45:10]   [UPLOADER] ❌ Upload failed: Instagram session expired or not logged in! Run: npm run instagram:login
+[2026-12-04 17:45:10]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-12-04 17:45:10]   [UPLOADER] npm run post:reel:browser -- gold-fed-reference --headed
+[2026-12-04 17:45:13] ❌ Upload finished with returncode=0, success=False
+[2026-12-04 17:45:13] ❌ Publishing failed. Check logs for details.
+[2026-12-04 17:45:05] =======================================================
+[2026-12-04 17:45:05] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-04 17:45:05] ⏰ Current IST: 2026-12-04 05:45:05 PM (17:45)
+[2026-12-04 17:45:05] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-04 17:45:05] =======================================================
+[2026-12-04 17:45:05] 📊 Today's Progress: 0/2 reels posted
+[2026-12-04 17:45:05] 🎯 Selected next reel: gold-fed-reference
+[2026-12-04 17:45:05]    Title: Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!
+[2026-12-04 17:45:05]    Lead-in: None
+[2026-12-04 17:45:05] ✅ Video already rendered: gold-fed-reference.mp4 (3 MB)
+[2026-12-04 17:45:05] 🚀 Publishing gold-fed-reference to Instagram @techwith.genz...
+[2026-12-04 17:45:05]   [UPLOADER] =======================================================
+[2026-12-04 17:45:05]   [UPLOADER] 🎬 Target Reel: gold-fed-reference
+[2026-12-04 17:45:05]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4
+[2026-12-04 17:45:05]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-12-04 17:45:05]   [UPLOADER] 📝 Caption:
+[2026-12-04 17:45:05]   [UPLOADER] Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡
+[2026-12-04 17:45:05]   [UPLOADER] Agar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈
+[2026-12-04 17:45:05]   [UPLOADER] (Not financial advice • Illustrative visuals)
+[2026-12-04 17:45:05]   [UPLOADER] Isse us dost ko bhejo jo Gold mein invest karta hai! 📩👇
+[2026-12-04 17:45:05]   [UPLOADER] Follow @techwith.genz daily market signals ke liye! 🔔
+[2026-12-04 17:45:05]   [UPLOADER] #gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth
+[2026-12-04 17:45:05]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-12-04 17:45:05]   [UPLOADER] =======================================================
+[2026-12-04 17:45:05]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-12-04 17:45:10]   [UPLOADER] ❌ Upload failed: Instagram session expired or not logged in! Run: npm run instagram:login
+[2026-12-04 17:45:10]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-12-04 17:45:10]   [UPLOADER] npm run post:reel:browser -- gold-fed-reference --headed
+[2026-12-04 17:45:13] ❌ Upload finished with returncode=0, success=False
+[2026-12-04 17:45:13] ❌ Publishing failed. Check logs for details.
+[2026-12-06 12:57:12] =======================================================
+[2026-12-06 12:57:12] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-06 12:57:12] ⏰ Current IST: 2026-12-06 12:57:12 PM (12:57)
+[2026-12-06 12:57:12] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-06 12:57:12] =======================================================
+[2026-12-06 12:57:12] 📊 Today's Progress: 0/2 reels posted
+[2026-12-06 12:57:12] 🎯 Selected next reel: gold-fed-reference
+[2026-12-06 12:57:12]    Title: Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!
+[2026-12-06 12:57:12]    Lead-in: None
+[2026-12-06 12:57:12] ✅ Video already rendered: gold-fed-reference.mp4 (3 MB)
+[2026-12-06 12:57:12] 🚀 Publishing gold-fed-reference to Instagram @techwith.genz...
+[2026-12-06 12:57:12]   [UPLOADER] =======================================================
+[2026-12-06 12:57:12]   [UPLOADER] 🎬 Target Reel: gold-fed-reference
+[2026-12-06 12:57:12]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4
+[2026-12-06 12:57:12]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-12-06 12:57:12]   [UPLOADER] 📝 Caption:
+[2026-12-06 12:57:12]   [UPLOADER] Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡
+[2026-12-06 12:57:12]   [UPLOADER] Agar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈
+[2026-12-06 12:57:12]   [UPLOADER] (Not financial advice • Illustrative visuals)
+[2026-12-06 12:57:12]   [UPLOADER] Isse us dost ko bhejo jo Gold mein invest karta hai! 📩👇
+[2026-12-06 12:57:12]   [UPLOADER] Follow @techwith.genz daily market signals ke liye! 🔔
+[2026-12-06 12:57:12]   [UPLOADER] #gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth
+[2026-12-06 12:57:12]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-12-06 12:57:12]   [UPLOADER] =======================================================
+[2026-12-06 12:57:12]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-12-06 12:57:12]   [UPLOADER] ❌ Upload failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/
+[2026-12-06 12:57:12]   [UPLOADER] Call log:
+[2026-12-06 12:57:12]   [UPLOADER] - navigating to "https://www.instagram.com/", waiting until "domcontentloaded"
+[2026-12-06 12:57:12]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-12-06 12:57:12]   [UPLOADER] npm run post:reel:browser -- gold-fed-reference --headed
+[2026-12-06 12:57:16] ❌ Upload finished with returncode=0, success=False
+[2026-12-06 12:57:16] ❌ Publishing failed. Check logs for details.
+[2026-12-06 12:57:12] =======================================================
+[2026-12-06 12:57:12] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-06 12:57:12] ⏰ Current IST: 2026-12-06 12:57:12 PM (12:57)
+[2026-12-06 12:57:12] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-06 12:57:12] =======================================================
+[2026-12-06 12:57:12] 📊 Today's Progress: 0/2 reels posted
+[2026-12-06 12:57:12] 🎯 Selected next reel: gold-fed-reference
+[2026-12-06 12:57:12]    Title: Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!
+[2026-12-06 12:57:12]    Lead-in: None
+[2026-12-06 12:57:12] ✅ Video already rendered: gold-fed-reference.mp4 (3 MB)
+[2026-12-06 12:57:12] 🚀 Publishing gold-fed-reference to Instagram @techwith.genz...
+[2026-12-06 12:57:12]   [UPLOADER] =======================================================
+[2026-12-06 12:57:12]   [UPLOADER] 🎬 Target Reel: gold-fed-reference
+[2026-12-06 12:57:12]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4
+[2026-12-06 12:57:12]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-12-06 12:57:12]   [UPLOADER] 📝 Caption:
+[2026-12-06 12:57:12]   [UPLOADER] Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡
+[2026-12-06 12:57:12]   [UPLOADER] Agar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈
+[2026-12-06 12:57:12]   [UPLOADER] (Not financial advice • Illustrative visuals)
+[2026-12-06 12:57:12]   [UPLOADER] Isse us dost ko bhejo jo Gold mein invest karta hai! 📩👇
+[2026-12-06 12:57:12]   [UPLOADER] Follow @techwith.genz daily market signals ke liye! 🔔
+[2026-12-06 12:57:12]   [UPLOADER] #gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth
+[2026-12-06 12:57:12]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-12-06 12:57:12]   [UPLOADER] =======================================================
+[2026-12-06 12:57:12]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-12-06 12:57:12]   [UPLOADER] ❌ Upload failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/
+[2026-12-06 12:57:12]   [UPLOADER] Call log:
+[2026-12-06 12:57:12]   [UPLOADER] - navigating to "https://www.instagram.com/", waiting until "domcontentloaded"
+[2026-12-06 12:57:12]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-12-06 12:57:12]   [UPLOADER] npm run post:reel:browser -- gold-fed-reference --headed
+[2026-12-06 12:57:16] ❌ Upload finished with returncode=0, success=False
+[2026-12-06 12:57:16] ❌ Publishing failed. Check logs for details.
+[2026-12-06 17:50:59] =======================================================
+[2026-12-06 17:50:59] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-06 17:50:59] ⏰ Current IST: 2026-12-06 05:50:59 PM (17:50)
+[2026-12-06 17:50:59] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-06 17:50:59] =======================================================
+[2026-12-06 17:50:59] 📊 Today's Progress: 0/2 reels posted
+[2026-12-06 17:50:59] 🎯 Selected next reel: gold-fed-reference
+[2026-12-06 17:50:59]    Title: Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!
+[2026-12-06 17:50:59]    Lead-in: None
+[2026-12-06 17:50:59] ✅ Video already rendered: gold-fed-reference.mp4 (3 MB)
+[2026-12-06 17:50:59] 🚀 Publishing gold-fed-reference to Instagram @techwith.genz...
+[2026-12-06 17:50:59]   [UPLOADER] =======================================================
+[2026-12-06 17:50:59]   [UPLOADER] 🎬 Target Reel: gold-fed-reference
+[2026-12-06 17:50:59]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4
+[2026-12-06 17:50:59]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-12-06 17:50:59]   [UPLOADER] 📝 Caption:
+[2026-12-06 17:50:59]   [UPLOADER] Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡
+[2026-12-06 17:50:59]   [UPLOADER] Agar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈
+[2026-12-06 17:50:59]   [UPLOADER] (Not financial advice • Illustrative visuals)
+[2026-12-06 17:50:59]   [UPLOADER] Isse us dost ko bhejo jo Gold mein invest karta hai! 📩👇
+[2026-12-06 17:50:59]   [UPLOADER] Follow @techwith.genz daily market signals ke liye! 🔔
+[2026-12-06 17:50:59]   [UPLOADER] #gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth
+[2026-12-06 17:50:59]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-12-06 17:50:59]   [UPLOADER] =======================================================
+[2026-12-06 17:50:59]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-12-06 17:50:59]   [UPLOADER] ❌ Upload failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/
+[2026-12-06 17:50:59]   [UPLOADER] Call log:
+[2026-12-06 17:50:59]   [UPLOADER] - navigating to "https://www.instagram.com/", waiting until "domcontentloaded"
+[2026-12-06 17:50:59]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-12-06 17:50:59]   [UPLOADER] npm run post:reel:browser -- gold-fed-reference --headed
+[2026-12-06 17:51:02] ❌ Upload finished with returncode=0, success=False
+[2026-12-06 17:51:02] ❌ Publishing failed. Check logs for details.
+[2026-12-06 17:50:59] =======================================================
+[2026-12-06 17:50:59] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-06 17:50:59] ⏰ Current IST: 2026-12-06 05:50:59 PM (17:50)
+[2026-12-06 17:50:59] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-06 17:50:59] =======================================================
+[2026-12-06 17:50:59] 📊 Today's Progress: 0/2 reels posted
+[2026-12-06 17:50:59] 🎯 Selected next reel: gold-fed-reference
+[2026-12-06 17:50:59]    Title: Gold ₹1,32,000 Resistance & 10 Dec Fed Decision!
+[2026-12-06 17:50:59]    Lead-in: None
+[2026-12-06 17:50:59] ✅ Video already rendered: gold-fed-reference.mp4 (3 MB)
+[2026-12-06 17:50:59] 🚀 Publishing gold-fed-reference to Instagram @techwith.genz...
+[2026-12-06 17:50:59]   [UPLOADER] =======================================================
+[2026-12-06 17:50:59]   [UPLOADER] 🎬 Target Reel: gold-fed-reference
+[2026-12-06 17:50:59]   [UPLOADER] 📁 Video Path: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/gold-fed-reference.mp4
+[2026-12-06 17:50:59]   [UPLOADER] 🕶️  Mode: Headless (100% Background)
+[2026-12-06 17:50:59]   [UPLOADER] 📝 Caption:
+[2026-12-06 17:50:59]   [UPLOADER] Bank of America ka Gold signal + 10 December US Fed Decision! 🪙⚡
+[2026-12-06 17:50:59]   [UPLOADER] Agar Fed ne koi rate hike nahi kiya, toh Dollar kamzor hoga aur Gold ₹1,32,000 ke strong resistance ko tod kar naya breakout de sakta hai! 📈
+[2026-12-06 17:50:59]   [UPLOADER] (Not financial advice • Illustrative visuals)
+[2026-12-06 17:50:59]   [UPLOADER] Isse us dost ko bhejo jo Gold mein invest karta hai! 📩👇
+[2026-12-06 17:50:59]   [UPLOADER] Follow @techwith.genz daily market signals ke liye! 🔔
+[2026-12-06 17:50:59]   [UPLOADER] #gold #goldprice #feddecision #bankofamerica #sharemarket #stockmarketindia #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth
+[2026-12-06 17:50:59]   [UPLOADER] 🤖 #MadeWithAI #AI
+[2026-12-06 17:50:59]   [UPLOADER] =======================================================
+[2026-12-06 17:50:59]   [UPLOADER] ⏳ [1/6] Launching Instagram session...
+[2026-12-06 17:50:59]   [UPLOADER] ❌ Upload failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/
+[2026-12-06 17:50:59]   [UPLOADER] Call log:
+[2026-12-06 17:50:59]   [UPLOADER] - navigating to "https://www.instagram.com/", waiting until "domcontentloaded"
+[2026-12-06 17:50:59]   [UPLOADER] 💡 Tip: Run with '--headed' flag to see what went wrong on screen:
+[2026-12-06 17:50:59]   [UPLOADER] npm run post:reel:browser -- gold-fed-reference --headed
+[2026-12-06 17:51:02] ❌ Upload finished with returncode=0, success=False
+[2026-12-06 17:51:02] ❌ Publishing failed. Check logs for details.
