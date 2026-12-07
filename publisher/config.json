@@ -1,0 +1,14 @@
+{
+  "port": 3055,
+  "reelsDir": "../out",
+  "socialDir": "../reels",
+  "minLeadMinutes": 20,
+  "defaultCategoryId": "27",
+  "defaultTags": [
+    "IPO",
+    "ShareMarket",
+    "StockMarketIndia",
+    "Hinglish",
+    "Shorts"
+  ]
+}

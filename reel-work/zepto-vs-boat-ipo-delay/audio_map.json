@@ -1,0 +1,2976 @@
+{
+  "totalDuration": 32.151,
+  "compositionDuration": 32.9,
+  "compositionFrames": 987,
+  "fps": 30,
+  "wordCount": 102,
+  "wordsPerSecond": 3.17,
+  "wpm": 190.4,
+  "medianRmsDb": -14.44,
+  "pauses": [
+    {
+      "start": 31.825,
+      "end": 32.151,
+      "duration": 0.326
+    }
+  ],
+  "topLoudPeaks": [
+    {
+      "word": "public",
+      "start": 15.8,
+      "rmsDb": -8.73
+    },
+    {
+      "word": "debut",
+      "start": 16.3,
+      "rmsDb": -8.73
+    },
+    {
+      "word": "boAt",
+      "start": 18.8,
+      "rmsDb": -9.5
+    },
+    {
+      "word": "Yeh",
+      "start": 28.4,
+      "rmsDb": -9.55
+    },
+    {
+      "word": "Matlab",
+      "start": 24.5,
+      "rmsDb": -9.63
+    },
+    {
+      "word": "kyun",
+      "start": 6.8,
+      "rmsDb": -9.66
+    },
+    {
+      "word": "karo",
+      "start": 29.2,
+      "rmsDb": -9.82
+    },
+    {
+      "word": "pre-IPO",
+      "start": 14.3,
+      "rmsDb": -9.85
+    },
+    {
+      "word": "IPO",
+      "start": 23.2,
+      "rmsDb": -9.85
+    },
+    {
+      "word": "phir",
+      "start": 5.0,
+      "rmsDb": -9.88
+    }
+  ],
+  "ahaPeak": {
+    "word": "Yeh",
+    "start": 28.4,
+    "frame": 852,
+    "rmsDb": -9.55
+  },
+  "cutPoints": [
+    {
+      "time": 0.0,
+      "frame": 0,
+      "reason": "Hook start"
+    },
+    {
+      "time": 2.2,
+      "frame": 66,
+      "word": "tha",
+      "reason": "emphasis"
+    },
+    {
+      "time": 5.0,
+      "frame": 150,
+      "word": "phir",
+      "reason": "sentenceStart"
+    },
+    {
+      "time": 7.2,
+      "frame": 216,
+      "word": "diya?",
+      "reason": "emphasis"
+    },
+    {
+      "time": 8.9,
+      "frame": 267,
+      "word": "8,010",
+      "reason": "sentenceStart"
+    },
+    {
+      "time": 11.5,
+      "frame": 345,
+      "word": "se",
+      "reason": "emphasis"
+    },
+    {
+      "time": 14.3,
+      "frame": 429,
+      "word": "pre-IPO",
+      "reason": "emphasis"
+    },
+    {
+      "time": 16.6,
+      "frame": 498,
+      "word": "2027",
+      "reason": "emphasis"
+    },
+    {
+      "time": 18.6,
+      "frame": 558,
+      "word": "Wahin",
+      "reason": "sentenceStart"
+    },
+    {
+      "time": 21.1,
+      "frame": 633,
+      "word": "valuation",
+      "reason": "emphasis"
+    },
+    {
+      "time": 23.6,
+      "frame": 708,
+      "word": "hold",
+      "reason": "emphasis"
+    },
+    {
+      "time": 28.4,
+      "frame": 852,
+      "word": "Yeh",
+      "reason": "sentenceStart"
+    },
+    {
+      "time": 30.8,
+      "frame": 924,
+      "word": "techwith",
+      "reason": "emphasis"
+    }
+  ],
+  "energyCurve": [
+    {
+      "time": 0.0,
+      "rmsDb": -23.93
+    },
+    {
+      "time": 0.1,
+      "rmsDb": -16.72
+    },
+    {
+      "time": 0.2,
+      "rmsDb": -16.88
+    },
+    {
+      "time": 0.3,
+      "rmsDb": -15.72
+    },
+    {
+      "time": 0.4,
+      "rmsDb": -12.96
+    },
+    {
+      "time": 0.5,
+      "rmsDb": -13.13
+    },
+    {
+      "time": 0.6,
+      "rmsDb": -12.98
+    },
+    {
+      "time": 0.7,
+      "rmsDb": -10.02
+    },
+    {
+      "time": 0.8,
+      "rmsDb": -29.16
+    },
+    {
+      "time": 0.9,
+      "rmsDb": -26.53
+    },
+    {
+      "time": 1.0,
+      "rmsDb": -17.17
+    },
+    {
+      "time": 1.1,
+      "rmsDb": -11.92
+    },
+    {
+      "time": 1.2,
+      "rmsDb": -11.5
+    },
+    {
+      "time": 1.3,
+      "rmsDb": -19.01
+    },
+    {
+      "time": 1.4,
+      "rmsDb": -11.71
+    },
+    {
+      "time": 1.5,
+      "rmsDb": -12.07
+    },
+    {
+      "time": 1.6,
+      "rmsDb": -16.77
+    },
+    {
+      "time": 1.7,
+      "rmsDb": -13.62
+    },
+    {
+      "time": 1.8,
+      "rmsDb": -13.27
+    },
+    {
+      "time": 1.9,
+      "rmsDb": -12.04
+    },
+    {
+      "time": 2.0,
+      "rmsDb": -15.08
+    },
+    {
+      "time": 2.1,
+      "rmsDb": -12.53
+    },
+    {
+      "time": 2.2,
+      "rmsDb": -15.91
+    },
+    {
+      "time": 2.3,
+      "rmsDb": -11.09
+    },
+    {
+      "time": 2.4,
+      "rmsDb": -16.11
+    },
+    {
+      "time": 2.5,
+      "rmsDb": -11.51
+    },
+    {
+      "time": 2.6,
+      "rmsDb": -13.41
+    },
+    {
+      "time": 2.7,
+      "rmsDb": -17.4
+    },
+    {
+      "time": 2.8,
+      "rmsDb": -10.39
+    },
+    {
+      "time": 2.9,
+      "rmsDb": -11.12
+    },
+    {
+      "time": 3.0,
+      "rmsDb": -11.91
+    },
+    {
+      "time": 3.1,
+      "rmsDb": -17.72
+    },
+    {
+      "time": 3.2,
+      "rmsDb": -14.24
+    },
+    {
+      "time": 3.3,
+      "rmsDb": -12.16
+    },
+    {
+      "time": 3.4,
+      "rmsDb": -11.55
+    },
+    {
+      "time": 3.5,
+      "rmsDb": -13.59
+    },
+    {
+      "time": 3.6,
+      "rmsDb": -15.6
+    },
+    {
+      "time": 3.7,
+      "rmsDb": -27.28
+    },
+    {
+      "time": 3.8,
+      "rmsDb": -12.68
+    },
+    {
+      "time": 3.9,
+      "rmsDb": -14.59
+    },
+    {
+      "time": 4.0,
+      "rmsDb": -12.72
+    },
+    {
+      "time": 4.1,
+      "rmsDb": -15.74
+    },
+    {
+      "time": 4.2,
+      "rmsDb": -14.71
+    },
+    {
+      "time": 4.3,
+      "rmsDb": -18.51
+    },
+    {
+      "time": 4.4,
+      "rmsDb": -22.1
+    },
+    {
+      "time": 4.5,
+      "rmsDb": -40.83
+    },
+    {
+      "time": 4.6,
+      "rmsDb": -27.74
+    },
+    {
+      "time": 4.7,
+      "rmsDb": -30.33
+    },
+    {
+      "time": 4.8,
+      "rmsDb": -12.29
+    },
+    {
+      "time": 4.9,
+      "rmsDb": -20.86
+    },
+    {
+      "time": 5.0,
+      "rmsDb": -21.29
+    },
+    {
+      "time": 5.1,
+      "rmsDb": -9.88
+    },
+    {
+      "time": 5.2,
+      "rmsDb": -22.12
+    },
+    {
+      "time": 5.3,
+      "rmsDb": -12.36
+    },
+    {
+      "time": 5.4,
+      "rmsDb": -20.48
+    },
+    {
+      "time": 5.5,
+      "rmsDb": -14.66
+    },
+    {
+      "time": 5.6,
+      "rmsDb": -13.24
+    },
+    {
+      "time": 5.7,
+      "rmsDb": -11.01
+    },
+    {
+      "time": 5.8,
+      "rmsDb": -11.75
+    },
+    {
+      "time": 5.9,
+      "rmsDb": -11.54
+    },
+    {
+      "time": 6.0,
+      "rmsDb": -14.33
+    },
+    {
+      "time": 6.1,
+      "rmsDb": -15.15
+    },
+    {
+      "time": 6.2,
+      "rmsDb": -11.04
+    },
+    {
+      "time": 6.3,
+      "rmsDb": -14.08
+    },
+    {
+      "time": 6.4,
+      "rmsDb": -12.68
+    },
+    {
+      "time": 6.5,
+      "rmsDb": -14.64
+    },
+    {
+      "time": 6.6,
+      "rmsDb": -14.82
+    },
+    {
+      "time": 6.7,
+      "rmsDb": -41.17
+    },
+    {
+      "time": 6.8,
+      "rmsDb": -22.9
+    },
+    {
+      "time": 6.9,
+      "rmsDb": -9.66
+    },
+    {
+      "time": 7.0,
+      "rmsDb": -16.11
+    },
+    {
+      "time": 7.1,
+      "rmsDb": -10.27
+    },
+    {
+      "time": 7.2,
+      "rmsDb": -13.54
+    },
+    {
+      "time": 7.3,
+      "rmsDb": -11.93
+    },
+    {
+      "time": 7.4,
+      "rmsDb": -23.39
+    },
+    {
+      "time": 7.5,
+      "rmsDb": -63.83
+    },
+    {
+      "time": 7.6,
+      "rmsDb": -12.36
+    },
+    {
+      "time": 7.7,
+      "rmsDb": -12.07
+    },
+    {
+      "time": 7.8,
+      "rmsDb": -15.11
+    },
+    {
+      "time": 7.9,
+      "rmsDb": -14.9
+    },
+    {
+      "time": 8.0,
+      "rmsDb": -12.8
+    },
+    {
+      "time": 8.1,
+      "rmsDb": -14.32
+    },
+    {
+      "time": 8.2,
+      "rmsDb": -17.49
+    },
+    {
+      "time": 8.3,
+      "rmsDb": -24.07
+    },
+    {
+      "time": 8.4,
+      "rmsDb": -28.76
+    },
+    {
+      "time": 8.5,
+      "rmsDb": -37.19
+    },
+    {
+      "time": 8.6,
+      "rmsDb": -24.53
+    },
+    {
+      "time": 8.7,
+      "rmsDb": -31.49
+    },
+    {
+      "time": 8.8,
+      "rmsDb": -14.95
+    },
+    {
+      "time": 8.9,
+      "rmsDb": -13.24
+    },
+    {
+      "time": 9.0,
+      "rmsDb": -22.36
+    },
+    {
+      "time": 9.1,
+      "rmsDb": -16.15
+    },
+    {
+      "time": 9.2,
+      "rmsDb": -10.28
+    },
+    {
+      "time": 9.3,
+      "rmsDb": -13.36
+    },
+    {
+      "time": 9.4,
+      "rmsDb": -12.52
+    },
+    {
+      "time": 9.5,
+      "rmsDb": -14.49
+    },
+    {
+      "time": 9.6,
+      "rmsDb": -15.4
+    },
+    {
+      "time": 9.7,
+      "rmsDb": -13.69
+    },
+    {
+      "time": 9.8,
+      "rmsDb": -16.32
+    },
+    {
+      "time": 9.9,
+      "rmsDb": -11.2
+    },
+    {
+      "time": 10.0,
+      "rmsDb": -10.23
+    },
+    {
+      "time": 10.1,
+      "rmsDb": -20.3
+    },
+    {
+      "time": 10.2,
+      "rmsDb": -12.61
+    },
+    {
+      "time": 10.3,
+      "rmsDb": -38.01
+    },
+    {
+      "time": 10.4,
+      "rmsDb": -21.88
+    },
+    {
+      "time": 10.5,
+      "rmsDb": -14.65
+    },
+    {
+      "time": 10.6,
+      "rmsDb": -14.99
+    },
+    {
+      "time": 10.7,
+      "rmsDb": -15.11
+    },
+    {
+      "time": 10.8,
+      "rmsDb": -13.72
+    },
+    {
+      "time": 10.9,
+      "rmsDb": -16.21
+    },
+    {
+      "time": 11.0,
+      "rmsDb": -12.17
+    },
+    {
+      "time": 11.1,
+      "rmsDb": -14.89
+    },
+    {
+      "time": 11.2,
+      "rmsDb": -12.81
+    },
+    {
+      "time": 11.3,
+      "rmsDb": -15.13
+    },
+    {
+      "time": 11.4,
+      "rmsDb": -13.55
+    },
+    {
+      "time": 11.5,
+      "rmsDb": -13.95
+    },
+    {
+      "time": 11.6,
+      "rmsDb": -10.62
+    },
+    {
+      "time": 11.7,
+      "rmsDb": -21.85
+    },
+    {
+      "time": 11.8,
+      "rmsDb": -15.72
+    },
+    {
+      "time": 11.9,
+      "rmsDb": -11.82
+    },
+    {
+      "time": 12.0,
+      "rmsDb": -14.44
+    },
+    {
+      "time": 12.1,
+      "rmsDb": -10.9
+    },
+    {
+      "time": 12.2,
+      "rmsDb": -14.02
+    },
+    {
+      "time": 12.3,
+      "rmsDb": -15.23
+    },
+    {
+      "time": 12.4,
+      "rmsDb": -12.78
+    },
+    {
+      "time": 12.5,
+      "rmsDb": -20.78
+    },
+    {
+      "time": 12.6,
+      "rmsDb": -48.66
+    },
+    {
+      "time": 12.7,
+      "rmsDb": -35.97
+    },
+    {
+      "time": 12.8,
+      "rmsDb": -31.73
+    },
+    {
+      "time": 12.9,
+      "rmsDb": -14.86
+    },
+    {
+      "time": 13.0,
+      "rmsDb": -16.0
+    },
+    {
+      "time": 13.1,
+      "rmsDb": -69.75
+    },
+    {
+      "time": 13.2,
+      "rmsDb": -12.68
+    },
+    {
+      "time": 13.3,
+      "rmsDb": -16.01
+    },
+    {
+      "time": 13.4,
+      "rmsDb": -13.15
+    },
+    {
+      "time": 13.5,
+      "rmsDb": -11.39
+    },
+    {
+      "time": 13.6,
+      "rmsDb": -11.96
+    },
+    {
+      "time": 13.7,
+      "rmsDb": -58.65
+    },
+    {
+      "time": 13.8,
+      "rmsDb": -16.82
+    },
+    {
+      "time": 13.9,
+      "rmsDb": -14.54
+    },
+    {
+      "time": 14.0,
+      "rmsDb": -12.33
+    },
+    {
+      "time": 14.1,
+      "rmsDb": -12.52
+    },
+    {
+      "time": 14.2,
+      "rmsDb": -26.57
+    },
+    {
+      "time": 14.3,
+      "rmsDb": -26.04
+    },
+    {
+      "time": 14.4,
+      "rmsDb": -10.82
+    },
+    {
+      "time": 14.5,
+      "rmsDb": -9.85
+    },
+    {
+      "time": 14.6,
+      "rmsDb": -11.19
+    },
+    {
+      "time": 14.7,
+      "rmsDb": -23.35
+    },
+    {
+      "time": 14.8,
+      "rmsDb": -9.93
+    },
+    {
+      "time": 14.9,
+      "rmsDb": -28.58
+    },
+    {
+      "time": 15.0,
+      "rmsDb": -13.62
+    },
+    {
+      "time": 15.1,
+      "rmsDb": -12.78
+    },
+    {
+      "time": 15.2,
+      "rmsDb": -11.73
+    },
+    {
+      "time": 15.3,
+      "rmsDb": -18.28
+    },
+    {
+      "time": 15.4,
+      "rmsDb": -11.77
+    },
+    {
+      "time": 15.5,
+      "rmsDb": -13.87
+    },
+    {
+      "time": 15.6,
+      "rmsDb": -14.63
+    },
+    {
+      "time": 15.7,
+      "rmsDb": -39.8
+    },
+    {
+      "time": 15.8,
+      "rmsDb": -38.15
+    },
+    {
+      "time": 15.9,
+      "rmsDb": -14.27
+    },
+    {
+      "time": 16.0,
+      "rmsDb": -16.65
+    },
+    {
+      "time": 16.1,
+      "rmsDb": -13.54
+    },
+    {
+      "time": 16.2,
+      "rmsDb": -17.93
+    },
+    {
+      "time": 16.3,
+      "rmsDb": -8.73
+    },
+    {
+      "time": 16.4,
+      "rmsDb": -20.27
+    },
+    {
+      "time": 16.5,
+      "rmsDb": -16.65
+    },
+    {
+      "time": 16.6,
+      "rmsDb": -15.53
+    },
+    {
+      "time": 16.7,
+      "rmsDb": -11.43
+    },
+    {
+      "time": 16.8,
+      "rmsDb": -14.94
+    },
+    {
+      "time": 16.9,
+      "rmsDb": -15.39
+    },
+    {
+      "time": 17.0,
+      "rmsDb": -19.5
+    },
+    {
+      "time": 17.1,
+      "rmsDb": -11.82
+    },
+    {
+      "time": 17.2,
+      "rmsDb": -12.95
+    },
+    {
+      "time": 17.3,
+      "rmsDb": -14.76
+    },
+    {
+      "time": 17.4,
+      "rmsDb": -11.58
+    },
+    {
+      "time": 17.5,
+      "rmsDb": -13.24
+    },
+    {
+      "time": 17.6,
+      "rmsDb": -16.72
+    },
+    {
+      "time": 17.7,
+      "rmsDb": -13.1
+    },
+    {
+      "time": 17.8,
+      "rmsDb": -12.86
+    },
+    {
+      "time": 17.9,
+      "rmsDb": -14.72
+    },
+    {
+      "time": 18.0,
+      "rmsDb": -28.9
+    },
+    {
+      "time": 18.1,
+      "rmsDb": -15.13
+    },
+    {
+      "time": 18.2,
+      "rmsDb": -19.23
+    },
+    {
+      "time": 18.3,
+      "rmsDb": -15.7
+    },
+    {
+      "time": 18.4,
+      "rmsDb": -42.72
+    },
+    {
+      "time": 18.5,
+      "rmsDb": -14.05
+    },
+    {
+      "time": 18.6,
+      "rmsDb": -11.04
+    },
+    {
+      "time": 18.7,
+      "rmsDb": -10.48
+    },
+    {
+      "time": 18.8,
+      "rmsDb": -15.24
+    },
+    {
+      "time": 18.9,
+      "rmsDb": -9.5
+    },
+    {
+      "time": 19.0,
+      "rmsDb": -18.29
+    },
+    {
+      "time": 19.1,
+      "rmsDb": -16.4
+    },
+    {
+      "time": 19.2,
+      "rmsDb": -16.81
+    },
+    {
+      "time": 19.3,
+      "rmsDb": -37.85
+    },
+    {
+      "time": 19.4,
+      "rmsDb": -41.02
+    },
+    {
+      "time": 19.5,
+      "rmsDb": -13.25
+    },
+    {
+      "time": 19.6,
+      "rmsDb": -12.94
+    },
+    {
+      "time": 19.7,
+      "rmsDb": -13.67
+    },
+    {
+      "time": 19.8,
+      "rmsDb": -13.41
+    },
+    {
+      "time": 19.9,
+      "rmsDb": -11.76
+    },
+    {
+      "time": 20.0,
+      "rmsDb": -12.19
+    },
+    {
+      "time": 20.1,
+      "rmsDb": -14.75
+    },
+    {
+      "time": 20.2,
+      "rmsDb": -11.64
+    },
+    {
+      "time": 20.3,
+      "rmsDb": -12.4
+    },
+    {
+      "time": 20.4,
+      "rmsDb": -17.46
+    },
+    {
+      "time": 20.5,
+      "rmsDb": -14.74
+    },
+    {
+      "time": 20.6,
+      "rmsDb": -16.85
+    },
+    {
+      "time": 20.7,
+      "rmsDb": -12.96
+    },
+    {
+      "time": 20.8,
+      "rmsDb": -12.68
+    },
+    {
+      "time": 20.9,
+      "rmsDb": -13.39
+    },
+    {
+      "time": 21.0,
+      "rmsDb": -11.19
+    },
+    {
+      "time": 21.1,
+      "rmsDb": -13.74
+    },
+    {
+      "time": 21.2,
+      "rmsDb": -13.64
+    },
+    {
+      "time": 21.3,
+      "rmsDb": -10.59
+    },
+    {
+      "time": 21.4,
+      "rmsDb": -13.62
+    },
+    {
+      "time": 21.5,
+      "rmsDb": -14.08
+    },
+    {
+      "time": 21.6,
+      "rmsDb": -14.22
+    },
+    {
+      "time": 21.7,
+      "rmsDb": -14.49
+    },
+    {
+      "time": 21.8,
+      "rmsDb": -11.92
+    },
+    {
+      "time": 21.9,
+      "rmsDb": -11.31
+    },
+    {
+      "time": 22.0,
+      "rmsDb": -12.3
+    },
+    {
+      "time": 22.1,
+      "rmsDb": -15.29
+    },
+    {
+      "time": 22.2,
+      "rmsDb": -12.31
+    },
+    {
+      "time": 22.3,
+      "rmsDb": -13.61
+    },
+    {
+      "time": 22.4,
+      "rmsDb": -12.38
+    },
+    {
+      "time": 22.5,
+      "rmsDb": -14.11
+    },
+    {
+      "time": 22.6,
+      "rmsDb": -35.1
+    },
+    {
+      "time": 22.7,
+      "rmsDb": -37.15
+    },
+    {
+      "time": 22.8,
+      "rmsDb": -14.38
+    },
+    {
+      "time": 22.9,
+      "rmsDb": -19.85
+    },
+    {
+      "time": 23.0,
+      "rmsDb": -11.24
+    },
+    {
+      "time": 23.1,
+      "rmsDb": -21.03
+    },
+    {
+      "time": 23.2,
+      "rmsDb": -14.65
+    },
+    {
+      "time": 23.3,
+      "rmsDb": -18.77
+    },
+    {
+      "time": 23.4,
+      "rmsDb": -13.54
+    },
+    {
+      "time": 23.5,
+      "rmsDb": -9.85
+    },
+    {
+      "time": 23.6,
+      "rmsDb": -26.19
+    },
+    {
+      "time": 23.7,
+      "rmsDb": -15.44
+    },
+    {
+      "time": 23.8,
+      "rmsDb": -11.66
+    },
+    {
+      "time": 23.9,
+      "rmsDb": -24.9
+    },
+    {
+      "time": 24.0,
+      "rmsDb": -14.37
+    },
+    {
+      "time": 24.1,
+      "rmsDb": -23.59
+    },
+    {
+      "time": 24.2,
+      "rmsDb": -25.36
+    },
+    {
+      "time": 24.3,
+      "rmsDb": -19.0
+    },
+    {
+      "time": 24.4,
+      "rmsDb": -45.48
+    },
+    {
+      "time": 24.5,
+      "rmsDb": -12.59
+    },
+    {
+      "time": 24.6,
+      "rmsDb": -11.32
+    },
+    {
+      "time": 24.7,
+      "rmsDb": -18.5
+    },
+    {
+      "time": 24.8,
+      "rmsDb": -9.63
+    },
+    {
+      "time": 24.9,
+      "rmsDb": -21.48
+    },
+    {
+      "time": 25.0,
+      "rmsDb": -29.99
+    },
+    {
+      "time": 25.1,
+      "rmsDb": -20.23
+    },
+    {
+      "time": 25.2,
+      "rmsDb": -16.34
+    },
+    {
+      "time": 25.3,
+      "rmsDb": -10.54
+    },
+    {
+      "time": 25.4,
+      "rmsDb": -14.6
+    },
+    {
+      "time": 25.5,
+      "rmsDb": -12.33
+    },
+    {
+      "time": 25.6,
+      "rmsDb": -12.44
+    },
+    {
+      "time": 25.7,
+      "rmsDb": -18.99
+    },
+    {
+      "time": 25.8,
+      "rmsDb": -16.42
+    },
+    {
+      "time": 25.9,
+      "rmsDb": -18.21
+    },
+    {
+      "time": 26.0,
+      "rmsDb": -19.44
+    },
+    {
+      "time": 26.1,
+      "rmsDb": -41.16
+    },
+    {
+      "time": 26.2,
+      "rmsDb": -37.83
+    },
+    {
+      "time": 26.3,
+      "rmsDb": -49.15
+    },
+    {
+      "time": 26.4,
+      "rmsDb": -14.11
+    },
+    {
+      "time": 26.5,
+      "rmsDb": -14.51
+    },
+    {
+      "time": 26.6,
+      "rmsDb": -14.39
+    },
+    {
+      "time": 26.7,
+      "rmsDb": -12.89
+    },
+    {
+      "time": 26.8,
+      "rmsDb": -14.95
+    },
+    {
+      "time": 26.9,
+      "rmsDb": -14.92
+    },
+    {
+      "time": 27.0,
+      "rmsDb": -22.18
+    },
+    {
+      "time": 27.1,
+      "rmsDb": -12.9
+    },
+    {
+      "time": 27.2,
+      "rmsDb": -13.11
+    },
+    {
+      "time": 27.3,
+      "rmsDb": -15.42
+    },
+    {
+      "time": 27.4,
+      "rmsDb": -13.49
+    },
+    {
+      "time": 27.5,
+      "rmsDb": -13.33
+    },
+    {
+      "time": 27.6,
+      "rmsDb": -15.85
+    },
+    {
+      "time": 27.7,
+      "rmsDb": -12.3
+    },
+    {
+      "time": 27.8,
+      "rmsDb": -14.27
+    },
+    {
+      "time": 27.9,
+      "rmsDb": -18.58
+    },
+    {
+      "time": 28.0,
+      "rmsDb": -15.01
+    },
+    {
+      "time": 28.1,
+      "rmsDb": -20.22
+    },
+    {
+      "time": 28.2,
+      "rmsDb": -31.95
+    },
+    {
+      "time": 28.3,
+      "rmsDb": -48.7
+    },
+    {
+      "time": 28.4,
+      "rmsDb": -10.93
+    },
+    {
+      "time": 28.5,
+      "rmsDb": -9.55
+    },
+    {
+      "time": 28.6,
+      "rmsDb": -13.56
+    },
+    {
+      "time": 28.7,
+      "rmsDb": -14.23
+    },
+    {
+      "time": 28.8,
+      "rmsDb": -15.95
+    },
+    {
+      "time": 28.9,
+      "rmsDb": -18.77
+    },
+    {
+      "time": 29.0,
+      "rmsDb": -10.99
+    },
+    {
+      "time": 29.1,
+      "rmsDb": -11.37
+    },
+    {
+      "time": 29.2,
+      "rmsDb": -20.43
+    },
+    {
+      "time": 29.3,
+      "rmsDb": -9.82
+    },
+    {
+      "time": 29.4,
+      "rmsDb": -11.88
+    },
+    {
+      "time": 29.5,
+      "rmsDb": -19.66
+    },
+    {
+      "time": 29.6,
+      "rmsDb": -13.04
+    },
+    {
+      "time": 29.7,
+      "rmsDb": -12.7
+    },
+    {
+      "time": 29.8,
+      "rmsDb": -12.83
+    },
+    {
+      "time": 29.9,
+      "rmsDb": -21.87
+    },
+    {
+      "time": 30.0,
+      "rmsDb": -58.65
+    },
+    {
+      "time": 30.1,
+      "rmsDb": -24.16
+    },
+    {
+      "time": 30.2,
+      "rmsDb": -13.48
+    },
+    {
+      "time": 30.3,
+      "rmsDb": -12.44
+    },
+    {
+      "time": 30.4,
+      "rmsDb": -13.05
+    },
+    {
+      "time": 30.5,
+      "rmsDb": -12.25
+    },
+    {
+      "time": 30.6,
+      "rmsDb": -10.64
+    },
+    {
+      "time": 30.7,
+      "rmsDb": -16.57
+    },
+    {
+      "time": 30.8,
+      "rmsDb": -52.5
+    },
+    {
+      "time": 30.9,
+      "rmsDb": -10.73
+    },
+    {
+      "time": 31.0,
+      "rmsDb": -27.67
+    },
+    {
+      "time": 31.1,
+      "rmsDb": -11.89
+    },
+    {
+      "time": 31.2,
+      "rmsDb": -12.76
+    },
+    {
+      "time": 31.3,
+      "rmsDb": -19.64
+    },
+    {
+      "time": 31.4,
+      "rmsDb": -11.58
+    },
+    {
+      "time": 31.5,
+      "rmsDb": -15.69
+    },
+    {
+      "time": 31.6,
+      "rmsDb": -16.81
+    },
+    {
+      "time": 31.7,
+      "rmsDb": -14.36
+    },
+    {
+      "time": 31.8,
+      "rmsDb": -37.98
+    },
+    {
+      "time": 31.9,
+      "rmsDb": -68.6
+    },
+    {
+      "time": 32.0,
+      "rmsDb": -63.94
+    },
+    {
+      "time": 32.1,
+      "rmsDb": -61.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Zepto",
+      "start": 0.1,
+      "end": 0.6,
+      "startFrame": 3,
+      "endFrame": 18,
+      "duration": 0.5,
+      "rmsDb": -12.96,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "aur",
+      "start": 0.6,
+      "end": 0.7,
+      "startFrame": 18,
+      "endFrame": 21,
+      "duration": 0.1,
+      "rmsDb": -10.02,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "boAt",
+      "start": 0.7,
+      "end": 1.0,
+      "startFrame": 21,
+      "endFrame": 30,
+      "duration": 0.3,
+      "rmsDb": -10.02,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "dono",
+      "start": 1.0,
+      "end": 1.4,
+      "startFrame": 30,
+      "endFrame": 42,
+      "duration": 0.4,
+      "rmsDb": -11.5,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ka",
+      "start": 1.4,
+      "end": 1.5,
+      "startFrame": 42,
+      "endFrame": 45,
+      "duration": 0.1,
+      "rmsDb": -11.71,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "naam",
+      "start": 1.5,
+      "end": 1.7,
+      "startFrame": 45,
+      "endFrame": 51,
+      "duration": 0.2,
+      "rmsDb": -12.07,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "sunte",
+      "start": 1.7,
+      "end": 1.9,
+      "startFrame": 51,
+      "endFrame": 57,
+      "duration": 0.2,
+      "rmsDb": -12.04,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "hi",
+      "start": 1.9,
+      "end": 1.95,
+      "startFrame": 57,
+      "endFrame": 58,
+      "duration": 0.05,
+      "rmsDb": -12.04,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "lagta",
+      "start": 1.95,
+      "end": 2.2,
+      "startFrame": 58,
+      "endFrame": 66,
+      "duration": 0.25,
+      "rmsDb": -12.04,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "tha",
+      "start": 2.2,
+      "end": 2.3,
+      "startFrame": 66,
+      "endFrame": 69,
+      "duration": 0.1,
+      "rmsDb": -11.09,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "inka",
+      "start": 2.3,
+      "end": 2.6,
+      "startFrame": 69,
+      "endFrame": 78,
+      "duration": 0.3,
+      "rmsDb": -11.09,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "IPO",
+      "start": 2.6,
+      "end": 3.0,
+      "startFrame": 78,
+      "endFrame": 90,
+      "duration": 0.4,
+      "rmsDb": -10.39,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "listing",
+      "start": 3.0,
+      "end": 3.3,
+      "startFrame": 90,
+      "endFrame": 99,
+      "duration": 0.3,
+      "rmsDb": -11.91,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "day",
+      "start": 3.3,
+      "end": 3.5,
+      "startFrame": 99,
+      "endFrame": 105,
+      "duration": 0.2,
+      "rmsDb": -11.55,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "pe",
+      "start": 3.5,
+      "end": 3.7,
+      "startFrame": 105,
+      "endFrame": 111,
+      "duration": 0.2,
+      "rmsDb": -13.59,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "double",
+      "start": 3.7,
+      "end": 4.1,
+      "startFrame": 111,
+      "endFrame": 123,
+      "duration": 0.4,
+      "rmsDb": -12.68,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "ho",
+      "start": 4.1,
+      "end": 4.15,
+      "startFrame": 123,
+      "endFrame": 125,
+      "duration": 0.05,
+      "rmsDb": -14.71,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "jaayega",
+      "start": 4.15,
+      "end": 4.41,
+      "startFrame": 125,
+      "endFrame": 132,
+      "duration": 0.26,
+      "rmsDb": -14.71,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "\u2014",
+      "start": 4.41,
+      "end": 4.5,
+      "startFrame": 132,
+      "endFrame": 135,
+      "duration": 0.09,
+      "rmsDb": -22.1,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.5,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "word": "phir",
+      "start": 5.0,
+      "end": 5.2,
+      "startFrame": 150,
+      "endFrame": 156,
+      "duration": 0.2,
+      "rmsDb": -9.88,
+      "pauseBefore": 0.5,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "bhi",
+      "start": 5.2,
+      "end": 5.4,
+      "startFrame": 156,
+      "endFrame": 162,
+      "duration": 0.2,
+      "rmsDb": -12.36,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "dono",
+      "start": 5.4,
+      "end": 5.9,
+      "startFrame": 162,
+      "endFrame": 177,
+      "duration": 0.5,
+      "rmsDb": -11.01,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ne",
+      "start": 5.9,
+      "end": 6.0,
+      "startFrame": 177,
+      "endFrame": 180,
+      "duration": 0.1,
+      "rmsDb": -11.54,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "apna",
+      "start": 6.0,
+      "end": 6.3,
+      "startFrame": 180,
+      "endFrame": 189,
+      "duration": 0.3,
+      "rmsDb": -11.04,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "launch",
+      "start": 6.3,
+      "end": 6.8,
+      "startFrame": 189,
+      "endFrame": 204,
+      "duration": 0.5,
+      "rmsDb": -12.68,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "kyun",
+      "start": 6.8,
+      "end": 7.1,
+      "startFrame": 204,
+      "endFrame": 213,
+      "duration": 0.3,
+      "rmsDb": -9.66,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "taal",
+      "start": 7.1,
+      "end": 7.2,
+      "startFrame": 213,
+      "endFrame": 216,
+      "duration": 0.1,
+      "rmsDb": -10.27,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "diya?",
+      "start": 7.2,
+      "end": 7.6,
+      "startFrame": 216,
+      "endFrame": 228,
+      "duration": 0.4,
+      "rmsDb": -11.93,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": true
+    },
+    {
+      "word": "Pehle",
+      "start": 7.6,
+      "end": 7.9,
+      "startFrame": 228,
+      "endFrame": 237,
+      "duration": 0.3,
+      "rmsDb": -12.07,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 2,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "Zepto",
+      "start": 7.9,
+      "end": 8.2,
+      "startFrame": 237,
+      "endFrame": 246,
+      "duration": 0.3,
+      "rmsDb": -12.8,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "ko",
+      "start": 8.2,
+      "end": 8.25,
+      "startFrame": 246,
+      "endFrame": 248,
+      "duration": 0.05,
+      "rmsDb": -17.49,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "dekho:",
+      "start": 8.25,
+      "end": 8.4,
+      "startFrame": 248,
+      "endFrame": 252,
+      "duration": 0.15,
+      "rmsDb": -17.49,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.5,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "word": "8,010",
+      "start": 8.9,
+      "end": 9.9,
+      "startFrame": 267,
+      "endFrame": 297,
+      "duration": 1.0,
+      "rmsDb": -10.28,
+      "pauseBefore": 0.5,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "crore",
+      "start": 9.9,
+      "end": 10.2,
+      "startFrame": 297,
+      "endFrame": 306,
+      "duration": 0.3,
+      "rmsDb": -10.23,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ke",
+      "start": 10.2,
+      "end": 10.4,
+      "startFrame": 306,
+      "endFrame": 312,
+      "duration": 0.2,
+      "rmsDb": -12.61,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "fresh",
+      "start": 10.4,
+      "end": 10.7,
+      "startFrame": 312,
+      "endFrame": 321,
+      "duration": 0.3,
+      "rmsDb": -14.65,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "issue",
+      "start": 10.7,
+      "end": 10.9,
+      "startFrame": 321,
+      "endFrame": 327,
+      "duration": 0.2,
+      "rmsDb": -13.72,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "ko",
+      "start": 10.9,
+      "end": 11.1,
+      "startFrame": 327,
+      "endFrame": 333,
+      "duration": 0.2,
+      "rmsDb": -12.17,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "SEBI",
+      "start": 11.1,
+      "end": 11.5,
+      "startFrame": 333,
+      "endFrame": 345,
+      "duration": 0.4,
+      "rmsDb": -12.81,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "se",
+      "start": 11.5,
+      "end": 11.6,
+      "startFrame": 345,
+      "endFrame": 348,
+      "duration": 0.1,
+      "rmsDb": -10.62,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "approval",
+      "start": 11.6,
+      "end": 12.0,
+      "startFrame": 348,
+      "endFrame": 360,
+      "duration": 0.4,
+      "rmsDb": -10.62,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "mil",
+      "start": 12.0,
+      "end": 12.3,
+      "startFrame": 360,
+      "endFrame": 369,
+      "duration": 0.3,
+      "rmsDb": -10.9,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "chuka",
+      "start": 12.3,
+      "end": 12.5,
+      "startFrame": 369,
+      "endFrame": 375,
+      "duration": 0.2,
+      "rmsDb": -12.78,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "hai,",
+      "start": 12.5,
+      "end": 12.8,
+      "startFrame": 375,
+      "endFrame": 384,
+      "duration": 0.3,
+      "rmsDb": -20.78,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.1,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "par",
+      "start": 12.9,
+      "end": 13.1,
+      "startFrame": 387,
+      "endFrame": 393,
+      "duration": 0.2,
+      "rmsDb": -14.86,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "company",
+      "start": 13.1,
+      "end": 13.6,
+      "startFrame": 393,
+      "endFrame": 408,
+      "duration": 0.5,
+      "rmsDb": -11.39,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ne",
+      "start": 13.6,
+      "end": 13.7,
+      "startFrame": 408,
+      "endFrame": 411,
+      "duration": 0.1,
+      "rmsDb": -11.96,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "private",
+      "start": 13.7,
+      "end": 14.3,
+      "startFrame": 411,
+      "endFrame": 429,
+      "duration": 0.6,
+      "rmsDb": -12.33,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "pre-IPO",
+      "start": 14.3,
+      "end": 14.6,
+      "startFrame": 429,
+      "endFrame": 438,
+      "duration": 0.3,
+      "rmsDb": -9.85,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "funding",
+      "start": 14.6,
+      "end": 14.9,
+      "startFrame": 438,
+      "endFrame": 447,
+      "duration": 0.3,
+      "rmsDb": -9.93,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "utha",
+      "start": 14.9,
+      "end": 15.3,
+      "startFrame": 447,
+      "endFrame": 459,
+      "duration": 0.4,
+      "rmsDb": -11.73,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "kar",
+      "start": 15.3,
+      "end": 15.8,
+      "startFrame": 459,
+      "endFrame": 474,
+      "duration": 0.5,
+      "rmsDb": -11.77,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "public",
+      "start": 15.8,
+      "end": 16.3,
+      "startFrame": 474,
+      "endFrame": 489,
+      "duration": 0.5,
+      "rmsDb": -8.73,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "debut",
+      "start": 16.3,
+      "end": 16.6,
+      "startFrame": 489,
+      "endFrame": 498,
+      "duration": 0.3,
+      "rmsDb": -8.73,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "2027",
+      "start": 16.6,
+      "end": 17.7,
+      "startFrame": 498,
+      "endFrame": 531,
+      "duration": 1.1,
+      "rmsDb": -11.43,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ke",
+      "start": 17.7,
+      "end": 17.8,
+      "startFrame": 531,
+      "endFrame": 534,
+      "duration": 0.1,
+      "rmsDb": -12.86,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "liye",
+      "start": 17.8,
+      "end": 17.9,
+      "startFrame": 534,
+      "endFrame": 537,
+      "duration": 0.1,
+      "rmsDb": -12.86,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "shift",
+      "start": 17.9,
+      "end": 18.1,
+      "startFrame": 537,
+      "endFrame": 543,
+      "duration": 0.2,
+      "rmsDb": -14.72,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "kar",
+      "start": 18.1,
+      "end": 18.2,
+      "startFrame": 543,
+      "endFrame": 546,
+      "duration": 0.1,
+      "rmsDb": -15.13,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "diya!",
+      "start": 18.2,
+      "end": 18.5,
+      "startFrame": 546,
+      "endFrame": 555,
+      "duration": 0.3,
+      "rmsDb": -14.05,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.1,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "word": "Wahin",
+      "start": 18.6,
+      "end": 18.8,
+      "startFrame": 558,
+      "endFrame": 564,
+      "duration": 0.2,
+      "rmsDb": -10.48,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "boAt",
+      "start": 18.8,
+      "end": 19.1,
+      "startFrame": 564,
+      "endFrame": 573,
+      "duration": 0.3,
+      "rmsDb": -9.5,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ne",
+      "start": 19.1,
+      "end": 19.4,
+      "startFrame": 573,
+      "endFrame": 582,
+      "duration": 0.3,
+      "rmsDb": -16.4,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.1,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "consumer",
+      "start": 19.5,
+      "end": 20.0,
+      "startFrame": 585,
+      "endFrame": 600,
+      "duration": 0.5,
+      "rmsDb": -11.76,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "hardware",
+      "start": 20.0,
+      "end": 20.3,
+      "startFrame": 600,
+      "endFrame": 609,
+      "duration": 0.3,
+      "rmsDb": -11.64,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "market",
+      "start": 20.3,
+      "end": 20.6,
+      "startFrame": 609,
+      "endFrame": 618,
+      "duration": 0.3,
+      "rmsDb": -12.4,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "mein",
+      "start": 20.6,
+      "end": 20.8,
+      "startFrame": 618,
+      "endFrame": 624,
+      "duration": 0.2,
+      "rmsDb": -12.68,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "sahi",
+      "start": 20.8,
+      "end": 21.1,
+      "startFrame": 624,
+      "endFrame": 633,
+      "duration": 0.3,
+      "rmsDb": -11.19,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "valuation",
+      "start": 21.1,
+      "end": 21.7,
+      "startFrame": 633,
+      "endFrame": 651,
+      "duration": 0.6,
+      "rmsDb": -10.59,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "na",
+      "start": 21.7,
+      "end": 21.8,
+      "startFrame": 651,
+      "endFrame": 654,
+      "duration": 0.1,
+      "rmsDb": -11.92,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "milne",
+      "start": 21.8,
+      "end": 22.1,
+      "startFrame": 654,
+      "endFrame": 663,
+      "duration": 0.3,
+      "rmsDb": -11.31,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "ki",
+      "start": 22.1,
+      "end": 22.2,
+      "startFrame": 663,
+      "endFrame": 666,
+      "duration": 0.1,
+      "rmsDb": -12.31,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "wajah",
+      "start": 22.2,
+      "end": 22.5,
+      "startFrame": 666,
+      "endFrame": 675,
+      "duration": 0.3,
+      "rmsDb": -12.31,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "se",
+      "start": 22.5,
+      "end": 22.7,
+      "startFrame": 675,
+      "endFrame": 681,
+      "duration": 0.2,
+      "rmsDb": -14.11,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "apna",
+      "start": 22.7,
+      "end": 23.2,
+      "startFrame": 681,
+      "endFrame": 696,
+      "duration": 0.5,
+      "rmsDb": -11.24,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "IPO",
+      "start": 23.2,
+      "end": 23.6,
+      "startFrame": 696,
+      "endFrame": 708,
+      "duration": 0.4,
+      "rmsDb": -9.85,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "hold",
+      "start": 23.6,
+      "end": 24.0,
+      "startFrame": 708,
+      "endFrame": 720,
+      "duration": 0.4,
+      "rmsDb": -11.66,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "par",
+      "start": 24.0,
+      "end": 24.1,
+      "startFrame": 720,
+      "endFrame": 723,
+      "duration": 0.1,
+      "rmsDb": -14.37,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "rakha",
+      "start": 24.1,
+      "end": 24.4,
+      "startFrame": 723,
+      "endFrame": 732,
+      "duration": 0.3,
+      "rmsDb": -19.0,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "hai.",
+      "start": 24.4,
+      "end": 24.5,
+      "startFrame": 732,
+      "endFrame": 735,
+      "duration": 0.1,
+      "rmsDb": -12.59,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "word": "Matlab",
+      "start": 24.5,
+      "end": 25.0,
+      "startFrame": 735,
+      "endFrame": 750,
+      "duration": 0.5,
+      "rmsDb": -9.63,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "har",
+      "start": 25.0,
+      "end": 25.5,
+      "startFrame": 750,
+      "endFrame": 765,
+      "duration": 0.5,
+      "rmsDb": -10.54,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "bada",
+      "start": 25.5,
+      "end": 25.8,
+      "startFrame": 765,
+      "endFrame": 774,
+      "duration": 0.3,
+      "rmsDb": -12.33,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "startup",
+      "start": 25.8,
+      "end": 26.3,
+      "startFrame": 774,
+      "endFrame": 789,
+      "duration": 0.5,
+      "rmsDb": -16.42,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.1,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "abhi",
+      "start": 26.4,
+      "end": 26.7,
+      "startFrame": 792,
+      "endFrame": 801,
+      "duration": 0.3,
+      "rmsDb": -12.89,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "market",
+      "start": 26.7,
+      "end": 27.1,
+      "startFrame": 801,
+      "endFrame": 813,
+      "duration": 0.4,
+      "rmsDb": -12.89,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "mein",
+      "start": 27.1,
+      "end": 27.2,
+      "startFrame": 813,
+      "endFrame": 816,
+      "duration": 0.1,
+      "rmsDb": -12.9,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "aane",
+      "start": 27.2,
+      "end": 27.4,
+      "startFrame": 816,
+      "endFrame": 822,
+      "duration": 0.2,
+      "rmsDb": -13.11,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "ki",
+      "start": 27.4,
+      "end": 27.5,
+      "startFrame": 822,
+      "endFrame": 825,
+      "duration": 0.1,
+      "rmsDb": -13.33,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "jaldi",
+      "start": 27.5,
+      "end": 27.7,
+      "startFrame": 825,
+      "endFrame": 831,
+      "duration": 0.2,
+      "rmsDb": -12.3,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "mein",
+      "start": 27.7,
+      "end": 27.8,
+      "startFrame": 831,
+      "endFrame": 834,
+      "duration": 0.1,
+      "rmsDb": -12.3,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "nahi",
+      "start": 27.8,
+      "end": 28.1,
+      "startFrame": 834,
+      "endFrame": 843,
+      "duration": 0.3,
+      "rmsDb": -14.27,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "hai!",
+      "start": 28.1,
+      "end": 28.4,
+      "startFrame": 843,
+      "endFrame": 852,
+      "duration": 0.3,
+      "rmsDb": -10.93,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": true
+    },
+    {
+      "word": "Yeh",
+      "start": 28.4,
+      "end": 28.7,
+      "startFrame": 852,
+      "endFrame": 861,
+      "duration": 0.3,
+      "rmsDb": -9.55,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "reel",
+      "start": 28.7,
+      "end": 28.9,
+      "startFrame": 861,
+      "endFrame": 867,
+      "duration": 0.2,
+      "rmsDb": -14.23,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "word": "save",
+      "start": 28.9,
+      "end": 29.2,
+      "startFrame": 867,
+      "endFrame": 876,
+      "duration": 0.3,
+      "rmsDb": -10.99,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "karo",
+      "start": 29.2,
+      "end": 29.6,
+      "startFrame": 876,
+      "endFrame": 888,
+      "duration": 0.4,
+      "rmsDb": -9.82,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "aur",
+      "start": 29.6,
+      "end": 30.1,
+      "startFrame": 888,
+      "endFrame": 903,
+      "duration": 0.5,
+      "rmsDb": -12.7,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "follow",
+      "start": 30.1,
+      "end": 30.5,
+      "startFrame": 903,
+      "endFrame": 915,
+      "duration": 0.4,
+      "rmsDb": -12.25,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "karo",
+      "start": 30.5,
+      "end": 30.8,
+      "startFrame": 915,
+      "endFrame": 924,
+      "duration": 0.3,
+      "rmsDb": -10.64,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "techwith",
+      "start": 30.8,
+      "end": 31.4,
+      "startFrame": 924,
+      "endFrame": 942,
+      "duration": 0.6,
+      "rmsDb": -10.73,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "word": "genz!",
+      "start": 31.4,
+      "end": 31.8,
+      "startFrame": 942,
+      "endFrame": 954,
+      "duration": 0.4,
+      "rmsDb": -11.58,
+      "pauseBefore": 0.0,
+      "pauseAfter": 0.35,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": true
+    }
+  ]
+}

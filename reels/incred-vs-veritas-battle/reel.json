@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "slug": "incred-vs-veritas-battle",
+    "title": "InCred vs Veritas — NBFC IPO Battle!",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Ek hi hafte mein do bade NBFC IPOs aa rahe hain — InCred Holdings aur Veritas Finance! Agar aapke paas sirf ek lot ke paise hain, toh kaunsa choose karoge? Ek taraf InCred Holdings hai, 1,494 crore ka issue aur sirf 130 rupaye ka share! Doosri taraf Veritas Finance hai, 1,184 crore ka issue aur 351 rupaye ka price band, jo MSME lending mein strong hai! Dono hi financial sector ke bade naam hain, par aapka vote kisko jaata hai — InCred ya Veritas? Comment mein likho aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/incred-vs-veritas-battle/voice.mp3",
+    "wordsFile": "reels/incred-vs-veritas-battle/words.json",
+    "durationSec": 33
+  },
+  "scenes": []
+}

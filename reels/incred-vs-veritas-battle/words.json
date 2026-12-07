@@ -1,0 +1,462 @@
+[
+  {
+    "word": "Ek",
+    "startSec": 0.1,
+    "endSec": 0.2
+  },
+  {
+    "word": "hi",
+    "startSec": 0.2,
+    "endSec": 0.4
+  },
+  {
+    "word": "hafte",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "mein",
+    "startSec": 0.7,
+    "endSec": 1
+  },
+  {
+    "word": "do",
+    "startSec": 1,
+    "endSec": 1.3
+  },
+  {
+    "word": "bade",
+    "startSec": 1.3,
+    "endSec": 1.6
+  },
+  {
+    "word": "NBFC",
+    "startSec": 1.6,
+    "endSec": 2.2
+  },
+  {
+    "word": "IPOs",
+    "startSec": 2.2,
+    "endSec": 2.5
+  },
+  {
+    "word": "aa",
+    "startSec": 2.5,
+    "endSec": 2.55
+  },
+  {
+    "word": "rahe",
+    "startSec": 2.5,
+    "endSec": 2.6
+  },
+  {
+    "word": "hain",
+    "startSec": 2.6,
+    "endSec": 2.73
+  },
+  {
+    "word": "—",
+    "startSec": 2.73,
+    "endSec": 2.8
+  },
+  {
+    "word": "InCred",
+    "startSec": 3.1,
+    "endSec": 3.6
+  },
+  {
+    "word": "Holdings",
+    "startSec": 3.6,
+    "endSec": 4.1
+  },
+  {
+    "word": "aur",
+    "startSec": 4.1,
+    "endSec": 4.4
+  },
+  {
+    "word": "Veritas",
+    "startSec": 4.4,
+    "endSec": 4.8
+  },
+  {
+    "word": "Finance!",
+    "startSec": 4.8,
+    "endSec": 5.4
+  },
+  {
+    "word": "Agar",
+    "startSec": 5.4,
+    "endSec": 5.7
+  },
+  {
+    "word": "aapke",
+    "startSec": 5.7,
+    "endSec": 5.9
+  },
+  {
+    "word": "paas",
+    "startSec": 5.9,
+    "endSec": 6.2
+  },
+  {
+    "word": "sirf",
+    "startSec": 6.2,
+    "endSec": 6.6
+  },
+  {
+    "word": "ek",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "lot",
+    "startSec": 6.8,
+    "endSec": 7
+  },
+  {
+    "word": "ke",
+    "startSec": 7,
+    "endSec": 7.2
+  },
+  {
+    "word": "paise",
+    "startSec": 7.2,
+    "endSec": 7.5
+  },
+  {
+    "word": "hain,",
+    "startSec": 7.5,
+    "endSec": 7.6
+  },
+  {
+    "word": "toh",
+    "startSec": 7.9,
+    "endSec": 8
+  },
+  {
+    "word": "kaunsa",
+    "startSec": 8,
+    "endSec": 8.4
+  },
+  {
+    "word": "choose",
+    "startSec": 8.4,
+    "endSec": 8.6
+  },
+  {
+    "word": "karoge?",
+    "startSec": 8.6,
+    "endSec": 9
+  },
+  {
+    "word": "Ek",
+    "startSec": 9.1,
+    "endSec": 9.2
+  },
+  {
+    "word": "taraf",
+    "startSec": 9.2,
+    "endSec": 9.5
+  },
+  {
+    "word": "InCred",
+    "startSec": 9.5,
+    "endSec": 9.9
+  },
+  {
+    "word": "Holdings",
+    "startSec": 9.9,
+    "endSec": 10.2
+  },
+  {
+    "word": "hai,",
+    "startSec": 10.2,
+    "endSec": 10.4
+  },
+  {
+    "word": "1,494",
+    "startSec": 10.6,
+    "endSec": 12.9
+  },
+  {
+    "word": "crore",
+    "startSec": 12.9,
+    "endSec": 13.2
+  },
+  {
+    "word": "ka",
+    "startSec": 13.2,
+    "endSec": 13.3
+  },
+  {
+    "word": "issue",
+    "startSec": 13.3,
+    "endSec": 13.7
+  },
+  {
+    "word": "aur",
+    "startSec": 13.7,
+    "endSec": 13.9
+  },
+  {
+    "word": "sirf",
+    "startSec": 13.9,
+    "endSec": 14.2
+  },
+  {
+    "word": "130",
+    "startSec": 14.2,
+    "endSec": 14.47
+  },
+  {
+    "word": "rupaye",
+    "startSec": 14.47,
+    "endSec": 15
+  },
+  {
+    "word": "ka",
+    "startSec": 15,
+    "endSec": 15.1
+  },
+  {
+    "word": "share!",
+    "startSec": 15.1,
+    "endSec": 15.4
+  },
+  {
+    "word": "Doosri",
+    "startSec": 15.7,
+    "endSec": 16.1
+  },
+  {
+    "word": "taraf",
+    "startSec": 16.1,
+    "endSec": 16.5
+  },
+  {
+    "word": "Veritas",
+    "startSec": 16.5,
+    "endSec": 16.9
+  },
+  {
+    "word": "Finance",
+    "startSec": 16.9,
+    "endSec": 17.3
+  },
+  {
+    "word": "hai,",
+    "startSec": 17.3,
+    "endSec": 17.4
+  },
+  {
+    "word": "1,184",
+    "startSec": 17.7,
+    "endSec": 19.8
+  },
+  {
+    "word": "crore",
+    "startSec": 19.8,
+    "endSec": 20
+  },
+  {
+    "word": "ka",
+    "startSec": 20,
+    "endSec": 20.1
+  },
+  {
+    "word": "issue",
+    "startSec": 20.1,
+    "endSec": 20.4
+  },
+  {
+    "word": "aur",
+    "startSec": 20.4,
+    "endSec": 20.8
+  },
+  {
+    "word": "351",
+    "startSec": 20.8,
+    "endSec": 21.17
+  },
+  {
+    "word": "rupaye",
+    "startSec": 21.17,
+    "endSec": 21.9
+  },
+  {
+    "word": "ka",
+    "startSec": 21.9,
+    "endSec": 22
+  },
+  {
+    "word": "price",
+    "startSec": 22,
+    "endSec": 22.3
+  },
+  {
+    "word": "band,",
+    "startSec": 22.3,
+    "endSec": 22.7
+  },
+  {
+    "word": "jo",
+    "startSec": 22.8,
+    "endSec": 23
+  },
+  {
+    "word": "MSME",
+    "startSec": 23,
+    "endSec": 23.5
+  },
+  {
+    "word": "lending",
+    "startSec": 23.5,
+    "endSec": 23.8
+  },
+  {
+    "word": "mein",
+    "startSec": 23.8,
+    "endSec": 23.9
+  },
+  {
+    "word": "strong",
+    "startSec": 23.9,
+    "endSec": 24.4
+  },
+  {
+    "word": "hai!",
+    "startSec": 24.4,
+    "endSec": 24.6
+  },
+  {
+    "word": "Dono",
+    "startSec": 24.8,
+    "endSec": 25.2
+  },
+  {
+    "word": "hi",
+    "startSec": 25.2,
+    "endSec": 25.4
+  },
+  {
+    "word": "financial",
+    "startSec": 25.4,
+    "endSec": 25.9
+  },
+  {
+    "word": "sector",
+    "startSec": 25.9,
+    "endSec": 26.2
+  },
+  {
+    "word": "ke",
+    "startSec": 26.2,
+    "endSec": 26.4
+  },
+  {
+    "word": "bade",
+    "startSec": 26.4,
+    "endSec": 26.7
+  },
+  {
+    "word": "naam",
+    "startSec": 26.7,
+    "endSec": 26.9
+  },
+  {
+    "word": "hain,",
+    "startSec": 26.9,
+    "endSec": 27.2
+  },
+  {
+    "word": "par",
+    "startSec": 27.2,
+    "endSec": 27.4
+  },
+  {
+    "word": "aapka",
+    "startSec": 27.4,
+    "endSec": 27.8
+  },
+  {
+    "word": "vote",
+    "startSec": 27.8,
+    "endSec": 27.9
+  },
+  {
+    "word": "kisko",
+    "startSec": 27.9,
+    "endSec": 28.1
+  },
+  {
+    "word": "jaata",
+    "startSec": 28.1,
+    "endSec": 28.4
+  },
+  {
+    "word": "hai",
+    "startSec": 28.4,
+    "endSec": 28.46
+  },
+  {
+    "word": "—",
+    "startSec": 28.46,
+    "endSec": 28.5
+  },
+  {
+    "word": "InCred",
+    "startSec": 28.6,
+    "endSec": 29.1
+  },
+  {
+    "word": "ya",
+    "startSec": 29.1,
+    "endSec": 29.2
+  },
+  {
+    "word": "Veritas?",
+    "startSec": 29.2,
+    "endSec": 29.7
+  },
+  {
+    "word": "Comment",
+    "startSec": 29.8,
+    "endSec": 30.1
+  },
+  {
+    "word": "mein",
+    "startSec": 30.1,
+    "endSec": 30.2
+  },
+  {
+    "word": "likho",
+    "startSec": 30.2,
+    "endSec": 30.6
+  },
+  {
+    "word": "aur",
+    "startSec": 30.6,
+    "endSec": 30.9
+  },
+  {
+    "word": "follow",
+    "startSec": 30.9,
+    "endSec": 31.2
+  },
+  {
+    "word": "karo",
+    "startSec": 31.2,
+    "endSec": 31.5
+  },
+  {
+    "word": "techwith",
+    "startSec": 31.5,
+    "endSec": 32
+  },
+  {
+    "word": "genz!",
+    "startSec": 32,
+    "endSec": 32.3
+  }
+]

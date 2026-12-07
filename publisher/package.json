@@ -1,0 +1,13 @@
+{
+  "name": "techwithgenz-yt-publisher",
+  "version": "1.0.0",
+  "description": "Local YouTube Shorts & Reels resumable uploader + server-side scheduler for Tech With GenZ",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/lint.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

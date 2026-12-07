@@ -1,0 +1,53 @@
+{
+  "genre": "FinTech / IPO Breakdown / Business Turnaround",
+  "tone": "Punchy, investigative, high-conviction Hinglish",
+  "emotionCurve": [
+    "0-6s: Skepticism & disbelief ('OYO kabhi profit mein nahi aayega')",
+    "6-14s: Surprise & momentum (PRISM gets SEBI approval, fast-track launch)",
+    "14-21s: Smart strategy reveal (6,650 Cr -> 3,350 Cr issue size cut in half)",
+    "21-29s: AHA / Trust peak (Zero OFS! Promoters not selling 1 rupee, 100% growth)",
+    "29-38s: Verdict & community tension (Listing day test + Apply poll + Follow)"
+  ],
+  "coreMessage": "OYO (PRISM) has turned profitable, got SEBI IPO approval, halved its issue size from 6,650 Cr to 3,350 Cr with zero OFS so 100% of funds go to growth—making listing day the real test.",
+  "entities": [
+    { "name": "OYO", "type": "brand", "role": "Consumer hospitality brand" },
+    { "name": "PRISM", "type": "company", "role": "OYO parent company" },
+    { "name": "SEBI", "type": "regulator", "role": "Market regulator approving IPO" },
+    { "name": "Promoters", "type": "stakeholder", "role": "Selling 0 shares (0 OFS)" },
+    { "name": "techwith genz", "type": "channel", "role": "Creator brand" }
+  ],
+  "numbers": [
+    { "value": "6,650 Cr", "meaning": "Original IPO issue size (before)" },
+    { "value": "3,350 Cr", "meaning": "Halved IPO issue size (after)" },
+    { "value": "50% Cut", "meaning": "Issue size aadha kar diya" },
+    { "value": "₹0 / 0%", "meaning": "Zero OFS (ek rupaye ka bhi OFS nahi)" },
+    { "value": "100%", "meaning": "Poora paisa growth mein lagega" }
+  ],
+  "actionsStates": [
+    "never profitable -> turnaround",
+    "SEBI approval granted (stamp)",
+    "fast-track launch (rocket)",
+    "issue size halved (scissors cut)",
+    "zero OFS (vault lock / 0% exit)",
+    "growth investment (rising bars)",
+    "listing day test (bell / scale)"
+  ],
+  "relationships": [
+    "Before vs After: 6,650 Cr vs 3,350 Cr",
+    "Parent -> Brand: PRISM -> OYO",
+    "Zero OFS -> 100% Growth (cause -> effect)"
+  ],
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "IPO & stock market discussion",
+    "text": "Educational only. Not investment advice."
+  },
+  "storyArchitecture": {
+    "hookType": "Contradiction + Shocking Turnaround ('OYO kabhi profit mein nahi aayega... par ab jo hua hai!')",
+    "openQuestion": "If everyone wrote off OYO, why is SEBI fast-tracking its IPO and why did OYO cut its own IPO size in half?",
+    "ahaPayoffTime": "22.5s - 28.0s (Zero OFS: Promoters apna ek bhi share nahi bech rahe, poora paisa growth mein lagega!)",
+    "sendMoment": "Last 25%: 'Kya aap OYO mein apply karoge? Comment mein batao' — prompts retail IPO friends to DM & debate.",
+    "saveMoment": "Recap / Listing Day Test card (Profitable + 3,350 Cr + 0 OFS) held >=1.2s in final 20%.",
+    "loopConnection": "Last frame echoes the OYO keycard/hotel motif from Frame 0."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "scannedReels": [
+    "lalbaba",
+    "oyo",
+    "oyo-prism-v2",
+    "phonepe",
+    "zeptoboat",
+    "refstyle"
+  ],
+  "bannedComponentNames": [
+    "OyoPrismReel",
+    "OyoPrismV2Reel",
+    "PhonePePauseReel",
+    "LalbabaEngineeringReel",
+    "ZeptoBoatReel",
+    "StickyTag",
+    "PriceCard",
+    "ChartCard",
+    "PieBar3D",
+    "GaugeMeter",
+    "OrderBookTower",
+    "ClientGrid",
+    "CompareRows",
+    "WarningSign",
+    "FollowButton"
+  ],
+  "bannedPalettes": [
+    "#C0CDC9 -> #E2E6E0 -> #CCD5D0 (refstyle sage-grey)",
+    "#ECE5D1 (refstyle cream paper)",
+    "#0a0f1e / #0f172a (dark navy glassmorphism)",
+    "Monochrome off-white / near-white (#F5F5F5, #FFFFFF)"
+  ],
+  "bannedFontPairs": [
+    "Inter + JetBrains Mono",
+    "Plus Jakarta Sans + Space Grotesk",
+    "Outfit + DM Sans"
+  ],
+  "bannedLayoutSignatures": [
+    "Left-hugging stack of rounded cards",
+    "15px voice waveform strip",
+    "Tilted cream paper caption card at bottom",
+    "Flat dashboard widgets without illustrated objects"
+  ],
+  "bannedBackgroundStyles": [
+    "Near-white flat background",
+    "Dark mode / black vignette",
+    "B-roll video background"
+  ],
+  "bannedHeroArchetypes": [
+    "Tiny pill + small card in corner",
+    "Plain text brand name without illustrated object"
+  ]
+}

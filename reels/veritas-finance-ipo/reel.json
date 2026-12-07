@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "slug": "veritas-finance-ipo",
+    "title": "Veritas Finance IPO — ₹1,184 Cr MSME Lending Play!",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "durationSec": 28,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "VERITAS FINANCE\n₹1,184 CR IPO!",
+    "coverBadge": "MSME LENDING",
+    "coverAlert": "NUMBERS > HYPE",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Chhote dukandaaron aur MSMEs ko loan dene wali company 1,184 crore rupaye ka IPO laa rahi hai — par kya Veritas Finance mein paisa banana aasaan hoga? Company ka price band 333 se 351 rupaye ke beech rakha gaya hai! Tier-2 aur Tier-3 cities mein credit demand badhne se aisi NBFCs ka loan book tezi se badhta hai, par asli khel asset quality aur NPA numbers par depend karta hai! Isliye sirf hype dekh kar nahi, numbers dekh kar apply karna! Apne IPO dost ko share karo aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/veritas-finance-ipo/voice.mp3",
+    "wordsFile": "reels/veritas-finance-ipo/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 7.5,
+      "caption": { "text": "MSME lending company ka ₹1,184 Cr IPO!", "tone": "amber" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MSME LENDING IPO",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "Chhote" }
+        },
+        {
+          "type": "BigNumber",
+          "value": "₹1,184 Cr",
+          "label": "Veritas Finance IPO",
+          "x": 540,
+          "y": 660,
+          "at": { "word": "1,184" }
+        },
+        {
+          "type": "Stamp",
+          "text": "MSME FOCUS",
+          "color": "green",
+          "tilt": -6,
+          "x": 540,
+          "y": 1000,
+          "at": { "word": "Veritas" }
+        }
+      ]
+    },
+    {
+      "id": "price-band",
+      "type": "refstyle",
+      "startSec": 7.5,
+      "endSec": 12.5,
+      "caption": { "text": "Price band ₹333 se ₹351 ke beech!", "tone": "teal" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PRICE BAND ₹333-351",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "price" }
+        },
+        {
+          "type": "PriceCard",
+          "label": "IPO Price Band",
+          "old": "₹333",
+          "new": "₹351",
+          "oldValue": 333,
+          "newValue": 351,
+          "currency": "₹",
+          "x": 540,
+          "y": 660,
+          "at": { "word": "333" }
+        },
+        {
+          "type": "Stamp",
+          "text": "NBFC PLAY",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 1000,
+          "at": { "word": "351" }
+        }
+      ]
+    },
+    {
+      "id": "loan-book-growth",
+      "type": "refstyle",
+      "startSec": 12.5,
+      "endSec": 17.5,
+      "caption": { "text": "Tier-2 & Tier-3 cities mein credit demand!", "tone": "blue" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CREDIT DEMAND BOOM",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "Tier-2" }
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            { "icon": "building", "text": "Tier-2 & Tier-3 Cities", "fill": "#EFF6FF", "color": "#1E3A8A" },
+            { "icon": "chart", "text": "Fast Loan Book Growth", "fill": "#DBEAFE", "color": "#1E40AF" }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": { "word": "credit" }
+        },
+        {
+          "type": "Stamp",
+          "text": "HIGH DEMAND",
+          "color": "amber",
+          "tilt": 4,
+          "x": 540,
+          "y": 980,
+          "at": { "word": "loan" }
+        }
+      ]
+    },
+    {
+      "id": "asset-quality-npa",
+      "type": "refstyle",
+      "startSec": 17.5,
+      "endSec": 23.5,
+      "caption": { "text": "Asli khel asset quality & NPA numbers!", "tone": "green" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ASLI KHEL: NPA",
+          "fill": "#DCFCE7",
+          "color": "#166534",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "asset" }
+        },
+        {
+          "type": "GaugeMeter",
+          "value": 72,
+          "label": "Asset Quality Check",
+          "x": 540,
+          "y": 650,
+          "at": { "word": "NPA" }
+        },
+        {
+          "type": "Stamp",
+          "text": "NUMBERS > HYPE",
+          "color": "green",
+          "tilt": -5,
+          "x": 540,
+          "y": 990,
+          "at": { "word": "numbers" }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "refstyle",
+      "startSec": 23.5,
+      "endSec": 28.10,
+      "caption": { "text": "Share karo & follow Tech With GenZ!", "tone": "amber" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH IPO DOST",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "share" }
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            { "icon": "poll", "text": "Poll: Asset Quality ya Hype?", "fill": "#FEF3C7", "color": "#92400E" },
+            { "icon": "chat", "text": "Apne IPO dost ko share karo!", "fill": "#FFFFFF", "color": "#0F172A" }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": { "word": "share" }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": { "word": "follow" }
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": { "word": "follow" }
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

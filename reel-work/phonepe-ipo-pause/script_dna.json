@@ -1,0 +1,57 @@
+{
+  "slug": "phonepe-ipo-pause",
+  "topic": "PhonePe IPO Pause",
+  "genre": "FinTech / Stock Market Explainer",
+  "tone": "Urgent, investigative, sharp, Hinglish creator",
+  "emotionCurve": ["curiosity", "shock", "revelation", "caution", "action"],
+  "coreMessage": "PhonePe paused its SEBI-approved 100% OFS IPO due to market volatility so Walmart, Microsoft, and Tiger Global can exit at the right valuation—teaching retail investors not to rush into every IPO.",
+  "openQuestion": "SEBI approval milne ke baad bhi PhonePe ne apna IPO launch kyun rok diya?",
+  "language": {
+    "primary": "Hinglish (Roman)",
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Plus Jakarta Sans"
+    }
+  },
+  "entities": [
+    { "name": "PhonePe", "type": "FinTech App", "word": "PhonePe", "visualIdentity": "Indigo-Violet fintech badge + custom UPI pulse SVG" },
+    { "name": "UPI", "type": "Payment Rail", "word": "UPI", "visualIdentity": "Teal-emerald instant transfer rail + QR scan vector" },
+    { "name": "SEBI", "type": "Regulator", "word": "SEBI", "visualIdentity": "Official emerald seal + APPROVED stamp" },
+    { "name": "Walmart", "type": "Investor", "word": "Walmart,", "visualIdentity": "Amber-blue spark badge + stake slice" },
+    { "name": "Microsoft", "type": "Investor", "word": "Microsoft", "visualIdentity": "4-quadrant geometric tile badge" },
+    { "name": "Tiger Global", "type": "Investor", "word": "Tiger", "visualIdentity": "Coral-gold geometric tiger crest" },
+    { "name": "TechWithGenZ", "type": "Channel", "word": "techwith", "visualIdentity": "Electric indigo follow pill + cursor" }
+  ],
+  "numbers": [
+    { "value": "100%", "label": "OFS (Offer For Sale)", "word": "100", "meaning": "100% existing investor exit, 0% fresh company capital" },
+    { "value": "1B+", "label": "Billion-Dollar Giants", "word": "billion-dollar", "meaning": "Scale of institutional investors waiting for timing" }
+  ],
+  "actions": [
+    { "action": "payment", "word": "payment", "effect": "UPI scan & coin transfer pulse" },
+    { "action": "approve", "word": "approve", "effect": "SEBI green stamp slam + screen shake" },
+    { "action": "pause / rok diya", "word": "rok", "effect": "Red-amber PAUSE button slam + freeze frame" },
+    { "action": "bech kar paisa nikaalenge", "word": "bech", "effect": "Cash-out arrow flow from PhonePe to investors" },
+    { "action": "volatility", "word": "volatility", "effect": "Jagged red/amber market chart + alert pulse" },
+    { "action": "pause (AHA)", "word": "pause", "effect": "Big valuation needle meter + pause lock" },
+    { "action": "wait", "word": "wait", "effect": "Hourglass / timing dial" },
+    { "action": "share & follow", "word": "share", "effect": "Share icon burst + FollowButton + Cursor click" }
+  ],
+  "relationships": [
+    "SEBI Approved vs Launch Paused (contrast)",
+    "100% OFS: Walmart + Microsoft + Tiger Global -> Cash Exit",
+    "Market Volatility -> Pause for Right Valuation (cause -> effect)",
+    "Billion-Dollar Giants Wait -> Retail Investors Don't Rush (lesson)"
+  ],
+  "riskyContent": {
+    "isRisky": true,
+    "category": "Finance / IPO",
+    "disclaimerText": "Educational only. Not SEBI-registered investment advice."
+  },
+  "ahaMoment": {
+    "word": "pause",
+    "timestampSec": 19.9,
+    "frame": 597,
+    "insight": "Company paused aggressive launch to protect valuation during volatility"
+  },
+  "ctaIntent": "Share with a FinTech friend & follow @techwith.genz"
+}

@@ -362,3 +362,43 @@ This repository also houses **`clip-engine/`**, a dedicated, isolated curation a
 ### 25. Minimum 30–40 Second Informative Runtime (All Future Reels) [USER MANDATE]
 
 - **Minimum Duration**: Every future reel MUST be **at least 30–40 seconds** long (~90–125 spoken words) so the viewer gets genuine, actionable information and context — never rush a reel into 18–22 seconds.
+
+
+---
+
+### 26. Universal Multi-Platform & SEBI-Safe Production Standard (IG + FB + YT Shorts) [USER MANDATE]
+
+Every reel is made **ONCE** and published **UNCHANGED** on Instagram, Facebook, and YouTube Shorts (same `.mp4`, same `social.json`). Never create per-platform variants.
+
+1. **One Universal Video (`9:16`, `1080x1920`, `30fps`, `H.264 + AAC`, `20–35s`)**:
+   - **Brand Text**: Always `"Tech With GenZ"` (no `@handle`, no platform name, no `"follow on Instagram/YouTube"`). Top watermark = `"Tech With GenZ"`, `FollowButton` = `"Follow Tech With GenZ"`.
+   - **Allowed CTAs**: `"Ye checklist apne dost ko bhejo"`, `"Aap kaunsa IPO explain karwana chahte ho? Comment karo"`. No `"link in bio"`, `"subscribe"`, or `"like and follow on IG"`.
+   - **Safe Canvas**: Keep all captions and text inside `y = 270..1250`.
+   - **Last 1.5s Disclaimer**: Small, readable on-screen line: `"Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."`
+   - **Source Line**: Every number on screen must carry a source line at least once (e.g., `"Source: RHP / NSE, [date]"`). Never show unverified numbers.
+
+2. **SEBI-Safe Content (Education Only — Never Advice)**:
+   - **BANNED** in voiceover, on-screen text, caption, title, hashtags, comments, filenames:
+     - `apply karo`, `mat karo apply`, `avoid`, `subscribe karo` (as advice), `buy`, `sell`, `hold`, `invest karo`, `target`, `listing gain pakka`, `double`, `multibagger`, `guaranteed`, `sure shot`, `safe IPO`, `best IPO`, `jackpot`, `"yeh IPO accha/bura hai"`, any verdict stamp (`AVOID` / `APPLY` / `BUY` / `SKIP`).
+     - GMP as a promise (`"GMP 80 hai, profit pakka"`). GMP may appear ONLY as: `"GMP ek unofficial grey-market number hai, iski koi guarantee nahi"` and never as a reason to act.
+     - Price/listing/return predictions, past-performance claims, affiliate/broker/demat links, referral codes, or attacking individuals.
+   - **REQUIRED REPLACEMENTS**:
+     - `"AVOID" / "APPLY"` pill ➔ `"RED FLAG" / "CHECKPOINT"` (fact + why it matters).
+     - Verdict card ➔ `"Checklist result: 2 of 3 checkpoints mein dikkat dikhi"` + `"Decision aapka, research aapki."`
+     - `"Apply karo?"` ➔ `"Apply karne se pehle ye 3 cheezein khud check karo."`
+     - `"Send to dost jo apply karta hai"` ➔ `"Ye checklist ek dost ko bhejo."`
+
+3. **One Packaging File (`reels/<slug>/social.json`)**:
+   - Output `reels/<slug>/social.json` with exact fields: `title` (`<= 100` chars, no banned words), `caption` (2–3 short Hinglish lines: hook, 2 facts, 1 question), `disclaimer`, `source_line`, `hashtags` (max 5, same everywhere), `pinned_comment`. No `@handles` or platform names inside `caption`.
+
+4. **Pre-Render & Post-Render Self-Check Gate**:
+   - Scan `voiceover.text`, all on-screen strings in `reel.json`, and `social.json` for BANNED words and `@handles`.
+   - Confirm last-frame disclaimer + source line exist, `title <= 100` chars, `<= 5` hashtags.
+   - Run `node scripts/validate-reel.mjs reels/<slug>/reel.json`, render MP4, then run `node scripts/lint-video.mjs out/<slug>.mp4`. Report PASS/FAIL for each check before delivering.
+
+
+---
+
+### 27. Lead Publisher & Scheduler Protocol (`publisher/PUBLISHING_RULES.md`) [USER MANDATE]
+
+- Whenever the user asks to publish or schedule reels on YouTube (or prepare them for Instagram/Facebook), the Agent acts as Lead Publisher and follows [publisher/PUBLISHING_RULES.md](publisher/PUBLISHING_RULES.md): SEBI-safe `lint.mjs` check, `containsSyntheticMedia: true`, custom thumbnail (`thumbnails.set`), topic-based playlist (`playlistItems.insert`), first comment (`commentThreads.insert`), and IST `publishAt` scheduling via `publisher/`.

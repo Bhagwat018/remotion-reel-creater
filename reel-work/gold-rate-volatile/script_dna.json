@@ -1,0 +1,28 @@
+{
+  "genre": "Personal Finance / Commodity Macro Explainer",
+  "tone": "Urgent, sharp, friendly, analytical",
+  "emotionCurve": ["shock (0-3s)", "relatable impact (3-8.6s)", "macro clarity (8.6-28.2s)", "AHA payoff (28.2-30.6s)", "share & loop CTA (30.6-39.0s)"],
+  "coreMessage": "Gold is swinging daily between US Fed rate pressure and strong institutional/ETF buying.",
+  "openQuestion": "Gold ₹1.75 lakh ke peak se itna kyun gira?",
+  "entities": [
+    { "name": "Gold Bullion", "visual": "Octagonal 24K Gold Bar + Price Drop", "color": "#D97706" },
+    { "name": "Shaadi & Investment", "visual": "Dual Split: Wedding Ring vs Portfolio Chart", "color": "#0F766E" },
+    { "name": "US Fed", "visual": "Federal Reserve Pillar Badge + Rate Dial", "color": "#DC2626" },
+    { "name": "US Dollar", "visual": "Strong Dollar Index Meter", "color": "#0F766E" },
+    { "name": "Central Banks", "visual": "Global Vaults + 321T Stack", "color": "#D97706" },
+    { "name": "Indian Gold ETFs", "visual": "Digital Paper Gold Vault + ₹49,399 Cr", "color": "#0F766E" }
+  ],
+  "numbers": [
+    { "value": "₹1.75 lakh", "meaning": "Early 2026 peak", "visual": "Peak-to-Dip Crash Chart" },
+    { "value": "₹1.28 lakh", "meaning": "Current 24K rate", "visual": "Live Spot Ticker" },
+    { "value": "0.25%", "meaning": "Expected US Fed rate hike", "visual": "Rate Hike Gauge" },
+    { "value": "321 tonne", "meaning": "Q3 central bank buying", "visual": "Stacked Gold Ingots" },
+    { "value": "₹49,399 crore", "meaning": "Indian Gold ETF inflows", "visual": "Rising Inflow Bar" }
+  ],
+  "actions": ["gira", "jhatka", "badhane", "pressure", "kharida", "jama", "inflow", "upar-neeche", "bhejo", "wait"],
+  "riskyContent": true,
+  "disclaimerWindow": "33.3s - 35.6s",
+  "ahaMoment": { "time": 29.4, "frame": 882, "word": "daily" },
+  "language": "Hinglish (Latin)",
+  "fonts": { "heading": "Syne", "body": "Plus Jakarta Sans" }
+}

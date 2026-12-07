@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "slug": "phonepe-ipo-pause",
+    "title": "PhonePe IPO — SEBI Approval Ke Baad Bhi Pause Kyun?",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "durationSec": 34,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "PHONEPE IPO\nWHY PAUSED?",
+    "coverBadge": "100% OFS ALERT",
+    "coverAlert": "LAUNCH ON HOLD",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Roz aap jis app se UPI payment karte ho, uska IPO SEBI se approve ho chuka hai — phir bhi PhonePe ne launch kyun rok diya? Sachai suno! PhonePe ka IPO poora 100 percent OFS hai — jahan Walmart, Microsoft aur Tiger Global jaise bade investors apna stake bech kar paisa nikaalenge! Par market mein volatility dekh kar company ne aggressive launch abhi pause kar diya taaki sahi valuation mil sake. Matlab jab billion-dollar giants bhi sahi timing ka wait karte hain, toh aapko bhi har IPO mein jaldi nahi karni chahiye! Apne FinTech dost ko share karo aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/phonepe-ipo-pause/voice.mp3",
+    "wordsFile": "reels/phonepe-ipo-pause/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 7.5,
+      "caption": { "text": "SEBI approval ke baad bhi IPO pause!", "tone": "amber" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PHONEPE IPO PAUSE",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "Roz" }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "smartphone",
+          "text": "UPI GIANT PAUSED",
+          "color": "#0F172A",
+          "x": 540,
+          "y": 680,
+          "at": { "word": "UPI" }
+        },
+        {
+          "type": "Stamp",
+          "text": "SEBI APPROVED",
+          "color": "green",
+          "tilt": -6,
+          "x": 540,
+          "y": 1000,
+          "at": { "word": "SEBI" }
+        }
+      ]
+    },
+    {
+      "id": "ofs-100",
+      "type": "refstyle",
+      "startSec": 7.5,
+      "endSec": 14.5,
+      "caption": { "text": "Poora 100% OFS — zero fresh issue!", "tone": "red" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "100% OFS ALERT",
+          "fill": "#FEE2E2",
+          "color": "#991B1B",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "Sachai" }
+        },
+        {
+          "type": "OfsSplitCard",
+          "freshPct": 0,
+          "ofsPct": 100,
+          "freshLabel": "Fresh Growth",
+          "ofsLabel": "Investor Exit",
+          "x": 540,
+          "y": 650,
+          "at": { "word": "100" }
+        },
+        {
+          "type": "Stamp",
+          "text": "PURE EXIT",
+          "color": "red",
+          "tilt": -5,
+          "x": 540,
+          "y": 990,
+          "at": { "word": "OFS" }
+        }
+      ]
+    },
+    {
+      "id": "investors-exit",
+      "type": "refstyle",
+      "startSec": 14.5,
+      "endSec": 20.5,
+      "caption": { "text": "Walmart, Microsoft, Tiger Global exit!", "tone": "blue" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BIG INVESTORS EXIT",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "Walmart" }
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            { "icon": "building", "text": "Walmart — Stake Sale", "fill": "#EFF6FF", "color": "#1E3A8A" },
+            { "icon": "building", "text": "Microsoft — Stake Sale", "fill": "#EFF6FF", "color": "#1E3A8A" },
+            { "icon": "building", "text": "Tiger Global — Stake Sale", "fill": "#EFF6FF", "color": "#1E3A8A" }
+          ],
+          "x": 540,
+          "y": 660,
+          "at": { "word": "Microsoft" }
+        },
+        {
+          "type": "Stamp",
+          "text": "CASH OUT",
+          "color": "amber",
+          "tilt": 4,
+          "x": 540,
+          "y": 1010,
+          "at": { "word": "paisa" }
+        }
+      ]
+    },
+    {
+      "id": "volatility-pause",
+      "type": "refstyle",
+      "startSec": 20.5,
+      "endSec": 27.0,
+      "caption": { "text": "Market volatility dekh kar launch pause", "tone": "teal" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MARKET VOLATILITY",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "volatility" }
+        },
+        {
+          "type": "GaugeMeter",
+          "value": 78,
+          "label": "Market Volatility",
+          "x": 540,
+          "y": 650,
+          "at": { "word": "pause" }
+        },
+        {
+          "type": "Stamp",
+          "text": "VALUATION WAIT",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 990,
+          "at": { "word": "valuation" }
+        }
+      ]
+    },
+    {
+      "id": "lesson-cta",
+      "type": "refstyle",
+      "startSec": 27.0,
+      "endSec": 33.51,
+      "caption": { "text": "Share karo & follow Tech With GenZ!", "tone": "amber" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "TIMING > HYPE",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "billion-dollar" }
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            { "icon": "poll", "text": "Poll: Timing ya Hype?", "fill": "#FEF3C7", "color": "#92400E" },
+            { "icon": "chat", "text": "Apne FinTech dost ko share karo!", "fill": "#FFFFFF", "color": "#0F172A" }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": { "word": "share" }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": { "word": "follow" }
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": { "word": "follow" }
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

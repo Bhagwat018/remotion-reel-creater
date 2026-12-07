@@ -1,0 +1,57 @@
+# Component Map — `phonepe-ipo-pause` (53 Unique Components)
+
+| # | Component | Shot | Trigger Frame | Keyword | Accent |
+|---|---|---|---|---|---|
+| 1 | `HookHeadlineBanner` | 1 | f0 | "Roz" | indigo |
+| 2 | `UpiTerminalCard` | 1 | f19 | "UPI" | teal |
+| 3 | `PaymentPulseRing` | 1 | f40 | "payment" | indigo |
+| 4 | `TapToPayBadge` | 1 | f55 | "ho," | amber |
+| 5 | `IpoFilingTicket` | 2 | f67 | "uska" | indigo |
+| 6 | `SebiSealEmblem` | 2 | f97 | "SEBI" | emerald |
+| 7 | `ApprovedStampSlam` | 2 | f112 | "approve" | emerald |
+| 8 | `GreenCheckBurst` | 2 | f130 | "chuka" | teal |
+| 9 | `FreezeFrameOverlay` | 3 | f151 | "phir" | amber |
+| 10 | `PhonePeBrandCard` | 3 | f163 | "PhonePe" | indigo |
+| 11 | `CuriosityQuestionBurst` | 3 | f193 | "kyun" | amber |
+| 12 | `PauseButtonSlam` | 3 | f199 | "rok" | crimson |
+| 13 | `TruthBannerTag` | 4 | f217 | "Sachai" | amber |
+| 14 | `SparkleAccent` | 4 | f247 | "PhonePe" | indigo |
+| 15 | `DonutShareRing` | 4 | f262 | "IPO" | teal |
+| 16 | `HundredPercentCounter` | 4 | f283 | "100" | crimson |
+| 17 | `OfsVsFreshMeter` | 5 | f289 | "percent" | crimson |
+| 18 | `ZeroFreshBadge` | 5 | f304 | "OFS" | amber |
+| 19 | `StakeSliceTag` | 5 | f325 | "jahan" | indigo |
+| 20 | `WalmartInvestorCard` | 5 | f334 | "Walmart," | indigo |
+| 21 | `MicrosoftInvestorCard` | 6 | f352 | "Microsoft" | teal |
+| 22 | `ConnectorArrow` | 6 | f370 | "aur" | amber |
+| 23 | `TigerGlobalCard` | 6 | f373 | "Tiger" | amber |
+| 24 | `InvestorCountPill` | 6 | f400 | "bade" | indigo |
+| 25 | `MidpointFlash` | 7 | f409 | "investors" | amber |
+| 26 | `CashOutFlowChain` | 7 | f451 | "bech" | crimson |
+| 27 | `RupeeCoinStream` | 7 | f463 | "paisa" | emerald |
+| 28 | `StakeExitBar` | 7 | f472 | "nikaalenge!" | crimson |
+| 29 | `RedWaveTag` | 8 | f493 | "Par" | amber |
+| 30 | `MarketAlertPulse` | 8 | f496 | "market" | crimson |
+| 31 | `VolatilityJaggedChart` | 8 | f514 | "volatility" | crimson |
+| 32 | `VolatilityGauge` | 8 | f532 | "dekh" | amber |
+| 33 | `TimingTag` | 9 | f556 | "ne" | indigo |
+| 34 | `PauseLockShield` | 9 | f574 | "launch" | teal |
+| 35 | `ValuationNeedleMeter` | 9 | f595 | "pause" | indigo |
+| 36 | `AhaBurstRing` | 9 | f610 | "kar" | amber |
+| 37 | `ValuationPriceTag` | 10 | f649 | "valuation" | emerald |
+| 38 | `TargetBullseye` | 10 | f664 | "mil" | teal |
+| 39 | `FairValueBar` | 10 | f670 | "sake." | indigo |
+| 40 | `RatioPill` | 10 | f688 | "Matlab" | amber |
+| 41 | `BillionDollarPillars` | 11 | f721 | "billion-dollar" | indigo |
+| 42 | `GiantCrownBadge` | 11 | f742 | "giants" | amber |
+| 43 | `TimingHourglassDial` | 11 | f766 | "timing" | teal |
+| 44 | `PatienceProgressBar` | 11 | f781 | "wait" | emerald |
+| 45 | `RetailShieldCard` | 12 | f814 | "aapko" | indigo |
+| 46 | `IpoChecklistPill` | 12 | f838 | "IPO" | teal |
+| 47 | `DontRushStamp` | 12 | f850 | "jaldi" | crimson |
+| 48 | `CautionArrow` | 12 | f859 | "nahi" | amber |
+| 49 | `ShareFriendBurst` | 13 | f922 | "share" | teal |
+| 50 | `TechWithGenZFollow` | 13 | f940 | "follow" | indigo |
+| 51 | `AnimatedCursorClick` | 13 | f958 | "techwith" | amber |
+| 52 | `DisclaimerStrip` | 13 | f968 | "genz!" | indigo |
+| 53 | `LoopBackRing` | 13 | f985 | "loop" | teal |

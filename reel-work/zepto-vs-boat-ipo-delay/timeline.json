@@ -1,0 +1,716 @@
+[
+  {
+    "word": "Zepto",
+    "start": 0.1,
+    "end": 0.6,
+    "startFrame": 3,
+    "endFrame": 18
+  },
+  {
+    "word": "aur",
+    "start": 0.6,
+    "end": 0.7,
+    "startFrame": 18,
+    "endFrame": 21
+  },
+  {
+    "word": "boAt",
+    "start": 0.7,
+    "end": 1.0,
+    "startFrame": 21,
+    "endFrame": 30
+  },
+  {
+    "word": "dono",
+    "start": 1.0,
+    "end": 1.4,
+    "startFrame": 30,
+    "endFrame": 42
+  },
+  {
+    "word": "ka",
+    "start": 1.4,
+    "end": 1.5,
+    "startFrame": 42,
+    "endFrame": 45
+  },
+  {
+    "word": "naam",
+    "start": 1.5,
+    "end": 1.7,
+    "startFrame": 45,
+    "endFrame": 51
+  },
+  {
+    "word": "sunte",
+    "start": 1.7,
+    "end": 1.9,
+    "startFrame": 51,
+    "endFrame": 57
+  },
+  {
+    "word": "hi",
+    "start": 1.9,
+    "end": 1.95,
+    "startFrame": 57,
+    "endFrame": 58
+  },
+  {
+    "word": "lagta",
+    "start": 1.95,
+    "end": 2.2,
+    "startFrame": 58,
+    "endFrame": 66
+  },
+  {
+    "word": "tha",
+    "start": 2.2,
+    "end": 2.3,
+    "startFrame": 66,
+    "endFrame": 69
+  },
+  {
+    "word": "inka",
+    "start": 2.3,
+    "end": 2.6,
+    "startFrame": 69,
+    "endFrame": 78
+  },
+  {
+    "word": "IPO",
+    "start": 2.6,
+    "end": 3.0,
+    "startFrame": 78,
+    "endFrame": 90
+  },
+  {
+    "word": "listing",
+    "start": 3.0,
+    "end": 3.3,
+    "startFrame": 90,
+    "endFrame": 99
+  },
+  {
+    "word": "day",
+    "start": 3.3,
+    "end": 3.5,
+    "startFrame": 99,
+    "endFrame": 105
+  },
+  {
+    "word": "pe",
+    "start": 3.5,
+    "end": 3.7,
+    "startFrame": 105,
+    "endFrame": 111
+  },
+  {
+    "word": "double",
+    "start": 3.7,
+    "end": 4.1,
+    "startFrame": 111,
+    "endFrame": 123
+  },
+  {
+    "word": "ho",
+    "start": 4.1,
+    "end": 4.15,
+    "startFrame": 123,
+    "endFrame": 125
+  },
+  {
+    "word": "jaayega",
+    "start": 4.15,
+    "end": 4.41,
+    "startFrame": 125,
+    "endFrame": 132
+  },
+  {
+    "word": "\u2014",
+    "start": 4.41,
+    "end": 4.5,
+    "startFrame": 132,
+    "endFrame": 135
+  },
+  {
+    "word": "phir",
+    "start": 5.0,
+    "end": 5.2,
+    "startFrame": 150,
+    "endFrame": 156
+  },
+  {
+    "word": "bhi",
+    "start": 5.2,
+    "end": 5.4,
+    "startFrame": 156,
+    "endFrame": 162
+  },
+  {
+    "word": "dono",
+    "start": 5.4,
+    "end": 5.9,
+    "startFrame": 162,
+    "endFrame": 177
+  },
+  {
+    "word": "ne",
+    "start": 5.9,
+    "end": 6.0,
+    "startFrame": 177,
+    "endFrame": 180
+  },
+  {
+    "word": "apna",
+    "start": 6.0,
+    "end": 6.3,
+    "startFrame": 180,
+    "endFrame": 189
+  },
+  {
+    "word": "launch",
+    "start": 6.3,
+    "end": 6.8,
+    "startFrame": 189,
+    "endFrame": 204
+  },
+  {
+    "word": "kyun",
+    "start": 6.8,
+    "end": 7.1,
+    "startFrame": 204,
+    "endFrame": 213
+  },
+  {
+    "word": "taal",
+    "start": 7.1,
+    "end": 7.2,
+    "startFrame": 213,
+    "endFrame": 216
+  },
+  {
+    "word": "diya?",
+    "start": 7.2,
+    "end": 7.6,
+    "startFrame": 216,
+    "endFrame": 228
+  },
+  {
+    "word": "Pehle",
+    "start": 7.6,
+    "end": 7.9,
+    "startFrame": 228,
+    "endFrame": 237
+  },
+  {
+    "word": "Zepto",
+    "start": 7.9,
+    "end": 8.2,
+    "startFrame": 237,
+    "endFrame": 246
+  },
+  {
+    "word": "ko",
+    "start": 8.2,
+    "end": 8.25,
+    "startFrame": 246,
+    "endFrame": 248
+  },
+  {
+    "word": "dekho:",
+    "start": 8.25,
+    "end": 8.4,
+    "startFrame": 248,
+    "endFrame": 252
+  },
+  {
+    "word": "8,010",
+    "start": 8.9,
+    "end": 9.9,
+    "startFrame": 267,
+    "endFrame": 297
+  },
+  {
+    "word": "crore",
+    "start": 9.9,
+    "end": 10.2,
+    "startFrame": 297,
+    "endFrame": 306
+  },
+  {
+    "word": "ke",
+    "start": 10.2,
+    "end": 10.4,
+    "startFrame": 306,
+    "endFrame": 312
+  },
+  {
+    "word": "fresh",
+    "start": 10.4,
+    "end": 10.7,
+    "startFrame": 312,
+    "endFrame": 321
+  },
+  {
+    "word": "issue",
+    "start": 10.7,
+    "end": 10.9,
+    "startFrame": 321,
+    "endFrame": 327
+  },
+  {
+    "word": "ko",
+    "start": 10.9,
+    "end": 11.1,
+    "startFrame": 327,
+    "endFrame": 333
+  },
+  {
+    "word": "SEBI",
+    "start": 11.1,
+    "end": 11.5,
+    "startFrame": 333,
+    "endFrame": 345
+  },
+  {
+    "word": "se",
+    "start": 11.5,
+    "end": 11.6,
+    "startFrame": 345,
+    "endFrame": 348
+  },
+  {
+    "word": "approval",
+    "start": 11.6,
+    "end": 12.0,
+    "startFrame": 348,
+    "endFrame": 360
+  },
+  {
+    "word": "mil",
+    "start": 12.0,
+    "end": 12.3,
+    "startFrame": 360,
+    "endFrame": 369
+  },
+  {
+    "word": "chuka",
+    "start": 12.3,
+    "end": 12.5,
+    "startFrame": 369,
+    "endFrame": 375
+  },
+  {
+    "word": "hai,",
+    "start": 12.5,
+    "end": 12.8,
+    "startFrame": 375,
+    "endFrame": 384
+  },
+  {
+    "word": "par",
+    "start": 12.9,
+    "end": 13.1,
+    "startFrame": 387,
+    "endFrame": 393
+  },
+  {
+    "word": "company",
+    "start": 13.1,
+    "end": 13.6,
+    "startFrame": 393,
+    "endFrame": 408
+  },
+  {
+    "word": "ne",
+    "start": 13.6,
+    "end": 13.7,
+    "startFrame": 408,
+    "endFrame": 411
+  },
+  {
+    "word": "private",
+    "start": 13.7,
+    "end": 14.3,
+    "startFrame": 411,
+    "endFrame": 429
+  },
+  {
+    "word": "pre-IPO",
+    "start": 14.3,
+    "end": 14.6,
+    "startFrame": 429,
+    "endFrame": 438
+  },
+  {
+    "word": "funding",
+    "start": 14.6,
+    "end": 14.9,
+    "startFrame": 438,
+    "endFrame": 447
+  },
+  {
+    "word": "utha",
+    "start": 14.9,
+    "end": 15.3,
+    "startFrame": 447,
+    "endFrame": 459
+  },
+  {
+    "word": "kar",
+    "start": 15.3,
+    "end": 15.8,
+    "startFrame": 459,
+    "endFrame": 474
+  },
+  {
+    "word": "public",
+    "start": 15.8,
+    "end": 16.3,
+    "startFrame": 474,
+    "endFrame": 489
+  },
+  {
+    "word": "debut",
+    "start": 16.3,
+    "end": 16.6,
+    "startFrame": 489,
+    "endFrame": 498
+  },
+  {
+    "word": "2027",
+    "start": 16.6,
+    "end": 17.7,
+    "startFrame": 498,
+    "endFrame": 531
+  },
+  {
+    "word": "ke",
+    "start": 17.7,
+    "end": 17.8,
+    "startFrame": 531,
+    "endFrame": 534
+  },
+  {
+    "word": "liye",
+    "start": 17.8,
+    "end": 17.9,
+    "startFrame": 534,
+    "endFrame": 537
+  },
+  {
+    "word": "shift",
+    "start": 17.9,
+    "end": 18.1,
+    "startFrame": 537,
+    "endFrame": 543
+  },
+  {
+    "word": "kar",
+    "start": 18.1,
+    "end": 18.2,
+    "startFrame": 543,
+    "endFrame": 546
+  },
+  {
+    "word": "diya!",
+    "start": 18.2,
+    "end": 18.5,
+    "startFrame": 546,
+    "endFrame": 555
+  },
+  {
+    "word": "Wahin",
+    "start": 18.6,
+    "end": 18.8,
+    "startFrame": 558,
+    "endFrame": 564
+  },
+  {
+    "word": "boAt",
+    "start": 18.8,
+    "end": 19.1,
+    "startFrame": 564,
+    "endFrame": 573
+  },
+  {
+    "word": "ne",
+    "start": 19.1,
+    "end": 19.4,
+    "startFrame": 573,
+    "endFrame": 582
+  },
+  {
+    "word": "consumer",
+    "start": 19.5,
+    "end": 20.0,
+    "startFrame": 585,
+    "endFrame": 600
+  },
+  {
+    "word": "hardware",
+    "start": 20.0,
+    "end": 20.3,
+    "startFrame": 600,
+    "endFrame": 609
+  },
+  {
+    "word": "market",
+    "start": 20.3,
+    "end": 20.6,
+    "startFrame": 609,
+    "endFrame": 618
+  },
+  {
+    "word": "mein",
+    "start": 20.6,
+    "end": 20.8,
+    "startFrame": 618,
+    "endFrame": 624
+  },
+  {
+    "word": "sahi",
+    "start": 20.8,
+    "end": 21.1,
+    "startFrame": 624,
+    "endFrame": 633
+  },
+  {
+    "word": "valuation",
+    "start": 21.1,
+    "end": 21.7,
+    "startFrame": 633,
+    "endFrame": 651
+  },
+  {
+    "word": "na",
+    "start": 21.7,
+    "end": 21.8,
+    "startFrame": 651,
+    "endFrame": 654
+  },
+  {
+    "word": "milne",
+    "start": 21.8,
+    "end": 22.1,
+    "startFrame": 654,
+    "endFrame": 663
+  },
+  {
+    "word": "ki",
+    "start": 22.1,
+    "end": 22.2,
+    "startFrame": 663,
+    "endFrame": 666
+  },
+  {
+    "word": "wajah",
+    "start": 22.2,
+    "end": 22.5,
+    "startFrame": 666,
+    "endFrame": 675
+  },
+  {
+    "word": "se",
+    "start": 22.5,
+    "end": 22.7,
+    "startFrame": 675,
+    "endFrame": 681
+  },
+  {
+    "word": "apna",
+    "start": 22.7,
+    "end": 23.2,
+    "startFrame": 681,
+    "endFrame": 696
+  },
+  {
+    "word": "IPO",
+    "start": 23.2,
+    "end": 23.6,
+    "startFrame": 696,
+    "endFrame": 708
+  },
+  {
+    "word": "hold",
+    "start": 23.6,
+    "end": 24.0,
+    "startFrame": 708,
+    "endFrame": 720
+  },
+  {
+    "word": "par",
+    "start": 24.0,
+    "end": 24.1,
+    "startFrame": 720,
+    "endFrame": 723
+  },
+  {
+    "word": "rakha",
+    "start": 24.1,
+    "end": 24.4,
+    "startFrame": 723,
+    "endFrame": 732
+  },
+  {
+    "word": "hai.",
+    "start": 24.4,
+    "end": 24.5,
+    "startFrame": 732,
+    "endFrame": 735
+  },
+  {
+    "word": "Matlab",
+    "start": 24.5,
+    "end": 25.0,
+    "startFrame": 735,
+    "endFrame": 750
+  },
+  {
+    "word": "har",
+    "start": 25.0,
+    "end": 25.5,
+    "startFrame": 750,
+    "endFrame": 765
+  },
+  {
+    "word": "bada",
+    "start": 25.5,
+    "end": 25.8,
+    "startFrame": 765,
+    "endFrame": 774
+  },
+  {
+    "word": "startup",
+    "start": 25.8,
+    "end": 26.3,
+    "startFrame": 774,
+    "endFrame": 789
+  },
+  {
+    "word": "abhi",
+    "start": 26.4,
+    "end": 26.7,
+    "startFrame": 792,
+    "endFrame": 801
+  },
+  {
+    "word": "market",
+    "start": 26.7,
+    "end": 27.1,
+    "startFrame": 801,
+    "endFrame": 813
+  },
+  {
+    "word": "mein",
+    "start": 27.1,
+    "end": 27.2,
+    "startFrame": 813,
+    "endFrame": 816
+  },
+  {
+    "word": "aane",
+    "start": 27.2,
+    "end": 27.4,
+    "startFrame": 816,
+    "endFrame": 822
+  },
+  {
+    "word": "ki",
+    "start": 27.4,
+    "end": 27.5,
+    "startFrame": 822,
+    "endFrame": 825
+  },
+  {
+    "word": "jaldi",
+    "start": 27.5,
+    "end": 27.7,
+    "startFrame": 825,
+    "endFrame": 831
+  },
+  {
+    "word": "mein",
+    "start": 27.7,
+    "end": 27.8,
+    "startFrame": 831,
+    "endFrame": 834
+  },
+  {
+    "word": "nahi",
+    "start": 27.8,
+    "end": 28.1,
+    "startFrame": 834,
+    "endFrame": 843
+  },
+  {
+    "word": "hai!",
+    "start": 28.1,
+    "end": 28.4,
+    "startFrame": 843,
+    "endFrame": 852
+  },
+  {
+    "word": "Yeh",
+    "start": 28.4,
+    "end": 28.7,
+    "startFrame": 852,
+    "endFrame": 861
+  },
+  {
+    "word": "reel",
+    "start": 28.7,
+    "end": 28.9,
+    "startFrame": 861,
+    "endFrame": 867
+  },
+  {
+    "word": "save",
+    "start": 28.9,
+    "end": 29.2,
+    "startFrame": 867,
+    "endFrame": 876
+  },
+  {
+    "word": "karo",
+    "start": 29.2,
+    "end": 29.6,
+    "startFrame": 876,
+    "endFrame": 888
+  },
+  {
+    "word": "aur",
+    "start": 29.6,
+    "end": 30.1,
+    "startFrame": 888,
+    "endFrame": 903
+  },
+  {
+    "word": "follow",
+    "start": 30.1,
+    "end": 30.5,
+    "startFrame": 903,
+    "endFrame": 915
+  },
+  {
+    "word": "karo",
+    "start": 30.5,
+    "end": 30.8,
+    "startFrame": 915,
+    "endFrame": 924
+  },
+  {
+    "word": "techwith",
+    "start": 30.8,
+    "end": 31.4,
+    "startFrame": 924,
+    "endFrame": 942
+  },
+  {
+    "word": "genz!",
+    "start": 31.4,
+    "end": 31.8,
+    "startFrame": 942,
+    "endFrame": 954
+  }
+]

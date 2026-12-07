@@ -1,0 +1,44 @@
+[
+  {
+    "keyword": "Zepto",
+    "triggerFrame": 1,
+    "timeSec": 0.1,
+    "component": "ZeptoCard",
+    "anim": "slide-left"
+  },
+  {
+    "keyword": "boAt",
+    "triggerFrame": 19,
+    "timeSec": 0.7,
+    "component": "BoatCard",
+    "anim": "slide-right"
+  },
+  {
+    "keyword": "8,010",
+    "triggerFrame": 265,
+    "timeSec": 8.9,
+    "component": "ZeptoIssueCounter",
+    "anim": "count-0-to-8010"
+  },
+  {
+    "keyword": "2027",
+    "triggerFrame": 496,
+    "timeSec": 16.6,
+    "component": "DebutShiftCard",
+    "anim": "flip-2026-to-2027"
+  },
+  {
+    "keyword": "hold",
+    "triggerFrame": 706,
+    "timeSec": 23.6,
+    "component": "BoatHoldCard",
+    "anim": "pause-pop"
+  },
+  {
+    "keyword": "follow",
+    "triggerFrame": 901,
+    "timeSec": 30.1,
+    "component": "FollowTechGenZBtn",
+    "anim": "pulse-pop"
+  }
+]

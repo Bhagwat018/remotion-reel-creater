@@ -225,5 +225,9 @@ MP3
 with proper reseach
 ok make two very intersting and viral voiceover not the mp3
 
-FOR MP$
-make a proper viral Reel wiht the new componeta most engaging compoents as per the scitpt
+FOR MP4
+make a proper viral Reel wiht the new componeta most engaging compoents as per the scitpt best compoents as per scipt purni videos ke componets matt use kroo plz and alos share me the caption wiht the video
+
+publish this reel on the Youtube .... wiht the help of the out local [publisher](directory;file:///Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/publisher) tool
+
+schedule this reel at the 7 at evening today on the youtube

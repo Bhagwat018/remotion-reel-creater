@@ -2,6 +2,15 @@ import React from "react";
 import { CalculateMetadataFunction, Composition, Still } from "remotion";
 import { Reel, ReelProps } from "./Reel";
 import { CoverThumbnail } from "./components/CoverThumbnail";
+import { LalbabaEngineeringReel } from "./custom/lalbaba/LalbabaEngineeringReel";
+import { OyoPrismReel } from "./custom/oyo/OyoPrismReel";
+import { OyoPrismV2Reel } from "./custom/oyo-prism-v2/OyoPrismV2Reel";
+import { OyoPrismV3Reel } from "./custom/oyo-prism-v3/OyoPrismV3Reel";
+import { PhonePePauseReel } from "./custom/phonepe/PhonePePauseReel";
+import { PhonePeIpoPauseV2Reel } from "./custom/phonepe-v2/PhonePeIpoPauseV2Reel";
+import { ZeptoBoatReel } from "./custom/zeptoboat/ZeptoBoatReel";
+import { ZeptoVsBoatV2Reel } from "./custom/zepto-vs-boat-v2/ZeptoVsBoatV2Reel";
+import { GoldRateVolatileReel } from "./custom/gold-rate-volatile/GoldRateVolatileReel";
 import { theme } from "./theme/theme";
 import { computeReelDurationInFrames, resolveSceneTimings } from "./lib/timing";
 
@@ -90,6 +99,78 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={defaultFallbackProps}
         width={theme.layout.width}
         height={theme.layout.height}
+      />
+      <Composition
+        id="LalbabaEngineeringReel"
+        component={LalbabaEngineeringReel}
+        durationInFrames={864}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OyoPrismReel"
+        component={OyoPrismReel}
+        durationInFrames={1133}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OyoPrismV2Reel"
+        component={OyoPrismV2Reel}
+        durationInFrames={1145}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OyoPrismV3Reel"
+        component={OyoPrismV3Reel}
+        durationInFrames={1146}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PhonePePauseReel"
+        component={PhonePePauseReel}
+        durationInFrames={1005}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ZeptoBoatReel"
+        component={ZeptoBoatReel}
+        durationInFrames={976}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PhonePeIpoPauseV2Reel"
+        component={PhonePeIpoPauseV2Reel}
+        durationInFrames={1014}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ZeptoVsBoatV2Reel"
+        component={ZeptoVsBoatV2Reel}
+        durationInFrames={987}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GoldRateVolatile"
+        component={GoldRateVolatileReel}
+        durationInFrames={1170}
+        fps={30}
+        width={1080}
+        height={1920}
       />
     </>
   );

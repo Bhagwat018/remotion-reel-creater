@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tech With GenZ — YouTube Shorts Publisher</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --ink:#f8fafc; --muted:#94a3b8; --accent:#22c55e; --warn:#f59e0b; --err:#ef4444; --border:#334155; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); padding:20px; }
+    .wrap { max-width: 920px; margin: 0 auto; display:grid; gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; }
+    .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; }
+    .chip { padding:6px 12px; border-radius:999px; font-size:13px; font-weight:600; background:#334155; }
+    .chip.ok { background:#14532d; color:#86efac; }
+    .chip.warn { background:#78350f; color:#fde68a; }
+    .banner { background:#78350f; color:#fef3c7; padding:12px 16px; border-radius:10px; font-weight:700; display:none; }
+    label { display:block; font-size:13px; color:var(--muted); margin:10px 0 6px; font-weight:600; }
+    input, select, textarea { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:var(--ink); font-size:14px; }
+    textarea { min-height:130px; resize:vertical; }
+    button { background:var(--accent); color:#052e16; border:0; padding:11px 18px; border-radius:8px; font-weight:700; cursor:pointer; font-size:14px; }
+    button:disabled { opacity:0.45; cursor:not-allowed; }
+    button.sec { background:#334155; color:var(--ink); }
+    .drop { border:2px dashed var(--border); border-radius:10px; padding:14px; text-align:center; color:var(--muted); margin-top:10px; cursor:pointer; }
+    .lint-err { color:#fca5a5; font-size:13px; margin:4px 0; }
+    .lint-warn { color:#fde68a; font-size:13px; margin:4px 0; }
+    .lint-ok { color:#86efac; font-size:13px; font-weight:600; }
+    table { width:100%; border-collapse:collapse; font-size:13px; margin-top:8px; }
+    th, td { text-align:left; padding:8px; border-bottom:1px solid var(--border); }
+    a { color:#60a5fa; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card row">
+      <div>
+        <h2 style="margin:0">Tech With GenZ — YouTube Publisher</h2>
+        <div style="font-size:12px;color:var(--muted);margin-top:4px">Account chooser mein brand channel 'Tech With GenZ' chuno, personal nahi.</div>
+      </div>
+      <div class="row">
+        <span id="authChip" class="chip">Checking...</span>
+        <span id="mockChip" class="chip">...</span>
+        <button id="connectBtn" class="sec" onclick="location.href='/auth/start'">Google se connect karo</button>
+      </div>
+    </div>
+
+    <div id="mockBanner" class="banner">MOCK MODE: asli upload nahi hua (credentials/client_secret.json missing)</div>
+
+    <div class="card">
+      <label>1. Reel Chuno (.mp4)</label>
+      <select id="reelSelect"></select>
+      <div id="videoWarn" class="lint-warn"></div>
+      <div class="drop" id="dropZone">Yahan .mp4 drag-and-drop karo ya click karke upload karo (uploads/ mein save hoga)</div>
+      <input type="file" id="fileInput" accept=".mp4" style="display:none" />
+
+      <label>2. Title <span id="titleCount">(0/100)</span></label>
+      <input id="titleInput" maxlength="120" placeholder="Topic + Number (<= 100 chars)" />
+
+      <label>3. Description (Caption + Source + SEBI Disclaimer + Hashtags)</label>
+      <textarea id="descInput"></textarea>
+
+      <label>4. Tags (comma separated, bina # ke)</label>
+      <input id="tagsInput" value="IPO, ShareMarket, StockMarketIndia, Hinglish, Shorts" />
+
+      <label>5. Publish Mode</label>
+      <div class="row" style="justify-content:flex-start;gap:18px;margin-bottom:8px">
+        <label style="display:flex;align-items:center;gap:6px;margin:0;color:var(--ink);cursor:pointer">
+          <input type="radio" name="pubMode" value="schedule" checked style="width:auto" /> Schedule Later (IST)
+        </label>
+        <label style="display:flex;align-items:center;gap:6px;margin:0;color:var(--ink);cursor:pointer">
+          <input type="radio" name="pubMode" value="now" style="width:auto" /> Direct Publish Now (Public)
+        </label>
+      </div>
+      <div id="scheduleTimeWrap">
+        <input type="datetime-local" id="timeInput" />
+        <div id="istPreview" style="font-size:13px;color:var(--muted);margin-top:6px"></div>
+      </div>
+
+      <div style="margin-top:14px;padding:12px;background:#0f172a;border-radius:8px;border:1px solid var(--border)">
+        <div style="font-size:13px;font-weight:700;margin-bottom:6px">Compliance Lint</div>
+        <div id="lintBox"></div>
+      </div>
+
+      <label>6. Custom Thumbnail (Optional, 9:16 .jpg/.png — channel phone-verified hona chahiye)</label>
+      <input type="file" id="thumbInput" accept=".jpg,.jpeg,.png" />
+      <div id="thumbStatus" style="font-size:12px;color:var(--muted);margin-top:4px"></div>
+
+      <label style="display:flex;align-items:center;gap:8px;color:var(--ink);margin-top:14px;cursor:pointer">
+        <input type="checkbox" id="aiBox" checked style="width:auto" />
+        AI / Synthetic Media Disclosure (Voiceover / Visuals — monetization safe)
+      </label>
+
+      <label style="display:flex;align-items:center;gap:8px;color:var(--ink);margin-top:10px;cursor:pointer">
+        <input type="checkbox" id="confirmBox" style="width:auto" />
+        Maine reel dekh li hai aur compliance theek hai
+      </label>
+
+      <div class="row" style="margin-top:14px">
+        <button id="scheduleBtn" disabled>YouTube par Schedule karo</button>
+        <span id="statusMsg" style="font-size:13px"></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0 0 8px">Scheduled Jobs</h3>
+      <table>
+        <thead><tr><th>Time (IST)</th><th>Reel</th><th>Title</th><th>Status</th><th>Link / Error</th></tr></thead>
+        <tbody id="jobsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let lintOk = false;
+let timeOk = false;
+let minLeadMinutes = 20;
+let reelsData = [];
+let uploadedThumbId = "";
+
+async function api(url, opts = {}) {
+  const headers = { ...(opts.headers || {}) };
+  if (opts.method === "POST") headers["X-Publisher"] = "1";
+  const res = await fetch(url, { ...opts, headers });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || "Request failed");
+  return data;
+}
+
+async function init() {
+  const st = await api("/api/status");
+  minLeadMinutes = st.config.minLeadMinutes || 20;
+  $("authChip").textContent = st.authorized ? "Google Connected" : "Not Connected";
+  $("authChip").className = "chip " + (st.authorized ? "ok" : "warn");
+  $("mockChip").textContent = st.mock ? "Mock Mode ON" : "Live Mode";
+  $("mockChip").className = "chip " + (st.mock ? "warn" : "ok");
+  if (st.mock) $("mockBanner").style.display = "block";
+  await loadReels();
+  await loadJobs();
+  setDefaultTime();
+  runLint();
+}
+
+function setDefaultTime() {
+  const d = new Date(Date.now() + (minLeadMinutes + 10) * 60000);
+  const ist = new Date(d.getTime() + 330 * 60000);
+  $("timeInput").value = ist.toISOString().slice(0, 16);
+  updateTimePreview();
+}
+
+function updateTimePreview() {
+  const val = $("timeInput").value;
+  if (!val) { timeOk = false; $("istPreview").textContent = ""; return; }
+  const ms = Date.parse(val + "+05:30");
+  timeOk = !isNaN(ms) && ms >= Date.now() + minLeadMinutes * 60000;
+  $("istPreview").textContent = timeOk
+    ? "Publish: " + new Date(ms).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST"
+    : `Kam se kam ${minLeadMinutes} min aage ka IST time chuno`;
+  updateBtn();
+}
+
+async function loadReels() {
+  const data = await api("/api/reels");
+  reelsData = data.reels || [];
+  $("reelSelect").innerHTML = reelsData.map((r) => `<option value="${r.id}">${r.name} (${r.sizeMB} MB)</option>`).join("");
+  if (reelsData.length) await onReelChange();
+}
+
+async function onReelChange() {
+  const id = $("reelSelect").value;
+  const item = reelsData.find((r) => r.id === id);
+  $("videoWarn").textContent = item?.warnings?.join(" | ") || "";
+  if (!item) return;
+  const social = await api("/api/social?name=" + encodeURIComponent(item.name));
+  if (social.title) $("titleInput").value = social.title;
+  if (social.caption) {
+    const tagsStr = (social.hashtags || []).join(" ");
+    $("descInput").value = [social.caption, social.source_line, social.disclaimer, tagsStr].filter(Boolean).join("\n\n");
+    $("tagsInput").value = (social.hashtags || []).map((t) => t.replace(/^#/, "")).join(", ");
+  }
+  runLint();
+}
+
+async function runLint() {
+  const title = $("titleInput").value;
+  $("titleCount").textContent = `(${title.length}/100)`;
+  const res = await api("/api/lint", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ title, description: $("descInput").value, tags: $("tagsInput").value })
+  });
+  lintOk = res.ok;
+  let html = "";
+  if (res.ok) html += `<div class="lint-ok">Compliance OK</div>`;
+  for (const e of res.errors) html += `<div class="lint-err">❌ ${e}</div>`;
+  for (const w of res.warnings) html += `<div class="lint-warn">⚠️ ${w}</div>`;
+  $("lintBox").innerHTML = html;
+  updateBtn();
+}
+
+function getPubMode() {
+  return document.querySelector('input[name="pubMode"]:checked')?.value || "schedule";
+}
+
+function updateBtn() {
+  const mode = getPubMode();
+  $("scheduleTimeWrap").style.display = mode === "now" ? "none" : "block";
+  $("scheduleBtn").textContent = mode === "now" ? "YouTube par Direct Publish Now karo" : "YouTube par Schedule karo";
+  const readyTime = mode === "now" ? true : timeOk;
+  $("scheduleBtn").disabled = !(lintOk && readyTime && $("confirmBox").checked && $("reelSelect").value);
+}
+
+async function loadJobs() {
+  const data = await api("/api/jobs");
+  $("jobsBody").innerHTML = (data.jobs || []).map((j) => `
+    <tr>
+      <td>${j.publishAtIst || ""}</td>
+      <td>${j.file}</td>
+      <td>${j.title}</td>
+      <td>${j.status}</td>
+      <td>${j.studioUrl ? `<a href="${j.studioUrl}" target="_blank">Studio</a>` : (j.error || "")}</td>
+    </tr>`).join("");
+}
+
+$("reelSelect").onchange = onReelChange;
+$("titleInput").oninput = runLint;
+$("descInput").oninput = runLint;
+$("tagsInput").oninput = runLint;
+$("timeInput").oninput = updateTimePreview;
+$("confirmBox").onchange = updateBtn;
+document.querySelectorAll('input[name="pubMode"]').forEach((r) => (r.onchange = updateBtn));
+
+$("dropZone").onclick = () => $("fileInput").click();
+$("fileInput").onchange = async (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  await api("/api/upload?name=" + encodeURIComponent(f.name), { method: "POST", body: f });
+  await loadReels();
+};
+
+$("thumbInput").onchange = async (e) => {
+  const f = e.target.files[0];
+  if (!f) { uploadedThumbId = ""; $("thumbStatus").textContent = ""; return; }
+  $("thumbStatus").textContent = "Uploading thumbnail...";
+  const res = await api("/api/upload-thumb?name=" + encodeURIComponent(f.name), { method: "POST", body: f });
+  uploadedThumbId = res.id;
+  $("thumbStatus").textContent = "✅ Thumbnail ready: " + res.name;
+};
+
+$("scheduleBtn").onclick = async () => {
+  $("scheduleBtn").disabled = true;
+  $("statusMsg").textContent = "Uploading & scheduling...";
+  try {
+    const res = await api("/api/schedule", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        file: $("reelSelect").value,
+        title: $("titleInput").value,
+        description: $("descInput").value,
+        tags: $("tagsInput").value,
+        publishAtLocal: $("timeInput").value,
+        mode: getPubMode(),
+        containsSyntheticMedia: $("aiBox").checked,
+        thumbnail: uploadedThumbId
+      })
+    });
+    $("statusMsg").textContent = res.message;
+    await loadJobs();
+  } catch (err) {
+    $("statusMsg").textContent = "❌ " + err.message;
+    await loadJobs();
+  }
+  updateBtn();
+};
+
+init();
+</script>
+</body>
+</html>
