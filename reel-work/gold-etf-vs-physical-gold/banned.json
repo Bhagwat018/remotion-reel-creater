@@ -1,0 +1,26 @@
+{
+  "bannedPalettes": [
+    "dark-navy-05080f",
+    "sage-grey-C0CDC9-E2E6E0-ECE5D1"
+  ],
+  "bannedFontPairs": [
+    "Plus Jakarta Sans + Inter",
+    "Syne + Inter",
+    "Unbounded + DM Sans"
+  ],
+  "bannedLayoutSignatures": [
+    "small-pill + big-white-card + small-pill + caption"
+  ],
+  "bannedComponents": [
+    "StickyTag",
+    "PriceCard",
+    "ChartCard",
+    "PieBar3D",
+    "GaugeMeter",
+    "OrderBookTower",
+    "ClientGrid",
+    "CompareRows",
+    "WarningSign",
+    "SpeakingAvatar"
+  ]
+}

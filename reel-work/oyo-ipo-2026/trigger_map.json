@@ -1,0 +1,272 @@
+[
+  {
+    "shot": 1,
+    "keyword": "10",
+    "triggerFrame": 0,
+    "component": "ArrowChainFlow",
+    "secondaryComponent": "OyoBrandWordmark",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 2,
+    "keyword": "OYO",
+    "triggerFrame": 51,
+    "component": "BadgePillTag",
+    "secondaryComponent": "PeakTag10B",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 3,
+    "keyword": "11",
+    "triggerFrame": 117,
+    "component": "CalendarDec11Flip",
+    "secondaryComponent": "Profit994Bar",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 4,
+    "keyword": "ka",
+    "triggerFrame": 177,
+    "component": "CandleChartMini",
+    "secondaryComponent": "ProgressRailTop",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 5,
+    "keyword": "SoftBank",
+    "triggerFrame": 246,
+    "component": "CaptionBar",
+    "secondaryComponent": "PulseAlertDot",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 6,
+    "keyword": "bhi",
+    "triggerFrame": 321,
+    "component": "CoinStack3D",
+    "secondaryComponent": "RiteshFounderBadge",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 7,
+    "keyword": "Pura",
+    "triggerFrame": 386,
+    "component": "CoreProfitTruthLens",
+    "secondaryComponent": "Rupee2512Meter",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 8,
+    "keyword": "naye",
+    "triggerFrame": 431,
+    "component": "CornerBracketFrame",
+    "secondaryComponent": "Rupee3350Counter",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 9,
+    "keyword": "Ismein",
+    "triggerFrame": 500,
+    "component": "DebtChainBreak",
+    "secondaryComponent": "SastiArrowDown",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 10,
+    "keyword": "ka",
+    "triggerFrame": 580,
+    "component": "DeferredTaxStamp",
+    "secondaryComponent": "ShareMintPress",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 11,
+    "keyword": "Matlab",
+    "triggerFrame": 651,
+    "component": "DisclaimerStrip",
+    "secondaryComponent": "ShimmerDivider",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 12,
+    "keyword": "loan",
+    "triggerFrame": 709,
+    "component": "DiscountPercentRing",
+    "secondaryComponent": "SingaporeMapPin",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 13,
+    "keyword": "Pichle",
+    "triggerFrame": 768,
+    "component": "DonutShare75",
+    "secondaryComponent": "SoftBankEntityCard",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 14,
+    "keyword": "994",
+    "triggerFrame": 822,
+    "component": "EducationShield",
+    "secondaryComponent": "SparkleAccent",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 15,
+    "keyword": "Par",
+    "triggerFrame": 904,
+    "component": "ExpansionVsLoanScale",
+    "secondaryComponent": "SplitVsBadge",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 16,
+    "keyword": "ka",
+    "triggerFrame": 968,
+    "component": "FloatingGridBg",
+    "secondaryComponent": "StarburstHighlight",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 17,
+    "keyword": "Matlab",
+    "triggerFrame": 1051,
+    "component": "FollowCursorTap",
+    "secondaryComponent": "TaxCredit678Tag",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 18,
+    "keyword": "isse",
+    "triggerFrame": 1124,
+    "component": "ForwardPaperPlane",
+    "secondaryComponent": "TechwithGenzCta",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 19,
+    "keyword": "Isiliye",
+    "triggerFrame": 1176,
+    "component": "FreshIssueVault",
+    "secondaryComponent": "TickerTapeStrip",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 20,
+    "keyword": "70",
+    "triggerFrame": 1248,
+    "component": "Fy26GrowthSpark",
+    "secondaryComponent": "Valuation70CutBadge",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 21,
+    "keyword": "Ye",
+    "triggerFrame": 1323,
+    "component": "IpoBellRinger",
+    "secondaryComponent": "ValuationDropMeter",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 22,
+    "keyword": "koi",
+    "triggerFrame": 1378,
+    "component": "IpoRadarPulse",
+    "secondaryComponent": "VoiceReactiveOrb",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 23,
+    "keyword": "Aapko",
+    "triggerFrame": 1456,
+    "component": "KineticHeadlineBlock",
+    "secondaryComponent": "WatermarkMotif",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 24,
+    "keyword": "Ye",
+    "triggerFrame": 1538,
+    "component": "LoanRepayGauge",
+    "secondaryComponent": "WaveformStrip",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 25,
+    "keyword": "jo",
+    "triggerFrame": 1596,
+    "component": "LoopArrowConnector",
+    "secondaryComponent": "ZeroOfsLock",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 26,
+    "keyword": "Aise",
+    "triggerFrame": 1664,
+    "component": "NoAdviceStamp",
+    "secondaryComponent": "ArrowChainFlow",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  },
+  {
+    "shot": 27,
+    "keyword": "liye",
+    "triggerFrame": 1710,
+    "component": "OpenQuestionBubble",
+    "secondaryComponent": "BadgePillTag",
+    "enterAnim": "spring_pop",
+    "idleAnim": "float_y",
+    "exitAnim": "fade_scale"
+  }
+]

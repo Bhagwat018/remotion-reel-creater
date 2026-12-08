@@ -44,6 +44,14 @@ Score 1-10: hook strength, clarity for a 16-year-old, tension, specificity, rhyt
 4. Word count and estimated duration
 5. Short list of anything you removed because it could not be verified
 
+# STEP 3: ULTRA-SIMPLE VERSION (AUTO-CHAIN)
+
+Immediately after generating the script above, run it through the `SimpleVoiceover.md` rules:
+- Rewrite the FINAL VOICEOVER SCRIPT into ultra-simple, everyday Hinglish ("rojana life wali bhasha") so even an elderly person understands it in one listen.
+- Replace jargon with plain daily words (`banayi`, `tax`, `saal ka kharch`, `jankari`, `salah`), keep every verified number/fact unchanged, keep sentences short (max 10–12 words), and keep `techwith genz!` phonetic.
+- Output:
+6. **ULTRA-SIMPLE VOICEOVER SCRIPT** (clean text only, ready for TTS) + word count & estimated duration
+
 # INPUT
 
 Topic: {{TOPIC}}

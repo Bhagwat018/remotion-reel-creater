@@ -1,0 +1,320 @@
+[
+  {
+    "keyword": "Atomberg",
+    "triggerFrame": 0,
+    "component": "AtombergBrandBadge",
+    "shot": 1
+  },
+  {
+    "keyword": "IPO",
+    "triggerFrame": 4,
+    "component": "HookQuestionBanner",
+    "shot": 1
+  },
+  {
+    "keyword": "paisa",
+    "triggerFrame": 28,
+    "component": "SpinningBldcFan",
+    "shot": 1
+  },
+  {
+    "keyword": "kisko",
+    "triggerFrame": 37,
+    "component": "MoneyFlowArrow",
+    "shot": 1
+  },
+  {
+    "keyword": "11",
+    "triggerFrame": 58,
+    "component": "IpoCalendarCard",
+    "shot": 2
+  },
+  {
+    "keyword": "December",
+    "triggerFrame": 67,
+    "component": "MainboardExchangeTag",
+    "shot": 2
+  },
+  {
+    "keyword": "mainboard",
+    "triggerFrame": 97,
+    "component": "CountdownPulseRing",
+    "shot": 2
+  },
+  {
+    "keyword": "khul",
+    "triggerFrame": 115,
+    "component": "MarketOpenBellBadge",
+    "shot": 2
+  },
+  {
+    "keyword": "price",
+    "triggerFrame": 150,
+    "component": "PriceBandRangeSlider",
+    "shot": 3
+  },
+  {
+    "keyword": "120",
+    "triggerFrame": 148,
+    "component": "MinPriceTag",
+    "shot": 3
+  },
+  {
+    "keyword": "127",
+    "triggerFrame": 166,
+    "component": "MaxPriceTag",
+    "shot": 3
+  },
+  {
+    "keyword": "rupaye",
+    "triggerFrame": 184,
+    "component": "RupeeCoinStack",
+    "shot": 3
+  },
+  {
+    "keyword": "Total",
+    "triggerFrame": 220,
+    "component": "IssueSizeHeaderPill",
+    "shot": 4
+  },
+  {
+    "keyword": "1,329.57",
+    "triggerFrame": 220,
+    "component": "IssueSizeVaultCounter",
+    "shot": 4
+  },
+  {
+    "keyword": "crore",
+    "triggerFrame": 298,
+    "component": "ScaleComparisonBar",
+    "shot": 4
+  },
+  {
+    "keyword": "rupaye",
+    "triggerFrame": 301,
+    "component": "CroreBadge",
+    "shot": 4
+  },
+  {
+    "keyword": "Ismein",
+    "triggerFrame": 310,
+    "component": "OfsHeaderTag",
+    "shot": 5
+  },
+  {
+    "keyword": "904.57",
+    "triggerFrame": 322,
+    "component": "OfsAmountCounter",
+    "shot": 5
+  },
+  {
+    "keyword": "Offer",
+    "triggerFrame": 370,
+    "component": "OfsSplitDonut",
+    "shot": 5
+  },
+  {
+    "keyword": "Sale",
+    "triggerFrame": 385,
+    "component": "InvestorExitTag",
+    "shot": 5
+  },
+  {
+    "keyword": "68",
+    "triggerFrame": 424,
+    "component": "SixtyEightPercentMeter",
+    "shot": 6
+  },
+  {
+    "keyword": "paisa",
+    "triggerFrame": 454,
+    "component": "OutflowArrowChain",
+    "shot": 6
+  },
+  {
+    "keyword": "purane",
+    "triggerFrame": 460,
+    "component": "EarlyInvestorIcon",
+    "shot": 6
+  },
+  {
+    "keyword": "investors",
+    "triggerFrame": 472,
+    "component": "WarningPulseBadge",
+    "shot": 6
+  },
+  {
+    "keyword": "FY26",
+    "triggerFrame": 499,
+    "component": "Fy26Badge",
+    "shot": 7
+  },
+  {
+    "keyword": "revenue",
+    "triggerFrame": 535,
+    "component": "RevenueHeaderPill",
+    "shot": 7
+  },
+  {
+    "keyword": "1,293.77",
+    "triggerFrame": 544,
+    "component": "RevenueGrowthChart",
+    "shot": 7
+  },
+  {
+    "keyword": "hua",
+    "triggerFrame": 601,
+    "component": "UpwardTrendArrow",
+    "shot": 7
+  },
+  {
+    "keyword": "Lekin",
+    "triggerFrame": 610,
+    "component": "ContrastPivotBadge",
+    "shot": 8
+  },
+  {
+    "keyword": "loss",
+    "triggerFrame": 628,
+    "component": "NetLossRedAlertCard",
+    "shot": 8
+  },
+  {
+    "keyword": "148.88",
+    "triggerFrame": 646,
+    "component": "LossBarDrop",
+    "shot": 8
+  },
+  {
+    "keyword": "pahunch",
+    "triggerFrame": 694,
+    "component": "AlertTrianglePulse",
+    "shot": 8
+  },
+  {
+    "keyword": "growth",
+    "triggerFrame": 730,
+    "component": "GrowthHeaderPill",
+    "shot": 9
+  },
+  {
+    "keyword": "425",
+    "triggerFrame": 748,
+    "component": "FreshIssueMiniVault",
+    "shot": 9
+  },
+  {
+    "keyword": "crore",
+    "triggerFrame": 763,
+    "component": "GrowthAllocationPills",
+    "shot": 9
+  },
+  {
+    "keyword": "milenge",
+    "triggerFrame": 772,
+    "component": "RatioBadge",
+    "shot": 9
+  },
+  {
+    "keyword": "zyada",
+    "triggerFrame": 808,
+    "component": "ExitVsGrowthScale",
+    "shot": 10
+  },
+  {
+    "keyword": "investors",
+    "triggerFrame": 829,
+    "component": "InvestorPocketIcon",
+    "shot": 10
+  },
+  {
+    "keyword": "exit",
+    "triggerFrame": 850,
+    "component": "AhaExitStampSlam",
+    "shot": 10
+  },
+  {
+    "keyword": "ja",
+    "triggerFrame": 865,
+    "component": "BurstSparkles",
+    "shot": 10
+  },
+  {
+    "keyword": "dost",
+    "triggerFrame": 889,
+    "component": "FriendAvatarBubble",
+    "shot": 11
+  },
+  {
+    "keyword": "bhejo",
+    "triggerFrame": 898,
+    "component": "SharePaperPlaneCard",
+    "shot": 11
+  },
+  {
+    "keyword": "brand",
+    "triggerFrame": 919,
+    "component": "BrandVsNumbersTag",
+    "shot": 11
+  },
+  {
+    "keyword": "IPO",
+    "triggerFrame": 949,
+    "component": "ChecklistMiniCard",
+    "shot": 11
+  },
+  {
+    "keyword": "educational",
+    "triggerFrame": 997,
+    "component": "EducationalShieldBadge",
+    "shot": 12
+  },
+  {
+    "keyword": "jaankari",
+    "triggerFrame": 1012,
+    "component": "DisclaimerStripCard",
+    "shot": 12
+  },
+  {
+    "keyword": "advice",
+    "triggerFrame": 1045,
+    "component": "NoAdviceCross",
+    "shot": 12
+  },
+  {
+    "keyword": "opinion",
+    "triggerFrame": 1090,
+    "component": "CommentPromptBubble",
+    "shot": 13
+  },
+  {
+    "keyword": "comment",
+    "triggerFrame": 1111,
+    "component": "OpinionPollChips",
+    "shot": 13
+  },
+  {
+    "keyword": "karein",
+    "triggerFrame": 1120,
+    "component": "TypingCursorIcon",
+    "shot": 13
+  },
+  {
+    "keyword": "follow",
+    "triggerFrame": 1140,
+    "component": "FollowTechWithGenzPill",
+    "shot": 14
+  },
+  {
+    "keyword": "techwith",
+    "triggerFrame": 1153,
+    "component": "AnimatedCursorClick",
+    "shot": 14
+  },
+  {
+    "keyword": "genz!",
+    "triggerFrame": 1168,
+    "component": "LoopBackArrow",
+    "shot": 14
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "banned_components": [
+    "StickyTag",
+    "PriceCard",
+    "ChartCard",
+    "LineChart",
+    "PieBar3D",
+    "GaugeMeter",
+    "OrderBookTower",
+    "ClientGrid",
+    "CompareRows",
+    "WarningSign",
+    "Stamp",
+    "HeroGlyph",
+    "FollowButton",
+    "Cursor"
+  ],
+  "banned_palettes": [
+    "#C0CDC9 -> #E2E6E0 -> #CCD5D0",
+    "rgba(10, 15, 30, 0.96)"
+  ],
+  "banned_fonts": [
+    "Plus Jakarta Sans + Inter",
+    "Space Grotesk + DM Sans"
+  ],
+  "banned_layouts": [
+    "small pill + big white card + small pill + caption",
+    "single center column"
+  ],
+  "banned_transitions": [
+    "consecutive identical transitions"
+  ]
+}

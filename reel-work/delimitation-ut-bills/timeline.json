@@ -1,0 +1,986 @@
+[
+  {
+    "index": 0,
+    "word": "Do",
+    "start": 0.1,
+    "end": 0.21,
+    "startFrame": 3,
+    "endFrame": 6
+  },
+  {
+    "index": 1,
+    "word": "hazaar",
+    "start": 0.21,
+    "end": 0.55,
+    "startFrame": 6,
+    "endFrame": 17
+  },
+  {
+    "index": 2,
+    "word": "chhabbis",
+    "start": 0.55,
+    "end": 1,
+    "startFrame": 17,
+    "endFrame": 30
+  },
+  {
+    "index": 3,
+    "word": "ke",
+    "start": 1,
+    "end": 1.1,
+    "startFrame": 30,
+    "endFrame": 33
+  },
+  {
+    "index": 4,
+    "word": "baad",
+    "start": 1.1,
+    "end": 1.5,
+    "startFrame": 33,
+    "endFrame": 45
+  },
+  {
+    "index": 5,
+    "word": "Bharat",
+    "start": 1.5,
+    "end": 1.8,
+    "startFrame": 45,
+    "endFrame": 54
+  },
+  {
+    "index": 6,
+    "word": "ke",
+    "start": 1.8,
+    "end": 1.9,
+    "startFrame": 54,
+    "endFrame": 57
+  },
+  {
+    "index": 7,
+    "word": "chunaav",
+    "start": 1.9,
+    "end": 2.3,
+    "startFrame": 57,
+    "endFrame": 69
+  },
+  {
+    "index": 8,
+    "word": "ki",
+    "start": 2.3,
+    "end": 2.4,
+    "startFrame": 69,
+    "endFrame": 72
+  },
+  {
+    "index": 9,
+    "word": "seats",
+    "start": 2.4,
+    "end": 2.8,
+    "startFrame": 72,
+    "endFrame": 84
+  },
+  {
+    "index": 10,
+    "word": "badal",
+    "start": 2.8,
+    "end": 3.1,
+    "startFrame": 84,
+    "endFrame": 93
+  },
+  {
+    "index": 11,
+    "word": "sakti",
+    "start": 3.1,
+    "end": 3.4,
+    "startFrame": 93,
+    "endFrame": 102
+  },
+  {
+    "index": 12,
+    "word": "hain!",
+    "start": 3.4,
+    "end": 3.6,
+    "startFrame": 102,
+    "endFrame": 108
+  },
+  {
+    "index": 13,
+    "word": "Aaj",
+    "start": 4,
+    "end": 4.2,
+    "startFrame": 120,
+    "endFrame": 126
+  },
+  {
+    "index": 14,
+    "word": "bhi",
+    "start": 4.2,
+    "end": 4.5,
+    "startFrame": 126,
+    "endFrame": 135
+  },
+  {
+    "index": 15,
+    "word": "paanch",
+    "start": 4.5,
+    "end": 4.89,
+    "startFrame": 135,
+    "endFrame": 147
+  },
+  {
+    "index": 16,
+    "word": "sau",
+    "start": 4.89,
+    "end": 5.08,
+    "startFrame": 147,
+    "endFrame": 152
+  },
+  {
+    "index": 17,
+    "word": "tentalis",
+    "start": 5.08,
+    "end": 5.6,
+    "startFrame": 152,
+    "endFrame": 168
+  },
+  {
+    "index": 18,
+    "word": "seats",
+    "start": 5.6,
+    "end": 5.9,
+    "startFrame": 168,
+    "endFrame": 177
+  },
+  {
+    "index": 19,
+    "word": "purani",
+    "start": 5.9,
+    "end": 6.4,
+    "startFrame": 177,
+    "endFrame": 192
+  },
+  {
+    "index": 20,
+    "word": "ginti",
+    "start": 6.4,
+    "end": 6.7,
+    "startFrame": 192,
+    "endFrame": 201
+  },
+  {
+    "index": 21,
+    "word": "par",
+    "start": 6.7,
+    "end": 6.8,
+    "startFrame": 201,
+    "endFrame": 204
+  },
+  {
+    "index": 22,
+    "word": "ruki",
+    "start": 6.8,
+    "end": 7.1,
+    "startFrame": 204,
+    "endFrame": 213
+  },
+  {
+    "index": 23,
+    "word": "hui",
+    "start": 7.1,
+    "end": 7.2,
+    "startFrame": 213,
+    "endFrame": 216
+  },
+  {
+    "index": 24,
+    "word": "hain.",
+    "start": 7.2,
+    "end": 7.4,
+    "startFrame": 216,
+    "endFrame": 222
+  },
+  {
+    "index": 25,
+    "word": "Unnees",
+    "start": 7.4,
+    "end": 7.82,
+    "startFrame": 222,
+    "endFrame": 235
+  },
+  {
+    "index": 26,
+    "word": "sau",
+    "start": 7.82,
+    "end": 8.04,
+    "startFrame": 235,
+    "endFrame": 241
+  },
+  {
+    "index": 27,
+    "word": "ikhattar",
+    "start": 8.04,
+    "end": 8.6,
+    "startFrame": 241,
+    "endFrame": 258
+  },
+  {
+    "index": 28,
+    "word": "ki",
+    "start": 8.6,
+    "end": 8.7,
+    "startFrame": 258,
+    "endFrame": 261
+  },
+  {
+    "index": 29,
+    "word": "aabadi",
+    "start": 8.7,
+    "end": 9.1,
+    "startFrame": 261,
+    "endFrame": 273
+  },
+  {
+    "index": 30,
+    "word": "par",
+    "start": 9.1,
+    "end": 9.4,
+    "startFrame": 273,
+    "endFrame": 282
+  },
+  {
+    "index": 31,
+    "word": "in",
+    "start": 9.4,
+    "end": 9.6,
+    "startFrame": 282,
+    "endFrame": 288
+  },
+  {
+    "index": 32,
+    "word": "seats",
+    "start": 9.6,
+    "end": 9.8,
+    "startFrame": 288,
+    "endFrame": 294
+  },
+  {
+    "index": 33,
+    "word": "ko",
+    "start": 9.8,
+    "end": 9.9,
+    "startFrame": 294,
+    "endFrame": 297
+  },
+  {
+    "index": 34,
+    "word": "roka",
+    "start": 9.9,
+    "end": 10.2,
+    "startFrame": 297,
+    "endFrame": 306
+  },
+  {
+    "index": 35,
+    "word": "gaya",
+    "start": 10.2,
+    "end": 10.4,
+    "startFrame": 306,
+    "endFrame": 312
+  },
+  {
+    "index": 36,
+    "word": "tha.",
+    "start": 10.4,
+    "end": 10.6,
+    "startFrame": 312,
+    "endFrame": 318
+  },
+  {
+    "index": 37,
+    "word": "Ab",
+    "start": 10.7,
+    "end": 11,
+    "startFrame": 321,
+    "endFrame": 330
+  },
+  {
+    "index": 38,
+    "word": "naye",
+    "start": 11,
+    "end": 11.3,
+    "startFrame": 330,
+    "endFrame": 339
+  },
+  {
+    "index": 39,
+    "word": "kanoon",
+    "start": 11.3,
+    "end": 11.6,
+    "startFrame": 339,
+    "endFrame": 348
+  },
+  {
+    "index": 40,
+    "word": "se",
+    "start": 11.6,
+    "end": 11.8,
+    "startFrame": 348,
+    "endFrame": 354
+  },
+  {
+    "index": 41,
+    "word": "aabadi",
+    "start": 11.8,
+    "end": 12.3,
+    "startFrame": 354,
+    "endFrame": 369
+  },
+  {
+    "index": 42,
+    "word": "ke",
+    "start": 12.3,
+    "end": 12.4,
+    "startFrame": 369,
+    "endFrame": 372
+  },
+  {
+    "index": 43,
+    "word": "hisaab",
+    "start": 12.4,
+    "end": 12.7,
+    "startFrame": 372,
+    "endFrame": 381
+  },
+  {
+    "index": 44,
+    "word": "se",
+    "start": 12.7,
+    "end": 13.1,
+    "startFrame": 381,
+    "endFrame": 393
+  },
+  {
+    "index": 45,
+    "word": "nayi",
+    "start": 13.1,
+    "end": 13.5,
+    "startFrame": 393,
+    "endFrame": 405
+  },
+  {
+    "index": 46,
+    "word": "seats",
+    "start": 13.5,
+    "end": 13.8,
+    "startFrame": 405,
+    "endFrame": 414
+  },
+  {
+    "index": 47,
+    "word": "banayi",
+    "start": 13.8,
+    "end": 14,
+    "startFrame": 414,
+    "endFrame": 420
+  },
+  {
+    "index": 48,
+    "word": "jayengi.",
+    "start": 14,
+    "end": 14.4,
+    "startFrame": 420,
+    "endFrame": 432
+  },
+  {
+    "index": 49,
+    "word": "Isi",
+    "start": 14.5,
+    "end": 14.8,
+    "startFrame": 435,
+    "endFrame": 444
+  },
+  {
+    "index": 50,
+    "word": "wajah",
+    "start": 14.8,
+    "end": 15.1,
+    "startFrame": 444,
+    "endFrame": 453
+  },
+  {
+    "index": 51,
+    "word": "se",
+    "start": 15.1,
+    "end": 15.2,
+    "startFrame": 453,
+    "endFrame": 456
+  },
+  {
+    "index": 52,
+    "word": "naye",
+    "start": 15.2,
+    "end": 15.6,
+    "startFrame": 456,
+    "endFrame": 468
+  },
+  {
+    "index": 53,
+    "word": "Sansad",
+    "start": 15.6,
+    "end": 16,
+    "startFrame": 468,
+    "endFrame": 480
+  },
+  {
+    "index": 54,
+    "word": "mein",
+    "start": 16,
+    "end": 16.3,
+    "startFrame": 480,
+    "endFrame": 489
+  },
+  {
+    "index": 55,
+    "word": "aath",
+    "start": 16.3,
+    "end": 16.7,
+    "startFrame": 489,
+    "endFrame": 501
+  },
+  {
+    "index": 56,
+    "word": "sau",
+    "start": 16.7,
+    "end": 17,
+    "startFrame": 501,
+    "endFrame": 510
+  },
+  {
+    "index": 57,
+    "word": "athasi",
+    "start": 17,
+    "end": 17.6,
+    "startFrame": 510,
+    "endFrame": 528
+  },
+  {
+    "index": 58,
+    "word": "kursi",
+    "start": 17.6,
+    "end": 17.9,
+    "startFrame": 528,
+    "endFrame": 537
+  },
+  {
+    "index": 59,
+    "word": "banayi",
+    "start": 17.9,
+    "end": 18.1,
+    "startFrame": 537,
+    "endFrame": 543
+  },
+  {
+    "index": 60,
+    "word": "gayi",
+    "start": 18.1,
+    "end": 18.3,
+    "startFrame": 543,
+    "endFrame": 549
+  },
+  {
+    "index": 61,
+    "word": "hain.",
+    "start": 18.3,
+    "end": 18.5,
+    "startFrame": 549,
+    "endFrame": 555
+  },
+  {
+    "index": 62,
+    "word": "Saath",
+    "start": 18.7,
+    "end": 19,
+    "startFrame": 561,
+    "endFrame": 570
+  },
+  {
+    "index": 63,
+    "word": "hi",
+    "start": 19,
+    "end": 19.3,
+    "startFrame": 570,
+    "endFrame": 579
+  },
+  {
+    "index": 64,
+    "word": "Union",
+    "start": 19.4,
+    "end": 19.9,
+    "startFrame": 582,
+    "endFrame": 597
+  },
+  {
+    "index": 65,
+    "word": "Territory",
+    "start": 19.9,
+    "end": 20.3,
+    "startFrame": 597,
+    "endFrame": 609
+  },
+  {
+    "index": 66,
+    "word": "kanoon",
+    "start": 20.3,
+    "end": 20.6,
+    "startFrame": 609,
+    "endFrame": 618
+  },
+  {
+    "index": 67,
+    "word": "se",
+    "start": 20.6,
+    "end": 20.8,
+    "startFrame": 618,
+    "endFrame": 624
+  },
+  {
+    "index": 68,
+    "word": "desh",
+    "start": 20.8,
+    "end": 21.1,
+    "startFrame": 624,
+    "endFrame": 633
+  },
+  {
+    "index": 69,
+    "word": "mein",
+    "start": 21.1,
+    "end": 21.3,
+    "startFrame": 633,
+    "endFrame": 639
+  },
+  {
+    "index": 70,
+    "word": "ab",
+    "start": 21.3,
+    "end": 21.5,
+    "startFrame": 639,
+    "endFrame": 645
+  },
+  {
+    "index": 71,
+    "word": "aath",
+    "start": 21.5,
+    "end": 22,
+    "startFrame": 645,
+    "endFrame": 660
+  },
+  {
+    "index": 72,
+    "word": "UT",
+    "start": 22,
+    "end": 22.3,
+    "startFrame": 660,
+    "endFrame": 669
+  },
+  {
+    "index": 73,
+    "word": "bache",
+    "start": 22.3,
+    "end": 22.6,
+    "startFrame": 669,
+    "endFrame": 678
+  },
+  {
+    "index": 74,
+    "word": "hain.",
+    "start": 22.6,
+    "end": 22.8,
+    "startFrame": 678,
+    "endFrame": 684
+  },
+  {
+    "index": 75,
+    "word": "Ab",
+    "start": 23,
+    "end": 23.2,
+    "startFrame": 690,
+    "endFrame": 696
+  },
+  {
+    "index": 76,
+    "word": "bahas",
+    "start": 23.2,
+    "end": 23.5,
+    "startFrame": 696,
+    "endFrame": 705
+  },
+  {
+    "index": 77,
+    "word": "ye",
+    "start": 23.5,
+    "end": 23.7,
+    "startFrame": 705,
+    "endFrame": 711
+  },
+  {
+    "index": 78,
+    "word": "hai",
+    "start": 23.7,
+    "end": 23.8,
+    "startFrame": 711,
+    "endFrame": 714
+  },
+  {
+    "index": 79,
+    "word": "ki",
+    "start": 23.8,
+    "end": 24.2,
+    "startFrame": 714,
+    "endFrame": 726
+  },
+  {
+    "index": 80,
+    "word": "kin",
+    "start": 24.2,
+    "end": 24.4,
+    "startFrame": 726,
+    "endFrame": 732
+  },
+  {
+    "index": 81,
+    "word": "rajyon",
+    "start": 24.4,
+    "end": 24.8,
+    "startFrame": 732,
+    "endFrame": 744
+  },
+  {
+    "index": 82,
+    "word": "ko",
+    "start": 24.8,
+    "end": 24.9,
+    "startFrame": 744,
+    "endFrame": 747
+  },
+  {
+    "index": 83,
+    "word": "zyada",
+    "start": 24.9,
+    "end": 25.3,
+    "startFrame": 747,
+    "endFrame": 759
+  },
+  {
+    "index": 84,
+    "word": "seats",
+    "start": 25.3,
+    "end": 25.5,
+    "startFrame": 759,
+    "endFrame": 765
+  },
+  {
+    "index": 85,
+    "word": "milengi.",
+    "start": 25.5,
+    "end": 26,
+    "startFrame": 765,
+    "endFrame": 780
+  },
+  {
+    "index": 86,
+    "word": "Ye",
+    "start": 26.2,
+    "end": 26.4,
+    "startFrame": 786,
+    "endFrame": 792
+  },
+  {
+    "index": 87,
+    "word": "video",
+    "start": 26.4,
+    "end": 26.8,
+    "startFrame": 792,
+    "endFrame": 804
+  },
+  {
+    "index": 88,
+    "word": "us",
+    "start": 26.8,
+    "end": 26.9,
+    "startFrame": 804,
+    "endFrame": 807
+  },
+  {
+    "index": 89,
+    "word": "dost",
+    "start": 26.9,
+    "end": 27.1,
+    "startFrame": 807,
+    "endFrame": 813
+  },
+  {
+    "index": 90,
+    "word": "ko",
+    "start": 27.1,
+    "end": 27.2,
+    "startFrame": 813,
+    "endFrame": 816
+  },
+  {
+    "index": 91,
+    "word": "bhejo",
+    "start": 27.2,
+    "end": 27.6,
+    "startFrame": 816,
+    "endFrame": 828
+  },
+  {
+    "index": 92,
+    "word": "jo",
+    "start": 27.7,
+    "end": 27.9,
+    "startFrame": 831,
+    "endFrame": 837
+  },
+  {
+    "index": 93,
+    "word": "desh",
+    "start": 27.9,
+    "end": 28.1,
+    "startFrame": 837,
+    "endFrame": 843
+  },
+  {
+    "index": 94,
+    "word": "ki",
+    "start": 28.1,
+    "end": 28.3,
+    "startFrame": 843,
+    "endFrame": 849
+  },
+  {
+    "index": 95,
+    "word": "khabrein",
+    "start": 28.3,
+    "end": 28.6,
+    "startFrame": 849,
+    "endFrame": 858
+  },
+  {
+    "index": 96,
+    "word": "pasand",
+    "start": 28.6,
+    "end": 28.9,
+    "startFrame": 858,
+    "endFrame": 867
+  },
+  {
+    "index": 97,
+    "word": "karta",
+    "start": 28.9,
+    "end": 29.1,
+    "startFrame": 867,
+    "endFrame": 873
+  },
+  {
+    "index": 98,
+    "word": "hai.",
+    "start": 29.1,
+    "end": 29.2,
+    "startFrame": 873,
+    "endFrame": 876
+  },
+  {
+    "index": 99,
+    "word": "Kya",
+    "start": 29.7,
+    "end": 30,
+    "startFrame": 891,
+    "endFrame": 900
+  },
+  {
+    "index": 100,
+    "word": "aapke",
+    "start": 30,
+    "end": 30.5,
+    "startFrame": 900,
+    "endFrame": 915
+  },
+  {
+    "index": 101,
+    "word": "hisaab",
+    "start": 30.5,
+    "end": 30.9,
+    "startFrame": 915,
+    "endFrame": 927
+  },
+  {
+    "index": 102,
+    "word": "se",
+    "start": 30.9,
+    "end": 31.2,
+    "startFrame": 927,
+    "endFrame": 936
+  },
+  {
+    "index": 103,
+    "word": "seats",
+    "start": 31.2,
+    "end": 31.6,
+    "startFrame": 936,
+    "endFrame": 948
+  },
+  {
+    "index": 104,
+    "word": "badhni",
+    "start": 31.6,
+    "end": 31.9,
+    "startFrame": 948,
+    "endFrame": 957
+  },
+  {
+    "index": 105,
+    "word": "chahiye?",
+    "start": 31.9,
+    "end": 32.3,
+    "startFrame": 957,
+    "endFrame": 969
+  },
+  {
+    "index": 106,
+    "word": "Ye",
+    "start": 32.4,
+    "end": 32.5,
+    "startFrame": 972,
+    "endFrame": 975
+  },
+  {
+    "index": 107,
+    "word": "sirf",
+    "start": 32.5,
+    "end": 32.7,
+    "startFrame": 975,
+    "endFrame": 981
+  },
+  {
+    "index": 108,
+    "word": "jankari",
+    "start": 32.7,
+    "end": 33.2,
+    "startFrame": 981,
+    "endFrame": 996
+  },
+  {
+    "index": 109,
+    "word": "hai,",
+    "start": 33.2,
+    "end": 33.5,
+    "startFrame": 996,
+    "endFrame": 1005
+  },
+  {
+    "index": 110,
+    "word": "koi",
+    "start": 33.5,
+    "end": 33.7,
+    "startFrame": 1005,
+    "endFrame": 1011
+  },
+  {
+    "index": 111,
+    "word": "rai",
+    "start": 33.7,
+    "end": 33.9,
+    "startFrame": 1011,
+    "endFrame": 1017
+  },
+  {
+    "index": 112,
+    "word": "nahi.",
+    "start": 33.9,
+    "end": 34.2,
+    "startFrame": 1017,
+    "endFrame": 1026
+  },
+  {
+    "index": 113,
+    "word": "Aisi",
+    "start": 34.2,
+    "end": 34.6,
+    "startFrame": 1026,
+    "endFrame": 1038
+  },
+  {
+    "index": 114,
+    "word": "hi",
+    "start": 34.6,
+    "end": 34.7,
+    "startFrame": 1038,
+    "endFrame": 1041
+  },
+  {
+    "index": 115,
+    "word": "aasaan",
+    "start": 34.7,
+    "end": 35.1,
+    "startFrame": 1041,
+    "endFrame": 1053
+  },
+  {
+    "index": 116,
+    "word": "baaton",
+    "start": 35.1,
+    "end": 35.4,
+    "startFrame": 1053,
+    "endFrame": 1062
+  },
+  {
+    "index": 117,
+    "word": "ke",
+    "start": 35.4,
+    "end": 35.5,
+    "startFrame": 1062,
+    "endFrame": 1065
+  },
+  {
+    "index": 118,
+    "word": "liye",
+    "start": 35.5,
+    "end": 35.7,
+    "startFrame": 1065,
+    "endFrame": 1071
+  },
+  {
+    "index": 119,
+    "word": "follow",
+    "start": 35.7,
+    "end": 36,
+    "startFrame": 1071,
+    "endFrame": 1080
+  },
+  {
+    "index": 120,
+    "word": "karo",
+    "start": 36,
+    "end": 36.4,
+    "startFrame": 1080,
+    "endFrame": 1092
+  },
+  {
+    "index": 121,
+    "word": "techwith",
+    "start": 36.4,
+    "end": 37,
+    "startFrame": 1092,
+    "endFrame": 1110
+  },
+  {
+    "index": 122,
+    "word": "genz!",
+    "start": 37,
+    "end": 37.4,
+    "startFrame": 1110,
+    "endFrame": 1122
+  }
+]

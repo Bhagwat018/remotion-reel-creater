@@ -240,13 +240,6 @@ Near-frozen video (motion ~0.4-0.9); only 2 scene changes in 32s; the same "pill
 
 # RUN INPUT (EDIT ONLY THIS BLOCK EACH TIME)
 
-Topic: Zepto vs boAt IPO Delay
-Slug: zepto-vs-boat-ipo-delay
-Duration: 32.15s (102/102 words)
-Language: Hinglish
-Voiceover MP3: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/public/reels/zepto-vs-boat-ipo-delay/voice.mp3
-Word timestamps: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/public/reels/zepto-vs-boat-ipo-delay/words.json
-Brand/channel (optional): Tech With GenZ
-Extra notes (optional): none
+O/p of the previous
 
-Also give me the caption for this reel.
+make sure Also give me the caption for this reel. and make sure # hashtage in the smallletters

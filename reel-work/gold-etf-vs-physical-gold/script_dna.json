@@ -1,0 +1,30 @@
+{
+  "genre": "Personal Finance / Visual Math Breakdown",
+  "tone": "Sharp, urgent, clear, educational",
+  "emotionCurve": ["shock", "curiosity", "clarity", "aha_payoff", "action"],
+  "coreMessage": "Physical jewellery and digital gold carry high upfront charges (making charges, GST, spread), whereas Gold ETFs have zero making charge, zero GST, and ~0.5% annual expense ratio.",
+  "openQuestion": "₹1 Lakh ke gold mein kis format mein sabse kam kharch hota hai?",
+  "entities": [
+    { "name": "Physical Jewellery", "visual": "Gold necklace / jewellery price tag + making charge stamp" },
+    { "name": "Digital Gold", "visual": "Smartphone vault + buy/sell spread gap" },
+    { "name": "Gold ETF", "visual": "Exchange ticker badge + low-cost efficiency meter" },
+    { "name": "GST", "visual": "3% tax receipt stamp" }
+  ],
+  "numbers": [
+    { "value": "₹15,000", "meaning": "Upfront loss on ₹1L physical gold" },
+    { "value": "15%", "meaning": "Typical making charges" },
+    { "value": "3%", "meaning": "GST on physical & digital gold" },
+    { "value": "4%", "meaning": "Digital gold buy-sell spread" },
+    { "value": "0%", "meaning": "Zero making charge & zero GST on Gold ETF" },
+    { "value": "0.5%", "meaning": "Annual expense ratio on Gold ETF" },
+    { "value": "₹1,00,000", "meaning": "Base investment comparison amount" }
+  ],
+  "ahaMoment": {
+    "timeSec": 39.76,
+    "frame": 1193,
+    "statement": "Isliye ek lakh mein sabse kam kharch Gold ETF mein hai."
+  },
+  "riskyContent": true,
+  "disclaimer": "Yeh sirf education hai, investment advice nahi.",
+  "language": "Roman Hinglish"
+}

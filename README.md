@@ -230,4 +230,6 @@ make a proper viral Reel wiht the new componeta most engaging compoents as per t
 
 publish this reel on the Youtube .... wiht the help of the out local [publisher](directory;file:///Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/publisher) tool
 
-schedule this reel at the 7 at evening today on the youtube
+schedule this reel at the
+
+see this reel and make a this type of the voiceover make sure gone viral me

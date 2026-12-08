@@ -1,0 +1,32 @@
+{
+  "slug": "mehta-hitech-ipo",
+  "genre": "Finance / IPO Fact-Check",
+  "tone": "Sharp, curious, investigative, creator-friendly Hinglish",
+  "emotionCurve": ["curiosity", "urgency", "clarity", "shock", "relief_aha", "community_cta"],
+  "coreMessage": "Mehta Hitech IPO has strong 2-year revenue growth (195 Cr to 329 Cr) and 100% fresh issue for a new plant, but profit dropped from 18.5 Cr to 12 Cr.",
+  "openQuestion": "Mehta Hitech ki kamai badhi, par munafa kyun gira?",
+  "entities": [
+    { "name": "Mehta Hitech", "type": "company", "identity": "Industrial Indigo/Cobalt wordmark + laser beam SVG" },
+    { "name": "Ahmedabad", "type": "place", "identity": "Map pin + Gujarat industrial hub badge" },
+    { "name": "Laser & CNC Machine", "type": "product", "identity": "Animated laser-cutting head + CNC gantry SVG" },
+    { "name": "Naya Karkhana (Plant)", "type": "facility", "identity": "Blueprint factory + crane/gear SVG" },
+    { "name": "techwith genz", "type": "channel", "identity": "@techwith.genz neon-indigo follow badge + cursor" }
+  ],
+  "numbers": [
+    { "value": "10 Dec", "meaning": "IPO closing deadline" },
+    { "value": "153 Cr", "meaning": "Total issue size (100% fresh issue)" },
+    { "value": "240", "meaning": "Upper price band per share (₹240)" },
+    { "value": "14,400", "meaning": "Minimum retail lot investment (₹14,400)" },
+    { "value": "195 Cr -> 329 Cr", "meaning": "2-year revenue growth" },
+    { "value": "18.5 Cr -> 12 Cr", "meaning": "Net profit drop" }
+  ],
+  "ahaMoment": {
+    "time": 27.3,
+    "frame": 819,
+    "word": "pura",
+    "concept": "100% Fresh Issue (₹153 Cr) goes directly to building the new factory, not promoter exit"
+  },
+  "riskyContent": true,
+  "disclaimer": "Ye sirf jankari hai, koi salah nahi.",
+  "ctaIntent": "Send to IPO-tracking friend, answer Kamai vs Munafa poll, follow @techwith.genz"
+}

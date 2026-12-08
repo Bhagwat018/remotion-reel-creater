@@ -1,0 +1,432 @@
+{
+  "meta": {
+    "slug": "dec-mainboard-ipos-2026",
+    "title": "8 Mainboard IPOs Open Dec 8-11, 2026",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "language": "hinglish",
+    "handle": "@techwith.genz"
+  },
+  "broll": {
+    "enabled": false
+  },
+  "avatar": {
+    "enabled": false
+  },
+  "voiceover": {
+    "text": "8 naye IPO ek saath khul rahe hain, aur ek ka share sirf 13 rupaye ka hai! 8 se 11 December ke beech 8 badi companies share bazaar mein aa rahi hain. 8 December ko Mehta Hitech aur Milestone Gears khulenge. 9 December ko InCred aur Veritas Finance aayenge. 10 December ko Fibe aur Lalbaba Engineering ka IPO khulega. Aur 11 December ko Atomberg ke saath OYO ka IPO 12 se 13 rupaye ke daam par aayega. Ek lot kharidne ke liye lagbhag 14 se 15 hazar rupaye lagenge. Yeh jankari sirf seekhne ke liye hai, koi salah nahi. Aap kis company ke baare mein aur jaanna chahte hain? Yeh video uss dost ko bhejo jo naye IPO dhoondhta rehta hai, aur follow karo techwith genz!"
+  },
+  "scenes": [
+    {
+      "type": "refstyle",
+      "id": "hook",
+      "startSec": 0,
+      "endSec": 4.95,
+      "caption": {
+        "text": "8 Naye IPOs, Ek Sirf ₹13 Ka!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "BigNumber",
+          "value": "8",
+          "label": "MAINBOARD IPOs",
+          "x": 540,
+          "y": 420,
+          "at": {
+            "word": "8"
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "EK SAATH OPEN",
+          "fill": "#FDE68A",
+          "tilt": -2,
+          "x": 540,
+          "y": 700,
+          "at": {
+            "word": "saath"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "OYO Share Price",
+          "oldValue": 12,
+          "newValue": 13,
+          "currency": "₹",
+          "x": 540,
+          "y": 1020,
+          "at": {
+            "word": "13"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "window",
+      "startSec": 4.95,
+      "endSec": 9.3,
+      "caption": {
+        "text": "8 Se 11 Dec: 8 Badi Companies",
+        "tone": "teal"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DEC 8 TO 11",
+          "fill": "#99F6E4",
+          "tilt": 1.5,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "December"
+          }
+        },
+        {
+          "type": "LineChart",
+          "points": [
+            [
+              0,
+              0.85
+            ],
+            [
+              0.33,
+              0.65
+            ],
+            [
+              0.66,
+              0.4
+            ],
+            [
+              1,
+              0.15
+            ]
+          ],
+          "w": 680,
+          "h": 240,
+          "x": 540,
+          "y": 680,
+          "at": {
+            "word": "bazaar"
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "8 COMPANIES",
+          "fill": "#BBF7D0",
+          "tilt": -1.5,
+          "x": 540,
+          "y": 1060,
+          "at": {
+            "word": "aa"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "dec8",
+      "startSec": 9.3,
+      "endSec": 12.65,
+      "caption": {
+        "text": "8 Dec: Mehta Hitech & Milestone",
+        "tone": "blue"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "8 DECEMBER",
+          "fill": "#BFDBFE",
+          "tilt": -1.5,
+          "x": 540,
+          "y": 310,
+          "at": {
+            "word": "December"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "Mehta Hitech (₹153 Cr)",
+          "oldValue": 225,
+          "newValue": 240,
+          "currency": "₹",
+          "x": 540,
+          "y": 590,
+          "at": {
+            "word": "Mehta"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "Milestone Gears (₹975 Cr)",
+          "oldValue": 211,
+          "newValue": 222,
+          "currency": "₹",
+          "x": 540,
+          "y": 1050,
+          "at": {
+            "word": "Milestone"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "dec9",
+      "startSec": 12.65,
+      "endSec": 15.5,
+      "caption": {
+        "text": "9 Dec: InCred & Veritas Finance",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "9 DECEMBER",
+          "fill": "#FDE68A",
+          "tilt": 1.5,
+          "x": 540,
+          "y": 310,
+          "at": {
+            "word": "December"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "InCred Holdings",
+          "oldValue": 123,
+          "newValue": 130,
+          "currency": "₹",
+          "x": 540,
+          "y": 590,
+          "at": {
+            "word": "InCred"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "Veritas (₹1,183 Cr)",
+          "oldValue": 333,
+          "newValue": 351,
+          "currency": "₹",
+          "x": 540,
+          "y": 1050,
+          "at": {
+            "word": "Veritas"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "dec10",
+      "startSec": 15.5,
+      "endSec": 19.3,
+      "caption": {
+        "text": "10 Dec: Fibe & Lalbaba Engg",
+        "tone": "teal"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "10 DECEMBER",
+          "fill": "#99F6E4",
+          "tilt": -1.5,
+          "x": 540,
+          "y": 310,
+          "at": {
+            "word": "December"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "Fibe (₹1,418 Cr)",
+          "oldValue": 170,
+          "newValue": 179,
+          "currency": "₹",
+          "x": 540,
+          "y": 590,
+          "at": {
+            "word": "Fibe"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "Lalbaba (₹967 Cr)",
+          "oldValue": 400,
+          "newValue": 422,
+          "currency": "₹",
+          "x": 540,
+          "y": 1050,
+          "at": {
+            "word": "Lalbaba"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "dec11",
+      "startSec": 19.3,
+      "endSec": 25.25,
+      "caption": {
+        "text": "11 Dec: Atomberg & OYO ₹12-13!",
+        "tone": "red"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "11 DECEMBER",
+          "fill": "#FECACA",
+          "tilt": 1.5,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "December"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "Atomberg Tech",
+          "oldValue": 120,
+          "newValue": 127,
+          "currency": "₹",
+          "x": 540,
+          "y": 620,
+          "at": {
+            "word": "Atomberg"
+          }
+        },
+        {
+          "type": "BigNumber",
+          "value": "₹12–13",
+          "label": "OYO (₹3,350 Cr)",
+          "x": 540,
+          "y": 1020,
+          "at": {
+            "word": "OYO"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "lot-disclaimer",
+      "startSec": 25.25,
+      "endSec": 31.6,
+      "caption": {
+        "text": "1 Lot ~₹14-15k • Education Only",
+        "tone": "green"
+      },
+      "elements": [
+        {
+          "type": "CoinFlow",
+          "from": "Retail",
+          "fromSymbol": "₹",
+          "to": "1 Lot",
+          "toSymbol": "15k",
+          "y": 350,
+          "at": {
+            "word": "lot"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "1 Retail Lot",
+          "oldValue": 14000,
+          "newValue": 15000,
+          "currency": "₹",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "14"
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "📘",
+              "text": "Sirf Education Ke Liye",
+              "status": "ok"
+            },
+            {
+              "icon": "⚠️",
+              "text": "Koi Investment Advice Nahi",
+              "status": "ok"
+            }
+          ],
+          "x": 540,
+          "y": 1060,
+          "at": {
+            "word": "jankari"
+          }
+        }
+      ]
+    },
+    {
+      "type": "refstyle",
+      "id": "cta",
+      "startSec": 31.6,
+      "endSec": 39.81,
+      "caption": {
+        "text": "Comment Karo & Follow @techwith.genz",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "KIS COMPANY PE VIDEO CHAHIYE?",
+          "fill": "#FDE68A",
+          "tilt": -1.5,
+          "x": 540,
+          "y": 360,
+          "at": {
+            "word": "company"
+          }
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "🏨",
+              "text": "OYO (₹12–₹13)"
+            },
+            {
+              "icon": "💰",
+              "text": "Veritas Finance (₹333–₹351)"
+            },
+            {
+              "icon": "📱",
+              "text": "Fibe (₹170–₹179)"
+            }
+          ],
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "jaanna"
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1020,
+          "at": {
+            "word": "follow"
+          }
+        },
+        {
+          "type": "Cursor",
+          "x": 620,
+          "y": 1070,
+          "at": {
+            "word": "techwith"
+          }
+        }
+      ]
+    }
+  ]
+}

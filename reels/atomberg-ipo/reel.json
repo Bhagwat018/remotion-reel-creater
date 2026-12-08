@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "slug": "atomberg-ipo",
+    "topic": "Atomberg Technologies (Mainboard) IPO",
+    "language": "Hinglish",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 40,
+    "voiceFile": "reels/atomberg-ipo/voice.mp3",
+    "wordsFile": "reels/atomberg-ipo/words.json"
+  },
+  "voiceover": {
+    "text": "Atomberg IPO mein aapka paisa kisko ja raha hai? 11 December ko Atomberg ka mainboard IPO khul raha hai. Iska price band 120 se 127 rupaye hai. Total issue size 1,329.57 crore rupaye hai. Ismein 904.57 crore rupaye Offer for Sale hai. Matlab lagbhag 68 percent paisa purane investors ko jayega. FY26 mein company ka revenue 1,293.77 crore hua. Lekin net loss badhkar 148.88 crore pahunch gaya. Company ko naye growth ke liye sirf 425 crore milenge. Matlab aapka zyada paisa investors ke exit mein ja raha hai. Ye us dost ko bhejo jo sirf brand dekhkar IPO lagata hai. Ye sirf educational jaankari hai, koi investment advice nahi. Aapka kya opinion hai, comment karein aur follow karein techwith genz!"
+  },
+  "scenes": []
+}

@@ -1,0 +1,33 @@
+{
+  "bannedReels": [
+    "lalbaba",
+    "oyo",
+    "oyo-ipo-2026",
+    "oyo-prism-v2",
+    "oyo-prism-v3",
+    "phonepe",
+    "phonepe-v2",
+    "zeptoboat",
+    "zepto-vs-boat-v2",
+    "gold-rate-volatile",
+    "gold-etf-vs-physical-gold"
+  ],
+  "bannedLayoutSignatures": [
+    "small pill + big white card + small pill + caption",
+    "center-only single column",
+    "consecutive identical layouts"
+  ],
+  "bannedFonts": [
+    "Unbounded",
+    "Syne ExtraBold",
+    "Dela Gothic",
+    "Archivo Expanded"
+  ],
+  "bannedTransitions": [
+    "consecutive identical transition types"
+  ],
+  "bannedPalettes": [
+    "dark-navy-hud",
+    "sage-grey-refstyle-default"
+  ]
+}

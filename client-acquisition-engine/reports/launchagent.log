@@ -2281,3 +2281,221 @@ Call log:
 📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-12-07.md
 
 🎉 [Pipeline Completed] Processed 0 outreaches successfully!
+[dotenv@17.3.1] injecting env (9) from ../.env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+======================================================
+🚀 [Client Acquisition Engine] Launching Daily Pipeline
+⏰ Time Check: Active window is 12:00 to 20:00 IST
+📊 Today's Status: 0/12 DMs sent. Remaining Quota: 12
+🔍 Pending queue is low (0 available). Launching discovery for fresh local businesses...
+[Discover] Launching Chrome session from: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/.instagram-session
+
+[Discover] Scanning niche: Gyms & Fitness Centers
+[Discover] Exploring hashtag: #hyderabadfitness...
+[Discover] Found 12 posts for #hyderabadfitness
+[Discover] Evaluating author: @re_yoganize
+[Discover] Evaluating author: @berryonlyyy
+[Discover] Evaluating author: @lean_lifter_16.3
+[Discover] Evaluating author: @shaili_chikara9
+[Discover] Evaluating author: @revolutionfitness_sainikpuri
+[Discover] Evaluating author: @_its.ramya__
+[Discover] Evaluating author: @deepikaatak
+[Discover] Evaluating author: @gymfinity.mir.alam.mandi
+[Discover] Evaluating author: @dr.aphrodite_demigod
+[Discover] Evaluating author: @siri_reddy.kompally
+[Discover] Exploring hashtag: #mumbaigym...
+[Discover] Found 12 posts for #mumbaigym
+[Discover] Evaluating author: @newstalkcity
+[Discover] Evaluating author: @mayank.mishraa_
+[Discover] Evaluating author: @happy_healthy_holy
+[Discover] Evaluating author: @fitness_pankaj
+[Discover] Evaluating author: @apsports2018
+[Discover] Evaluating author: @filmylaila
+[Discover] Evaluating author: @kymovementumclub
+[Discover] Evaluating author: @anytimefitnesskempscorner
+[Discover] Evaluating author: @ten_thehealthspa
+[Discover] Evaluating author: @iam_sunidhimalla
+
+[Discover] Scanning niche: Doctors, Dentists & Clinics
+[Discover] Exploring hashtag: #physiotherapyindia...
+[Discover] Found 0 posts for #physiotherapyindia
+[Discover] Exploring hashtag: #delhidentist...
+[Discover] Found 0 posts for #delhidentist
+
+[Discover] Scanning niche: Real Estate Brokers & Realtors
+[Discover] Exploring hashtag: #mumbairealtor...
+[Discover] Found 0 posts for #mumbairealtor
+[Discover] Exploring hashtag: #delhirealestate...
+[Discover] Found 12 posts for #delhirealestate
+[Discover] Error inspecting post: page.goto: Timeout 20000ms exceeded.
+Call log:
+  - navigating to "https://www.instagram.com/reel/DS-IkSIE478/?utm_source=popular_topic_grid", waiting until "domcontentloaded"
+
+[Discover] Evaluating author: @casarthakahuja
+[Discover] Evaluating author: @_abix_
+[Discover] Evaluating author: @financewithsharan
+[Discover] Evaluating author: @notjustabroker
+[Discover] Evaluating author: @rahulrohatginfd
+[Discover] Evaluating author: @monishababbar20
+[Discover] Evaluating author: @jimmy_mistry
+[Discover] Evaluating author: @99acresindia
+[Discover] Evaluating author: @avn__realestate
+
+[Discover] Scanning niche: Cafes & Dining Lounges
+[Discover] Exploring hashtag: #delhicafe...
+[Discover] Found 12 posts for #delhicafe
+[Discover] Evaluating author: @annuvlogz
+[Discover] Evaluating author: @iisradoe
+[Discover] Evaluating author: @ramss_foodie
+[Discover] Evaluating author: @aesthetics.by.khwaish
+[Discover] Evaluating author: @thecountless_calories
+[Discover] Error inspecting post: page.goto: Timeout 20000ms exceeded.
+Call log:
+  - navigating to "https://www.instagram.com/thecountless_calories/", waiting until "domcontentloaded"
+
+[Discover] Evaluating author: @clumsyjournal
+[Discover] Evaluating author: @veelogss_
+[Discover] Evaluating author: @deliciouscapital
+[Discover] Evaluating author: @street.of.delhi
+[Discover] Evaluating author: @thisisdelhi
+[Discover] Exploring hashtag: #indorecafe...
+[Discover] Found 12 posts for #indorecafe
+[Discover] Evaluating author: @riddhiesphere
+[Discover] Evaluating author: @itsmemeenie_07
+[Discover] Evaluating author: @thecentralblogcompany
+[Discover] Evaluating author: @11.11coffeeindia
+[Discover] Evaluating author: @zubyyyyyz
+[Discover] Evaluating author: @cafechapter1
+[Discover] Evaluating author: @_theclassyvibe_02
+[Discover] Evaluating author: @junebakehouse.in
+[Discover] Evaluating author: @madeinindore_
+[Discover] Evaluating author: @birdsnbeescafeto
+
+[Discover] Scanning niche: Coaching Classes & Tutors
+[Discover] Exploring hashtag: #upsccoachingdelhi...
+[Discover] Found 0 posts for #upsccoachingdelhi
+[Discover] Exploring hashtag: #iitjeeprep...
+[Discover] Found 0 posts for #iitjeeprep
+
+[Discover] Completed! Found 0 new qualified local business prospects.
+📋 Total Pending Prospects Ready: 0
+📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-12-08.md
+
+🎉 [Pipeline Completed] Processed 0 outreaches successfully!
+[dotenv@17.3.1] injecting env (9) from ../.env -- tip: ⚙️  enable debug logging with { debug: true }
+
+======================================================
+🚀 [Client Acquisition Engine] Launching Daily Pipeline
+⏰ Time Check: Active window is 12:00 to 20:00 IST
+📊 Today's Status: 0/12 DMs sent. Remaining Quota: 12
+🔍 Pending queue is low (0 available). Launching discovery for fresh local businesses...
+[Discover] Launching Chrome session from: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/.instagram-session
+
+[Discover] Scanning niche: Gyms & Fitness Centers
+[Discover] Exploring hashtag: #hyderabadfitness...
+[Discover] Found 12 posts for #hyderabadfitness
+[Discover] Evaluating author: @re_yoganize
+[Discover] Evaluating author: @berryonlyyy
+[Discover] Evaluating author: @lean_lifter_16.3
+[Discover] Evaluating author: @shaili_chikara9
+[Discover] Evaluating author: @revolutionfitness_sainikpuri
+[Discover] Error inspecting post: page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://www.instagram.com/reel/De67XMwzYCH/?utm_source=popular_topic_grid
+Call log:
+  - navigating to "https://www.instagram.com/reel/De67XMwzYCH/?utm_source=popular_topic_grid", waiting until "domcontentloaded"
+
+[Discover] Error inspecting post: page.goto: Navigation to "https://www.instagram.com/reel/DbOVSAYpkJN/?utm_source=popular_topic_grid" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+  - navigating to "https://www.instagram.com/reel/DbOVSAYpkJN/?utm_source=popular_topic_grid", waiting until "domcontentloaded"
+
+[Discover] Error inspecting post: page.goto: Navigation to "https://www.instagram.com/reel/DfML_K8SAvs/?utm_source=popular_topic_grid" is interrupted by another navigation to "https://www.instagram.com/reel/DbOVSAYpkJN/?utm_source=popular_topic_grid"
+Call log:
+  - navigating to "https://www.instagram.com/reel/DfML_K8SAvs/?utm_source=popular_topic_grid", waiting until "domcontentloaded"
+
+[Discover] Error inspecting post: page.goto: Navigation to "https://www.instagram.com/reel/DcvFCyopza_/?utm_source=popular_topic_grid" is interrupted by another navigation to "https://www.instagram.com/reel/DfML_K8SAvs/?utm_source=popular_topic_grid"
+Call log:
+  - navigating to "https://www.instagram.com/reel/DcvFCyopza_/?utm_source=popular_topic_grid", waiting until "domcontentloaded"
+
+[Discover] Error inspecting post: page.goto: Navigation to "https://www.instagram.com/reel/DfPOWn7BWrF/?utm_source=popular_topic_grid" is interrupted by another navigation to "https://www.instagram.com/reel/DcvFCyopza_/?utm_source=popular_topic_grid"
+Call log:
+  - navigating to "https://www.instagram.com/reel/DfPOWn7BWrF/?utm_source=popular_topic_grid", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #punegym...
+[Discover] Error exploring tag #punegym: page.goto: Navigation to "https://www.instagram.com/explore/tags/punegym/" is interrupted by another navigation to "https://www.instagram.com/reel/DfPOWn7BWrF/?utm_source=popular_topic_grid"
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/punegym/", waiting until "domcontentloaded"
+
+
+[Discover] Scanning niche: Doctors, Dentists & Clinics
+[Discover] Exploring hashtag: #physiotherapyindia...
+[Discover] Error exploring tag #physiotherapyindia: page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/physiotherapyindia/", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #indoreclinic...
+[Discover] Found 0 posts for #indoreclinic
+
+[Discover] Scanning niche: Real Estate Brokers & Realtors
+[Discover] Exploring hashtag: #puneproperties...
+[Discover] Found 12 posts for #puneproperties
+[Discover] Evaluating author: @thepropertist
+[Discover] Evaluating author: @pune.properties.4150
+[Discover] Exploring hashtag: #bangalorehomes...
+[Discover] Found 12 posts for #bangalorehomes
+[Discover] Evaluating author: @silverstone__realty
+[Discover] Evaluating author: @styltechinterior__bengaluru
+[Discover] Evaluating author: @address_advisors
+[Discover] Evaluating author: @feverbengaluru
+[Discover] Evaluating author: @jay_steel_world
+[Discover] Evaluating author: @tattva_lifespaces
+[Discover] Evaluating author: @rashmi_rashu29
+[Discover] Evaluating author: @gruhanza
+[Discover] Evaluating author: @taskinexplores
+[Discover] Evaluating author: @amantyledotcom
+
+[Discover] Scanning niche: Cafes & Dining Lounges
+[Discover] Exploring hashtag: #ahmedabadfoodie...
+[Discover] Found 12 posts for #ahmedabadfoodie
+[Discover] Evaluating author: @the_hungry_techies
+[Discover] Evaluating author: @ahmedabad.shoutout_
+[Discover] Evaluating author: @your_foodiee_crushh
+[Discover] Evaluating author: @lets_find_the_world
+[Discover] Evaluating author: @foodtalesbyareha
+[Discover] Evaluating author: @foodietraveler.in
+[Discover] Evaluating author: @real_shutterup
+[Discover] Evaluating author: @dilvichfoodie
+[Discover] Evaluating author: @gir_nehdo_nikol
+[Discover] Evaluating author: @trixie_doing_life
+[Discover] Exploring hashtag: #indorecafe...
+[Discover] Found 12 posts for #indorecafe
+[Discover] Evaluating author: @riddhiesphere
+[Discover] Evaluating author: @itsmemeenie_07
+[Discover] Evaluating author: @thecentralblogcompany
+[Discover] Evaluating author: @11.11coffeeindia
+[Discover] Evaluating author: @zubyyyyyz
+[Discover] Evaluating author: @cafechapter1
+[Discover] Evaluating author: @_theclassyvibe_02
+[Discover] Evaluating author: @junebakehouse.in
+[Discover] Evaluating author: @madeinindore_
+[Discover] Evaluating author: @birdsnbeescafeto
+
+[Discover] Scanning niche: Coaching Classes & Tutors
+[Discover] Exploring hashtag: #neetcoaching...
+[Discover] Found 12 posts for #neetcoaching
+[Discover] Evaluating author: @sr__views
+[Discover] Evaluating author: @samar_okhla_waali
+[Discover] Evaluating author: @physicsaholics_prateek
+[Discover] Evaluating author: @royalfinds.in
+[Discover] Evaluating author: @thefourth.india
+[Discover] Evaluating author: @jgm.gurukulam
+[Discover] Evaluating author: @thanjavur_special_update
+[Discover] Evaluating author: @ankushjizilwar
+[Discover] Evaluating author: @patnalite
+[Discover] Evaluating author: @akhilesh_dixit_kshc_kota
+[Discover] Exploring hashtag: #delhicoaching...
+[Discover] Found 0 posts for #delhicoaching
+
+[Discover] Completed! Found 0 new qualified local business prospects.
+📋 Total Pending Prospects Ready: 0
+📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-12-08.md
+
+🎉 [Pipeline Completed] Processed 0 outreaches successfully!

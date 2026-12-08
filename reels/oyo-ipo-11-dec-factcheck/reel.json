@@ -1,0 +1,21 @@
+{
+  "slug": "oyo-ipo-11-dec-factcheck",
+  "meta": {
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 59,
+    "voiceFile": "reels/oyo-ipo-11-dec-factcheck/voice.mp3",
+    "wordsFile": "reels/oyo-ipo-11-dec-factcheck/words.json"
+  },
+  "voiceover": {
+    "text": "10 billion dollar ki OYO itni sasti kyun hui? 11 December ko OYO ka IPO khul raha hai. SoftBank aur Ritesh Agarwal ek bhi share nahi bech rahe. Pura 3350 crore naye shares se aayega. Ismein 2512 crore Singapore unit ka karz chukane mein jayega. Matlab zyada paisa purana loan bharne mein lagega. Pichle saal OYO ne 994 crore profit dikhaya. Par ismein 678 crore ka tax credit shamil tha. Matlab asli business profit isse kaafi kam hai. Isiliye OYO ne valuation 70 percent kam rakhi hai. Ye sirf education hai, koi investment advice nahi. Aapko OYO ka ye model kaisa laga? Ye us dost ko bhejo jo IPO dekh raha hai. Aise hi fact-checks ke liye follow karo techwith genz!"
+  },
+  "scenes": []
+}

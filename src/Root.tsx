@@ -11,6 +11,14 @@ import { PhonePeIpoPauseV2Reel } from "./custom/phonepe-v2/PhonePeIpoPauseV2Reel
 import { ZeptoBoatReel } from "./custom/zeptoboat/ZeptoBoatReel";
 import { ZeptoVsBoatV2Reel } from "./custom/zepto-vs-boat-v2/ZeptoVsBoatV2Reel";
 import { GoldRateVolatileReel } from "./custom/gold-rate-volatile/GoldRateVolatileReel";
+import { OyoIpo2026Reel } from "./custom/oyo-ipo-2026/OyoIpo2026Reel";
+import { GoldEtfVsPhysicalGoldReel } from "./custom/gold-etf-vs-physical-gold/GoldEtfVsPhysicalGoldReel";
+import { DelimitationUtBillsReel } from "./custom/delimitation-ut-bills/DelimitationUtBillsReel";
+import { AtombergIpoReel } from "./custom/atomberg-ipo/AtombergIpoReel";
+import { RbiPolymerNotesReel } from "./custom/rbi-polymer-notes/RbiPolymerNotesReel";
+import { EightMainboardIposReel } from "./custom/8-mainboard-ipos-dec/EightMainboardIposReel";
+import { MehtaHitechIpoReel } from "./custom/mehta-hitech-ipo/MehtaHitechIpoReel";
+import { ThreeIpoClosingReel } from "./custom/3-ipo-closing-8-dec/ThreeIpoClosingReel";
 import { theme } from "./theme/theme";
 import { computeReelDurationInFrames, resolveSceneTimings } from "./lib/timing";
 
@@ -101,9 +109,49 @@ export const RemotionRoot: React.FC = () => {
         height={theme.layout.height}
       />
       <Composition
+        id="AtombergIpoReel"
+        component={AtombergIpoReel}
+        durationInFrames={1215}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="EightMainboardIposReel"
+        component={EightMainboardIposReel}
+        durationInFrames={1177}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MehtaHitechIpoReel"
+        component={MehtaHitechIpoReel}
+        durationInFrames={1200}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="LalbabaEngineeringReel"
         component={LalbabaEngineeringReel}
         durationInFrames={864}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GoldEtfVsPhysicalGoldReel"
+        component={GoldEtfVsPhysicalGoldReel}
+        durationInFrames={1694}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="DelimitationUtBillsReel"
+        component={DelimitationUtBillsReel}
+        durationInFrames={1154}
         fps={30}
         width={1080}
         height={1920}
@@ -120,6 +168,14 @@ export const RemotionRoot: React.FC = () => {
         id="OyoPrismV2Reel"
         component={OyoPrismV2Reel}
         durationInFrames={1145}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OyoIpo2026Reel"
+        component={OyoIpo2026Reel}
+        durationInFrames={1803}
         fps={30}
         width={1080}
         height={1920}
@@ -168,6 +224,22 @@ export const RemotionRoot: React.FC = () => {
         id="GoldRateVolatile"
         component={GoldRateVolatileReel}
         durationInFrames={1170}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RbiPolymerNotes"
+        component={RbiPolymerNotesReel}
+        durationInFrames={1098}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ThreeIpoClosing"
+        component={ThreeIpoClosingReel}
+        durationInFrames={1662}
         fps={30}
         width={1080}
         height={1920}

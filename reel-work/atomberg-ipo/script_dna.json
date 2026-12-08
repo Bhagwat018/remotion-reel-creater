@@ -1,0 +1,29 @@
+{
+  "genre": "Finance / IPO Breakdown",
+  "tone": "Curious, sharp, analytical, friendly",
+  "emotionCurve": ["curiosity", "context", "shock", "clarity", "payoff", "urgency", "action"],
+  "coreMessage": "Atomberg's ₹1,329.57 Cr IPO is 68% Offer for Sale while FY26 net losses widened to ₹148.88 Cr, meaning most investor money funds existing investor exits rather than new growth.",
+  "openQuestion": "Atomberg IPO mein aapka paisa kisko ja raha hai?",
+  "entities": [
+    { "name": "Atomberg", "type": "company", "identity": "Electric Teal BLDC Fan Icon + Wordmark" },
+    { "name": "Mainboard IPO", "type": "event", "identity": "Calendar Ribbon + Exchange Badge" },
+    { "name": "Offer for Sale (OFS)", "type": "mechanism", "identity": "Split Funnel + Investor Exit Tag" },
+    { "name": "FY26 Financials", "type": "metric", "identity": "Revenue vs Loss Dual Bar" },
+    { "name": "Fresh Issue", "type": "mechanism", "identity": "Growth Vault + 425 Cr Meter" },
+    { "name": "Tech With GenZ", "type": "channel", "identity": "Follow Pill + Cursor + Loop Arrow" }
+  ],
+  "numbers": [
+    { "value": "11 Dec", "meaning": "IPO opening date" },
+    { "value": "₹120–₹127", "meaning": "Price band per share" },
+    { "value": "₹1,329.57 Cr", "meaning": "Total IPO issue size" },
+    { "value": "₹904.57 Cr", "meaning": "Offer for Sale (OFS) component" },
+    { "value": "68%", "meaning": "Share going to existing investors" },
+    { "value": "₹1,293.77 Cr", "meaning": "FY26 revenue" },
+    { "value": "₹148.88 Cr", "meaning": "FY26 net loss" },
+    { "value": "₹425 Cr", "meaning": "Fresh issue for company growth" }
+  ],
+  "ahaMoment": { "time": 28.4, "frame": 852, "text": "investors ke exit mein ja raha hai" },
+  "riskyContent": true,
+  "disclaimer": "Educational jaankari only. Not investment advice.",
+  "language": "Hinglish (Roman)"
+}
