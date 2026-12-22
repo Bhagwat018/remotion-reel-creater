@@ -1,0 +1,652 @@
+[
+  {
+    "word": "Ye",
+    "startSec": 0.1,
+    "endSec": 0.2
+  },
+  {
+    "word": "ek",
+    "startSec": 0.2,
+    "endSec": 0.4
+  },
+  {
+    "word": "line",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "decide",
+    "startSec": 0.7,
+    "endSec": 1
+  },
+  {
+    "word": "karti",
+    "startSec": 1,
+    "endSec": 1.4
+  },
+  {
+    "word": "hai",
+    "startSec": 1.4,
+    "endSec": 1.5
+  },
+  {
+    "word": "aap",
+    "startSec": 1.5,
+    "endSec": 1.7
+  },
+  {
+    "word": "kya",
+    "startSec": 1.7,
+    "endSec": 1.9
+  },
+  {
+    "word": "khaoge?",
+    "startSec": 1.9,
+    "endSec": 2.29
+  },
+  {
+    "word": "North",
+    "startSec": 2.43,
+    "endSec": 2.8
+  },
+  {
+    "word": "aur",
+    "startSec": 2.8,
+    "endSec": 3
+  },
+  {
+    "word": "south",
+    "startSec": 3,
+    "endSec": 3.3
+  },
+  {
+    "word": "India",
+    "startSec": 3.3,
+    "endSec": 3.7
+  },
+  {
+    "word": "ki",
+    "startSec": 3.7,
+    "endSec": 3.8
+  },
+  {
+    "word": "plate",
+    "startSec": 3.8,
+    "endSec": 4.1
+  },
+  {
+    "word": "bilkul",
+    "startSec": 4.1,
+    "endSec": 4.4
+  },
+  {
+    "word": "alag",
+    "startSec": 4.4,
+    "endSec": 4.7
+  },
+  {
+    "word": "hai.",
+    "startSec": 4.7,
+    "endSec": 4.83
+  },
+  {
+    "word": "NSSO",
+    "startSec": 4.97,
+    "endSec": 5.2
+  },
+  {
+    "word": "mein",
+    "startSec": 5.2,
+    "endSec": 5.7
+  },
+  {
+    "word": "11",
+    "startSec": 5.7,
+    "endSec": 5.8
+  },
+  {
+    "word": "states",
+    "startSec": 5.8,
+    "endSec": 6.1
+  },
+  {
+    "word": "mein",
+    "startSec": 6.1,
+    "endSec": 6.5
+  },
+  {
+    "word": "wheat",
+    "startSec": 6.5,
+    "endSec": 6.6
+  },
+  {
+    "word": "sabse",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "aage",
+    "startSec": 6.8,
+    "endSec": 7.2
+  },
+  {
+    "word": "hai.",
+    "startSec": 7.2,
+    "endSec": 7.61
+  },
+  {
+    "word": "Par",
+    "startSec": 7.8,
+    "endSec": 8
+  },
+  {
+    "word": "east",
+    "startSec": 8,
+    "endSec": 8.3
+  },
+  {
+    "word": "aur",
+    "startSec": 8.3,
+    "endSec": 8.5
+  },
+  {
+    "word": "south",
+    "startSec": 8.5,
+    "endSec": 8.8
+  },
+  {
+    "word": "mein",
+    "startSec": 8.8,
+    "endSec": 8.9
+  },
+  {
+    "word": "chawal",
+    "startSec": 8.9,
+    "endSec": 9.2
+  },
+  {
+    "word": "main",
+    "startSec": 9.2,
+    "endSec": 9.4
+  },
+  {
+    "word": "staple",
+    "startSec": 9.4,
+    "endSec": 9.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 9.8,
+    "endSec": 9.98
+  },
+  {
+    "word": "NFHS",
+    "startSec": 10.11,
+    "endSec": 10.42
+  },
+  {
+    "word": "5",
+    "startSec": 10.42,
+    "endSec": 10.58
+  },
+  {
+    "word": "mein",
+    "startSec": 10.58,
+    "endSec": 10.89
+  },
+  {
+    "word": "Rajasthan",
+    "startSec": 10.89,
+    "endSec": 11.59
+  },
+  {
+    "word": "75",
+    "startSec": 11.59,
+    "endSec": 11.74
+  },
+  {
+    "word": "percent",
+    "startSec": 11.74,
+    "endSec": 12.28
+  },
+  {
+    "word": "vegetarian",
+    "startSec": 12.28,
+    "endSec": 13.06
+  },
+  {
+    "word": "nikla.",
+    "startSec": 13.06,
+    "endSec": 13.44
+  },
+  {
+    "word": "Par",
+    "startSec": 13.58,
+    "endSec": 13.79
+  },
+  {
+    "word": "Bengal",
+    "startSec": 13.79,
+    "endSec": 14.19
+  },
+  {
+    "word": "aur",
+    "startSec": 14.19,
+    "endSec": 14.39
+  },
+  {
+    "word": "Telangana",
+    "startSec": 14.39,
+    "endSec": 15
+  },
+  {
+    "word": "mein",
+    "startSec": 15,
+    "endSec": 15.27
+  },
+  {
+    "word": "98",
+    "startSec": 15.27,
+    "endSec": 15.41
+  },
+  {
+    "word": "percent",
+    "startSec": 15.41,
+    "endSec": 15.88
+  },
+  {
+    "word": "non",
+    "startSec": 15.88,
+    "endSec": 16.08
+  },
+  {
+    "word": "veg",
+    "startSec": 16.08,
+    "endSec": 16.29
+  },
+  {
+    "word": "hain.",
+    "startSec": 16.29,
+    "endSec": 16.56
+  },
+  {
+    "word": "Kerala",
+    "startSec": 16.7,
+    "endSec": 17.04
+  },
+  {
+    "word": "mein",
+    "startSec": 17.04,
+    "endSec": 17.28
+  },
+  {
+    "word": "90",
+    "startSec": 17.28,
+    "endSec": 17.39
+  },
+  {
+    "word": "percent",
+    "startSec": 17.39,
+    "endSec": 17.8
+  },
+  {
+    "word": "log",
+    "startSec": 17.8,
+    "endSec": 17.97
+  },
+  {
+    "word": "har",
+    "startSec": 17.97,
+    "endSec": 18.15
+  },
+  {
+    "word": "hafte",
+    "startSec": 18.15,
+    "endSec": 18.44
+  },
+  {
+    "word": "fish",
+    "startSec": 18.44,
+    "endSec": 18.67
+  },
+  {
+    "word": "khaate",
+    "startSec": 18.67,
+    "endSec": 19.02
+  },
+  {
+    "word": "hain.",
+    "startSec": 19.02,
+    "endSec": 19.25
+  },
+  {
+    "word": "Jabki",
+    "startSec": 19.39,
+    "endSec": 19.73
+  },
+  {
+    "word": "Haryana",
+    "startSec": 19.73,
+    "endSec": 20.2
+  },
+  {
+    "word": "mein",
+    "startSec": 20.2,
+    "endSec": 20.48
+  },
+  {
+    "word": "ye",
+    "startSec": 20.48,
+    "endSec": 20.61
+  },
+  {
+    "word": "sirf",
+    "startSec": 20.61,
+    "endSec": 20.89
+  },
+  {
+    "word": "11",
+    "startSec": 20.89,
+    "endSec": 21.02
+  },
+  {
+    "word": "percent",
+    "startSec": 21.02,
+    "endSec": 21.5
+  },
+  {
+    "word": "hai.",
+    "startSec": 21.5,
+    "endSec": 21.7
+  },
+  {
+    "word": "Swiggy",
+    "startSec": 21.84,
+    "endSec": 22.2
+  },
+  {
+    "word": "par",
+    "startSec": 22.2,
+    "endSec": 22.4
+  },
+  {
+    "word": "93",
+    "startSec": 22.4,
+    "endSec": 23
+  },
+  {
+    "word": "million",
+    "startSec": 23,
+    "endSec": 23.3
+  },
+  {
+    "word": "biryani",
+    "startSec": 23.3,
+    "endSec": 23.8
+  },
+  {
+    "word": "orders",
+    "startSec": 23.8,
+    "endSec": 24.2
+  },
+  {
+    "word": "number",
+    "startSec": 24.2,
+    "endSec": 24.5
+  },
+  {
+    "word": "one",
+    "startSec": 24.5,
+    "endSec": 24.8
+  },
+  {
+    "word": "hain.",
+    "startSec": 24.8,
+    "endSec": 24.92
+  },
+  {
+    "word": "Asli",
+    "startSec": 25.22,
+    "endSec": 25.5
+  },
+  {
+    "word": "wajah",
+    "startSec": 25.5,
+    "endSec": 25.8
+  },
+  {
+    "word": "hai",
+    "startSec": 25.8,
+    "endSec": 26.1
+  },
+  {
+    "word": "100",
+    "startSec": 26.1,
+    "endSec": 26.6
+  },
+  {
+    "word": "centimeter",
+    "startSec": 26.6,
+    "endSec": 27.1
+  },
+  {
+    "word": "baarish",
+    "startSec": 27.1,
+    "endSec": 27.4
+  },
+  {
+    "word": "ki",
+    "startSec": 27.4,
+    "endSec": 27.5
+  },
+  {
+    "word": "line.",
+    "startSec": 27.5,
+    "endSec": 27.75
+  },
+  {
+    "word": "Kam",
+    "startSec": 27.89,
+    "endSec": 28
+  },
+  {
+    "word": "baarish",
+    "startSec": 28,
+    "endSec": 28.4
+  },
+  {
+    "word": "mein",
+    "startSec": 28.4,
+    "endSec": 28.5
+  },
+  {
+    "word": "gehu,",
+    "startSec": 28.5,
+    "endSec": 28.8
+  },
+  {
+    "word": "zyada",
+    "startSec": 28.8,
+    "endSec": 29.1
+  },
+  {
+    "word": "baarish",
+    "startSec": 29.1,
+    "endSec": 29.4
+  },
+  {
+    "word": "mein",
+    "startSec": 29.4,
+    "endSec": 29.6
+  },
+  {
+    "word": "chawal",
+    "startSec": 29.6,
+    "endSec": 29.9
+  },
+  {
+    "word": "uga.",
+    "startSec": 29.9,
+    "endSec": 30.1
+  },
+  {
+    "word": "Ye",
+    "startSec": 30.24,
+    "endSec": 30.4
+  },
+  {
+    "word": "us",
+    "startSec": 30.4,
+    "endSec": 30.6
+  },
+  {
+    "word": "dost",
+    "startSec": 30.6,
+    "endSec": 30.9
+  },
+  {
+    "word": "ko",
+    "startSec": 30.9,
+    "endSec": 31
+  },
+  {
+    "word": "bhejiye",
+    "startSec": 31,
+    "endSec": 31.5
+  },
+  {
+    "word": "jo",
+    "startSec": 31.5,
+    "endSec": 31.6
+  },
+  {
+    "word": "food",
+    "startSec": 31.6,
+    "endSec": 31.9
+  },
+  {
+    "word": "debate",
+    "startSec": 31.9,
+    "endSec": 32.2
+  },
+  {
+    "word": "karta",
+    "startSec": 32.2,
+    "endSec": 32.5
+  },
+  {
+    "word": "hai.",
+    "startSec": 32.5,
+    "endSec": 32.66
+  },
+  {
+    "word": "Ye",
+    "startSec": 32.8,
+    "endSec": 33
+  },
+  {
+    "word": "educational",
+    "startSec": 33,
+    "endSec": 33.6
+  },
+  {
+    "word": "data",
+    "startSec": 33.6,
+    "endSec": 33.9
+  },
+  {
+    "word": "hai,",
+    "startSec": 33.9,
+    "endSec": 34.2
+  },
+  {
+    "word": "koi",
+    "startSec": 34.2,
+    "endSec": 34.4
+  },
+  {
+    "word": "salah",
+    "startSec": 34.4,
+    "endSec": 34.7
+  },
+  {
+    "word": "nahi.",
+    "startSec": 34.7,
+    "endSec": 34.96
+  },
+  {
+    "word": "Aap",
+    "startSec": 35.25,
+    "endSec": 35.4
+  },
+  {
+    "word": "line",
+    "startSec": 35.4,
+    "endSec": 35.7
+  },
+  {
+    "word": "ke",
+    "startSec": 35.7,
+    "endSec": 35.8
+  },
+  {
+    "word": "upar",
+    "startSec": 35.8,
+    "endSec": 36.1
+  },
+  {
+    "word": "hain",
+    "startSec": 36.1,
+    "endSec": 36.3
+  },
+  {
+    "word": "ya",
+    "startSec": 36.3,
+    "endSec": 36.4
+  },
+  {
+    "word": "neeche?",
+    "startSec": 36.4,
+    "endSec": 36.72
+  },
+  {
+    "word": "Aur",
+    "startSec": 36.86,
+    "endSec": 37
+  },
+  {
+    "word": "secrets",
+    "startSec": 37,
+    "endSec": 37.5
+  },
+  {
+    "word": "ke",
+    "startSec": 37.5,
+    "endSec": 37.6
+  },
+  {
+    "word": "liye",
+    "startSec": 37.6,
+    "endSec": 38.1
+  },
+  {
+    "word": "follow",
+    "startSec": 38.1,
+    "endSec": 38.3
+  },
+  {
+    "word": "karein",
+    "startSec": 38.3,
+    "endSec": 38.5
+  },
+  {
+    "word": "techwith",
+    "startSec": 38.5,
+    "endSec": 38.7
+  },
+  {
+    "word": "genz!",
+    "startSec": 38.7,
+    "endSec": 39.2
+  }
+]

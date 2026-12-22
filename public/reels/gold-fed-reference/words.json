@@ -1,0 +1,527 @@
+[
+  {
+    "word": "Bank",
+    "startSec": 0.1,
+    "endSec": 0.4
+  },
+  {
+    "word": "of",
+    "startSec": 0.4,
+    "endSec": 0.5
+  },
+  {
+    "word": "America",
+    "startSec": 0.5,
+    "endSec": 0.9
+  },
+  {
+    "word": "ne",
+    "startSec": 0.9,
+    "endSec": 1
+  },
+  {
+    "word": "Gold",
+    "startSec": 1,
+    "endSec": 1.4
+  },
+  {
+    "word": "par",
+    "startSec": 1.4,
+    "endSec": 1.5
+  },
+  {
+    "word": "ek",
+    "startSec": 1.5,
+    "endSec": 1.6
+  },
+  {
+    "word": "bada",
+    "startSec": 1.6,
+    "endSec": 2
+  },
+  {
+    "word": "signal",
+    "startSec": 2,
+    "endSec": 2.3
+  },
+  {
+    "word": "diya",
+    "startSec": 2.3,
+    "endSec": 2.5
+  },
+  {
+    "word": "hai,",
+    "startSec": 2.5,
+    "endSec": 2.8
+  },
+  {
+    "word": "aur",
+    "startSec": 2.8,
+    "endSec": 3.2
+  },
+  {
+    "word": "10",
+    "startSec": 3.2,
+    "endSec": 3.5
+  },
+  {
+    "word": "December",
+    "startSec": 3.5,
+    "endSec": 4
+  },
+  {
+    "word": "ko",
+    "startSec": 4,
+    "endSec": 4.1
+  },
+  {
+    "word": "US",
+    "startSec": 4.1,
+    "endSec": 4.6
+  },
+  {
+    "word": "Fed",
+    "startSec": 4.6,
+    "endSec": 4.8
+  },
+  {
+    "word": "ka",
+    "startSec": 4.8,
+    "endSec": 4.9
+  },
+  {
+    "word": "sabse",
+    "startSec": 4.9,
+    "endSec": 5.5
+  },
+  {
+    "word": "bada",
+    "startSec": 5.5,
+    "endSec": 5.8
+  },
+  {
+    "word": "decision",
+    "startSec": 5.8,
+    "endSec": 6.1
+  },
+  {
+    "word": "aane",
+    "startSec": 6.1,
+    "endSec": 6.2
+  },
+  {
+    "word": "wala",
+    "startSec": 6.2,
+    "endSec": 6.5
+  },
+  {
+    "word": "hai!",
+    "startSec": 6.5,
+    "endSec": 6.6
+  },
+  {
+    "word": "Ab",
+    "startSec": 6.7,
+    "endSec": 6.8
+  },
+  {
+    "word": "samjho",
+    "startSec": 6.8,
+    "endSec": 7.2
+  },
+  {
+    "word": "iska",
+    "startSec": 7.2,
+    "endSec": 7.5
+  },
+  {
+    "word": "seedha",
+    "startSec": 7.5,
+    "endSec": 7.9
+  },
+  {
+    "word": "asar",
+    "startSec": 7.9,
+    "endSec": 8.1
+  },
+  {
+    "word": "Gold",
+    "startSec": 8.1,
+    "endSec": 8.4
+  },
+  {
+    "word": "pe",
+    "startSec": 8.4,
+    "endSec": 8.5
+  },
+  {
+    "word": "kya",
+    "startSec": 8.5,
+    "endSec": 8.7
+  },
+  {
+    "word": "hoga.",
+    "startSec": 8.7,
+    "endSec": 9.1
+  },
+  {
+    "word": "Agar",
+    "startSec": 9.1,
+    "endSec": 9.4
+  },
+  {
+    "word": "Fed",
+    "startSec": 9.4,
+    "endSec": 9.6
+  },
+  {
+    "word": "ne",
+    "startSec": 9.6,
+    "endSec": 9.7
+  },
+  {
+    "word": "koi",
+    "startSec": 9.7,
+    "endSec": 10
+  },
+  {
+    "word": "rate",
+    "startSec": 10,
+    "endSec": 10.2
+  },
+  {
+    "word": "hike",
+    "startSec": 10.2,
+    "endSec": 10.4
+  },
+  {
+    "word": "nahi",
+    "startSec": 10.4,
+    "endSec": 10.6
+  },
+  {
+    "word": "kiya",
+    "startSec": 10.6,
+    "endSec": 10.9
+  },
+  {
+    "word": "ya",
+    "startSec": 10.9,
+    "endSec": 11
+  },
+  {
+    "word": "rate",
+    "startSec": 11,
+    "endSec": 11.3
+  },
+  {
+    "word": "cut",
+    "startSec": 11.3,
+    "endSec": 11.5
+  },
+  {
+    "word": "ka",
+    "startSec": 11.5,
+    "endSec": 11.6
+  },
+  {
+    "word": "signal",
+    "startSec": 11.6,
+    "endSec": 11.9
+  },
+  {
+    "word": "diya,",
+    "startSec": 11.9,
+    "endSec": 12.3
+  },
+  {
+    "word": "toh",
+    "startSec": 12.4,
+    "endSec": 12.5
+  },
+  {
+    "word": "dollar",
+    "startSec": 12.5,
+    "endSec": 12.9
+  },
+  {
+    "word": "kamzor",
+    "startSec": 12.9,
+    "endSec": 13.3
+  },
+  {
+    "word": "hoga",
+    "startSec": 13.3,
+    "endSec": 13.6
+  },
+  {
+    "word": "aur",
+    "startSec": 13.6,
+    "endSec": 13.8
+  },
+  {
+    "word": "Gold",
+    "startSec": 13.8,
+    "endSec": 14.2
+  },
+  {
+    "word": "1,32,000",
+    "startSec": 14.2,
+    "endSec": 14.9
+  },
+  {
+    "word": "rupaye",
+    "startSec": 14.9,
+    "endSec": 15.6
+  },
+  {
+    "word": "ke",
+    "startSec": 15.6,
+    "endSec": 15.7
+  },
+  {
+    "word": "strong",
+    "startSec": 15.7,
+    "endSec": 16.2
+  },
+  {
+    "word": "resistance",
+    "startSec": 16.2,
+    "endSec": 16.6
+  },
+  {
+    "word": "ko",
+    "startSec": 16.6,
+    "endSec": 16.7
+  },
+  {
+    "word": "tod",
+    "startSec": 16.7,
+    "endSec": 16.95
+  },
+  {
+    "word": "kar",
+    "startSec": 16.95,
+    "endSec": 17.2
+  },
+  {
+    "word": "naya",
+    "startSec": 17.3,
+    "endSec": 17.7
+  },
+  {
+    "word": "breakout",
+    "startSec": 17.7,
+    "endSec": 18.1
+  },
+  {
+    "word": "de",
+    "startSec": 18.1,
+    "endSec": 18.3
+  },
+  {
+    "word": "sakta",
+    "startSec": 18.3,
+    "endSec": 18.5
+  },
+  {
+    "word": "hai!",
+    "startSec": 18.5,
+    "endSec": 18.7
+  },
+  {
+    "word": "Lekin",
+    "startSec": 18.7,
+    "endSec": 19
+  },
+  {
+    "word": "agar",
+    "startSec": 19,
+    "endSec": 19.1
+  },
+  {
+    "word": "Fed",
+    "startSec": 19.1,
+    "endSec": 19.3
+  },
+  {
+    "word": "hawkish",
+    "startSec": 19.3,
+    "endSec": 19.6
+  },
+  {
+    "word": "raha,",
+    "startSec": 19.6,
+    "endSec": 20
+  },
+  {
+    "word": "toh",
+    "startSec": 20,
+    "endSec": 20.1
+  },
+  {
+    "word": "thodi",
+    "startSec": 20.1,
+    "endSec": 20.5
+  },
+  {
+    "word": "profit",
+    "startSec": 20.5,
+    "endSec": 20.8
+  },
+  {
+    "word": "booking",
+    "startSec": 20.8,
+    "endSec": 21
+  },
+  {
+    "word": "bhi",
+    "startSec": 21,
+    "endSec": 21.1
+  },
+  {
+    "word": "aa",
+    "startSec": 21.1,
+    "endSec": 21.2
+  },
+  {
+    "word": "sakti",
+    "startSec": 21.2,
+    "endSec": 21.5
+  },
+  {
+    "word": "hai.",
+    "startSec": 21.5,
+    "endSec": 21.6
+  },
+  {
+    "word": "Yeh",
+    "startSec": 21.7,
+    "endSec": 21.9
+  },
+  {
+    "word": "sirf",
+    "startSec": 21.9,
+    "endSec": 22.1
+  },
+  {
+    "word": "real",
+    "startSec": 22.1,
+    "endSec": 22.3
+  },
+  {
+    "word": "market",
+    "startSec": 22.3,
+    "endSec": 22.6
+  },
+  {
+    "word": "news",
+    "startSec": 22.6,
+    "endSec": 22.8
+  },
+  {
+    "word": "hai,",
+    "startSec": 22.8,
+    "endSec": 22.85
+  },
+  {
+    "word": "koi",
+    "startSec": 22.8,
+    "endSec": 23
+  },
+  {
+    "word": "financial",
+    "startSec": 23,
+    "endSec": 23.4
+  },
+  {
+    "word": "advice",
+    "startSec": 23.4,
+    "endSec": 23.6
+  },
+  {
+    "word": "nahi.",
+    "startSec": 23.6,
+    "endSec": 23.9
+  },
+  {
+    "word": "Isse",
+    "startSec": 24,
+    "endSec": 24.2
+  },
+  {
+    "word": "us",
+    "startSec": 24.2,
+    "endSec": 24.4
+  },
+  {
+    "word": "dost",
+    "startSec": 24.4,
+    "endSec": 24.6
+  },
+  {
+    "word": "ko",
+    "startSec": 24.6,
+    "endSec": 24.7
+  },
+  {
+    "word": "bhejo",
+    "startSec": 24.7,
+    "endSec": 25
+  },
+  {
+    "word": "jo",
+    "startSec": 25,
+    "endSec": 25.1
+  },
+  {
+    "word": "Gold",
+    "startSec": 25.1,
+    "endSec": 25.3
+  },
+  {
+    "word": "mein",
+    "startSec": 25.3,
+    "endSec": 25.35
+  },
+  {
+    "word": "invest",
+    "startSec": 25.3,
+    "endSec": 25.6
+  },
+  {
+    "word": "karta",
+    "startSec": 25.6,
+    "endSec": 25.9
+  },
+  {
+    "word": "hai,",
+    "startSec": 25.9,
+    "endSec": 26
+  },
+  {
+    "word": "aur",
+    "startSec": 26,
+    "endSec": 26.2
+  },
+  {
+    "word": "follow",
+    "startSec": 26.2,
+    "endSec": 26.5
+  },
+  {
+    "word": "karo",
+    "startSec": 26.5,
+    "endSec": 26.8
+  },
+  {
+    "word": "techwith",
+    "startSec": 26.9,
+    "endSec": 27.3
+  },
+  {
+    "word": "genz!",
+    "startSec": 27.3,
+    "endSec": 27.6
+  }
+]

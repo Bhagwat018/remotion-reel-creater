@@ -1,0 +1,512 @@
+[
+  {
+    "word": "Ruko!",
+    "startSec": 0,
+    "endSec": 0.69
+  },
+  {
+    "word": "Sasta",
+    "startSec": 0.91,
+    "endSec": 1.34
+  },
+  {
+    "word": "Gold",
+    "startSec": 1.34,
+    "endSec": 1.68
+  },
+  {
+    "word": "Silver",
+    "startSec": 1.68,
+    "endSec": 2.19
+  },
+  {
+    "word": "dekh",
+    "startSec": 2.19,
+    "endSec": 2.53
+  },
+  {
+    "word": "kar",
+    "startSec": 2.53,
+    "endSec": 2.79
+  },
+  {
+    "word": "turant",
+    "startSec": 2.79,
+    "endSec": 3.3
+  },
+  {
+    "word": "buy",
+    "startSec": 3.3,
+    "endSec": 3.55
+  },
+  {
+    "word": "mat",
+    "startSec": 3.55,
+    "endSec": 3.81
+  },
+  {
+    "word": "karna,",
+    "startSec": 3.81,
+    "endSec": 4.24
+  },
+  {
+    "word": "warna",
+    "startSec": 4.24,
+    "endSec": 4.66
+  },
+  {
+    "word": "trap",
+    "startSec": 4.66,
+    "endSec": 5
+  },
+  {
+    "word": "me",
+    "startSec": 5,
+    "endSec": 5.18
+  },
+  {
+    "word": "phans",
+    "startSec": 5.18,
+    "endSec": 5.6
+  },
+  {
+    "word": "jaoge!",
+    "startSec": 5.6,
+    "endSec": 6.03
+  },
+  {
+    "word": "Ek",
+    "startSec": 6.25,
+    "endSec": 6.41
+  },
+  {
+    "word": "lakh",
+    "startSec": 6.41,
+    "endSec": 6.72
+  },
+  {
+    "word": "assi",
+    "startSec": 6.72,
+    "endSec": 7.04
+  },
+  {
+    "word": "hazaar",
+    "startSec": 7.04,
+    "endSec": 7.51
+  },
+  {
+    "word": "ka",
+    "startSec": 7.51,
+    "endSec": 7.67
+  },
+  {
+    "word": "Gold",
+    "startSec": 7.67,
+    "endSec": 7.98
+  },
+  {
+    "word": "sawa",
+    "startSec": 7.98,
+    "endSec": 8.3
+  },
+  {
+    "word": "lakh,",
+    "startSec": 8.3,
+    "endSec": 8.61
+  },
+  {
+    "word": "aur",
+    "startSec": 8.61,
+    "endSec": 8.85
+  },
+  {
+    "word": "do",
+    "startSec": 8.85,
+    "endSec": 9.01
+  },
+  {
+    "word": "lakh",
+    "startSec": 9.01,
+    "endSec": 9.32
+  },
+  {
+    "word": "ki",
+    "startSec": 9.32,
+    "endSec": 9.48
+  },
+  {
+    "word": "Chandi",
+    "startSec": 9.48,
+    "endSec": 9.95
+  },
+  {
+    "word": "dedh",
+    "startSec": 9.95,
+    "endSec": 10.26
+  },
+  {
+    "word": "lakh",
+    "startSec": 10.26,
+    "endSec": 10.58
+  },
+  {
+    "word": "ke",
+    "startSec": 10.58,
+    "endSec": 10.74
+  },
+  {
+    "word": "paas",
+    "startSec": 10.74,
+    "endSec": 11.05
+  },
+  {
+    "word": "aa",
+    "startSec": 11.05,
+    "endSec": 11.21
+  },
+  {
+    "word": "gayi!",
+    "startSec": 11.21,
+    "endSec": 11.52
+  },
+  {
+    "word": "Par",
+    "startSec": 11.74,
+    "endSec": 12
+  },
+  {
+    "word": "kyun?",
+    "startSec": 12,
+    "endSec": 12.35
+  },
+  {
+    "word": "Pehla,",
+    "startSec": 12.57,
+    "endSec": 13.07
+  },
+  {
+    "word": "strong",
+    "startSec": 13.07,
+    "endSec": 13.67
+  },
+  {
+    "word": "US",
+    "startSec": 13.67,
+    "endSec": 13.87
+  },
+  {
+    "word": "Dollar",
+    "startSec": 13.87,
+    "endSec": 14.47
+  },
+  {
+    "word": "aur",
+    "startSec": 14.47,
+    "endSec": 14.77
+  },
+  {
+    "word": "high",
+    "startSec": 14.77,
+    "endSec": 15.17
+  },
+  {
+    "word": "rates",
+    "startSec": 15.17,
+    "endSec": 15.67
+  },
+  {
+    "word": "—",
+    "startSec": 15.67,
+    "endSec": 15.87
+  },
+  {
+    "word": "interest",
+    "startSec": 16.09,
+    "endSec": 16.69
+  },
+  {
+    "word": "na",
+    "startSec": 16.69,
+    "endSec": 16.84
+  },
+  {
+    "word": "milne",
+    "startSec": 16.84,
+    "endSec": 17.21
+  },
+  {
+    "word": "se",
+    "startSec": 17.21,
+    "endSec": 17.36
+  },
+  {
+    "word": "bada",
+    "startSec": 17.36,
+    "endSec": 17.66
+  },
+  {
+    "word": "paisa",
+    "startSec": 17.66,
+    "endSec": 18.04
+  },
+  {
+    "word": "Dollar",
+    "startSec": 18.04,
+    "endSec": 18.49
+  },
+  {
+    "word": "me",
+    "startSec": 18.49,
+    "endSec": 18.64
+  },
+  {
+    "word": "shift",
+    "startSec": 18.64,
+    "endSec": 19.01
+  },
+  {
+    "word": "hua.",
+    "startSec": 19.01,
+    "endSec": 19.23
+  },
+  {
+    "word": "Doosra,",
+    "startSec": 19.45,
+    "endSec": 20.06
+  },
+  {
+    "word": "Margin",
+    "startSec": 20.06,
+    "endSec": 20.66
+  },
+  {
+    "word": "Call",
+    "startSec": 20.66,
+    "endSec": 21.06
+  },
+  {
+    "word": "—",
+    "startSec": 21.06,
+    "endSec": 21.27
+  },
+  {
+    "word": "stocks",
+    "startSec": 21.49,
+    "endSec": 21.96
+  },
+  {
+    "word": "girne",
+    "startSec": 21.96,
+    "endSec": 22.35
+  },
+  {
+    "word": "par",
+    "startSec": 22.35,
+    "endSec": 22.59
+  },
+  {
+    "word": "hedge",
+    "startSec": 22.59,
+    "endSec": 22.98
+  },
+  {
+    "word": "funds",
+    "startSec": 22.98,
+    "endSec": 23.37
+  },
+  {
+    "word": "cash",
+    "startSec": 23.37,
+    "endSec": 23.68
+  },
+  {
+    "word": "ke",
+    "startSec": 23.68,
+    "endSec": 23.84
+  },
+  {
+    "word": "liye",
+    "startSec": 23.84,
+    "endSec": 24.15
+  },
+  {
+    "word": "Gold",
+    "startSec": 24.15,
+    "endSec": 24.47
+  },
+  {
+    "word": "Silver",
+    "startSec": 24.47,
+    "endSec": 24.94
+  },
+  {
+    "word": "bech",
+    "startSec": 24.94,
+    "endSec": 25.25
+  },
+  {
+    "word": "rahe",
+    "startSec": 25.25,
+    "endSec": 25.56
+  },
+  {
+    "word": "hain.",
+    "startSec": 25.56,
+    "endSec": 25.88
+  },
+  {
+    "word": "Teesra,",
+    "startSec": 26.1,
+    "endSec": 26.57
+  },
+  {
+    "word": "profit",
+    "startSec": 26.57,
+    "endSec": 27.04
+  },
+  {
+    "word": "booking",
+    "startSec": 27.04,
+    "endSec": 27.59
+  },
+  {
+    "word": "aur",
+    "startSec": 27.59,
+    "endSec": 27.83
+  },
+  {
+    "word": "industrial",
+    "startSec": 27.83,
+    "endSec": 28.61
+  },
+  {
+    "word": "slowdown",
+    "startSec": 28.61,
+    "endSec": 29.24
+  },
+  {
+    "word": "ne",
+    "startSec": 29.24,
+    "endSec": 29.4
+  },
+  {
+    "word": "Chandi",
+    "startSec": 29.4,
+    "endSec": 29.87
+  },
+  {
+    "word": "ko",
+    "startSec": 29.87,
+    "endSec": 30.02
+  },
+  {
+    "word": "aur",
+    "startSec": 30.02,
+    "endSec": 30.26
+  },
+  {
+    "word": "toda!",
+    "startSec": 30.26,
+    "endSec": 30.57
+  },
+  {
+    "word": "Isliye",
+    "startSec": 30.79,
+    "endSec": 31.27
+  },
+  {
+    "word": "ek",
+    "startSec": 31.27,
+    "endSec": 31.43
+  },
+  {
+    "word": "saath",
+    "startSec": 31.43,
+    "endSec": 31.84
+  },
+  {
+    "word": "nahi,",
+    "startSec": 31.84,
+    "endSec": 32.16
+  },
+  {
+    "word": "chote",
+    "startSec": 32.16,
+    "endSec": 32.56
+  },
+  {
+    "word": "parts",
+    "startSec": 32.56,
+    "endSec": 32.96
+  },
+  {
+    "word": "me",
+    "startSec": 32.96,
+    "endSec": 33.13
+  },
+  {
+    "word": "dips",
+    "startSec": 33.13,
+    "endSec": 33.45
+  },
+  {
+    "word": "pakdo!",
+    "startSec": 33.45,
+    "endSec": 33.85
+  },
+  {
+    "word": "Comment",
+    "startSec": 34.07,
+    "endSec": 34.59
+  },
+  {
+    "word": "me",
+    "startSec": 34.59,
+    "endSec": 34.74
+  },
+  {
+    "word": "BUY",
+    "startSec": 34.74,
+    "endSec": 34.97
+  },
+  {
+    "word": "ya",
+    "startSec": 34.97,
+    "endSec": 35.12
+  },
+  {
+    "word": "WAIT",
+    "startSec": 35.12,
+    "endSec": 35.42
+  },
+  {
+    "word": "likho,",
+    "startSec": 35.42,
+    "endSec": 35.79
+  },
+  {
+    "word": "aur",
+    "startSec": 35.79,
+    "endSec": 36.02
+  },
+  {
+    "word": "follow",
+    "startSec": 36.02,
+    "endSec": 36.47
+  },
+  {
+    "word": "karo",
+    "startSec": 36.47,
+    "endSec": 36.77
+  },
+  {
+    "word": "techwith",
+    "startSec": 36.77,
+    "endSec": 37.37
+  },
+  {
+    "word": "genz!",
+    "startSec": 37.37,
+    "endSec": 37.67
+  }
+]

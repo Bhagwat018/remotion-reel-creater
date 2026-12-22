@@ -1,0 +1,617 @@
+[
+  {
+    "word": "Phone",
+    "startSec": 0.1,
+    "endSec": 0.4
+  },
+  {
+    "word": "silent",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "pe",
+    "startSec": 0.7,
+    "endSec": 0.8
+  },
+  {
+    "word": "kho",
+    "startSec": 0.8,
+    "endSec": 1
+  },
+  {
+    "word": "jaaye",
+    "startSec": 1,
+    "endSec": 1.2
+  },
+  {
+    "word": "toh",
+    "startSec": 1.2,
+    "endSec": 1.4
+  },
+  {
+    "word": "kya",
+    "startSec": 1.4,
+    "endSec": 1.6
+  },
+  {
+    "word": "karein?",
+    "startSec": 1.6,
+    "endSec": 1.8
+  },
+  {
+    "word": "Aksar",
+    "startSec": 2.3,
+    "endSec": 2.6
+  },
+  {
+    "word": "sofa",
+    "startSec": 2.6,
+    "endSec": 3.2
+  },
+  {
+    "word": "ya",
+    "startSec": 3.2,
+    "endSec": 3.3
+  },
+  {
+    "word": "takiye",
+    "startSec": 3.3,
+    "endSec": 3.7
+  },
+  {
+    "word": "mein",
+    "startSec": 3.7,
+    "endSec": 3.8
+  },
+  {
+    "word": "phone",
+    "startSec": 3.8,
+    "endSec": 4
+  },
+  {
+    "word": "chup",
+    "startSec": 4,
+    "endSec": 4.2
+  },
+  {
+    "word": "jaata",
+    "startSec": 4.2,
+    "endSec": 4.4
+  },
+  {
+    "word": "hai.",
+    "startSec": 4.4,
+    "endSec": 4.7
+  },
+  {
+    "word": "Call",
+    "startSec": 4.9,
+    "endSec": 5.2
+  },
+  {
+    "word": "karne",
+    "startSec": 5.2,
+    "endSec": 5.5
+  },
+  {
+    "word": "par",
+    "startSec": 5.5,
+    "endSec": 5.6
+  },
+  {
+    "word": "bhi",
+    "startSec": 5.6,
+    "endSec": 5.7
+  },
+  {
+    "word": "koi",
+    "startSec": 5.7,
+    "endSec": 5.9
+  },
+  {
+    "word": "awaz",
+    "startSec": 5.9,
+    "endSec": 6.4
+  },
+  {
+    "word": "nahi",
+    "startSec": 6.4,
+    "endSec": 6.9
+  },
+  {
+    "word": "aati.",
+    "startSec": 6.9,
+    "endSec": 7.3
+  },
+  {
+    "word": "Google",
+    "startSec": 7.4,
+    "endSec": 7.7
+  },
+  {
+    "word": "ne",
+    "startSec": 7.7,
+    "endSec": 7.8
+  },
+  {
+    "word": "Find",
+    "startSec": 7.8,
+    "endSec": 8.1
+  },
+  {
+    "word": "My",
+    "startSec": 8.1,
+    "endSec": 8.2
+  },
+  {
+    "word": "Device",
+    "startSec": 8.2,
+    "endSec": 8.6
+  },
+  {
+    "word": "ko",
+    "startSec": 8.6,
+    "endSec": 8.8
+  },
+  {
+    "word": "Find",
+    "startSec": 9.1,
+    "endSec": 9.5
+  },
+  {
+    "word": "Hub",
+    "startSec": 9.5,
+    "endSec": 9.8
+  },
+  {
+    "word": "banaya",
+    "startSec": 9.8,
+    "endSec": 10.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 10.1,
+    "endSec": 10.6
+  },
+  {
+    "word": "Iska",
+    "startSec": 10.6,
+    "endSec": 10.9
+  },
+  {
+    "word": "Play",
+    "startSec": 10.9,
+    "endSec": 11.1
+  },
+  {
+    "word": "Sound",
+    "startSec": 11.1,
+    "endSec": 11.3
+  },
+  {
+    "word": "button",
+    "startSec": 11.3,
+    "endSec": 11.6
+  },
+  {
+    "word": "silent",
+    "startSec": 11.6,
+    "endSec": 12.2
+  },
+  {
+    "word": "mode",
+    "startSec": 12.2,
+    "endSec": 12.5
+  },
+  {
+    "word": "tod",
+    "startSec": 12.5,
+    "endSec": 12.8
+  },
+  {
+    "word": "deta",
+    "startSec": 12.8,
+    "endSec": 13.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 13.1,
+    "endSec": 13.2
+  },
+  {
+    "word": "Dabate",
+    "startSec": 13.3,
+    "endSec": 13.6
+  },
+  {
+    "word": "hi",
+    "startSec": 13.6,
+    "endSec": 13.7
+  },
+  {
+    "word": "phone",
+    "startSec": 13.7,
+    "endSec": 14.1
+  },
+  {
+    "word": "paanch",
+    "startSec": 14.1,
+    "endSec": 14.4
+  },
+  {
+    "word": "minute",
+    "startSec": 14.4,
+    "endSec": 14.7
+  },
+  {
+    "word": "full",
+    "startSec": 14.7,
+    "endSec": 14.9
+  },
+  {
+    "word": "volume",
+    "startSec": 14.9,
+    "endSec": 15.2
+  },
+  {
+    "word": "pe",
+    "startSec": 15.2,
+    "endSec": 15.3
+  },
+  {
+    "word": "bajega.",
+    "startSec": 15.3,
+    "endSec": 15.7
+  },
+  {
+    "word": "Doosre",
+    "startSec": 16.1,
+    "endSec": 16.5
+  },
+  {
+    "word": "phone",
+    "startSec": 16.5,
+    "endSec": 16.7
+  },
+  {
+    "word": "ya",
+    "startSec": 16.7,
+    "endSec": 16.8
+  },
+  {
+    "word": "laptop",
+    "startSec": 16.8,
+    "endSec": 17.1
+  },
+  {
+    "word": "par",
+    "startSec": 17.1,
+    "endSec": 17.3
+  },
+  {
+    "word": "android",
+    "startSec": 17.3,
+    "endSec": 17.6
+  },
+  {
+    "word": "dot",
+    "startSec": 17.6,
+    "endSec": 17.9
+  },
+  {
+    "word": "com",
+    "startSec": 17.9,
+    "endSec": 18.2
+  },
+  {
+    "word": "slash",
+    "startSec": 18.2,
+    "endSec": 18.5
+  },
+  {
+    "word": "find",
+    "startSec": 18.5,
+    "endSec": 18.8
+  },
+  {
+    "word": "kholein.",
+    "startSec": 18.8,
+    "endSec": 19
+  },
+  {
+    "word": "Google",
+    "startSec": 19.6,
+    "endSec": 19.9
+  },
+  {
+    "word": "account",
+    "startSec": 19.9,
+    "endSec": 20.2
+  },
+  {
+    "word": "login",
+    "startSec": 20.2,
+    "endSec": 20.4
+  },
+  {
+    "word": "karke",
+    "startSec": 20.4,
+    "endSec": 20.8
+  },
+  {
+    "word": "turant",
+    "startSec": 20.9,
+    "endSec": 21.2
+  },
+  {
+    "word": "Play",
+    "startSec": 21.2,
+    "endSec": 21.4
+  },
+  {
+    "word": "Sound",
+    "startSec": 21.4,
+    "endSec": 21.7
+  },
+  {
+    "word": "dabayein.",
+    "startSec": 21.7,
+    "endSec": 22
+  },
+  {
+    "word": "Par",
+    "startSec": 22.1,
+    "endSec": 22.4
+  },
+  {
+    "word": "iske",
+    "startSec": 22.4,
+    "endSec": 22.8
+  },
+  {
+    "word": "liye",
+    "startSec": 22.8,
+    "endSec": 23
+  },
+  {
+    "word": "phone",
+    "startSec": 23,
+    "endSec": 23.4
+  },
+  {
+    "word": "ON",
+    "startSec": 23.5,
+    "endSec": 23.8
+  },
+  {
+    "word": "aur",
+    "startSec": 23.8,
+    "endSec": 24
+  },
+  {
+    "word": "internet",
+    "startSec": 24,
+    "endSec": 24.4
+  },
+  {
+    "word": "hona",
+    "startSec": 24.4,
+    "endSec": 24.7
+  },
+  {
+    "word": "zaroori",
+    "startSec": 24.7,
+    "endSec": 25.3
+  },
+  {
+    "word": "hai.",
+    "startSec": 25.3,
+    "endSec": 25.7
+  },
+  {
+    "word": "Aaj",
+    "startSec": 25.7,
+    "endSec": 26
+  },
+  {
+    "word": "hi",
+    "startSec": 26,
+    "endSec": 26.2
+  },
+  {
+    "word": "Settings",
+    "startSec": 26.2,
+    "endSec": 26.6
+  },
+  {
+    "word": "mein",
+    "startSec": 26.6,
+    "endSec": 26.7
+  },
+  {
+    "word": "Find",
+    "startSec": 26.7,
+    "endSec": 27.1
+  },
+  {
+    "word": "Hub",
+    "startSec": 27.1,
+    "endSec": 27.3
+  },
+  {
+    "word": "zaroor",
+    "startSec": 27.3,
+    "endSec": 27.7
+  },
+  {
+    "word": "ON",
+    "startSec": 27.7,
+    "endSec": 27.8
+  },
+  {
+    "word": "rakhein.",
+    "startSec": 27.8,
+    "endSec": 28.2
+  },
+  {
+    "word": "Ye",
+    "startSec": 28.4,
+    "endSec": 28.8
+  },
+  {
+    "word": "sirf",
+    "startSec": 28.8,
+    "endSec": 29.2
+  },
+  {
+    "word": "tech",
+    "startSec": 29.2,
+    "endSec": 29.4
+  },
+  {
+    "word": "jankari",
+    "startSec": 29.4,
+    "endSec": 29.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 29.8,
+    "endSec": 30
+  },
+  {
+    "word": "Ye",
+    "startSec": 30.1,
+    "endSec": 30.3
+  },
+  {
+    "word": "us",
+    "startSec": 30.3,
+    "endSec": 30.4
+  },
+  {
+    "word": "dost",
+    "startSec": 30.4,
+    "endSec": 30.6
+  },
+  {
+    "word": "ko",
+    "startSec": 30.6,
+    "endSec": 30.7
+  },
+  {
+    "word": "bhejein",
+    "startSec": 30.7,
+    "endSec": 31
+  },
+  {
+    "word": "jiska",
+    "startSec": 31,
+    "endSec": 31.2
+  },
+  {
+    "word": "phone",
+    "startSec": 31.2,
+    "endSec": 31.4
+  },
+  {
+    "word": "hamesha",
+    "startSec": 31.4,
+    "endSec": 31.8
+  },
+  {
+    "word": "kho",
+    "startSec": 31.8,
+    "endSec": 32
+  },
+  {
+    "word": "jaata",
+    "startSec": 32,
+    "endSec": 32.2
+  },
+  {
+    "word": "hai.",
+    "startSec": 32.2,
+    "endSec": 32.5
+  },
+  {
+    "word": "Kya",
+    "startSec": 32.5,
+    "endSec": 32.8
+  },
+  {
+    "word": "aapka",
+    "startSec": 32.8,
+    "endSec": 33.2
+  },
+  {
+    "word": "Find",
+    "startSec": 33.2,
+    "endSec": 33.5
+  },
+  {
+    "word": "Hub",
+    "startSec": 33.5,
+    "endSec": 33.6
+  },
+  {
+    "word": "ON",
+    "startSec": 33.6,
+    "endSec": 33.8
+  },
+  {
+    "word": "hai?",
+    "startSec": 33.8,
+    "endSec": 34.1
+  },
+  {
+    "word": "Aisi",
+    "startSec": 34.2,
+    "endSec": 34.6
+  },
+  {
+    "word": "hi",
+    "startSec": 34.6,
+    "endSec": 34.7
+  },
+  {
+    "word": "tech",
+    "startSec": 34.7,
+    "endSec": 35
+  },
+  {
+    "word": "tricks",
+    "startSec": 35,
+    "endSec": 35.3
+  },
+  {
+    "word": "ke",
+    "startSec": 35.3,
+    "endSec": 35.4
+  },
+  {
+    "word": "liye",
+    "startSec": 35.4,
+    "endSec": 35.7
+  },
+  {
+    "word": "follow",
+    "startSec": 35.8,
+    "endSec": 36.1
+  },
+  {
+    "word": "karein",
+    "startSec": 36.1,
+    "endSec": 36.4
+  },
+  {
+    "word": "techwith",
+    "startSec": 36.4,
+    "endSec": 36.8
+  },
+  {
+    "word": "genz!",
+    "startSec": 36.8,
+    "endSec": 37.2
+  }
+]

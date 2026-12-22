@@ -1,0 +1,737 @@
+[
+  {
+    "word": "Aaj",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "do",
+    "startSec": 0.4,
+    "endSec": 0.6
+  },
+  {
+    "word": "IPOs",
+    "startSec": 0.6,
+    "endSec": 1
+  },
+  {
+    "word": "ka",
+    "startSec": 1,
+    "endSec": 1.1
+  },
+  {
+    "word": "last",
+    "startSec": 1.1,
+    "endSec": 1.4
+  },
+  {
+    "word": "day",
+    "startSec": 1.4,
+    "endSec": 1.6
+  },
+  {
+    "word": "hai",
+    "startSec": 1.6,
+    "endSec": 1.72
+  },
+  {
+    "word": "—",
+    "startSec": 1.72,
+    "endSec": 1.8
+  },
+  {
+    "word": "ek",
+    "startSec": 1.8,
+    "endSec": 2.1
+  },
+  {
+    "word": "mein",
+    "startSec": 2.1,
+    "endSec": 2.2
+  },
+  {
+    "word": "sirf",
+    "startSec": 2.2,
+    "endSec": 2.5
+  },
+  {
+    "word": "15",
+    "startSec": 2.5,
+    "endSec": 2.65
+  },
+  {
+    "word": "hazaar",
+    "startSec": 2.65,
+    "endSec": 3.1
+  },
+  {
+    "word": "lagte",
+    "startSec": 3.1,
+    "endSec": 3.3
+  },
+  {
+    "word": "hain",
+    "startSec": 3.3,
+    "endSec": 3.5
+  },
+  {
+    "word": "aur",
+    "startSec": 3.5,
+    "endSec": 3.7
+  },
+  {
+    "word": "doosre",
+    "startSec": 3.7,
+    "endSec": 4
+  },
+  {
+    "word": "mein",
+    "startSec": 4,
+    "endSec": 4.1
+  },
+  {
+    "word": "seedha",
+    "startSec": 4.1,
+    "endSec": 4.4
+  },
+  {
+    "word": "2",
+    "startSec": 4.4,
+    "endSec": 4.63
+  },
+  {
+    "word": "lakh",
+    "startSec": 4.63,
+    "endSec": 5.09
+  },
+  {
+    "word": "88",
+    "startSec": 5.09,
+    "endSec": 5.31
+  },
+  {
+    "word": "hazaar!",
+    "startSec": 5.31,
+    "endSec": 6
+  },
+  {
+    "word": "Kaunsa",
+    "startSec": 6,
+    "endSec": 6.3
+  },
+  {
+    "word": "apply",
+    "startSec": 6.3,
+    "endSec": 6.6
+  },
+  {
+    "word": "karein,",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "Matangi",
+    "startSec": 6.8,
+    "endSec": 7.4
+  },
+  {
+    "word": "Rubber",
+    "startSec": 7.4,
+    "endSec": 7.6
+  },
+  {
+    "word": "ya",
+    "startSec": 7.6,
+    "endSec": 7.8
+  },
+  {
+    "word": "A",
+    "startSec": 7.8,
+    "endSec": 8
+  },
+  {
+    "word": "J",
+    "startSec": 8,
+    "endSec": 8.2
+  },
+  {
+    "word": "Packaging?",
+    "startSec": 8.2,
+    "endSec": 8.6
+  },
+  {
+    "word": "Chalo",
+    "startSec": 8.7,
+    "endSec": 9
+  },
+  {
+    "word": "40",
+    "startSec": 9,
+    "endSec": 9.4
+  },
+  {
+    "word": "second",
+    "startSec": 9.4,
+    "endSec": 9.6
+  },
+  {
+    "word": "mein",
+    "startSec": 9.6,
+    "endSec": 9.8
+  },
+  {
+    "word": "verdict",
+    "startSec": 9.8,
+    "endSec": 10.2
+  },
+  {
+    "word": "lete",
+    "startSec": 10.2,
+    "endSec": 10.4
+  },
+  {
+    "word": "hain!",
+    "startSec": 10.4,
+    "endSec": 10.6
+  },
+  {
+    "word": "Pehle",
+    "startSec": 10.6,
+    "endSec": 10.9
+  },
+  {
+    "word": "Matangi",
+    "startSec": 10.9,
+    "endSec": 11.3
+  },
+  {
+    "word": "Rubber,",
+    "startSec": 11.3,
+    "endSec": 11.7
+  },
+  {
+    "word": "Mainboard",
+    "startSec": 11.8,
+    "endSec": 12.3
+  },
+  {
+    "word": "IPO",
+    "startSec": 12.3,
+    "endSec": 12.6
+  },
+  {
+    "word": "hai,",
+    "startSec": 12.6,
+    "endSec": 12.9
+  },
+  {
+    "word": "172",
+    "startSec": 12.9,
+    "endSec": 13.23
+  },
+  {
+    "word": "rupaye",
+    "startSec": 13.23,
+    "endSec": 13.9
+  },
+  {
+    "word": "ka",
+    "startSec": 13.9,
+    "endSec": 14
+  },
+  {
+    "word": "share",
+    "startSec": 14,
+    "endSec": 14.3
+  },
+  {
+    "word": "aur",
+    "startSec": 14.3,
+    "endSec": 14.5
+  },
+  {
+    "word": "28.43",
+    "startSec": 14.5,
+    "endSec": 15.9
+  },
+  {
+    "word": "guna",
+    "startSec": 15.9,
+    "endSec": 16.1
+  },
+  {
+    "word": "subscribe",
+    "startSec": 16.1,
+    "endSec": 16.6
+  },
+  {
+    "word": "ho",
+    "startSec": 16.6,
+    "endSec": 16.8
+  },
+  {
+    "word": "chuka",
+    "startSec": 16.8,
+    "endSec": 17
+  },
+  {
+    "word": "hai!",
+    "startSec": 17,
+    "endSec": 17.3
+  },
+  {
+    "word": "20",
+    "startSec": 17.3,
+    "endSec": 17.43
+  },
+  {
+    "word": "percent",
+    "startSec": 17.43,
+    "endSec": 17.9
+  },
+  {
+    "word": "GMP",
+    "startSec": 17.9,
+    "endSec": 18.2
+  },
+  {
+    "word": "chal",
+    "startSec": 18.2,
+    "endSec": 18.4
+  },
+  {
+    "word": "raha",
+    "startSec": 18.4,
+    "endSec": 18.5
+  },
+  {
+    "word": "hai",
+    "startSec": 18.5,
+    "endSec": 18.55
+  },
+  {
+    "word": "aur",
+    "startSec": 18.5,
+    "endSec": 18.7
+  },
+  {
+    "word": "profit",
+    "startSec": 18.7,
+    "endSec": 19.1
+  },
+  {
+    "word": "paanch",
+    "startSec": 19.1,
+    "endSec": 19.4
+  },
+  {
+    "word": "guna",
+    "startSec": 19.4,
+    "endSec": 19.7
+  },
+  {
+    "word": "badha",
+    "startSec": 19.7,
+    "endSec": 19.9
+  },
+  {
+    "word": "hai,",
+    "startSec": 19.9,
+    "endSec": 20.2
+  },
+  {
+    "word": "bas",
+    "startSec": 20.2,
+    "endSec": 20.4
+  },
+  {
+    "word": "ek",
+    "startSec": 20.4,
+    "endSec": 20.6
+  },
+  {
+    "word": "risk",
+    "startSec": 20.6,
+    "endSec": 20.8
+  },
+  {
+    "word": "hai",
+    "startSec": 20.8,
+    "endSec": 21.04
+  },
+  {
+    "word": "—",
+    "startSec": 21.04,
+    "endSec": 21.2
+  },
+  {
+    "word": "55",
+    "startSec": 21.2,
+    "endSec": 21.6
+  },
+  {
+    "word": "se",
+    "startSec": 21.6,
+    "endSec": 21.7
+  },
+  {
+    "word": "85",
+    "startSec": 21.7,
+    "endSec": 21.86
+  },
+  {
+    "word": "percent",
+    "startSec": 21.86,
+    "endSec": 22.4
+  },
+  {
+    "word": "kamai",
+    "startSec": 22.4,
+    "endSec": 22.7
+  },
+  {
+    "word": "sirf",
+    "startSec": 22.7,
+    "endSec": 23
+  },
+  {
+    "word": "JK",
+    "startSec": 23,
+    "endSec": 23.3
+  },
+  {
+    "word": "Tyre",
+    "startSec": 23.3,
+    "endSec": 23.6
+  },
+  {
+    "word": "pe",
+    "startSec": 23.6,
+    "endSec": 23.7
+  },
+  {
+    "word": "tiki",
+    "startSec": 23.7,
+    "endSec": 24
+  },
+  {
+    "word": "hai!",
+    "startSec": 24,
+    "endSec": 24.2
+  },
+  {
+    "word": "Doosri",
+    "startSec": 24.2,
+    "endSec": 24.6
+  },
+  {
+    "word": "taraf",
+    "startSec": 24.6,
+    "endSec": 24.8
+  },
+  {
+    "word": "hai",
+    "startSec": 24.8,
+    "endSec": 25
+  },
+  {
+    "word": "A",
+    "startSec": 25,
+    "endSec": 25.1
+  },
+  {
+    "word": "J",
+    "startSec": 25.1,
+    "endSec": 25.2
+  },
+  {
+    "word": "Packaging",
+    "startSec": 25.2,
+    "endSec": 25.7
+  },
+  {
+    "word": "SME",
+    "startSec": 25.7,
+    "endSec": 26.1
+  },
+  {
+    "word": "IPO,",
+    "startSec": 26.1,
+    "endSec": 26.4
+  },
+  {
+    "word": "jahan",
+    "startSec": 26.4,
+    "endSec": 26.6
+  },
+  {
+    "word": "Haldiram",
+    "startSec": 26.6,
+    "endSec": 27.2
+  },
+  {
+    "word": "aur",
+    "startSec": 27.2,
+    "endSec": 27.3
+  },
+  {
+    "word": "Asian",
+    "startSec": 27.3,
+    "endSec": 27.6
+  },
+  {
+    "word": "Paints",
+    "startSec": 27.6,
+    "endSec": 27.9
+  },
+  {
+    "word": "jaise",
+    "startSec": 27.9,
+    "endSec": 28.2
+  },
+  {
+    "word": "bade",
+    "startSec": 28.2,
+    "endSec": 28.6
+  },
+  {
+    "word": "clients",
+    "startSec": 28.6,
+    "endSec": 28.9
+  },
+  {
+    "word": "hain",
+    "startSec": 28.9,
+    "endSec": 29.1
+  },
+  {
+    "word": "aur",
+    "startSec": 29.1,
+    "endSec": 29.4
+  },
+  {
+    "word": "14",
+    "startSec": 29.4,
+    "endSec": 29.53
+  },
+  {
+    "word": "percent",
+    "startSec": 29.53,
+    "endSec": 30
+  },
+  {
+    "word": "GMP",
+    "startSec": 30,
+    "endSec": 30.3
+  },
+  {
+    "word": "chal",
+    "startSec": 30.3,
+    "endSec": 30.4
+  },
+  {
+    "word": "raha",
+    "startSec": 30.4,
+    "endSec": 30.6
+  },
+  {
+    "word": "hai.",
+    "startSec": 30.6,
+    "endSec": 30.8
+  },
+  {
+    "word": "Par",
+    "startSec": 30.8,
+    "endSec": 31
+  },
+  {
+    "word": "yahan",
+    "startSec": 31,
+    "endSec": 31.6
+  },
+  {
+    "word": "net",
+    "startSec": 31.6,
+    "endSec": 32
+  },
+  {
+    "word": "profit",
+    "startSec": 32,
+    "endSec": 32.4
+  },
+  {
+    "word": "margin",
+    "startSec": 32.4,
+    "endSec": 32.9
+  },
+  {
+    "word": "sirf",
+    "startSec": 32.9,
+    "endSec": 33.2
+  },
+  {
+    "word": "3.55",
+    "startSec": 33.2,
+    "endSec": 33.56
+  },
+  {
+    "word": "percent",
+    "startSec": 33.56,
+    "endSec": 34.4
+  },
+  {
+    "word": "hai",
+    "startSec": 34.4,
+    "endSec": 34.8
+  },
+  {
+    "word": "aur",
+    "startSec": 34.8,
+    "endSec": 35
+  },
+  {
+    "word": "minimum",
+    "startSec": 35,
+    "endSec": 35.8
+  },
+  {
+    "word": "2.88",
+    "startSec": 35.8,
+    "endSec": 37.1
+  },
+  {
+    "word": "lakh",
+    "startSec": 37.1,
+    "endSec": 37.7
+  },
+  {
+    "word": "lagane",
+    "startSec": 37.7,
+    "endSec": 38
+  },
+  {
+    "word": "honge!",
+    "startSec": 38,
+    "endSec": 38.5
+  },
+  {
+    "word": "Listing",
+    "startSec": 38.5,
+    "endSec": 39
+  },
+  {
+    "word": "gain",
+    "startSec": 39,
+    "endSec": 39.2
+  },
+  {
+    "word": "ke",
+    "startSec": 39.2,
+    "endSec": 39.3
+  },
+  {
+    "word": "liye",
+    "startSec": 39.3,
+    "endSec": 39.6
+  },
+  {
+    "word": "Matangi",
+    "startSec": 39.6,
+    "endSec": 40.2
+  },
+  {
+    "word": "strong",
+    "startSec": 40.2,
+    "endSec": 40.6
+  },
+  {
+    "word": "dikh",
+    "startSec": 40.6,
+    "endSec": 40.7
+  },
+  {
+    "word": "raha",
+    "startSec": 40.7,
+    "endSec": 40.9
+  },
+  {
+    "word": "hai,",
+    "startSec": 40.9,
+    "endSec": 41.2
+  },
+  {
+    "word": "par",
+    "startSec": 41.2,
+    "endSec": 41.6
+  },
+  {
+    "word": "aap",
+    "startSec": 41.6,
+    "endSec": 42
+  },
+  {
+    "word": "aaj",
+    "startSec": 42,
+    "endSec": 42.1
+  },
+  {
+    "word": "kis",
+    "startSec": 42.1,
+    "endSec": 42.3
+  },
+  {
+    "word": "mein",
+    "startSec": 42.3,
+    "endSec": 42.4
+  },
+  {
+    "word": "apply",
+    "startSec": 42.4,
+    "endSec": 42.6
+  },
+  {
+    "word": "karoge?",
+    "startSec": 42.6,
+    "endSec": 43.1
+  },
+  {
+    "word": "Comment",
+    "startSec": 43.1,
+    "endSec": 43.4
+  },
+  {
+    "word": "mein",
+    "startSec": 43.4,
+    "endSec": 43.5
+  },
+  {
+    "word": "likho",
+    "startSec": 43.5,
+    "endSec": 43.8
+  },
+  {
+    "word": "aur",
+    "startSec": 43.8,
+    "endSec": 43.9
+  },
+  {
+    "word": "follow",
+    "startSec": 43.9,
+    "endSec": 44.2
+  },
+  {
+    "word": "karo",
+    "startSec": 44.2,
+    "endSec": 44.4
+  },
+  {
+    "word": "techwith",
+    "startSec": 44.4,
+    "endSec": 44.9
+  },
+  {
+    "word": "genz!",
+    "startSec": 44.9,
+    "endSec": 45.3
+  }
+]
