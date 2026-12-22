@@ -17,6 +17,7 @@ import fs from "fs";
 import path from "path";
 import { execSync } from "child_process";
 import { fileURLToPath } from "url";
+import { getMetaConfig, scheduleFacebookReel, publishInstagramReel } from "../publisher/lib/meta.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -138,6 +139,64 @@ Return ONLY valid JSON with:
   run(
     `node scripts/schedule-manager.mjs --add --slug="${slug}" --priority="${plan.priority}" --reason="${plan.reason}" --title="${plan.title.replace(/"/g, '\\"')}" --caption="${plan.caption.replace(/"/g, '\\"')}" --hashtags="${plan.hashtags}"`
   );
+
+  // Auto-publish / schedule across Facebook, YouTube, and Instagram
+  const queue = JSON.parse(fs.readFileSync(path.join(rootDir, "schedule-queue.json"), "utf8"));
+  const qItem = queue.items.find((i) => i.slug === slug);
+  const fullCaption = `${plan.caption}\n\n${plan.hashtags}`;
+
+  // 1. Facebook Page Reels (native schedule)
+  const metaCfg = getMetaConfig();
+  if (metaCfg.accessToken && metaCfg.pageId && qItem) {
+    try {
+      const fbRes = await scheduleFacebookReel({
+        accessToken: metaCfg.accessToken,
+        pageId: metaCfg.pageId,
+        fileBytes: fs.readFileSync(path.join(rootDir, "out", `${slug}.mp4`)),
+        description: fullCaption,
+        publishAtIso: qItem.publishAt,
+      });
+      console.log(`✅ Facebook scheduled: ${fbRes.videoId} (${qItem.slotLabel})`);
+    } catch (e) {
+      console.error("⚠️ Facebook schedule skipped:", e.message);
+    }
+  }
+
+  // 2. YouTube Shorts (native schedule)
+  if (process.env.YOUTUBE_CLIENT_ID && process.env.YOUTUBE_CLIENT_SECRET && process.env.YOUTUBE_REFRESH_TOKEN) {
+    try {
+      run(`node scripts/youtube-schedule.mjs --slug=${slug}`);
+    } catch (e) {
+      console.error("⚠️ YouTube schedule skipped:", e.message);
+    }
+  }
+
+  // 3. Instagram Reels (via PUBLIC_VIDEO_BASE_URL or GitHub Release asset)
+  if (metaCfg.accessToken && metaCfg.igUserId) {
+    let igVideoUrl = metaCfg.publicVideoBaseUrl ? `${metaCfg.publicVideoBaseUrl}/${slug}.mp4` : "";
+    if (!igVideoUrl && process.env.GITHUB_REPOSITORY) {
+      try {
+        execSync(`gh release view reel-assets >/dev/null 2>&1 || gh release create reel-assets --title "Reel Assets" --notes "Auto-hosted MP4s for Instagram"`, { cwd: rootDir, stdio: "inherit" });
+        execSync(`gh release upload reel-assets out/${slug}.mp4 --clobber`, { cwd: rootDir, stdio: "inherit" });
+        igVideoUrl = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/reel-assets/${slug}.mp4`;
+      } catch (e) {
+        console.error("⚠️ GitHub Release upload for IG failed:", e.message);
+      }
+    }
+    if (igVideoUrl) {
+      try {
+        const igRes = await publishInstagramReel({
+          accessToken: metaCfg.accessToken,
+          igUserId: metaCfg.igUserId,
+          videoUrl: igVideoUrl,
+          caption: fullCaption,
+        });
+        console.log(`✅ Instagram published: ${igRes.mediaId}`);
+      } catch (e) {
+        console.error("⚠️ Instagram publish skipped:", e.message);
+      }
+    }
+  }
 }
 
 async function main() {
