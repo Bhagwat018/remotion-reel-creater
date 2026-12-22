@@ -1,5 +1,5 @@
 import { loadFont as loadOutfit } from "@remotion/google-fonts/Outfit";
-import { loadFont as loadDmSans } from "@remotion/google-fonts/DmSans";
+import { loadFont as loadDmSans } from "@remotion/google-fonts/DMSans";
 
 const outfit = loadOutfit("normal", { weights: ["700"], subsets: ["latin"] });
 const dmSans = loadDmSans("normal", { weights: ["500", "600", "700"], subsets: ["latin"] });
