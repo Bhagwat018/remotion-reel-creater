@@ -105,10 +105,13 @@ Return ONLY valid JSON with:
   "hashtags": "#sharemarket #techwithgenz #Shorts",
   "reel": {
     "meta": { "slug": "...", "theme": "refstyle", "voice": "en-in-commercial-1", "voiceSpeed": 0.95, "fps": 30, "width": 1080, "height": 1920, "handle": "@techwith.genz", "broll": { "enabled": false }, "avatar": { "enabled": false } },
-    "voiceover": { "text": "30s Roman Hinglish script ending with techwith genz!" },
+    "voiceover": { "text": "WRITE 90 TO 115 WORDS (30-38 seconds) in simple Roman Hinglish: 1) strong hook, 2) why it matters, 3) 3 clear beats with numbers, 4) payoff + send line, 5) ending with follow karo techwith genz!" },
     "scenes": [
-      { "id": "hook", "type": "refstyle", "startSec": 0, "endSec": 5, "caption": "Short hook", "captions": [{ "text": "Short hook", "tone": "red" }], "tone": "red", "elements": [{ "type": "StickyTag", "text": "BREAKING", "color": "yellow", "x": 540, "y": 420, "at": { "word": "Ye" } }] },
-      { "id": "cta", "type": "refstyle", "startSec": 5, "endSec": 25, "caption": "Follow @techwith.genz", "captions": [{ "text": "Follow @techwith.genz", "tone": "ink" }], "tone": "ink", "elements": [{ "type": "FollowButton", "handle": "@techwith.genz", "x": 540, "y": 960, "at": { "word": "follow" } }] }
+      { "id": "hook", "type": "refstyle", "startSec": 0, "endSec": 5, "caption": "Short hook", "captions": [{ "text": "Short hook", "tone": "red" }], "tone": "red", "elements": [{ "type": "StickyTag", "text": "BREAKING", "color": "yellow", "x": 540, "y": 420, "at": { "word": "FIRST_WORD" } }] },
+      { "id": "beat1", "type": "refstyle", "startSec": 5, "endSec": 12, "caption": "Key number", "captions": [{ "text": "Key number", "tone": "blue" }], "tone": "blue", "elements": [{ "type": "PriceCard", "label": "METRIC", "old": 0, "new": 100, "unit": "", "currency": "₹", "x": 540, "y": 540, "at": { "word": "SPOKEN_WORD" } }] },
+      { "id": "beat2", "type": "refstyle", "startSec": 12, "endSec": 20, "caption": "Comparison", "captions": [{ "text": "Comparison", "tone": "green" }], "tone": "green", "elements": [{ "type": "CompareRows", "rows": [{ "label": "Point A", "value": "Val A", "tone": "red" }, { "label": "Point B", "value": "Val B", "tone": "green" }], "x": 540, "y": 580, "at": { "word": "SPOKEN_WORD" } }] },
+      { "id": "beat3", "type": "refstyle", "startSec": 20, "endSec": 28, "caption": "Main warning", "captions": [{ "text": "Main warning", "tone": "red" }], "tone": "red", "elements": [{ "type": "WarningSign", "text": "Key Takeaway", "x": 540, "y": 600, "at": { "word": "SPOKEN_WORD" } }] },
+      { "id": "cta", "type": "refstyle", "startSec": 28, "endSec": 35, "caption": "Follow @techwith.genz", "captions": [{ "text": "Follow @techwith.genz", "tone": "ink" }], "tone": "ink", "elements": [{ "type": "FollowButton", "handle": "@techwith.genz", "x": 540, "y": 960, "at": { "word": "follow" } }] }
     ]
   }
 }`;
