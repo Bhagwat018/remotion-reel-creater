@@ -1,0 +1,54 @@
+[
+  {
+    "slot_number": 1,
+    "creator": "CARRY MINATI",
+    "tag": "carryminati",
+    "video_id": "Ywtya3SHMvU",
+    "video_url": "https://www.youtube.com/watch?v=Ywtya3SHMvU",
+    "title": "THIS IS NOT A GAME \ud83e\udd2f",
+    "peak_start": 1237.8,
+    "peak_duration": 45.0,
+    "peak_score": 0.0,
+    "hook": "CARRY MINATI CRAZY MOMENT",
+    "status": "scouted"
+  },
+  {
+    "creator": "TECHNO GAMERZ",
+    "tag": "technogamerz",
+    "video_id": "rZM4k93pqvU",
+    "video_url": "https://www.youtube.com/watch?v=rZM4k93pqvU",
+    "title": "GTA 6 TRAILER REACTION TECHNO GAMERZ",
+    "peak_start": 210.0,
+    "peak_duration": 40.0,
+    "peak_score": 0.95,
+    "hook": "CRAZY GTA 6 REACTION",
+    "slot_number": 2,
+    "status": "scouted"
+  },
+  {
+    "creator": "CARRY MINATI",
+    "tag": "carryminati",
+    "video_id": "Ywtya3SHMvU",
+    "video_url": "https://www.youtube.com/watch?v=Ywtya3SHMvU",
+    "title": "CARRY MINATI CLIMAX PART 2",
+    "peak_start": 1763.5,
+    "peak_duration": 40.0,
+    "peak_score": 0.58,
+    "hook": "UNBELIEVABLE MOMENT",
+    "slot_number": 3,
+    "status": "scouted"
+  },
+  {
+    "creator": "TECHNO GAMERZ",
+    "tag": "technogamerz",
+    "video_id": "rZM4k93pqvU",
+    "video_url": "https://www.youtube.com/watch?v=rZM4k93pqvU",
+    "title": "TECHNO GAMERZ ACTION SCENE",
+    "peak_start": 350.0,
+    "peak_duration": 40.0,
+    "peak_score": 0.85,
+    "hook": "INSANE GAMEPLAY",
+    "slot_number": 4,
+    "status": "scouted"
+  }
+]

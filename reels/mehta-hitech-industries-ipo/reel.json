@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "slug": "mehta-hitech-industries-ipo",
+    "title": "Mehta Hitech Industries IPO — Zero OFS & Laser Tech!",
+    "coverHeroTitle": "MEHTA HITECH\nLASER IPO",
+    "coverIntro": true,
+    "coverBadge": "₹240 PRICE • ₹14,400 LOT • ZERO OFS",
+    "coverAlert": "35 PE vs 66 PE PEER AVERAGE!",
+    "coverFooter": "Sales ₹195 Cr ➝ ₹329 Cr • Save & Check!",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Zero OFS, 100 percent fresh issue aur laser machinery ka dhandha — par 35 ka PE sasta hai ya mehenga? Baat ho rahi hai Mehta Hitech Industries ke 153 crore wale IPO ki! 240 rupaye ka price hai aur ek retail lot ke liye 14,400 rupaye lagenge. Company industrial laser systems aur CNC routers banati hai, aur sales 195 crore se badh kar 329 crore pahunch gayi! Sabse interesting baat — peer average 66 PE ke saamne yeh sirf 35 PE par aa raha hai! Apply karne se pehle save karo aur follow karo techwith genz!"
+    },
+    "instagramCaption": "Zero OFS + 100% Fresh Issue + Laser Machinery Business — par 35 ka P/E sasta hai ya mehenga? ⚡🔬\n\nMehta Hitech Industries IPO ka Full X-Ray:\n✅ Issue Size: ₹153 Cr (100% Fresh Issue — ZERO OFS!)\n✅ Price: ₹240 | 1 Retail Lot: ₹14,400\n✅ Sales Growth: ₹195 Cr ➝ ₹329 Cr (+68% Jump!)\n✅ Valuation: Peer Average 66 P/E ke saamne sirf 35 P/E par!\n\nApply karne se pehle SAVE karo! 📌👇\nFollow @techwith.genz daily IPO breakdowns ke liye! 🔔\n\n#mehtahitech #ipo #iponews #sharemarket #stockmarketindia #nifty50 #investing #lasertech #stockanalysis #techwithgenz #viralreels #reelsindia #fintech #moneytips",
+    "voiceFile": "reels/mehta-hitech-industries-ipo/voice.mp3",
+    "wordsFile": "reels/mehta-hitech-industries-ipo/words.json",
+    "durationSec": 39
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startWord": { "word": "Zero", "nth": 1 },
+      "caption": {
+        "text": "100% Fresh • 35 PE Sasta Ya Mehenga?",
+        "tone": "ink",
+        "tilt": -1.2,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "100% FRESH • ZERO OFS",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.19,
+          "tilt": -2,
+          "at": { "word": "Zero", "offset": 0.0 }
+        },
+        {
+          "type": "BigNumber",
+          "label": "IPO VALUATION",
+          "value": "35 PE",
+          "sub": "Sasta Ya Mehenga?",
+          "x": 0.5,
+          "y": 0.42,
+          "at": { "word": "35", "offset": 0.02 }
+        }
+      ]
+    },
+    {
+      "id": "ipo-details",
+      "type": "refstyle",
+      "startWord": { "word": "Baat", "nth": 1 },
+      "caption": {
+        "text": "₹240 Price • ₹14,400 Lot • ₹153 Cr",
+        "tone": "blue",
+        "tilt": 1.0,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MEHTA HITECH INDUSTRIES",
+          "fill": "blue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": -1.5,
+          "at": { "word": "Mehta", "offset": 0.02 }
+        },
+        {
+          "type": "PriceCard",
+          "label": "UPPER PRICE",
+          "value": "₹240",
+          "sub": "₹153 Cr IPO",
+          "x": 0.29,
+          "y": 0.45,
+          "at": { "word": "240", "offset": 0.05 }
+        },
+        {
+          "type": "PriceCard",
+          "label": "1 RETAIL LOT",
+          "value": "₹14,400",
+          "sub": "Minimum Investment",
+          "x": 0.71,
+          "y": 0.47,
+          "at": { "word": "14,400", "offset": 0.05 }
+        }
+      ]
+    },
+    {
+      "id": "business-sales",
+      "type": "refstyle",
+      "startWord": { "word": "Company", "nth": 1 },
+      "caption": {
+        "text": "Laser & CNC: Sales ₹195 Cr ➝ ₹329 Cr!",
+        "tone": "green",
+        "tilt": -0.9,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "LASER & CNC ROUTERS",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.19,
+          "tilt": 2,
+          "at": { "word": "laser", "nth": 2, "offset": 0.02 }
+        },
+        {
+          "type": "ChartCard",
+          "title": "SALES: ₹195 CR ➝ ₹329 CR",
+          "subtitle": "+68% Revenue Growth",
+          "x": 0.5,
+          "y": 0.45,
+          "at": { "word": "195", "offset": 0.05 }
+        }
+      ]
+    },
+    {
+      "id": "pe-valuation",
+      "type": "refstyle",
+      "startWord": { "word": "Sabse", "nth": 1 },
+      "caption": {
+        "text": "Peer Average 66 PE vs Sirf 35 PE!",
+        "tone": "green",
+        "tilt": 1.0,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "CompareRows",
+          "rows": [
+            { "left": "Mehta Hitech", "right": "35 PE", "tone": "green" },
+            { "left": "Peer Average", "right": "66 PE", "tone": "amber" }
+          ],
+          "x": 0.5,
+          "y": 0.36,
+          "at": { "word": "66", "offset": 0.02 }
+        },
+        {
+          "type": "Stamp",
+          "text": "REASONABLE PE",
+          "tone": "green",
+          "x": 0.5,
+          "y": 0.59,
+          "tilt": -4,
+          "at": { "word": "35", "nth": 2, "offset": 0.05 }
+        }
+      ]
+    },
+    {
+      "id": "save-cta",
+      "type": "refstyle",
+      "startWord": { "word": "Apply", "nth": 1 },
+      "caption": {
+        "text": "Save Karo & Follow @techwith.genz!",
+        "tone": "ink",
+        "tilt": 0.8,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SAVE BEFORE APPLY 📌",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.24,
+          "tilt": -2,
+          "at": { "word": "save", "offset": 0.02 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 0.48,
+          "at": { "word": "follow", "offset": 0.02 }
+        },
+        {
+          "type": "Cursor",
+          "x": 0.6,
+          "y": 0.54,
+          "at": { "word": "techwith", "offset": 0.05 }
+        }
+      ]
+    }
+  ]
+}

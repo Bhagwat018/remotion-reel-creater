@@ -1,0 +1,617 @@
+[
+  {
+    "word": "Do",
+    "startSec": 0.1,
+    "endSec": 0.21
+  },
+  {
+    "word": "hazaar",
+    "startSec": 0.21,
+    "endSec": 0.55
+  },
+  {
+    "word": "chhabbis",
+    "startSec": 0.55,
+    "endSec": 1
+  },
+  {
+    "word": "ke",
+    "startSec": 1,
+    "endSec": 1.1
+  },
+  {
+    "word": "baad",
+    "startSec": 1.1,
+    "endSec": 1.5
+  },
+  {
+    "word": "Bharat",
+    "startSec": 1.5,
+    "endSec": 1.8
+  },
+  {
+    "word": "ke",
+    "startSec": 1.8,
+    "endSec": 1.9
+  },
+  {
+    "word": "chunaav",
+    "startSec": 1.9,
+    "endSec": 2.3
+  },
+  {
+    "word": "ki",
+    "startSec": 2.3,
+    "endSec": 2.4
+  },
+  {
+    "word": "seats",
+    "startSec": 2.4,
+    "endSec": 2.8
+  },
+  {
+    "word": "badal",
+    "startSec": 2.8,
+    "endSec": 3.1
+  },
+  {
+    "word": "sakti",
+    "startSec": 3.1,
+    "endSec": 3.4
+  },
+  {
+    "word": "hain!",
+    "startSec": 3.4,
+    "endSec": 3.6
+  },
+  {
+    "word": "Aaj",
+    "startSec": 4,
+    "endSec": 4.2
+  },
+  {
+    "word": "bhi",
+    "startSec": 4.2,
+    "endSec": 4.5
+  },
+  {
+    "word": "paanch",
+    "startSec": 4.5,
+    "endSec": 4.89
+  },
+  {
+    "word": "sau",
+    "startSec": 4.89,
+    "endSec": 5.08
+  },
+  {
+    "word": "tentalis",
+    "startSec": 5.08,
+    "endSec": 5.6
+  },
+  {
+    "word": "seats",
+    "startSec": 5.6,
+    "endSec": 5.9
+  },
+  {
+    "word": "purani",
+    "startSec": 5.9,
+    "endSec": 6.4
+  },
+  {
+    "word": "ginti",
+    "startSec": 6.4,
+    "endSec": 6.7
+  },
+  {
+    "word": "par",
+    "startSec": 6.7,
+    "endSec": 6.8
+  },
+  {
+    "word": "ruki",
+    "startSec": 6.8,
+    "endSec": 7.1
+  },
+  {
+    "word": "hui",
+    "startSec": 7.1,
+    "endSec": 7.2
+  },
+  {
+    "word": "hain.",
+    "startSec": 7.2,
+    "endSec": 7.4
+  },
+  {
+    "word": "Unnees",
+    "startSec": 7.4,
+    "endSec": 7.82
+  },
+  {
+    "word": "sau",
+    "startSec": 7.82,
+    "endSec": 8.04
+  },
+  {
+    "word": "ikhattar",
+    "startSec": 8.04,
+    "endSec": 8.6
+  },
+  {
+    "word": "ki",
+    "startSec": 8.6,
+    "endSec": 8.7
+  },
+  {
+    "word": "aabadi",
+    "startSec": 8.7,
+    "endSec": 9.1
+  },
+  {
+    "word": "par",
+    "startSec": 9.1,
+    "endSec": 9.4
+  },
+  {
+    "word": "in",
+    "startSec": 9.4,
+    "endSec": 9.6
+  },
+  {
+    "word": "seats",
+    "startSec": 9.6,
+    "endSec": 9.8
+  },
+  {
+    "word": "ko",
+    "startSec": 9.8,
+    "endSec": 9.9
+  },
+  {
+    "word": "roka",
+    "startSec": 9.9,
+    "endSec": 10.2
+  },
+  {
+    "word": "gaya",
+    "startSec": 10.2,
+    "endSec": 10.4
+  },
+  {
+    "word": "tha.",
+    "startSec": 10.4,
+    "endSec": 10.6
+  },
+  {
+    "word": "Ab",
+    "startSec": 10.7,
+    "endSec": 11
+  },
+  {
+    "word": "naye",
+    "startSec": 11,
+    "endSec": 11.3
+  },
+  {
+    "word": "kanoon",
+    "startSec": 11.3,
+    "endSec": 11.6
+  },
+  {
+    "word": "se",
+    "startSec": 11.6,
+    "endSec": 11.8
+  },
+  {
+    "word": "aabadi",
+    "startSec": 11.8,
+    "endSec": 12.3
+  },
+  {
+    "word": "ke",
+    "startSec": 12.3,
+    "endSec": 12.4
+  },
+  {
+    "word": "hisaab",
+    "startSec": 12.4,
+    "endSec": 12.7
+  },
+  {
+    "word": "se",
+    "startSec": 12.7,
+    "endSec": 13.1
+  },
+  {
+    "word": "nayi",
+    "startSec": 13.1,
+    "endSec": 13.5
+  },
+  {
+    "word": "seats",
+    "startSec": 13.5,
+    "endSec": 13.8
+  },
+  {
+    "word": "banayi",
+    "startSec": 13.8,
+    "endSec": 14
+  },
+  {
+    "word": "jayengi.",
+    "startSec": 14,
+    "endSec": 14.4
+  },
+  {
+    "word": "Isi",
+    "startSec": 14.5,
+    "endSec": 14.8
+  },
+  {
+    "word": "wajah",
+    "startSec": 14.8,
+    "endSec": 15.1
+  },
+  {
+    "word": "se",
+    "startSec": 15.1,
+    "endSec": 15.2
+  },
+  {
+    "word": "naye",
+    "startSec": 15.2,
+    "endSec": 15.6
+  },
+  {
+    "word": "Sansad",
+    "startSec": 15.6,
+    "endSec": 16
+  },
+  {
+    "word": "mein",
+    "startSec": 16,
+    "endSec": 16.3
+  },
+  {
+    "word": "aath",
+    "startSec": 16.3,
+    "endSec": 16.7
+  },
+  {
+    "word": "sau",
+    "startSec": 16.7,
+    "endSec": 17
+  },
+  {
+    "word": "athasi",
+    "startSec": 17,
+    "endSec": 17.6
+  },
+  {
+    "word": "kursi",
+    "startSec": 17.6,
+    "endSec": 17.9
+  },
+  {
+    "word": "banayi",
+    "startSec": 17.9,
+    "endSec": 18.1
+  },
+  {
+    "word": "gayi",
+    "startSec": 18.1,
+    "endSec": 18.3
+  },
+  {
+    "word": "hain.",
+    "startSec": 18.3,
+    "endSec": 18.5
+  },
+  {
+    "word": "Saath",
+    "startSec": 18.7,
+    "endSec": 19
+  },
+  {
+    "word": "hi",
+    "startSec": 19,
+    "endSec": 19.3
+  },
+  {
+    "word": "Union",
+    "startSec": 19.4,
+    "endSec": 19.9
+  },
+  {
+    "word": "Territory",
+    "startSec": 19.9,
+    "endSec": 20.3
+  },
+  {
+    "word": "kanoon",
+    "startSec": 20.3,
+    "endSec": 20.6
+  },
+  {
+    "word": "se",
+    "startSec": 20.6,
+    "endSec": 20.8
+  },
+  {
+    "word": "desh",
+    "startSec": 20.8,
+    "endSec": 21.1
+  },
+  {
+    "word": "mein",
+    "startSec": 21.1,
+    "endSec": 21.3
+  },
+  {
+    "word": "ab",
+    "startSec": 21.3,
+    "endSec": 21.5
+  },
+  {
+    "word": "aath",
+    "startSec": 21.5,
+    "endSec": 22
+  },
+  {
+    "word": "UT",
+    "startSec": 22,
+    "endSec": 22.3
+  },
+  {
+    "word": "bache",
+    "startSec": 22.3,
+    "endSec": 22.6
+  },
+  {
+    "word": "hain.",
+    "startSec": 22.6,
+    "endSec": 22.8
+  },
+  {
+    "word": "Ab",
+    "startSec": 23,
+    "endSec": 23.2
+  },
+  {
+    "word": "bahas",
+    "startSec": 23.2,
+    "endSec": 23.5
+  },
+  {
+    "word": "ye",
+    "startSec": 23.5,
+    "endSec": 23.7
+  },
+  {
+    "word": "hai",
+    "startSec": 23.7,
+    "endSec": 23.8
+  },
+  {
+    "word": "ki",
+    "startSec": 23.8,
+    "endSec": 24.2
+  },
+  {
+    "word": "kin",
+    "startSec": 24.2,
+    "endSec": 24.4
+  },
+  {
+    "word": "rajyon",
+    "startSec": 24.4,
+    "endSec": 24.8
+  },
+  {
+    "word": "ko",
+    "startSec": 24.8,
+    "endSec": 24.9
+  },
+  {
+    "word": "zyada",
+    "startSec": 24.9,
+    "endSec": 25.3
+  },
+  {
+    "word": "seats",
+    "startSec": 25.3,
+    "endSec": 25.5
+  },
+  {
+    "word": "milengi.",
+    "startSec": 25.5,
+    "endSec": 26
+  },
+  {
+    "word": "Ye",
+    "startSec": 26.2,
+    "endSec": 26.4
+  },
+  {
+    "word": "video",
+    "startSec": 26.4,
+    "endSec": 26.8
+  },
+  {
+    "word": "us",
+    "startSec": 26.8,
+    "endSec": 26.9
+  },
+  {
+    "word": "dost",
+    "startSec": 26.9,
+    "endSec": 27.1
+  },
+  {
+    "word": "ko",
+    "startSec": 27.1,
+    "endSec": 27.2
+  },
+  {
+    "word": "bhejo",
+    "startSec": 27.2,
+    "endSec": 27.6
+  },
+  {
+    "word": "jo",
+    "startSec": 27.7,
+    "endSec": 27.9
+  },
+  {
+    "word": "desh",
+    "startSec": 27.9,
+    "endSec": 28.1
+  },
+  {
+    "word": "ki",
+    "startSec": 28.1,
+    "endSec": 28.3
+  },
+  {
+    "word": "khabrein",
+    "startSec": 28.3,
+    "endSec": 28.6
+  },
+  {
+    "word": "pasand",
+    "startSec": 28.6,
+    "endSec": 28.9
+  },
+  {
+    "word": "karta",
+    "startSec": 28.9,
+    "endSec": 29.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 29.1,
+    "endSec": 29.2
+  },
+  {
+    "word": "Kya",
+    "startSec": 29.7,
+    "endSec": 30
+  },
+  {
+    "word": "aapke",
+    "startSec": 30,
+    "endSec": 30.5
+  },
+  {
+    "word": "hisaab",
+    "startSec": 30.5,
+    "endSec": 30.9
+  },
+  {
+    "word": "se",
+    "startSec": 30.9,
+    "endSec": 31.2
+  },
+  {
+    "word": "seats",
+    "startSec": 31.2,
+    "endSec": 31.6
+  },
+  {
+    "word": "badhni",
+    "startSec": 31.6,
+    "endSec": 31.9
+  },
+  {
+    "word": "chahiye?",
+    "startSec": 31.9,
+    "endSec": 32.3
+  },
+  {
+    "word": "Ye",
+    "startSec": 32.4,
+    "endSec": 32.5
+  },
+  {
+    "word": "sirf",
+    "startSec": 32.5,
+    "endSec": 32.7
+  },
+  {
+    "word": "jankari",
+    "startSec": 32.7,
+    "endSec": 33.2
+  },
+  {
+    "word": "hai,",
+    "startSec": 33.2,
+    "endSec": 33.5
+  },
+  {
+    "word": "koi",
+    "startSec": 33.5,
+    "endSec": 33.7
+  },
+  {
+    "word": "rai",
+    "startSec": 33.7,
+    "endSec": 33.9
+  },
+  {
+    "word": "nahi.",
+    "startSec": 33.9,
+    "endSec": 34.2
+  },
+  {
+    "word": "Aisi",
+    "startSec": 34.2,
+    "endSec": 34.6
+  },
+  {
+    "word": "hi",
+    "startSec": 34.6,
+    "endSec": 34.7
+  },
+  {
+    "word": "aasaan",
+    "startSec": 34.7,
+    "endSec": 35.1
+  },
+  {
+    "word": "baaton",
+    "startSec": 35.1,
+    "endSec": 35.4
+  },
+  {
+    "word": "ke",
+    "startSec": 35.4,
+    "endSec": 35.5
+  },
+  {
+    "word": "liye",
+    "startSec": 35.5,
+    "endSec": 35.7
+  },
+  {
+    "word": "follow",
+    "startSec": 35.7,
+    "endSec": 36
+  },
+  {
+    "word": "karo",
+    "startSec": 36,
+    "endSec": 36.4
+  },
+  {
+    "word": "techwith",
+    "startSec": 36.4,
+    "endSec": 37
+  },
+  {
+    "word": "genz!",
+    "startSec": 37,
+    "endSec": 37.4
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "genre": "Finance / IPO Market Roundup",
+  "tone": "Urgent, sharp, informative, creator-led",
+  "emotionCurve": ["curiosity", "momentum", "scale", "aha_surprise", "community_cta"],
+  "coreMessage": "8 Mainboard IPOs are opening between Dec 7 and Dec 11, 2026, headlined by OYO raising ₹3,350 crore at a ₹12–13 price band.",
+  "openQuestion": "Is hafte 8 bade IPOs ek saath khul rahe hain?",
+  "entities": [
+    "Gujarat Victory Forging",
+    "Milestone Gears",
+    "Mehta Hitech",
+    "Veritas Finance",
+    "InCred",
+    "Fibe",
+    "Lalbaba Engineering",
+    "OYO"
+  ],
+  "numbers": [
+    { "value": "8", "meaning": "Total Mainboard IPOs opening this week" },
+    { "value": "7–11 Dec", "meaning": "Bidding window" },
+    { "value": "3,350 Cr", "meaning": "OYO IPO issue size in ₹ crore" },
+    { "value": "₹12–13", "meaning": "OYO IPO price band" }
+  ],
+  "riskyContent": true,
+  "disclaimer": "Educational jankari only. Not investment advice.",
+  "ahaMoment": { "time": 22.55, "frame": 677, "text": "OYO ₹3,350 Cr at ₹12–₹13" },
+  "language": "Hinglish (Roman)"
+}

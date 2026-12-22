@@ -22,6 +22,23 @@ document.addEventListener("DOMContentLoaded", () => {
   const copyJsonBtn = document.getElementById("copyJsonBtn");
   const jsonFileInput = document.getElementById("jsonFileInput");
 
+  // AI Director References
+  const aiStatusBadge = document.getElementById("aiStatusBadge");
+  const aiStatusText = document.getElementById("aiStatusText");
+  const toggleAiKeyBtn = document.getElementById("toggleAiKeyBtn");
+  const aiKeyDrawer = document.getElementById("aiKeyDrawer");
+  const customApiKeyInput = document.getElementById("customApiKeyInput");
+  const saveApiKeyBtn = document.getElementById("saveApiKeyBtn");
+  const aiTopicInput = document.getElementById("aiTopicInput");
+  const aiScriptInput = document.getElementById("aiScriptInput");
+  const aiLanguageSelect = document.getElementById("aiLanguageSelect");
+  const aiVoiceSelect = document.getElementById("aiVoiceSelect");
+  const aiDurationSelect = document.getElementById("aiDurationSelect");
+  const generateAiReelBtn = document.getElementById("generateAiReelBtn");
+  const aiBtnSpinner = document.getElementById("aiBtnSpinner");
+  const aiBtnIcon = document.getElementById("aiBtnIcon");
+  const aiBtnText = document.getElementById("aiBtnText");
+
   // Tabs & Views
   const tabCodeBtn = document.getElementById("tabCodeBtn");
   const tabScenesBtn = document.getElementById("tabScenesBtn");
@@ -114,14 +131,19 @@ document.addEventListener("DOMContentLoaded", () => {
     setupKeyboardShortcuts();
     await loadReelsGallery();
 
-    // Default runtime starter
+    // Default runtime starter (Fast-paced 8-scene dynamic motion template)
     const starterJson = {
       meta: {
+        topic: "Production Tech Architecture",
         slug: "my-tech-reel",
-        title: "My Tech Reel",
-        handle: "@techwith.GenZ",
-        loop: true,
-        captions: true,
+        handle: "@_crackwithcode",
+        language: "Hinglish",
+        lengthSec: 32,
+        voiceFile: "reels/my-tech-reel/voice.mp3",
+        bgm: "bgm/cyber-groove.mp3",
+        bgmVolume: 0.22,
+        captionStyle: "bubble",
+        coverIntro: true,
         avatar: {
           enabled: true,
           position: "left"
@@ -131,10 +153,112 @@ document.addEventListener("DOMContentLoaded", () => {
         {
           id: "s1-hook",
           type: "title",
+          direction: "from-top",
           startSec: 0,
-          endSec: 4,
-          voice: "Welcome to Tech with Gen Z!",
-          headline: "YOUR *HEADLINE* HERE"
+          endSec: 4.0,
+          voice: "Kya aapka code production me load aate hi crash ho jata hai?",
+          headline: "SERVER *CRASHING* UNDER LOAD?"
+        },
+        {
+          id: "s2-code",
+          type: "code",
+          direction: "from-left",
+          startSec: 4.0,
+          endSec: 8.0,
+          voice: "Yahan par null pointer runtime crash ho raha hai.",
+          headline: "UNHANDLED *RUNTIME* CRASH",
+          filename: "server.ts",
+          lines: [
+            "const token = req.headers['auth'];",
+            "const user = verifyToken(token); // 💥 Crash!",
+            "return res.json(user.profile);"
+          ],
+          highlightLines: [2]
+        },
+        {
+          id: "s3-badge",
+          type: "card",
+          direction: "pop-3d",
+          startSec: 8.0,
+          endSec: 12.0,
+          voice: "Miliye Docker aur Kubernetes se. Ye production ko self-healing banate hain.",
+          headline: "CONTAINERIZE *ANYTHING*",
+          cardText: "Automated container orchestration with zero downtime deployments.",
+          chip: "Zero Downtime",
+          icon: "docker",
+          featuredBadge: {
+            icon: "docker",
+            title: "Docker",
+            subtitle: "Containerization & Microservices Engine",
+            chip: "Industry Standard"
+          }
+        },
+        {
+          id: "s4-terminal",
+          type: "terminal",
+          direction: "from-bottom",
+          startSec: 12.0,
+          endSec: 16.0,
+          voice: "Bas ek command se pore cluster me autoscaling pods deploy ho jate hain.",
+          headline: "AUTONOMOUS *DEPLOYMENT*",
+          command: "kubectl apply -f deployment.yaml",
+          path: "~/k8s-cluster",
+          branch: "main",
+          output: [
+            { text: "✓ Created deployment.apps/web-api", type: "success" },
+            { text: "⚡ 5 pods active across cluster", type: "info" },
+            { text: "✓ LoadBalancer active on port 443", type: "success" }
+          ]
+        },
+        {
+          id: "s5-stat",
+          type: "stat",
+          direction: "from-right",
+          startSec: 16.0,
+          endSec: 20.0,
+          voice: "Throughput speed 10x badh jati hai aur latency bilkul zero.",
+          headline: "10X *FASTER* SCALING",
+          value: "10x",
+          label: "Deployment Speed Multiplier"
+        },
+        {
+          id: "s6-pills",
+          type: "pills",
+          direction: "from-left",
+          startSec: 20.0,
+          endSec: 24.0,
+          voice: "Server crashes, memory leaks aur vulnerabilities ko auto-heal karein.",
+          headline: "SELF-HEALING *CLUSTER*",
+          items: [
+            "Server Crashes",
+            "Security Vulnerabilities",
+            "Code Smells"
+          ]
+        },
+        {
+          id: "s7-orbit",
+          type: "orbit",
+          direction: "from-bottom",
+          startSec: 24.0,
+          endSec: 28.0,
+          voice: "Aapka code GitHub se direct Jenkins aur Kubernetes cluster me deploy hota hai.",
+          headline: "SEAMLESS *CI/CD* FLOW",
+          center: "kubernetes",
+          orbiting: [
+            "GitHub",
+            "GitLab",
+            "Jenkins"
+          ]
+        },
+        {
+          id: "s8-cta",
+          type: "cta",
+          direction: "from-top",
+          startSec: 28.0,
+          endSec: 32.0,
+          voice: "Backend engineering seekhne ke liye abhi follow karein @_crackwithcode ko!",
+          headline: "LEVEL UP YOUR *CODE*",
+          buttonText: "FOLLOW FOR TECH TIPS"
         }
       ]
     };
@@ -700,7 +824,146 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // 10. Terminal Helpers
+  // 10. AI Video Director Logic
+  async function checkAiStatus() {
+    try {
+      const storedKey = localStorage.getItem("remotion_gemini_api_key") || "";
+      if (storedKey && customApiKeyInput) {
+        customApiKeyInput.value = storedKey;
+      }
+      const res = await fetch("/api/ai/status", {
+        headers: storedKey ? { "x-gemini-api-key": storedKey } : {},
+      });
+      const data = await res.json();
+      if (data.configured) {
+        aiStatusBadge.className = "ai-status-badge active";
+        aiStatusText.textContent = storedKey ? "Custom Key Active" : "Key Active (.env)";
+      } else {
+        aiStatusBadge.className = "ai-status-badge";
+        aiStatusText.textContent = "Key Required";
+      }
+    } catch {
+      aiStatusBadge.className = "ai-status-badge";
+      aiStatusText.textContent = "Offline";
+    }
+  }
+
+  if (toggleAiKeyBtn) {
+    toggleAiKeyBtn.addEventListener("click", () => {
+      const isHidden = aiKeyDrawer.style.display === "none";
+      aiKeyDrawer.style.display = isHidden ? "block" : "none";
+      if (isHidden && customApiKeyInput) customApiKeyInput.focus();
+    });
+  }
+
+  if (saveApiKeyBtn) {
+    saveApiKeyBtn.addEventListener("click", () => {
+      const val = customApiKeyInput.value.trim();
+      if (val) {
+        localStorage.setItem("remotion_gemini_api_key", val);
+        showToast("Gemini API key saved in browser storage!", "success");
+      } else {
+        localStorage.removeItem("remotion_gemini_api_key");
+        showToast("Cleared browser API key (will use .env if present)", "info");
+      }
+      checkAiStatus();
+      aiKeyDrawer.style.display = "none";
+    });
+  }
+
+  // Quick suggestion chips
+  document.querySelectorAll(".ai-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const topic = chip.getAttribute("data-topic");
+      if (topic && aiTopicInput) {
+        aiTopicInput.value = topic;
+        aiTopicInput.focus();
+      }
+    });
+  });
+
+  // Generate Reel with AI
+  if (generateAiReelBtn) {
+    generateAiReelBtn.addEventListener("click", async () => {
+      const topic = aiTopicInput.value.trim();
+      if (!topic) {
+        showToast("Please enter a video topic or click a suggestion chip above.", "error");
+        aiTopicInput.focus();
+        return;
+      }
+
+      const script = aiScriptInput ? aiScriptInput.value.trim() : "";
+      const language = aiLanguageSelect ? aiLanguageSelect.value : "hinglish";
+      const voice = aiVoiceSelect ? aiVoiceSelect.value : "Rishi";
+      const durationSec = aiDurationSelect ? aiDurationSelect.value : "42";
+      const storedKey = localStorage.getItem("remotion_gemini_api_key") || "";
+
+      // UI Loading state
+      generateAiReelBtn.disabled = true;
+      aiBtnSpinner.style.display = "inline-block";
+      aiBtnIcon.style.display = "none";
+      aiBtnText.textContent = "AI Directing 8 Scenes...";
+
+      logToTerminal(`[AI Director] Contacting Gemini 3.5 Flash for topic: "${topic}" (Voice: ${voice})...`, "info");
+
+      try {
+        const res = await fetch("/api/ai/generate-reel", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            ...(storedKey ? { "x-gemini-api-key": storedKey } : {}),
+          },
+          body: JSON.stringify({
+            topic,
+            script,
+            language,
+            voice,
+            durationSec,
+            apiKey: storedKey,
+          }),
+        });
+
+        const data = await res.json();
+        if (!res.ok || !data.success) {
+          throw new Error(data.error || "Failed to generate reel.");
+        }
+
+        const reel = data.reel;
+        const formattedJson = JSON.stringify(reel, null, 2);
+
+        // Update editor and slug
+        jsonEditor.value = formattedJson;
+        reelSlugInput.value = reel.meta?.slug || "ai-reel";
+
+        updateLineNumbers();
+        validateJsonEditor();
+
+        // Switch to scenes explorer tab so user can inspect scenes
+        if (tabScenesBtn) {
+          tabScenesBtn.click();
+        }
+
+        logToTerminal(`[AI Director] Successfully generated 8 scenes for "${reel.meta?.slug}"!`, "success");
+        showToast(`✨ AI generated 8 dynamic scenes for "${reel.meta?.slug}"!`, "success");
+      } catch (err) {
+        logToTerminal(`[AI Director Error] ${err.message}`, "error");
+        showToast(err.message, "error");
+        if (err.message.includes("API key")) {
+          aiKeyDrawer.style.display = "block";
+        }
+      } finally {
+        generateAiReelBtn.disabled = false;
+        aiBtnSpinner.style.display = "none";
+        aiBtnIcon.style.display = "inline-block";
+        aiBtnText.textContent = "Generate 8-Scene Reel with AI";
+      }
+    });
+  }
+
+  // Initial check of AI status
+  checkAiStatus();
+
+  // 11. Terminal Helpers
   function logToTerminal(text, type = "default") {
     const line = document.createElement("div");
     line.className = `log-row ${type}-row`;

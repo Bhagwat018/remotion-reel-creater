@@ -1,0 +1,326 @@
+{
+  "slug": "three-big-ipos-dec-2026",
+  "genre": "IPO & Primary Market Financial Explainer",
+  "tone": "Urgent, Curious, Fact-First, Neutral, Everyday-Simple",
+  "emotionCurve": "curiosity_hook -> retail_myth -> rhp_twist -> ipo1_split -> ipo2_debt_shock -> ipo3_exit_shock -> aha_verdict -> share_urge -> educational_trust -> interactive_poll_loop",
+  "coreMessage": "Three big IPOs opening Dec 10-11 (Fibe, OYO, Atomberg) look exciting on the surface, but RHP filings show a large share of proceeds goes to existing owners (OFS) and old loan repayments rather than pure expansion.",
+  "openQuestion": "Is hafte 3 bade IPOs ka paisa kahan jayega?",
+  "ahaMoment": {
+    "timestampSec": 36.7,
+    "frame": 1101,
+    "payoffShotStartSec": 33.17,
+    "payoffShotStartFrame": 995,
+    "word": "Matlab / karz / Ye",
+    "reason": "Combined 3-IPO verdict reveals majority goes to karz + purane malik, peaking straight into the viral forward callout at 36.7s."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "IPO & stock market education \u2014 strictly factual RHP data, zero buy/sell/apply advice, requires explicit educational disclaimer and primary source line."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Ultra-Simple Roman Hinglish",
+    "headingFont": "Plus Jakarta Sans (700, 800)",
+    "bodyFont": "DM Sans (500, 600, 700)"
+  },
+  "entities": [
+    {
+      "name": "Fibe (Social Worth Tech)",
+      "visualIdentity": "Cobalt Azure card with custom 5-dot fintech emblem + Dec 10 tear tile"
+    },
+    {
+      "name": "OYO (Oravel Stays)",
+      "visualIdentity": "Vivid Violet hospitality keycard + Dec 11 pin tile + 3350 Cr ring"
+    },
+    {
+      "name": "Atomberg Technologies",
+      "visualIdentity": "Cobalt-Violet card with spinning 3-blade BLDC smart fan vector + Dec 11 badge"
+    },
+    {
+      "name": "Purane Malik (OFS Sellers)",
+      "visualIdentity": "Vermilion exit briefcase/bag & tilted scale showing 47% and 68% outflows"
+    },
+    {
+      "name": "Purana Karz (Debt Repayment)",
+      "visualIdentity": "Vermilion mercury thermometer (75%) & 90 Cr siphon pipe + chain lock"
+    },
+    {
+      "name": "Tech With GenZ",
+      "visualIdentity": "High-contrast midnight cobalt CTA pill + animated tap cursor + loop ring"
+    }
+  ],
+  "numbers": [
+    {
+      "value": "3",
+      "meaning": "Big upcoming mainboard IPOs this week"
+    },
+    {
+      "value": "10 Dec",
+      "meaning": "Fibe IPO opening date"
+    },
+    {
+      "value": "750 Cr",
+      "meaning": "Fibe fresh capital for company operations"
+    },
+    {
+      "value": "47%",
+      "meaning": "Fibe issue share going to existing owners (OFS)"
+    },
+    {
+      "value": "11 Dec",
+      "meaning": "OYO & Atomberg IPO opening date"
+    },
+    {
+      "value": "3350 Cr",
+      "meaning": "OYO total fresh issue size"
+    },
+    {
+      "value": "75%",
+      "meaning": "OYO fresh proceeds going to repay old loans"
+    },
+    {
+      "value": "68%",
+      "meaning": "Atomberg issue share going to existing owners (OFS)"
+    },
+    {
+      "value": "90 Cr",
+      "meaning": "Atomberg fresh proceeds going to pay off debt"
+    }
+  ],
+  "actionsAndStates": [
+    "kahan jayega",
+    "badhti hai",
+    "khulega",
+    "kaam aayenge",
+    "le jayenge",
+    "chukayega",
+    "chukega",
+    "bhejo",
+    "dekhenge",
+    "follow karo"
+  ],
+  "relationships": [
+    "Expectation (Growth) vs RHP Reality (Karz + Exit)",
+    "Fibe 53% Company vs 47% Purane Malik",
+    "OYO 100% Fresh vs 75% Purana Karz",
+    "Atomberg 68% Purane Malik + 90 Cr Karz",
+    "Share Alert -> Educational Shield -> Poll -> Loop to Hook"
+  ],
+  "beats": [
+    {
+      "shot": 1,
+      "startFrame": 0,
+      "endFrame": 92,
+      "words": "Is hafte 3 bade IPOs ka paisa kahan jayega?",
+      "cue": "Opening hook + pause @ 2.90-3.20s",
+      "intent": "Mute-ready Frame 0 hook with 3 IPO stack & money route tension",
+      "layout": "diagonal-trio-hero",
+      "accent": "cobalt+vermilion",
+      "transition": "clockWipe",
+      "camera": "pushIn 1.00->1.07"
+    },
+    {
+      "shot": 2,
+      "startFrame": 92,
+      "endFrame": 160,
+      "words": "Sabko lagta hai IPO se company badhti hai.",
+      "cue": "Post-pause burst (4.0 wps)",
+      "intent": "Visualize retail belief that IPO money strictly expands business",
+      "layout": "left-rail-right-staircase",
+      "accent": "cobalt",
+      "transition": "venetianSplit",
+      "camera": "driftUp 1.00->1.06"
+    },
+    {
+      "shot": 3,
+      "startFrame": 160,
+      "endFrame": 234,
+      "words": "Par asli kagaz mein kahani alag hai.",
+      "cue": "Pause @ 5.04-5.30s + emphasis 'asli'",
+      "intent": "Flip to RHP filing magnifying glass exposing different story",
+      "layout": "split-dossier-lens",
+      "accent": "violet",
+      "transition": "wipeFromLeft",
+      "camera": "panRight 1.01->1.07"
+    },
+    {
+      "shot": 4,
+      "startFrame": 234,
+      "endFrame": 304,
+      "words": "Pehla Fibe, jo 10 December ko khulega.",
+      "cue": "Sentence cut @ 7.80s",
+      "intent": "Introduce IPO #1 Fibe (Social Worth) with Dec 10 tear calendar",
+      "layout": "top-ribbon-split-calendar",
+      "accent": "cobalt",
+      "transition": "flipFromRight",
+      "camera": "pushIn 1.00->1.06"
+    },
+    {
+      "shot": 5,
+      "startFrame": 304,
+      "endFrame": 387,
+      "words": "Ismein 750 crore company ke kaam aayenge.",
+      "cue": "Emphasis '750' & loud peak 'kaam'",
+      "intent": "Show 750 Cr fresh funds flowing into company lending operations",
+      "layout": "horizontal-coin-conduit",
+      "accent": "cobalt+violet",
+      "transition": "slideFromBottom",
+      "camera": "driftRight 1.00->1.06"
+    },
+    {
+      "shot": 6,
+      "startFrame": 387,
+      "endFrame": 437,
+      "words": "Par 47 percent hissa",
+      "cue": "Sentence start + emphasis '47 percent'",
+      "intent": "Radial gauge showing 47% chunk siphoned from issue",
+      "layout": "full-arc-dial-left",
+      "accent": "vermilion",
+      "transition": "scaleSkewPop",
+      "camera": "zoomPunch 1.03->1.07"
+    },
+    {
+      "shot": 7,
+      "startFrame": 437,
+      "endFrame": 489,
+      "words": "purane malik le jayenge.",
+      "cue": "Pause after @ 15.99-16.24s",
+      "intent": "Illustrate existing owners cashing out via OFS exit bag",
+      "layout": "split-door-exit-cascade",
+      "accent": "vermilion",
+      "transition": "wipeFromRight",
+      "camera": "panLeft 1.00->1.06"
+    },
+    {
+      "shot": 8,
+      "startFrame": 489,
+      "endFrame": 562,
+      "words": "Doosra OYO, jo 11 December ko khulega.",
+      "cue": "Loud peak 'OYO,' post-pause @ 16.30s",
+      "intent": "Introduce IPO #2 OYO (Oravel Stays) opening Dec 11",
+      "layout": "diagonal-hospitality-grid",
+      "accent": "violet",
+      "transition": "flipFromLeft",
+      "camera": "pushIn 1.00->1.06"
+    },
+    {
+      "shot": 9,
+      "startFrame": 562,
+      "endFrame": 666,
+      "words": "Ye poora 3350 crore ka naya paisa hai.",
+      "cue": "Loud peak 'Ye' + long '3350'",
+      "intent": "Show 100% fresh 3350 Cr ring with zero OFS exit",
+      "layout": "center-vault-odometer",
+      "accent": "cobalt",
+      "transition": "slideFromTop",
+      "camera": "slowZoom 1.00->1.07"
+    },
+    {
+      "shot": 10,
+      "startFrame": 666,
+      "endFrame": 750,
+      "words": "Par 75 percent purana karz chukayega.",
+      "cue": "MIDPOINT INTERRUPT @ 50% mark + emphasis '75%'",
+      "intent": "Hard coral tint flip: 75% goes to old loan repayment",
+      "layout": "midpoint-coral-thermometer",
+      "accent": "vermilion",
+      "transition": "clockWipe",
+      "camera": "zoomPunch 1.04->1.08"
+    },
+    {
+      "shot": 11,
+      "startFrame": 750,
+      "endFrame": 821,
+      "words": "Teesra Atomberg, jo 11 December ko aayega.",
+      "cue": "Emphasis 'Atomberg,' + loud 'jo'",
+      "intent": "Introduce IPO #3 Atomberg smart fan & Dec 11 chip",
+      "layout": "right-fan-hero-left-rail",
+      "accent": "cobalt+violet",
+      "transition": "venetianSplit",
+      "camera": "driftDown 1.00->1.06"
+    },
+    {
+      "shot": 12,
+      "startFrame": 821,
+      "endFrame": 905,
+      "words": "Ismein 68 percent purane malik le jayenge.",
+      "cue": "Emphasis '68 percent'",
+      "intent": "Tilted tug-of-war scale showing 68% exiting to old owners",
+      "layout": "tilted-scale-arena",
+      "accent": "vermilion",
+      "transition": "slideFromLeft",
+      "camera": "panRight 1.00->1.06"
+    },
+    {
+      "shot": 13,
+      "startFrame": 905,
+      "endFrame": 995,
+      "words": "Aur naye paise se 90 crore karz chukega.",
+      "cue": "Emphasis '90' & 'chukega'",
+      "intent": "Split funnel showing 90 Cr siphoned to debt even from fresh funds",
+      "layout": "stepped-siphon-funnel",
+      "accent": "vermilion+cobalt",
+      "transition": "wipeFromBottom",
+      "camera": "pushIn 1.00->1.06"
+    },
+    {
+      "shot": 14,
+      "startFrame": 995,
+      "endFrame": 1092,
+      "words": "Matlab zyada paisa karz aur malikon mein jayega.",
+      "cue": "AHA PAYOFF CLIMAX (~76%) + pause @ 36.05s",
+      "intent": "3-IPO comparison matrix proving karz + exit dominates",
+      "layout": "full-matrix-sunburst",
+      "accent": "violet+vermilion",
+      "transition": "scaleSkewPop",
+      "camera": "beatDropZoom 1.02->1.08"
+    },
+    {
+      "shot": 15,
+      "startFrame": 1092,
+      "endFrame": 1167,
+      "words": "Ye us dost ko bhejo jo sirf naam dekhta hai.",
+      "cue": "AHA PEAK BURST (4.55 wps) + 'Ye/us/bhejo' peaks",
+      "intent": "Kinetic paper plane forwarding alert to brand-chasing friend",
+      "layout": "diagonal-plane-chat-card",
+      "accent": "cobalt",
+      "transition": "fade",
+      "camera": "diagonalSweep 1.00->1.06"
+    },
+    {
+      "shot": 16,
+      "startFrame": 1167,
+      "endFrame": 1227,
+      "words": "Ye sirf jankari hai, koi salah nahi.",
+      "cue": "Calm educational shield + pause @ 39.96s",
+      "intent": "Dedicated educational shield & verified primary filing sources",
+      "layout": "centered-shield-ledger",
+      "accent": "violet",
+      "transition": "slideFromRight",
+      "camera": "slowPush 1.00->1.05"
+    },
+    {
+      "shot": 17,
+      "startFrame": 1227,
+      "endFrame": 1283,
+      "words": "Aap kaunsa dekhenge, follow karo",
+      "cue": "Pause @ 41.83-42.10s & @ 42.67s",
+      "intent": "3-way IPO poll debate cards prompting viewer comment",
+      "layout": "three-column-poll-arena",
+      "accent": "cobalt+violet",
+      "transition": "wipeFromTop",
+      "camera": "driftUp 1.00->1.05"
+    },
+    {
+      "shot": 18,
+      "startFrame": 1283,
+      "endFrame": 1338,
+      "words": "techwith genz! (+ loop tail)",
+      "cue": "Closing CTA + 0.98s loop tail + disclaimer footer",
+      "intent": "Follow Tech With GenZ tap + loop ring back to f0 + disclaimer",
+      "layout": "cta-loop-terminal",
+      "accent": "cobalt+vermilion",
+      "transition": "loopToF0",
+      "camera": "loopZoom 1.00->1.04"
+    }
+  ]
+}

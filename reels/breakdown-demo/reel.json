@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "slug": "breakdown-demo",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 0.95,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "handle": "@techwith.genz",
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 24,
+    "voiceFile": "reels/breakdown-demo/voice.mp3",
+    "wordsFile": "reels/breakdown-demo/words.json"
+  },
+  "voiceover": {
+    "text": "Ye viral reel bol rahi hai ki India mein plastic notes aa rahe hain, par iska asli sach kya hai? RBI ne 200 crore plastic notes lane ka plan bataya hai, aur shuruat 10 aur 20 rupaye ke notes se hogi. Sabse zaroori baat, purane paper notes bilkul band nahi honge, isliye kisi bhi WhatsApp forward par bharosa mat karna. Bas dhyan rakhna ki plastic notes zyada garmi ke paas shrink ho sakte hain. Aise hi fact-checked breakdowns ke liye follow karo techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "caption": "Is viral reel ka asli sach kya hai?",
+      "tone": "red",
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "VIRAL REEL BREAKDOWN",
+          "color": "yellow",
+          "x": 540,
+          "y": 330,
+          "at": {
+            "word": "Ye"
+          }
+        },
+        {
+          "type": "VideoCard",
+          "src": "reels/breakdown-demo/hook-clip.mp4",
+          "x": 540,
+          "y": 720,
+          "width": 520,
+          "height": 580,
+          "at": {
+            "word": "Ye"
+          }
+        }
+      ],
+      "type": "refstyle",
+      "captions": [
+        {
+          "text": "Is viral reel ka asli sach kya hai?",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "startSec": 5,
+      "endSec": 12,
+      "caption": "200 Crore plastic notes — ₹10 & ₹20 se shuruat",
+      "tone": "blue",
+      "elements": [
+        {
+          "type": "PriceCard",
+          "label": "TOTAL PLASTIC NOTES",
+          "value": "200 Crore",
+          "sub": "RBI Plan",
+          "x": 540,
+          "y": 540,
+          "at": {
+            "word": "200"
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "₹10 aur ₹20 pehle",
+          "color": "mint",
+          "x": 540,
+          "y": 900,
+          "at": {
+            "word": "10"
+          }
+        }
+      ],
+      "type": "refstyle",
+      "captions": [
+        {
+          "text": "200 Crore plastic notes — ₹10 & ₹20 se shuruat",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "id": "no-ban",
+      "startSec": 12,
+      "endSec": 19,
+      "caption": "Purane paper notes band nahi honge!",
+      "tone": "green",
+      "elements": [
+        {
+          "type": "CompareRows",
+          "leftTitle": "Purane Notes",
+          "leftSub": "Chalte Rahenge",
+          "rightTitle": "WhatsApp Rumor",
+          "rightSub": "Fake Alert",
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "purane"
+          }
+        },
+        {
+          "type": "WarningSign",
+          "text": "Scam messages se bacho",
+          "x": 540,
+          "y": 1020,
+          "at": {
+            "word": "WhatsApp"
+          }
+        }
+      ],
+      "type": "refstyle",
+      "captions": [
+        {
+          "text": "Purane paper notes band nahi honge!",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "id": "heat-cta",
+      "startSec": 19,
+      "endSec": 27,
+      "caption": "Plastic notes garmi se shrink ho sakte hain!",
+      "tone": "ink",
+      "elements": [
+        {
+          "type": "WarningSign",
+          "text": "Heat = Shrink Risk",
+          "x": 540,
+          "y": 520,
+          "at": {
+            "word": "garmi"
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 940,
+          "at": {
+            "word": "follow"
+          }
+        },
+        {
+          "type": "Cursor",
+          "x": 620,
+          "y": 980,
+          "at": {
+            "word": "techwith"
+          }
+        }
+      ],
+      "type": "refstyle",
+      "captions": [
+        {
+          "text": "Plastic notes garmi se shrink ho sakte hain!",
+          "tone": "ink"
+        }
+      ]
+    }
+  ]
+}

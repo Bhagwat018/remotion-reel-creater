@@ -1,0 +1,40 @@
+{
+  "previousReels": [
+    "rbi-polymer-notes",
+    "atomberg-ipo",
+    "delimitation-ut-bills",
+    "gold-etf-vs-physical-gold",
+    "oyo-ipo-2026",
+    "gold-rate-volatile",
+    "zepto-vs-boat-v2",
+    "phonepe-v2",
+    "oyo-prism-v3"
+  ],
+  "bannedPalettes": [
+    "#C0CDC9 -> #E2E6E0 (refstyle sage)",
+    "#0a0f1e (dark navy)"
+  ],
+  "bannedFonts": [
+    "Plus Jakarta Sans + Inter",
+    "Space Grotesk + DM Sans",
+    "Unbounded",
+    "Syne ExtraBold",
+    "Dela Gothic"
+  ],
+  "bannedLayouts": [
+    "small pill + big white card + small pill + caption",
+    "same layout consecutive shots"
+  ],
+  "chosenNewPalette": {
+    "base": "#FAF8F5",
+    "surface": "#FFFFFF",
+    "ink": "#111827",
+    "accent1": "#2563EB",
+    "accent2": "#F97316",
+    "accent3": "#10B981"
+  },
+  "chosenNewFonts": {
+    "heading": "Outfit (700, 800)",
+    "body": "Manrope (500, 600, 700)"
+  }
+}

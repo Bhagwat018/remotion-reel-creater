@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "slug": "sip-mistake-vs-smart",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 0.95,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "handle": "@techwith.genz",
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 26,
+    "voiceFile": "reels/sip-mistake-vs-smart/voice.mp3",
+    "wordsFile": "reels/sip-mistake-vs-smart/words.json"
+  },
+  "voiceover": {
+    "text": "Har mahine 5000 rupaye bachakar aap 13 lakh rupaye ka nuksan kar rahe ho! Dekho kaise: agar aap 15 saal tak 5000 rupaye Savings Account mein rakhte ho, toh 9 lakh invest hokar sirf 11.8 lakh banenge. Wahi 5000 rupaye agar Index Fund SIP mein lagao, toh 12 percent average return par 25.2 lakh ban sakte hain. Matlab same paise par seedha 13.4 lakh ka farq! Save karo aur follow karo techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 5,
+      "caption": "₹5,000/month mein ₹13.4 Lakh ka farq!",
+      "captions": [
+        {
+          "text": "₹5,000/month mein ₹13.4 Lakh ka farq!",
+          "tone": "red"
+        }
+      ],
+      "tone": "red",
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MISTAKE VS SMART MOVE",
+          "color": "yellow",
+          "x": 540,
+          "y": 400,
+          "at": {
+            "word": "Har"
+          }
+        },
+        {
+          "type": "PriceCard",
+          "label": "MONTHLY SAVING",
+          "old": 0,
+          "new": 5000,
+          "unit": "/month",
+          "currency": "₹",
+          "x": 540,
+          "y": 820,
+          "at": {
+            "word": "5000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "type": "refstyle",
+      "startSec": 5,
+      "endSec": 15,
+      "caption": "Savings Account vs Index Fund SIP (15 Saal)",
+      "captions": [
+        {
+          "text": "Savings Account vs Index Fund SIP (15 Saal)",
+          "tone": "blue"
+        }
+      ],
+      "tone": "blue",
+      "elements": [
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "label": "Savings Account (3.5%)",
+              "value": "₹11.8 Lakh",
+              "tone": "red"
+            },
+            {
+              "label": "Index Fund SIP (12%)",
+              "value": "₹25.2 Lakh",
+              "tone": "green"
+            }
+          ],
+          "x": 540,
+          "y": 580,
+          "at": {
+            "word": "Savings"
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "Total Invested: ₹9 Lakh",
+          "color": "mint",
+          "x": 540,
+          "y": 1000,
+          "at": {
+            "word": "9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gap-cta",
+      "type": "refstyle",
+      "startSec": 15,
+      "endSec": 23,
+      "caption": "Same paisa — ₹13.4 Lakh zyada!",
+      "captions": [
+        {
+          "text": "Same paisa — ₹13.4 Lakh zyada!",
+          "tone": "green"
+        }
+      ],
+      "tone": "green",
+      "elements": [
+        {
+          "type": "PriceCard",
+          "label": "EXTRA WEALTH GAP",
+          "old": 11.8,
+          "new": 25.2,
+          "unit": "Lakh",
+          "currency": "₹",
+          "decimals": 1,
+          "x": 540,
+          "y": 520,
+          "at": {
+            "word": "13.4"
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 960,
+          "at": {
+            "word": "follow"
+          }
+        },
+        {
+          "type": "Cursor",
+          "x": 620,
+          "y": 1000,
+          "at": {
+            "word": "techwith"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KaraokeWord,Impact,58,&H00FFFFFF&,&H000000FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,2,0,1,6,3,2,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} ARE YOU TALKING
+Dialogue: 0,0:00:00.38,0:00:00.56,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}ARE{\r} YOU TALKING
+Dialogue: 0,0:00:00.56,0:00:00.80,KaraokeWord,,0,0,0,,WHAT ARE {\c&H0000FFFF&\fscx108\fscy108}YOU{\r} TALKING
+Dialogue: 0,0:00:00.80,0:00:01.35,KaraokeWord,,0,0,0,,WHAT ARE YOU {\c&H0000FFFF&\fscx108\fscy108}TALKING{\r}
+Dialogue: 0,0:00:01.35,0:00:01.75,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}ABOUT?{\r} HOW ARE YOU
+Dialogue: 0,0:00:02.00,0:00:02.34,KaraokeWord,,0,0,0,,ABOUT? {\c&H0000FFFF&\fscx108\fscy108}HOW{\r} ARE YOU
+Dialogue: 0,0:00:02.38,0:00:02.69,KaraokeWord,,0,0,0,,ABOUT? HOW {\c&H0000FFFF&\fscx108\fscy108}ARE{\r} YOU
+Dialogue: 0,0:00:02.75,0:00:03.05,KaraokeWord,,0,0,0,,ABOUT? HOW ARE {\c&H0000FFFF&\fscx108\fscy108}YOU{\r}
+Dialogue: 0,0:00:03.05,0:00:03.63,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}DOING?{\r} EXPLAIN THIS TO
+Dialogue: 0,0:00:04.00,0:00:04.53,KaraokeWord,,0,0,0,,DOING? {\c&H0000FFFF&\fscx108\fscy108}EXPLAIN{\r} THIS TO
+Dialogue: 0,0:00:04.53,0:00:04.82,KaraokeWord,,0,0,0,,DOING? EXPLAIN {\c&H0000FFFF&\fscx108\fscy108}THIS{\r} TO
+Dialogue: 0,0:00:04.83,0:00:04.97,KaraokeWord,,0,0,0,,DOING? EXPLAIN THIS {\c&H0000FFFF&\fscx108\fscy108}TO{\r}
+Dialogue: 0,0:00:04.98,0:00:05.21,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}ALL{\r} THE PLAYERS. GET
+Dialogue: 0,0:00:05.21,0:00:05.44,KaraokeWord,,0,0,0,,ALL {\c&H0000FFFF&\fscx108\fscy108}THE{\r} PLAYERS. GET
+Dialogue: 0,0:00:05.44,0:00:06.00,KaraokeWord,,0,0,0,,ALL THE {\c&H0000FFFF&\fscx108\fscy108}PLAYERS.{\r} GET
+Dialogue: 0,0:00:06.00,0:00:06.40,KaraokeWord,,0,0,0,,ALL THE PLAYERS. {\c&H0000FFFF&\fscx108\fscy108}GET{\r}
+Dialogue: 0,0:00:06.40,0:00:06.80,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}OUT{\r} OF HERE!
+Dialogue: 0,0:00:06.80,0:00:07.06,KaraokeWord,,0,0,0,,OUT {\c&H0000FFFF&\fscx108\fscy108}OF{\r} HERE!
+Dialogue: 0,0:00:07.06,0:00:07.59,KaraokeWord,,0,0,0,,OUT OF {\c&H0000FFFF&\fscx108\fscy108}HERE!{\r}
+Dialogue: 0,0:00:08.00,0:00:08.40,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GET{\r} OUT OF HERE!
+Dialogue: 0,0:00:08.40,0:00:08.80,KaraokeWord,,0,0,0,,GET {\c&H0000FFFF&\fscx108\fscy108}OUT{\r} OF HERE!
+Dialogue: 0,0:00:08.80,0:00:09.06,KaraokeWord,,0,0,0,,GET OUT {\c&H0000FFFF&\fscx108\fscy108}OF{\r} HERE!
+Dialogue: 0,0:00:09.06,0:00:09.59,KaraokeWord,,0,0,0,,GET OUT OF {\c&H0000FFFF&\fscx108\fscy108}HERE!{\r}
+Dialogue: 0,0:00:10.00,0:00:10.66,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GET{\r} OUT!
+Dialogue: 0,0:00:10.66,0:00:11.32,KaraokeWord,,0,0,0,,GET {\c&H0000FFFF&\fscx108\fscy108}OUT!{\r}
+Dialogue: 0,0:00:12.00,0:00:12.53,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:12.53,0:00:13.59,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENED?{\r}
+Dialogue: 0,0:00:14.00,0:00:14.53,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:14.53,0:00:15.59,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENED?{\r}
+Dialogue: 0,0:00:18.00,0:00:18.05,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:18.01,0:00:19.19,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENED?{\r}
+Dialogue: 0,0:00:20.00,0:00:20.53,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:20.53,0:00:21.59,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENED?{\r}
+Dialogue: 0,0:00:22.00,0:00:22.53,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:22.53,0:00:23.59,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENED?{\r}
+Dialogue: 0,0:00:24.00,0:00:24.53,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}WHAT{\r} HAPPENED?
+Dialogue: 0,0:00:24.53,0:00:25.59,KaraokeWord,,0,0,0,,WHAT {\c&H0000FFFF&\fscx108\fscy108}HAPPENED?{\r}
+Dialogue: 0,0:00:26.00,0:00:26.11,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}I{\r} DIDN 'T CALL
+Dialogue: 0,0:00:26.11,0:00:26.58,KaraokeWord,,0,0,0,,I {\c&H0000FFFF&\fscx108\fscy108}DIDN{\r} 'T CALL
+Dialogue: 0,0:00:26.58,0:00:26.81,KaraokeWord,,0,0,0,,I DIDN {\c&H0000FFFF&\fscx108\fscy108}'T{\r} CALL
+Dialogue: 0,0:00:26.81,0:00:27.28,KaraokeWord,,0,0,0,,I DIDN 'T {\c&H0000FFFF&\fscx108\fscy108}CALL{\r}
+Dialogue: 0,0:00:27.28,0:00:27.63,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}YOU.{\r} HEY, HEY, HEY!
+Dialogue: 0,0:00:28.00,0:00:28.35,KaraokeWord,,0,0,0,,YOU. {\c&H0000FFFF&\fscx108\fscy108}HEY,{\r} HEY, HEY!
+Dialogue: 0,0:00:28.61,0:00:28.97,KaraokeWord,,0,0,0,,YOU. HEY, {\c&H0000FFFF&\fscx108\fscy108}HEY,{\r} HEY!
+Dialogue: 0,0:00:29.22,0:00:29.59,KaraokeWord,,0,0,0,,YOU. HEY, HEY, {\c&H0000FFFF&\fscx108\fscy108}HEY!{\r}
+Dialogue: 0,0:00:30.00,0:00:30.42,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}STOP,{\r} STOP, STOP! HEY,
+Dialogue: 0,0:00:30.63,0:00:31.05,KaraokeWord,,0,0,0,,STOP, {\c&H0000FFFF&\fscx108\fscy108}STOP,{\r} STOP! HEY,
+Dialogue: 0,0:00:31.26,0:00:31.68,KaraokeWord,,0,0,0,,STOP, STOP, {\c&H0000FFFF&\fscx108\fscy108}STOP!{\r} HEY,
+Dialogue: 0,0:00:32.00,0:00:32.35,KaraokeWord,,0,0,0,,STOP, STOP, STOP! {\c&H0000FFFF&\fscx108\fscy108}HEY,{\r}
+Dialogue: 0,0:00:32.61,0:00:32.97,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}HEY,{\r} HEY!
+Dialogue: 0,0:00:33.22,0:00:33.59,KaraokeWord,,0,0,0,,HEY, {\c&H0000FFFF&\fscx108\fscy108}HEY!{\r}
+Dialogue: 0,0:00:34.00,0:00:34.15,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}THE{\r} GAME IS GOING
+Dialogue: 0,0:00:34.15,0:00:34.35,KaraokeWord,,0,0,0,,THE {\c&H0000FFFF&\fscx108\fscy108}GAME{\r} IS GOING
+Dialogue: 0,0:00:34.38,0:00:34.46,KaraokeWord,,0,0,0,,THE GAME {\c&H0000FFFF&\fscx108\fscy108}IS{\r} GOING
+Dialogue: 0,0:00:34.46,0:00:34.68,KaraokeWord,,0,0,0,,THE GAME IS {\c&H0000FFFF&\fscx108\fscy108}GOING{\r}
+Dialogue: 0,0:00:34.75,0:00:34.82,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}ON{\r} IN THE CAPITAL
+Dialogue: 0,0:00:34.82,0:00:34.92,KaraokeWord,,0,0,0,,ON {\c&H0000FFFF&\fscx108\fscy108}IN{\r} THE CAPITAL
+Dialogue: 0,0:00:34.92,0:00:35.07,KaraokeWord,,0,0,0,,ON IN {\c&H0000FFFF&\fscx108\fscy108}THE{\r} CAPITAL
+Dialogue: 0,0:00:35.07,0:00:35.43,KaraokeWord,,0,0,0,,ON IN THE {\c&H0000FFFF&\fscx108\fscy108}CAPITAL{\r}
+Dialogue: 0,0:00:35.43,0:00:35.52,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}OF{\r} MOT EL. MOT
+Dialogue: 0,0:00:35.53,0:00:35.68,KaraokeWord,,0,0,0,,OF {\c&H0000FFFF&\fscx108\fscy108}MOT{\r} EL. MOT
+Dialogue: 0,0:00:35.68,0:00:35.78,KaraokeWord,,0,0,0,,OF MOT {\c&H0000FFFF&\fscx108\fscy108}EL.{\r} MOT
+Dialogue: 0,0:00:36.00,0:00:36.69,KaraokeWord,,0,0,0,,OF MOT EL. {\c&H0000FFFF&\fscx108\fscy108}MOT{\r}
+Dialogue: 0,0:00:36.75,0:00:37.24,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}EL.{\r}
+Dialogue: 0,0:00:40.00,0:00:40.05,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}MOT{\r} EL, MOT EL,
+Dialogue: 0,0:00:40.00,0:00:40.05,KaraokeWord,,0,0,0,,MOT {\c&H0000FFFF&\fscx108\fscy108}EL,{\r} MOT EL,
+Dialogue: 0,0:00:40.00,0:00:40.05,KaraokeWord,,0,0,0,,MOT EL, {\c&H0000FFFF&\fscx108\fscy108}MOT{\r} EL,
+Dialogue: 0,0:00:40.00,0:00:40.26,KaraokeWord,,0,0,0,,MOT EL, MOT {\c&H0000FFFF&\fscx108\fscy108}EL,{\r}
+Dialogue: 0,0:00:40.66,0:00:40.85,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}J{\r} OD H!
+Dialogue: 0,0:00:40.85,0:00:41.23,KaraokeWord,,0,0,0,,J {\c&H0000FFFF&\fscx108\fscy108}OD{\r} H!
+Dialogue: 0,0:00:41.23,0:00:41.42,KaraokeWord,,0,0,0,,J OD {\c&H0000FFFF&\fscx108\fscy108}H!{\r}
+Dialogue: 0,0:00:42.00,0:00:42.26,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}COME{\r} ON, LET 'S
+Dialogue: 0,0:00:42.34,0:00:42.40,KaraokeWord,,0,0,0,,COME {\c&H0000FFFF&\fscx108\fscy108}ON,{\r} LET 'S
+Dialogue: 0,0:00:42.53,0:00:42.68,KaraokeWord,,0,0,0,,COME ON, {\c&H0000FFFF&\fscx108\fscy108}LET{\r} 'S
+Dialogue: 0,0:00:42.75,0:00:42.86,KaraokeWord,,0,0,0,,COME ON, LET {\c&H0000FFFF&\fscx108\fscy108}'S{\r}
+Dialogue: 0,0:00:42.86,0:00:42.99,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GO{\r} TO THE TEMPLE.
+Dialogue: 0,0:00:42.99,0:00:43.12,KaraokeWord,,0,0,0,,GO {\c&H0000FFFF&\fscx108\fscy108}TO{\r} THE TEMPLE.
+Dialogue: 0,0:00:43.12,0:00:43.32,KaraokeWord,,0,0,0,,GO TO {\c&H0000FFFF&\fscx108\fscy108}THE{\r} TEMPLE.
+Dialogue: 0,0:00:43.32,0:00:43.73,KaraokeWord,,0,0,0,,GO TO THE {\c&H0000FFFF&\fscx108\fscy108}TEMPLE.{\r}

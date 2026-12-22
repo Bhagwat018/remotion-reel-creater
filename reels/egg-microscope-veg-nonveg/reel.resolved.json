@@ -1,0 +1,904 @@
+{
+  "meta": {
+    "slug": "egg-microscope-veg-nonveg",
+    "topic": "Anda Veg Hai Ya Non-Veg? Unfertilized Egg Science Explained",
+    "title": "Anda Veg Hai Ya Non-Veg? Microscope & Biology Sach",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "ANDA\nVEG YA\nNONVEG?",
+    "coverBadge": "BIOLOGY FACT CHECK",
+    "coverAlert": "90% WATER + BLASTODISC",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 40.12,
+    "voiceFile": "reels/egg-microscope-veg-nonveg/voice.mp3",
+    "wordsFile": "reels/egg-microscope-veg-nonveg/words.json",
+    "voiceover": {
+      "text": "Kya aapka subah ka anda sach mein non-veg hai? Aaj science se is sadiyon purani behas ko khatam karte hain! Murgi har 24 se 26 ghante mein khud anda deti hai. Iske liye murge ki zaroorat nahi, bazar ke ande unfertilized hain. Safed shell ke andar white albumen mein 90 percent paani hai. Baaki 10 percent pure protein hai, koi meat ya cell nahi. Yellow yolk par chhota white spot blastodisc bas single cell hai. Fertilized na hone se ismein kabhi chooza ban hi nahi sakta. Isliye science ise doodh jaisa animal byproduct, ovo-vegetarian maanta hai. Ye reel us dost ko bhejiye jo ande par behas kare. Anda veg hai ya non-veg, comment kijiye aur follow kijiye techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-egg-question",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kya",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Subah Ka Anda Veg Ya Non-Veg?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MORNING BREAKFAST MYSTERY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 2.35
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "EGG: VEG YA NON-VEG?",
+          "x": 540,
+          "y": 655,
+          "pods": [
+            {
+              "value": "SHELL",
+              "label": "Outer",
+              "sub": "Calcium",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "WHITE",
+              "label": "Albumen",
+              "sub": "Protein",
+              "color": "green",
+              "fill": "pgreen"
+            },
+            {
+              "value": "YOLK",
+              "label": "Spot",
+              "sub": "Center",
+              "color": "orange",
+              "fill": "pyellow"
+            }
+          ],
+          "at": {
+            "word": "subah",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.7,
+          "endSec": 2.35
+        },
+        {
+          "type": "StickyTag",
+          "text": "SACH MEIN NON-VEG HAI?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 970,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "sach",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.4,
+          "endSec": 2.35
+        },
+        {
+          "type": "Stamp",
+          "text": "FACT CHECK?",
+          "color": "red",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": {
+            "word": "non-veg",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.8,
+          "endSec": 2.35
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.35
+    },
+    {
+      "id": "why-science-check",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aaj",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Science Se Purani Behas Khatam",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SCIENCE MICROSCOPE TEST",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Aaj",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.4,
+          "endSec": 5.75
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 635,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Sadiyon Purani Behas",
+              "status": "MYTH"
+            },
+            {
+              "icon": "check",
+              "text": "Egg Biology Check",
+              "status": "SCIENCE"
+            }
+          ],
+          "at": {
+            "word": "science",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.8,
+          "endSec": 5.75
+        },
+        {
+          "type": "StickyTag",
+          "text": "SHELL + ALBUMEN + YOLK",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 935,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "behas",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.3,
+          "endSec": 5.75
+        },
+        {
+          "type": "Stamp",
+          "text": "SCIENCE VERDICT",
+          "color": "navy",
+          "x": 540,
+          "y": 1130,
+          "tilt": 3,
+          "at": {
+            "word": "khatam",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.7,
+          "endSec": 5.75
+        }
+      ],
+      "startSec": 2.35,
+      "endSec": 5.75
+    },
+    {
+      "id": "hen-24-26-cycle",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Murgi",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Har 24-26 Ghante Natural Cycle",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BIOLOGICAL CLOCK",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "Murgi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5.8,
+          "endSec": 8.65
+        },
+        {
+          "type": "BigNumber",
+          "value": 26,
+          "from": 24,
+          "prefix": "24-",
+          "suffix": "h",
+          "label": "NATURAL LAYING CYCLE",
+          "color": "green",
+          "size": 210,
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "24",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.2,
+          "endSec": 8.65
+        },
+        {
+          "type": "StickyTag",
+          "text": "KHUD ANDA DETI HAI",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 910,
+          "size": 42,
+          "tilt": 1.2,
+          "at": {
+            "word": "ghante",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.1,
+          "endSec": 8.65
+        },
+        {
+          "type": "Stamp",
+          "text": "NATURAL CYCLE",
+          "color": "green",
+          "x": 540,
+          "y": 1120,
+          "tilt": -3,
+          "at": {
+            "word": "deti",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 8,
+          "endSec": 8.65
+        }
+      ],
+      "startSec": 5.75,
+      "endSec": 8.65
+    },
+    {
+      "id": "market-unfertilized",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Iske",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Bazar Ke Ande Unfertilized Hote Hain",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BAZAR POULTRY REALITY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "Iske",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 8.7,
+          "endSec": 12.95
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 635,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Murge Ki Zaroorat",
+              "status": "NAHI"
+            },
+            {
+              "icon": "check",
+              "text": "Bazar Ke Ande",
+              "status": "UNFERTILIZED"
+            }
+          ],
+          "at": {
+            "word": "murge",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 9,
+          "endSec": 12.95
+        },
+        {
+          "type": "StickyTag",
+          "text": "BINA ROOSTER KE EGG",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 945,
+          "size": 42,
+          "tilt": 1.2,
+          "at": {
+            "word": "bazar",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.3,
+          "endSec": 12.95
+        },
+        {
+          "type": "Stamp",
+          "text": "UNFERTILIZED",
+          "color": "navy",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "unfertilized",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.3,
+          "endSec": 12.95
+        }
+      ],
+      "startSec": 8.65,
+      "endSec": 12.95
+    },
+    {
+      "id": "albumen-90-10",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Safed",
+        "nth": 1
+      },
+      "caption": {
+        "text": "White Albumen: 90% Paani, 10% Protein",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "WHITE ALBUMEN LAB BREAKDOWN",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "Safed",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 13,
+          "endSec": 20.45
+        },
+        {
+          "type": "PieBar3D",
+          "x": 540,
+          "y": 640,
+          "data": [
+            {
+              "label": "PAANI",
+              "value": 90,
+              "color": "navy"
+            },
+            {
+              "label": "PROTEIN",
+              "value": 10,
+              "color": "green"
+            }
+          ],
+          "at": {
+            "word": "shell",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 13.4,
+          "endSec": 20.45
+        },
+        {
+          "type": "StickyTag",
+          "text": "KOI MEAT YA CELL NAHI",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 960,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "protein",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 18.2,
+          "endSec": 20.45
+        },
+        {
+          "type": "Icon",
+          "kind": "x",
+          "x": 320,
+          "y": 1140,
+          "size": 92,
+          "at": {
+            "word": "koi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 19.1,
+          "endSec": 20.45
+        },
+        {
+          "type": "Stamp",
+          "text": "NO MEAT",
+          "color": "red",
+          "x": 620,
+          "y": 1140,
+          "tilt": -3,
+          "at": {
+            "word": "meat",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 19.3,
+          "endSec": 20.45
+        }
+      ],
+      "startSec": 12.95,
+      "endSec": 20.45
+    },
+    {
+      "id": "yolk-blastodisc",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Yellow",
+        "nth": 1
+      },
+      "caption": {
+        "text": "White Spot Blastodisc Bas Single Cell",
+        "tone": "orange",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "YELLOW YOLK MICROSCOPE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "Yellow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.5,
+          "endSec": 24.85
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "UNFERTILIZED WHITE SPOT",
+          "x": 540,
+          "y": 640,
+          "pods": [
+            {
+              "value": "YOLK",
+              "label": "Yellow",
+              "sub": "Center",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "SPOT",
+              "label": "Blastodisc",
+              "sub": "White",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "1 CELL",
+              "label": "Single",
+              "sub": "Inactive",
+              "color": "green",
+              "fill": "pgreen"
+            }
+          ],
+          "at": {
+            "word": "yolk",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.8,
+          "endSec": 24.85
+        },
+        {
+          "type": "StickyTag",
+          "text": "BLASTODISC = SINGLE CELL",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 950,
+          "size": 42,
+          "tilt": 1.1,
+          "at": {
+            "word": "single",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.7,
+          "endSec": 24.85
+        },
+        {
+          "type": "Stamp",
+          "text": "1 CELL ONLY",
+          "color": "orange",
+          "x": 540,
+          "y": 1135,
+          "tilt": 3,
+          "at": {
+            "word": "cell",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.2,
+          "endSec": 24.85
+        }
+      ],
+      "startSec": 20.45,
+      "endSec": 24.85
+    },
+    {
+      "id": "no-chick-possible",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Fertilized",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Bina Fertilization Chooza Nahi Ban Sakta",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CHOOZA BANNE KA CHECK",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Fertilized",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.9,
+          "endSec": 28.35
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "CHOOZA CHANCE",
+          "value": 0,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "sublabel": "UNFERTILIZED EGG",
+          "color": "red",
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "na",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 25.4,
+          "endSec": 28.35
+        },
+        {
+          "type": "StickyTag",
+          "text": "KABHI CHOOZA NAHI BANEGA",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 950,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "ban",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 26.9,
+          "endSec": 28.35
+        },
+        {
+          "type": "WarningSign",
+          "size": 160,
+          "text": "NO CHICK",
+          "x": 540,
+          "y": 1145,
+          "at": {
+            "word": "nahi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 27.4,
+          "endSec": 28.35
+        }
+      ],
+      "startSec": 24.85,
+      "endSec": 28.35
+    },
+    {
+      "id": "ovo-veg-verdict",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Isliye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Science Category: Ovo-Vegetarian Byproduct",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FOOD SCIENCE VERDICT",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "Isliye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.4,
+          "endSec": 33.15
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 0.32,
+          "rowGap": 0.11,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Doodh = Animal Byproduct",
+              "fill": "pblue",
+              "color": "navy"
+            },
+            {
+              "icon": "check",
+              "text": "Egg = Ovo-Vegetarian",
+              "fill": "pgreen",
+              "color": "green"
+            }
+          ],
+          "at": {
+            "word": "science",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.1,
+          "endSec": 33.15
+        },
+        {
+          "type": "StickyTag",
+          "text": "ANIMAL BYPRODUCT CATEGORY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 970,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "ovo-vegetarian",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 31.8,
+          "endSec": 33.15
+        },
+        {
+          "type": "Stamp",
+          "text": "OVO-VEGETARIAN",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "tilt": -3,
+          "at": {
+            "word": "maanta",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.6,
+          "endSec": 33.15
+        }
+      ],
+      "startSec": 28.35,
+      "endSec": 33.15
+    },
+    {
+      "id": "send-and-cta-poll",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Veg Ya Non-Veg? Dost Ko Bhejo!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH YOUR DEBATE FRIEND",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.2,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.2,
+          "endSec": 40.12
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Veg (Ovo-Vegetarian)",
+              "status": "COMMENT"
+            },
+            {
+              "icon": "x",
+              "text": "Non-Veg Maante Hain?",
+              "status": "VOTE"
+            }
+          ],
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.9,
+          "endSec": 40.12
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT KAREIN: VEG OR NON-VEG",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 955,
+          "size": 38,
+          "tilt": 1.1,
+          "at": {
+            "word": "Anda",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.1,
+          "endSec": 40.12
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1130,
+          "switchAt": 38.3,
+          "at": {
+            "word": "Anda",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.1,
+          "endSec": 40.12
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.68,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.59,
+              "t": 1.8
+            }
+          ],
+          "clickAt": 38.3,
+          "at": {
+            "word": "Anda",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.1,
+          "endSec": 40.12
+        }
+      ],
+      "startSec": 33.15,
+      "endSec": 40.12
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "slug": "milestone-gears-ipo",
+    "title": "Milestone Gears IPO — ₹975 Cr Issue & 50+ OEMs!",
+    "coverHeroTitle": "MILESTONE\nGEARS IPO",
+    "coverIntro": true,
+    "coverBadge": "₹222 PRICE • ₹14,874 LOT • ₹975 CR",
+    "coverAlert": "₹800 CR FRESH + 50 OEM CLIENTS!",
+    "coverFooter": "9.5% GMP • Listing Rocket Banega?",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "975 crore ka bada IPO, 800 crore fresh issue aur 50 bade OEM clients — kya yeh listing rocket banega? Baat ho rahi hai Milestone Gears ki! 222 rupaye ka price hai aur ek retail lot ke liye 14,874 rupaye lagenge. Company tractor, commercial vehicles aur EVs ke liye precision gears banati hai! 530 crore ki solid sales ke saath naya plant aur debt repayment bhi ho raha hai, aur grey market mein abhi lagbhag 9.5 percent GMP chal raha hai! Apne IPO dost ko share karo aur follow karo techwith genz!"
+    },
+    "instagramCaption": "₹975 Crore ka bada IPO, ₹800 Crore Fresh Issue aur 50 bade OEM clients — kya yeh listing rocket banega? 🚀⚙️\n\nMilestone Gears IPO ka Full X-Ray:\n✅ Price: ₹222 | 1 Retail Lot: ₹14,874 | Issue: ₹975 Cr\n✅ Business: Tractors, Commercial Vehicles & EVs ke liye Precision Gears\n✅ Growth + Safety: ₹530 Cr Sales + Naya Plant + Debt Repayment\n✅ Grey Market Signal: ~9.5% GMP chal raha hai!\n\nApne IPO dost ko share karo! 📩👇\nFollow @techwith.genz daily IPO breakdowns ke liye! 🔔\n\n#milestonegears #ipo #iponews #sharemarket #stockmarketindia #nifty50 #investing #evstocks #stockanalysis #techwithgenz #viralreels #reelsindia #fintech #moneytips",
+    "voiceFile": "reels/milestone-gears-ipo/voice.mp3",
+    "wordsFile": "reels/milestone-gears-ipo/words.json",
+    "durationSec": 32
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startWord": {
+        "word": "975",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹975 Cr IPO • ₹800 Cr Fresh • 50 OEMs!",
+        "tone": "ink",
+        "tilt": -1.2,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "BigNumber",
+          "label": "TOTAL ISSUE SIZE",
+          "value": "₹975 Cr",
+          "sub": "₹800 Cr Fresh Issue",
+          "x": 0.5,
+          "y": 0.34,
+          "at": {
+            "word": "975",
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 6.41
+        },
+        {
+          "type": "StickyTag",
+          "text": "50+ BADE OEM CLIENTS",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.56,
+          "tilt": -2,
+          "at": {
+            "word": "50",
+            "offset": 0.05
+          },
+          "startSec": 3.08,
+          "endSec": 6.41
+        }
+      ],
+      "startSec": 0,
+      "endSec": 6.41
+    },
+    {
+      "id": "ipo-details",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Baat",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Milestone Gears: ₹222 • ₹14,874 Lot",
+        "tone": "blue",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MILESTONE GEARS",
+          "fill": "blue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": -1.5,
+          "at": {
+            "word": "Milestone",
+            "offset": 0.02
+          },
+          "startSec": 7.52,
+          "endSec": 13.28
+        },
+        {
+          "type": "PriceCard",
+          "label": "UPPER PRICE",
+          "value": "₹222",
+          "sub": "Per Share",
+          "x": 0.29,
+          "y": 0.45,
+          "at": {
+            "word": "222",
+            "offset": 0.05
+          },
+          "startSec": 8.83,
+          "endSec": 13.28
+        },
+        {
+          "type": "PriceCard",
+          "label": "1 RETAIL LOT",
+          "value": "₹14,874",
+          "sub": "Minimum Investment",
+          "x": 0.71,
+          "y": 0.47,
+          "at": {
+            "word": "14,874",
+            "offset": 0.05
+          },
+          "startSec": 11.94,
+          "endSec": 13.28
+        }
+      ],
+      "startSec": 6.41,
+      "endSec": 13.28
+    },
+    {
+      "id": "business-gears",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Company",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Tractors, Commercial & EVs Gears!",
+        "tone": "green",
+        "tilt": -0.9,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PRECISION GEARS",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": 2,
+          "at": {
+            "word": "precision",
+            "offset": 0.02
+          },
+          "startSec": 16.86,
+          "endSec": 18.62
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "KEY AUTO SEGMENTS",
+          "items": [
+            {
+              "label": "Agri",
+              "value": "Tractors",
+              "tone": "green"
+            },
+            {
+              "label": "Heavy",
+              "value": "Commercial",
+              "tone": "blue"
+            },
+            {
+              "label": "Future",
+              "value": "EVs",
+              "tone": "green"
+            }
+          ],
+          "x": 0.5,
+          "y": 0.46,
+          "at": {
+            "word": "tractor",
+            "offset": 0.05
+          },
+          "startSec": 13.93,
+          "endSec": 18.62
+        }
+      ],
+      "startSec": 13.28,
+      "endSec": 18.62
+    },
+    {
+      "id": "capex-gmp",
+      "type": "refstyle",
+      "startWord": {
+        "word": "530",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹530 Cr Sales • Debt Payoff • 9.5% GMP!",
+        "tone": "green",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "₹530 CR SALES + DEBT PAYOFF",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.21,
+          "tilt": -1.5,
+          "at": {
+            "word": "530",
+            "offset": 0.02
+          },
+          "startSec": 18.69,
+          "endSec": 27.8
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "GREY MARKET GMP",
+          "value": 9.5,
+          "max": 30,
+          "unit": "%",
+          "tone": "green",
+          "x": 0.5,
+          "y": 0.48,
+          "at": {
+            "word": "9.5",
+            "offset": 0.05
+          },
+          "startSec": 26.06,
+          "endSec": 27.8
+        }
+      ],
+      "startSec": 18.62,
+      "endSec": 27.8
+    },
+    {
+      "id": "send-cta",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Apne",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Share To IPO Dost & Follow!",
+        "tone": "ink",
+        "tilt": 0.8,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE TO IPO DOST 📩",
+          "fill": "green",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.24,
+          "tilt": -2,
+          "at": {
+            "word": "share",
+            "offset": 0.02
+          },
+          "startSec": 28.91,
+          "endSec": 32
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 0.48,
+          "at": {
+            "word": "follow",
+            "offset": 0.02
+          },
+          "startSec": 29.86,
+          "endSec": 32
+        },
+        {
+          "type": "Cursor",
+          "x": 0.6,
+          "y": 0.54,
+          "at": {
+            "word": "techwith",
+            "offset": 0.05
+          },
+          "startSec": 30.69,
+          "endSec": 32
+        }
+      ],
+      "startSec": 27.8,
+      "endSec": 32
+    }
+  ]
+}

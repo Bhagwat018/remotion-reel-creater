@@ -2,6 +2,7 @@ import React from "react";
 import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { resolveFontFamily, useTheme } from "../theme/theme";
 import { entranceSpring } from "../lib/motion";
+import { TechLogo, findBrandInText } from "./TechLogo";
 
 interface DarkCardProps {
   cardText: string;
@@ -36,44 +37,73 @@ export const DarkCard: React.FC<DarkCardProps> = ({
   const isTyping = frame >= typingStart && frame < typingStart + typingDuration;
   const fontFamily = resolveFontFamily(cardText, theme.typography.ui);
 
+  // Auto-detect brand in cardText or chip
+  const brandMatch = findBrandInText(cardText) || findBrandInText(chip);
+
   return (
     <div
       style={{
+        position: "relative",
         width: "100%",
         maxWidth: 880,
-        backgroundColor: theme.colors.card,
-        borderRadius: theme.layout.cardRadius,
-        padding: "44px 48px",
-        boxShadow: "0 24px 50px rgba(0, 0, 0, 0.35)",
+        backgroundColor: "#ffffff",
+        border: "3.5px solid #000000",
+        borderRadius: 24,
+        padding: "36px 40px",
+        boxShadow: "7px 7px 0px #000000",
         opacity,
-        transform: `scale(${scale})`,
+        transform: `scale(${scale}) rotate(-0.5deg)`,
         display: "flex",
         flexDirection: "column",
-        gap: 28,
-        border: "1px solid rgba(255, 255, 255, 0.08)",
+        gap: 22,
+        overflow: "hidden",
       }}
     >
-      {/* Prompt header icon / badge */}
-      <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+      {/* Header icon / badge */}
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+          {brandMatch ? (
+            <TechLogo name={brandMatch.key} size={34} />
+          ) : (
+            <div
+              style={{
+                width: 16,
+                height: 16,
+                borderRadius: "50%",
+                backgroundColor: "#fb923c",
+                border: "2px solid #000000",
+              }}
+            />
+          )}
+          <span
+            style={{
+              fontFamily: "'Inter', sans-serif",
+              fontSize: 22,
+              color: "#000000",
+              textTransform: "uppercase",
+              letterSpacing: "0.04em",
+              fontWeight: 800,
+            }}
+          >
+            {brandMatch ? brandMatch.meta.label : "ARCHITECTURE TAKEAWAY"}
+          </span>
+        </div>
+
         <div
           style={{
-            width: 14,
-            height: 14,
-            borderRadius: "50%",
-            backgroundColor: theme.colors.accent,
-          }}
-        />
-        <span
-          style={{
-            fontFamily: theme.typography.mono,
-            fontSize: 20,
-            color: theme.colors.muted,
-            textTransform: "uppercase",
-            letterSpacing: "0.08em",
+            backgroundColor: "#4ade80",
+            color: "#000000",
+            fontFamily: "'JetBrains Mono', monospace",
+            fontSize: 16,
+            fontWeight: 800,
+            padding: "4px 14px",
+            borderRadius: 999,
+            border: "2px solid #000000",
+            boxShadow: "2px 2px 0px #000000",
           }}
         >
-          Prompt Output
-        </span>
+          VERIFIED
+        </div>
       </div>
 
       {/* Main typing text */}
@@ -81,10 +111,11 @@ export const DarkCard: React.FC<DarkCardProps> = ({
         style={{
           fontFamily,
           fontSize: 36,
-          fontWeight: 500,
-          lineHeight: 1.4,
-          color: theme.colors.cardText,
-          minHeight: 130,
+          fontWeight: 700,
+          lineHeight: 1.45,
+          color: "#000000",
+          minHeight: 110,
+          letterSpacing: "-0.01em",
         }}
       >
         {displayedText}
@@ -92,10 +123,10 @@ export const DarkCard: React.FC<DarkCardProps> = ({
           <span
             style={{
               display: "inline-block",
-              width: 3,
+              width: 4,
               height: 34,
-              backgroundColor: theme.colors.accent,
-              marginLeft: 6,
+              backgroundColor: "#7c3aed",
+              marginLeft: 8,
               verticalAlign: "middle",
             }}
           />
@@ -103,17 +134,18 @@ export const DarkCard: React.FC<DarkCardProps> = ({
       </div>
 
       {/* Bottom small chip */}
-      <div style={{ display: "flex", justifyContent: "flex-end" }}>
+      <div style={{ display: "flex", justifyContent: "flex-end", alignItems: "center" }}>
         <div
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.08)",
-            color: theme.colors.accent,
-            fontFamily: theme.typography.mono,
+            backgroundColor: "#fb923c",
+            color: "#000000",
+            fontFamily: "'JetBrains Mono', monospace",
             fontSize: 22,
-            fontWeight: 600,
-            padding: "8px 20px",
-            borderRadius: theme.layout.pillRadius,
-            border: `1px solid ${theme.colors.accent}44`,
+            fontWeight: 800,
+            padding: "8px 24px",
+            borderRadius: 999,
+            border: "2.5px solid #000000",
+            boxShadow: "3px 3px 0px #000000",
           }}
         >
           {chip}

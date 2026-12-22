@@ -1,0 +1,60 @@
+{
+  "slug": "fibe-ipo",
+  "genre": "FinTech IPO Breakdown / Educational Fact-Check",
+  "tone": "Curious, objective, ultra-simple everyday Hinglish, SEBI-compliant educational",
+  "emotionCurve": "curiosity -> grounding -> tension -> surprise -> clarity -> caution -> decision-poll",
+  "coreMessage": "Fibe (Social Worth Technologies) doubled FY26 profit to ₹257 Cr on a ₹10,854 Cr mostly unsecured loan book, but ~47% of the ₹1,419 Cr IPO is an exit by old investors while debt climbed to ₹4,258 Cr and overdue loans sit at 1.56%.",
+  "hookQuestion": "Lagbhag 99 percent bina girvi loan, par munafa dugna?",
+  "ahaMoment": {
+    "description": "Fast collections on a ₹10,854 Cr short-term digital loan book drove the 2X profit jump, making the 1.56% overdue Stage 3 control the real test.",
+    "wordIndex": 83,
+    "word": "tez",
+    "timestampSec": 31.0,
+    "frame": 930
+  },
+  "entities": [
+    { "name": "Fibe (Social Worth Technologies)", "identity": "Royal-Blue FinTech wordmark + digital loan phone vector" },
+    { "name": "Purane Malik (PE/VC Sellers)", "identity": "Flame-Orange exit briefcases + outward OFS flow arrows" },
+    { "name": "Tech With GenZ", "identity": "Royal-Blue & Emerald verified education follow card" }
+  ],
+  "numbers": [
+    { "value": "99%", "meaning": "unsecured loan share (98.7% RHP)" },
+    { "value": "10–14 Dec", "meaning": "IPO bidding window (2026)" },
+    { "value": "₹170–₹179", "meaning": "price band per share" },
+    { "value": "₹14,857", "meaning": "minimum 1-lot (83 shares) cost" },
+    { "value": "₹1,419 Cr", "meaning": "approx total IPO size (₹1,418.81 Cr RHP)" },
+    { "value": "₹668 Cr", "meaning": "approx OFS exit by old investors (₹668.39 Cr RHP)" },
+    { "value": "₹257 Cr", "meaning": "FY26 PAT (doubled from ₹114 Cr FY25)" },
+    { "value": "₹4,258 Cr", "meaning": "total borrowings as of Sep 30, 2026" },
+    { "value": "₹10,854 Cr", "meaning": "total AUM / loan book as of Sep 30, 2026" },
+    { "value": "1.56%", "meaning": "Gross Stage 3 (90+ day overdue loans, Sep 2026)" }
+  ],
+  "actionsAndStates": [
+    "khulega (IPO calendar tear)",
+    "le jayenge (OFS outward flow)",
+    "nahi lagega (vault block stamp)",
+    "dugna hokar (2X rocket surge)",
+    "pahunch gaya (debt needle sweep)",
+    "rokna (overdue barrier stop-valve)",
+    "bhejo (paper plane share flight)",
+    "Follow karo (cursor click tap)"
+  ],
+  "relationships": [
+    "99% unsecured risk vs 2X profit paradox",
+    "₹668 Cr OFS vs ₹1,419 Cr total IPO (~50% exit)",
+    "₹257 Cr profit vs ₹4,258 Cr borrowings seesaw",
+    "Munafa vs Karz community poll"
+  ],
+  "riskyContent": true,
+  "disclaimer": "Ye sirf jankari hai, koi salah nahi. Source: Fibe (Social Worth Technologies) RHP / SEBI / NSE (Dec 2026).",
+  "ctaIntent": "Share with IPO-watching friend + vote Munafa vs Karz + Follow Tech With GenZ",
+  "languageNotes": "Roman Hinglish with ₹ currency symbol; Montserrat (700/800) heading + Poppins (500/600/700) body ensuring crisp ₹ glyph support.",
+  "beats": [
+    { "beat": 1, "label": "Hook Paradox", "startSec": 0.0, "endSec": 3.43, "frames": [0, 103] },
+    { "beat": 2, "label": "IPO Window & Lot Cost", "startSec": 3.43, "endSec": 10.83, "frames": [103, 325] },
+    { "beat": 3, "label": "Issue Size & Half OFS Split", "startSec": 10.83, "endSec": 19.33, "frames": [325, 580] },
+    { "beat": 4, "label": "Midpoint 2X Profit vs Debt Surge", "startSec": 19.33, "endSec": 27.93, "frames": [580, 838] },
+    { "beat": 5, "label": "AHA Payoff & 1.56% Overdue Test", "startSec": 27.93, "endSec": 36.03, "frames": [838, 1081] },
+    { "beat": 6, "label": "Share, Disclaimer, Poll & Loop CTA", "startSec": 36.03, "endSec": 45.5, "frames": [1081, 1365] }
+  ]
+}

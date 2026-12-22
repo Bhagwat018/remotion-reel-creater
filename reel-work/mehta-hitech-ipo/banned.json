@@ -1,0 +1,31 @@
+{
+  "bannedComponents": [
+    "LalbabaEngineeringReel",
+    "OyoPrismReel",
+    "PhonePePauseReel",
+    "ZeptoBoatReel",
+    "GoldRateVolatileReel",
+    "AtombergIpoReel",
+    "RbiPolymerNotesReel",
+    "EightMainboardIposReel",
+    "StickyTag",
+    "PriceCard",
+    "ChartCard",
+    "OrderBookTower"
+  ],
+  "bannedPalettes": [
+    "dark-navy-obsidan",
+    "sage-grey-cream (#C0CDC9 -> #E2E6E0)",
+    "warm-gold-amber (#F59E0B on #FFFBEB)",
+    "rbi-emerald-mint (#ECFDF5)"
+  ],
+  "bannedFontPairs": [
+    "Plus Jakarta Sans + Inter",
+    "Space Grotesk + DM Sans",
+    "Outfit + Manrope"
+  ],
+  "bannedLayouts": [
+    "pill + big white card + pill + caption",
+    "single center column"
+  ]
+}

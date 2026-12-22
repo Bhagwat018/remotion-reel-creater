@@ -1,181 +1,135 @@
 import React from "react";
-import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { CompareSceneProps } from "../schema";
 import { SceneLayout } from "../components/SceneLayout";
-import { resolveFontFamily, useTheme } from "../theme/theme";
-import { entranceSpring } from "../lib/motion";
+import { NeoComparison } from "../components/neo/NeoComparison";
+import { MotionDirection } from "../lib/directionalMotion";
+import { IncognitoPrivacyMatrixScene } from "./incognito/IncognitoPrivacyMatrixScene";
+import { BarcodeVsQrScene } from "./qrcode/BarcodeVsQrScene";
 
 export const CompareScene: React.FC<
   CompareSceneProps & {
     leftLabel?: string;
     rightLabel?: string;
+    leftTitle?: string;
+    rightTitle?: string;
+    leftItems?: string[];
+    rightItems?: string[];
+    leftBadge?: string;
+    rightBadge?: string;
     durationInFrames: number;
+    direction?: MotionDirection;
+    id?: string;
+    brollVideo?: string;
+    bgImage?: string;
+    slug?: string;
   }
 > = ({
+  id,
+  direction,
   leadIn,
   headline,
   left,
   right,
   leftLabel,
   rightLabel,
+  leftTitle,
+  rightTitle,
+  leftItems,
+  rightItems,
+  leftBadge,
+  rightBadge,
+  brollVideo,
+  bgImage,
+  slug,
   durationInFrames,
 }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const theme = useTheme();
+  // Bespoke scene for Barcode vs QR Superpower
+  if (
+    slug === "how-qr-code-error-correction-works" ||
+    (headline && (headline.includes("BARCODE VS") || headline.includes("QR SUPERPOWER")))
+  ) {
+    return (
+      <BarcodeVsQrScene
+        id={id}
+        leadIn={leadIn}
+        headline={headline}
+        brollVideo={brollVideo}
+        durationInFrames={durationInFrames}
+      />
+    );
+  }
 
+  // Bespoke scene for Incognito Local Lie vs Real Privacy
+  if (
+    slug === "the-truth-about-incognito-mode" ||
+    (headline && (headline.includes("LOCAL HISTORY") || headline.includes("INCOGNITO ILLUSION")))
+  ) {
+    return (
+      <IncognitoPrivacyMatrixScene
+        id={id}
+        leadIn={leadIn}
+        headline={headline}
+        brollVideo={brollVideo}
+        durationInFrames={durationInFrames}
+      />
+    );
+  }
   const parseSide = (
-    obj?: { label: string; items?: string[] },
+    obj?: Record<string, unknown> | null,
     labelStr?: string,
-    defaultLabel = "Option"
+    titleProp?: string,
+    itemsProp?: string[],
+    badgeProp?: string,
+    defaultLabel = "Strategy A"
   ) => {
-    if (obj && obj.label) return { label: obj.label, items: obj.items || [] };
-    if (!labelStr) return { label: defaultLabel, items: [] };
+    const title = (obj?.label as string) || (obj?.title as string) || titleProp || labelStr || defaultLabel;
+    const items = (obj?.items as string[]) || (obj?.points as string[]) || itemsProp || ["Key Highlight", "Performance Metric"];
+    const badge = (obj?.badge as string) || badgeProp || undefined;
 
-    const match = labelStr.match(/^(.*?)\s*\((.*?)\)$/);
-    if (match) {
-      return {
-        label: match[1].trim(),
-        items: [match[2].trim()],
-      };
-    }
     return {
-      label: labelStr,
-      items: [],
+      title,
+      badge,
+      points: items.length > 0 ? items : ["Key Advantage"],
     };
   };
 
-  const leftSide = parseSide(left, leftLabel, "Before");
-  const rightSide = parseSide(right, rightLabel, "After");
-
-  const leftSpring = entranceSpring(frame, fps, 6);
-  const rightSpring = entranceSpring(frame, fps, 12);
-
-  const leftScale = interpolate(leftSpring, [0, 1], [0.9, 1]);
-  const leftOpacity = interpolate(leftSpring, [0, 1], [0, 1]);
-
-  const rightScale = interpolate(rightSpring, [0, 1], [0.9, 1]);
-  const rightOpacity = interpolate(rightSpring, [0, 1], [0, 1]);
-
-  const leftFont = resolveFontFamily(leftSide.label, theme.typography.ui);
-  const rightFont = resolveFontFamily(rightSide.label, theme.typography.ui);
+  const leftItem = parseSide(left, leftLabel, leftTitle, leftItems, leftBadge, "Standard Approach");
+  const rightItem = parseSide(right, rightLabel, rightTitle, rightItems, rightBadge, "Winning Strategy");
 
   return (
     <SceneLayout
-      leadIn={leadIn}
+      id={id}
+      direction={direction}
+      leadIn={leadIn || "SIDE-BY-SIDE"}
       headline={headline}
+      brollVideo={brollVideo}
+      bgImage={bgImage}
       durationInFrames={durationInFrames}
     >
       <div
         style={{
-          display: "flex",
-          gap: 28,
           width: "100%",
-          maxWidth: 900,
+          display: "flex",
           justifyContent: "center",
+          alignItems: "center",
+          marginTop: 10,
         }}
       >
-        {/* Left (Wrong / Avoid) */}
-        <div
-          style={{
-            flex: 1,
-            backgroundColor: theme.colors.card,
-            borderRadius: theme.layout.cardRadius,
-            padding: "36px 30px",
-            border: "1px solid rgba(255, 255, 255, 0.08)",
-            boxShadow: "0 16px 36px rgba(0, 0, 0, 0.3)",
-            opacity: leftOpacity,
-            transform: `scale(${leftScale})`,
+        <NeoComparison
+          left={{
+            ...leftItem,
+            badge: leftItem.badge || "SLOW & COSTLY",
+            bg: "#ffffff",
+            isWinner: false,
           }}
-        >
-          <div
-            style={{
-              display: "inline-block",
-              backgroundColor: "rgba(255, 75, 75, 0.15)",
-              color: "#FF5252",
-              fontFamily: theme.typography.mono,
-              fontSize: 20,
-              fontWeight: 700,
-              padding: "6px 16px",
-              borderRadius: theme.layout.pillRadius,
-              textTransform: "uppercase",
-              letterSpacing: "0.06em",
-              marginBottom: 24,
-            }}
-          >
-            {leftSide.label}
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-            {leftSide.items.map((item, i) => (
-              <div
-                key={i}
-                style={{
-                  display: "flex",
-                  alignItems: "flex-start",
-                  gap: 12,
-                  fontFamily: leftFont,
-                  fontSize: 24,
-                  color: theme.colors.cardText,
-                  lineHeight: 1.3,
-                }}
-              >
-                <span style={{ color: "#FF5252", fontWeight: 700 }}>✕</span>
-                <span>{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Right (Right / Best Practice) */}
-        <div
-          style={{
-            flex: 1,
-            backgroundColor: theme.colors.card,
-            borderRadius: theme.layout.cardRadius,
-            padding: "36px 30px",
-            border: `2px solid ${theme.colors.accent}`,
-            boxShadow: `0 16px 40px ${theme.colors.accent}33`,
-            opacity: rightOpacity,
-            transform: `scale(${rightScale})`,
+          right={{
+            ...rightItem,
+            badge: rightItem.badge || "10X SCALABLE",
+            bg: "#ffffff",
+            isWinner: true,
           }}
-        >
-          <div
-            style={{
-              display: "inline-block",
-              backgroundColor: theme.colors.accent,
-              color: theme.colors.accentText,
-              fontFamily: theme.typography.mono,
-              fontSize: 20,
-              fontWeight: 700,
-              padding: "6px 16px",
-              borderRadius: theme.layout.pillRadius,
-              textTransform: "uppercase",
-              letterSpacing: "0.06em",
-              marginBottom: 24,
-            }}
-          >
-            {rightSide.label}
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-            {rightSide.items.map((item, i) => (
-              <div
-                key={i}
-                style={{
-                  display: "flex",
-                  alignItems: "flex-start",
-                  gap: 12,
-                  fontFamily: rightFont,
-                  fontSize: 24,
-                  color: theme.colors.cardText,
-                  lineHeight: 1.3,
-                }}
-              >
-                <span style={{ color: theme.colors.accent, fontWeight: 700 }}>✓</span>
-                <span>{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+          delayFrames={4}
+        />
       </div>
     </SceneLayout>
   );

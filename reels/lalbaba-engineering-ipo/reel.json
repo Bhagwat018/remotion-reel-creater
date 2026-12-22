@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "slug": "lalbaba-engineering-ipo",
+    "title": "Lalbaba Engineering IPO — ₹967 Cr Engineering Play!",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "durationSec": 29,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "LALBABA ENGG\n₹967 CR IPO!",
+    "coverBadge": "₹400–₹422 BAND",
+    "coverAlert": "SASTA YA MEHENGA?",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "967 crore rupaye ka bada engineering IPO aa raha hai — Lalbaba Engineering ka 422 rupaye ka share sasta hai ya mehenga? Price band 400 se 422 rupaye ke beech hai, aur company industrial aur railway-linked engineering components banati hai! Infrastructure aur manufacturing boom ke beech 967 crore ka yeh mainboard issue kaafi buzz create kar raha hai, bas apply karne se pehle GMP aur peer valuation zaroor compare kar lena! Yeh reel save karo aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/lalbaba-engineering-ipo/voice.mp3",
+    "wordsFile": "reels/lalbaba-engineering-ipo/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 7.0,
+      "caption": { "text": "₹967 Cr IPO — ₹422 share sasta ya mehenga?", "tone": "amber" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "₹967 CR ENGINEERING IPO",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "967" }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "factory",
+          "text": "LALBABA ENGG",
+          "color": "#0F172A",
+          "x": 540,
+          "y": 680,
+          "at": { "word": "Lalbaba" }
+        },
+        {
+          "type": "Stamp",
+          "text": "₹422 SHARE",
+          "color": "amber",
+          "tilt": -6,
+          "x": 540,
+          "y": 1000,
+          "at": { "word": "422" }
+        }
+      ]
+    },
+    {
+      "id": "price-band",
+      "type": "refstyle",
+      "startSec": 7.0,
+      "endSec": 14.5,
+      "caption": { "text": "Price band ₹400-422 — Railway & Industrial!", "tone": "teal" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PRICE BAND ₹400-422",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "400" }
+        },
+        {
+          "type": "PriceCard",
+          "label": "IPO Price Band",
+          "old": "₹400",
+          "new": "₹422",
+          "oldValue": 400,
+          "newValue": 422,
+          "currency": "₹",
+          "x": 540,
+          "y": 660,
+          "at": { "word": "422" }
+        },
+        {
+          "type": "Stamp",
+          "text": "RAILWAY & IND.",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 1000,
+          "at": { "word": "railway-linked" }
+        }
+      ]
+    },
+    {
+      "id": "infra-boom",
+      "type": "refstyle",
+      "startSec": 14.5,
+      "endSec": 20.5,
+      "caption": { "text": "Infra & manufacturing boom mein ₹967 Cr issue!", "tone": "blue" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "INFRA & MFG BOOM",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "Infrastructure" }
+        },
+        {
+          "type": "BigNumber",
+          "value": "₹967 Cr",
+          "label": "Mainboard Issue",
+          "x": 540,
+          "y": 660,
+          "at": { "word": "967" }
+        },
+        {
+          "type": "Stamp",
+          "text": "HIGH BUZZ",
+          "color": "amber",
+          "tilt": 4,
+          "x": 540,
+          "y": 1000,
+          "at": { "word": "buzz" }
+        }
+      ]
+    },
+    {
+      "id": "gmp-valuation",
+      "type": "refstyle",
+      "startSec": 20.5,
+      "endSec": 25.5,
+      "caption": { "text": "GMP aur peer valuation zaroor compare karo!", "tone": "green" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PEER & GMP CHECK",
+          "fill": "#DCFCE7",
+          "color": "#166534",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "GMP" }
+        },
+        {
+          "type": "GaugeMeter",
+          "value": 68,
+          "label": "Valuation Check",
+          "x": 540,
+          "y": 650,
+          "at": { "word": "valuation" }
+        },
+        {
+          "type": "Stamp",
+          "text": "COMPARE FIRST",
+          "color": "green",
+          "tilt": -5,
+          "x": 540,
+          "y": 990,
+          "at": { "word": "compare" }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "refstyle",
+      "startSec": 25.5,
+      "endSec": 28.81,
+      "caption": { "text": "Save karo & follow Tech With GenZ!", "tone": "amber" },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SAVE & SHARE",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": { "word": "save" }
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            { "icon": "poll", "text": "Poll: Sasta ya Mehenga?", "fill": "#FEF3C7", "color": "#92400E" },
+            { "icon": "chat", "text": "Save & Share this reel!", "fill": "#FFFFFF", "color": "#0F172A" }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": { "word": "save" }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": { "word": "follow" }
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": { "word": "follow" }
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "slug": "ai-cyberattack-wave-2026",
+    "title": "Global AI Cyberattack Wave: Pentagon, Nestle & VIP Passports!",
+    "topic": "December 2026 AI Cyberattacks (Pentagon, Nestle $80M, Woolworths 1.4 Cr, 6-Country Visa API Leak, FBI <3 Hr AI Warning)",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": true,
+    "coverBadge": "GLOBAL CYBER ALERT",
+    "coverHeroTitle": "AI CYBER\nHACK WAVE",
+    "coverAlert": "PENTAGON • NESTLE • VIP LEAKS",
+    "coverFooter": "FBI <3 Hr AI Warning & 2FA Shield",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 38,
+    "voiceFile": "reels/ai-cyberattack-wave-2026/voice.mp3",
+    "wordsFile": "reels/ai-cyberattack-wave-2026/words.json",
+    "instagramCaption": "Duniya ke sabse bade systems ek saath hack ho rahe hain! 🚨💻\n\nDecember 2026 mein autonomous AI cyberattacks ne security alarms baja diye:\n• Pentagon ne audits ke liye dev networks band kiye, aur Nestle breach mein $80M ransom maanga gaya\n• Australia mein Woolworths ke 1.4 Crore records leak hue aur NAB bank par DDoS attack hua\n• 6 deshon ke visa API flaws se VIP passport records bhi expose hue\n• FBI warning: AI tools weeks ka hack 3 ghante se kam mein kar rahe hain!\n\nKhud ko kaise bachayein: Har account par 2FA (Authenticator) ON rakhein, unique passwords use karein, aur anjaan links par click na karein. (Educational tech alert only)\n\nYe reel us dost ko bhejein jo har link bina soche khol deta hai! 👇\nKya aapka 2FA ON hai? Comment mein YES ya NO likhein!\nFollow @techwith.genz daily cyber & tech alerts ke liye! 🔔\n\n#cybersecurity #aicyberattack #databreach #onlinesafety #techwithgenz",
+    "hashtags": "#cybersecurity #aicyberattack #databreach #onlinesafety #techwithgenz"
+  },
+  "voiceover": {
+    "text": "Duniya ke sabse bade systems hack ho rahe hain! Is baar aapka personal data bhi nishane par hai. Pentagon ne security check ke liye dev networks band kiye. Wahin Nestle breach mein hackers ne eighty million dollar maanga. Australia ke Woolworths se ek point chaar crore records leak hue. Aur National Australia Bank ki apps DDoS attack se band hui. Chhah deshon ke visa API se VIP passports expose hue. Ismein Modi ji, Sam Altman aur Angelina Jolie bhi the. FBI warn karta hai AI teen ghante mein hack karta hai. Apna data safe rakhein, two factor auth zaroor ON karein. Ye sirf tech jankari hai. Ye us dost ko bhejein jo har link click karta hai. Kya aapka two factor auth ON hai? Aisi cyber safety ke liye follow karein techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-global-hack",
+      "type": "refstyle",
+      "startWord": { "word": "Duniya", "nth": 1 },
+      "caption": {
+        "text": "Duniya Ke Bade Systems Hack!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GLOBAL CYBER ATTACK WAVE",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": -1.4,
+          "at": { "word": "Duniya", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 2026,
+          "from": 2020,
+          "prefix": "DEC ",
+          "suffix": "",
+          "label": "MASSIVE BREACH SURGE",
+          "color": "red",
+          "size": 165,
+          "countDur": 0.75,
+          "x": 0.5,
+          "y": 570,
+          "at": { "word": "sabse", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 635,
+          "size": 130,
+          "overlay": true,
+          "at": { "word": "systems", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 895,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "Gov & Global Giants Hit", "fill": "ppink", "color": "ink", "tilt": -0.8 },
+            { "icon": "x", "text": "Personal Data At Risk", "fill": "pyellow", "color": "ink", "tilt": 0.7 }
+          ],
+          "at": { "word": "hack", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "HIGH ALERT!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -3.2,
+          "size": 56,
+          "overlay": true,
+          "at": { "word": "hain", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "personal-data-risk",
+      "type": "refstyle",
+      "startWord": { "word": "Is", "nth": 1 },
+      "caption": {
+        "text": "Aapka Personal Data Nishane Par",
+        "tone": "navy",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SIRF COMPANIES NAHI • AAP BHI!",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 40,
+          "tilt": 1.1,
+          "at": { "word": "Is", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "HACKERS KA TARGET DATA",
+          "x": 0.5,
+          "y": 620,
+          "pods": [
+            { "value": "LOGIN", "label": "Passwords", "sub": "Leak", "color": "red", "fill": "ppink" },
+            { "value": "IDs", "label": "Passport", "sub": "Records", "color": "navy", "fill": "pblue" },
+            { "value": "BANK", "label": "Apps", "sub": "Disrupted", "color": "orange", "fill": "pyellow" }
+          ],
+          "at": { "word": "aapka", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 965,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "Only Big Tech At Risk", "fill": "ppink", "color": "ink", "tilt": -0.6 },
+            { "icon": "check", "text": "Common Users Targeted", "fill": "pyellow", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "data", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "DATA AT RISK!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -3.0,
+          "size": 52,
+          "overlay": true,
+          "at": { "word": "nishane", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "pentagon-nestle-breach",
+      "type": "refstyle",
+      "startWord": { "word": "Pentagon", "nth": 1 },
+      "caption": {
+        "text": "Pentagon Audit & Nestle $80M",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PENTAGON & NESTLE BREACH",
+          "fill": "cream",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "Pentagon", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 545,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "Pentagon: Dev Nets Halted", "fill": "pblue", "color": "ink", "tilt": -0.7 },
+            { "icon": "x", "text": "Nestle: 3.6L Files Claimed", "fill": "ppink", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "security", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "PriceCard",
+          "label": "NESTLE RANSOM DEMAND",
+          "old": "$0",
+          "new": "$80M",
+          "oldValue": 0,
+          "newValue": 80,
+          "currency": "$",
+          "unit": "M",
+          "decimals": 0,
+          "countDur": 1.1,
+          "x": 0.5,
+          "y": 895,
+          "at": { "word": "Nestle", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "$80M RANSOM!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -3.5,
+          "size": 56,
+          "overlay": true,
+          "at": { "word": "million", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "australia-woolworths-nab",
+      "type": "refstyle",
+      "startWord": { "word": "Australia", "nth": 1 },
+      "caption": {
+        "text": "Australia: 1.4 Cr Records & NAB",
+        "tone": "navy",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "AUSTRALIA CYBER WAVE",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": 0.9,
+          "at": { "word": "Australia", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 1.4,
+          "from": 0,
+          "decimals": 1,
+          "prefix": "",
+          "suffix": " CR",
+          "label": "WOOLWORTHS RECORDS LEAKED",
+          "color": "red",
+          "size": 175,
+          "countDur": 0.9,
+          "x": 0.5,
+          "y": 560,
+          "at": { "word": "Woolworths", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Icon",
+          "kind": "x",
+          "x": 0.87,
+          "y": 580,
+          "size": 100,
+          "overlay": true,
+          "at": { "word": "leak", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ConcentrationBar",
+          "title": "AU POPULATION IMPACT",
+          "primaryLabel": "1.4 Cr Leaked",
+          "primaryPct": 50,
+          "secondaryLabel": "~2.8 Cr Total",
+          "color": "red",
+          "x": 0.5,
+          "y": 910,
+          "at": { "word": "crore", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "NAB BANK DDOS!",
+          "color": "navy",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -2.6,
+          "size": 54,
+          "overlay": true,
+          "at": { "word": "DDoS", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "vip-passport-api-leak",
+      "type": "refstyle",
+      "startWord": { "word": "Chhah", "nth": 1 },
+      "caption": {
+        "text": "6 Deshon Ke Visa API Se VIP Leak",
+        "tone": "navy",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "6 COUNTRIES • VISA API FLAW",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": -1.1,
+          "at": { "word": "Chhah", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "VIP PASSPORT DATA EXPOSED",
+          "x": 0.5,
+          "y": 620,
+          "pods": [
+            { "value": "MODI JI", "label": "India PM", "sub": "Exposed", "color": "navy", "fill": "pblue" },
+            { "value": "ALTMAN", "label": "OpenAI", "sub": "CEO", "color": "red", "fill": "ppink" },
+            { "value": "JOLIE", "label": "Global", "sub": "Records", "color": "orange", "fill": "pyellow" }
+          ],
+          "at": { "word": "Modi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 965,
+          "rows": [
+            { "icon": "x", "text": "6 Visa Portals API Flaw", "status": "FOUND" },
+            { "icon": "x", "text": "Travel & Passport Scans", "status": "LEAKED" }
+          ],
+          "at": { "word": "visa", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "API EXPOSED!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -2.8,
+          "size": 52,
+          "overlay": true,
+          "at": { "word": "expose", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "fbi-ai-3hour-warning",
+      "type": "refstyle",
+      "startWord": { "word": "FBI", "nth": 1 },
+      "caption": {
+        "text": "FBI: AI 3 Ghante Mein Hack Karta",
+        "tone": "red",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FBI + CISA AGENTIC AI ALERT",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": 0.8,
+          "at": { "word": "FBI", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "OLD HACKS",
+          "leftValue": "WEEKS",
+          "rightLabel": "AI AGENT",
+          "rightValue": "<3 HRS",
+          "multiplierLabel": "AI SPEED!",
+          "leftColor": "navy",
+          "rightColor": "red",
+          "x": 0.5,
+          "y": 625,
+          "at": { "word": "AI", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 465,
+          "size": 125,
+          "overlay": true,
+          "at": { "word": "warn", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 1000,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "Auto Recon & API Probing", "fill": "ppink", "color": "ink", "tilt": -0.6 },
+            { "icon": "x", "text": "System Breach Under 3 Hrs", "fill": "pyellow", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "teen", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "FBI WARNING!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -3.0,
+          "size": 52,
+          "overlay": true,
+          "at": { "word": "hack", "nth": 2, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "protect-with-2fa",
+      "type": "refstyle",
+      "startWord": { "word": "Apna", "nth": 1 },
+      "caption": {
+        "text": "Two Factor Auth Zaroor ON Karein",
+        "tone": "green",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "APNA DATA KAISE BACHAYEIN?",
+          "fill": "pgreen",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "Apna", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 665,
+          "rows": [
+            { "icon": "check", "text": "2FA / Authenticator ON", "status": "MUST" },
+            { "icon": "check", "text": "Unique Strong Passwords", "status": "SAFE" },
+            { "icon": "check", "text": "Unknown Links Avoid", "status": "SHIELD" }
+          ],
+          "at": { "word": "two", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 0.87,
+          "y": 415,
+          "size": 96,
+          "overlay": true,
+          "at": { "word": "ON", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL TECH ALERT ONLY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 1035,
+          "size": 34,
+          "tilt": 0.8,
+          "at": { "word": "tech", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "2FA = SHIELD!",
+          "color": "green",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -2.6,
+          "size": 56,
+          "overlay": true,
+          "at": { "word": "safe", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "share-poll-follow-cta",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 2 },
+      "caption": {
+        "text": "Kya Aapka 2FA ON Hai? Comment!",
+        "tone": "green",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DOST KO BHEJEIN • COMMENT!",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "Ye", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 560,
+          "rowGap": 135,
+          "rows": [
+            { "icon": "check", "text": "YES — 2FA ON Hai!", "fill": "pgreen", "color": "ink", "tilt": -0.6 },
+            { "icon": "x", "text": "NO — Abhi ON Karunga!", "fill": "ppink", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "Kya", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 905,
+          "switchAt": 37.0,
+          "at": { "word": "Aisi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            { "x": 0.82, "y": 1090, "t": 0 },
+            { "x": 0.73, "y": 930, "t": 1.3 }
+          ],
+          "clickAt": 37.0,
+          "at": { "word": "cyber", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "@TECHWITH.GENZ",
+          "color": "green",
+          "x": 0.5,
+          "y": 1140,
+          "tilt": -2.0,
+          "size": 52,
+          "overlay": true,
+          "at": { "word": "genz", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

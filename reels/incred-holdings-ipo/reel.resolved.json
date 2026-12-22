@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "slug": "incred-holdings-ipo",
+    "title": "InCred Holdings IPO — ₹130 Share & ₹1,494 Cr NBFC!",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "durationSec": 31.21,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "INCRED HOLDINGS\n₹130 IPO!",
+    "coverBadge": "₹1,494 CR NBFC",
+    "coverAlert": "QIB & GMP CHECK",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Sirf 130 rupaye ka share aur 1,494 crore rupaye ka bada FinTech NBFC IPO — kya InCred Holdings next multibagger banega? Dekho, price band 123 se 130 rupaye ke beech hai, aur company retail aur MSME lending mein tezi se grow kar rahi hai! Jab bhi kisi strong NBFC ka ticket price chhota hota hai, retail aur institutional investors dono ki nazar us par tiki hoti hai! Par apply karne se pehle QIB subscription aur grey market trend zaroor check karna! Yeh reel save karo aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/incred-holdings-ipo/voice.mp3",
+    "wordsFile": "reels/incred-holdings-ipo/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 10.35,
+      "caption": {
+        "text": "₹130 share aur ₹1,494 Cr FinTech NBFC!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "₹130 FINTECH NBFC",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "Sirf"
+          },
+          "startSec": 0.1,
+          "endSec": 10.35
+        },
+        {
+          "type": "BigNumber",
+          "value": "₹1,494 Cr",
+          "label": "InCred Holdings IPO",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "1,494"
+          },
+          "startSec": 2.4,
+          "endSec": 10.35
+        },
+        {
+          "type": "Stamp",
+          "text": "FINTECH NBFC",
+          "color": "green",
+          "tilt": -6,
+          "x": 540,
+          "y": 1000,
+          "at": {
+            "word": "InCred"
+          },
+          "startSec": 7.4,
+          "endSec": 10.35
+        }
+      ]
+    },
+    {
+      "id": "price-band-growth",
+      "type": "refstyle",
+      "startSec": 10.35,
+      "endSec": 18.35,
+      "caption": {
+        "text": "Price band ₹123-130, MSME lending growth!",
+        "tone": "teal"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PRICE BAND ₹123-130",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "price"
+          },
+          "startSec": 10.4,
+          "endSec": 18.35
+        },
+        {
+          "type": "PriceCard",
+          "label": "IPO Price Band",
+          "old": "₹123",
+          "new": "₹130",
+          "oldValue": 123,
+          "newValue": 130,
+          "currency": "₹",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "123"
+          },
+          "startSec": 11.1,
+          "endSec": 18.35
+        },
+        {
+          "type": "Stamp",
+          "text": "MSME & RETAIL",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 1000,
+          "at": {
+            "word": "MSME"
+          },
+          "startSec": 14.5,
+          "endSec": 18.35
+        }
+      ]
+    },
+    {
+      "id": "ticket-size",
+      "type": "refstyle",
+      "startSec": 18.35,
+      "endSec": 25.15,
+      "caption": {
+        "text": "Chhota ticket price — sabki nazar!",
+        "tone": "blue"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SMALL TICKET FOCUS",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "ticket"
+          },
+          "startSec": 18.4,
+          "endSec": 25.15
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "users",
+              "text": "Retail Investors — High Interest",
+              "fill": "#EFF6FF",
+              "color": "#1E3A8A"
+            },
+            {
+              "icon": "building",
+              "text": "Institutional — Strong Watch",
+              "fill": "#DBEAFE",
+              "color": "#1E40AF"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "retail"
+          },
+          "startSec": 20,
+          "endSec": 25.15
+        },
+        {
+          "type": "Stamp",
+          "text": "BOTH WATCHING",
+          "color": "amber",
+          "tilt": 4,
+          "x": 540,
+          "y": 980,
+          "at": {
+            "word": "institutional"
+          },
+          "startSec": 20.7,
+          "endSec": 25.15
+        }
+      ]
+    },
+    {
+      "id": "qib-gmp-check",
+      "type": "refstyle",
+      "startSec": 25.15,
+      "endSec": 28.45,
+      "caption": {
+        "text": "QIB subscription & GMP trend zaroor check karo!",
+        "tone": "green"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DATA CHECKLIST",
+          "fill": "#DCFCE7",
+          "color": "#166534",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "QIB"
+          },
+          "startSec": 25.2,
+          "endSec": 28.45
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "1. QIB Subscription Data",
+              "fill": "#DCFCE7",
+              "color": "#166534"
+            },
+            {
+              "icon": "chart",
+              "text": "2. Grey Market Trend",
+              "fill": "#F0FDF4",
+              "color": "#166534"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "subscription"
+          },
+          "startSec": 25.7,
+          "endSec": 28.45
+        },
+        {
+          "type": "Stamp",
+          "text": "CHECK FIRST",
+          "color": "green",
+          "tilt": -5,
+          "x": 540,
+          "y": 980,
+          "at": {
+            "word": "check"
+          },
+          "startSec": 27.6,
+          "endSec": 28.45
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "refstyle",
+      "startSec": 28.45,
+      "endSec": 31.21,
+      "caption": {
+        "text": "Save karo & follow Tech With GenZ!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SAVE & SHARE",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "save"
+          },
+          "startSec": 28.5,
+          "endSec": 31.21
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "poll",
+              "text": "Poll: Strong NBFC Moat?",
+              "fill": "#FEF3C7",
+              "color": "#92400E"
+            },
+            {
+              "icon": "chat",
+              "text": "Save & Share this reel!",
+              "fill": "#FFFFFF",
+              "color": "#0F172A"
+            }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": {
+            "word": "save"
+          },
+          "startSec": 28.5,
+          "endSec": 31.21
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 29.2,
+          "endSec": 31.21
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 29.2,
+          "endSec": 31.21
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

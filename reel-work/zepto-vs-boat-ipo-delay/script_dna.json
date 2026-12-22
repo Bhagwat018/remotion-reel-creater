@@ -1,0 +1,39 @@
+{
+  "slug": "zepto-vs-boat-ipo-delay",
+  "genre": "FinTech / Indian Startup IPO Analysis",
+  "tone": "Urgent, analytical, curiosity-driven",
+  "emotionCurve": "curiosity -> shock -> clarity -> realization -> urgency",
+  "coreMessage": "Even hyped startups like Zepto and boAt are delaying their IPOs because private funding and valuation discipline beat rushing to public markets.",
+  "openQuestion": "Why did both Zepto and boAt delay their hyped IPOs?",
+  "entities": [
+    { "name": "Zepto", "type": "Quick-commerce startup", "color": "#7C3AED", "motif": "lightning-bag" },
+    { "name": "boAt", "type": "Consumer hardware / audio brand", "color": "#DC2626", "motif": "headphone-wave" },
+    { "name": "SEBI", "type": "Market regulator", "color": "#0D9488", "motif": "shield-seal" },
+    { "name": "techwith.genz", "type": "Creator handle", "color": "#EA580C", "motif": "terminal-spark" }
+  ],
+  "numbers": [
+    { "value": "2X", "meaning": "Expected listing day hype", "word": "double" },
+    { "value": "8,010 Cr", "meaning": "Zepto fresh issue size", "word": "8,010" },
+    { "value": "2027", "meaning": "Zepto shifted public debut year", "word": "2027" }
+  ],
+  "actions": [
+    { "action": "double", "visual": "Rocket / 2X multiplier surge" },
+    { "action": "taal diya", "visual": "Calendar rip / delay stamp" },
+    { "action": "approval mil chuka", "visual": "SEBI green stamp slam + shake" },
+    { "action": "shift kar diya", "visual": "Timeline arrow jump to 2027" },
+    { "action": "hold par rakha", "visual": "Pause button + valuation freeze" },
+    { "action": "save & follow", "visual": "Bookmark + Follow cursor click" }
+  ],
+  "relationships": [
+    { "type": "A vs B", "a": "Zepto (Private Pre-IPO Funding)", "b": "boAt (Valuation Hold)" },
+    { "type": "cause->effect", "cause": "SEBI Approval -> Pre-IPO Cash", "effect": "2027 Shift" }
+  ],
+  "riskyContent": true,
+  "disclaimerText": "Educational only. Not SEBI-registered investment advice.",
+  "ahaMoment": { "time": 28.4, "frame": 852, "word": "Yeh" },
+  "language": "Hinglish (Latin)",
+  "fonts": {
+    "heading": "Bricolage Grotesque",
+    "body": "Plus Jakarta Sans"
+  }
+}

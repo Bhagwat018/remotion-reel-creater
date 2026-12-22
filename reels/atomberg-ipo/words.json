@@ -1,0 +1,602 @@
+[
+  {
+    "word": "Atomberg",
+    "startSec": 0.1,
+    "endSec": 0.2
+  },
+  {
+    "word": "IPO",
+    "startSec": 0.2,
+    "endSec": 0.6
+  },
+  {
+    "word": "mein",
+    "startSec": 0.6,
+    "endSec": 0.7
+  },
+  {
+    "word": "aapka",
+    "startSec": 0.7,
+    "endSec": 1
+  },
+  {
+    "word": "paisa",
+    "startSec": 1,
+    "endSec": 1.3
+  },
+  {
+    "word": "kisko",
+    "startSec": 1.3,
+    "endSec": 1.5
+  },
+  {
+    "word": "ja",
+    "startSec": 1.5,
+    "endSec": 1.6
+  },
+  {
+    "word": "raha",
+    "startSec": 1.6,
+    "endSec": 1.65
+  },
+  {
+    "word": "hai?",
+    "startSec": 1.6,
+    "endSec": 1.8
+  },
+  {
+    "word": "11",
+    "startSec": 2,
+    "endSec": 2.3
+  },
+  {
+    "word": "December",
+    "startSec": 2.3,
+    "endSec": 2.6
+  },
+  {
+    "word": "ko",
+    "startSec": 2.6,
+    "endSec": 2.8
+  },
+  {
+    "word": "Atomberg",
+    "startSec": 2.8,
+    "endSec": 3.2
+  },
+  {
+    "word": "ka",
+    "startSec": 3.2,
+    "endSec": 3.3
+  },
+  {
+    "word": "mainboard",
+    "startSec": 3.3,
+    "endSec": 3.7
+  },
+  {
+    "word": "IPO",
+    "startSec": 3.7,
+    "endSec": 3.9
+  },
+  {
+    "word": "khul",
+    "startSec": 3.9,
+    "endSec": 4.1
+  },
+  {
+    "word": "raha",
+    "startSec": 4.1,
+    "endSec": 4.2
+  },
+  {
+    "word": "hai.",
+    "startSec": 4.2,
+    "endSec": 4.4
+  },
+  {
+    "word": "Iska",
+    "startSec": 4.4,
+    "endSec": 4.6
+  },
+  {
+    "word": "price",
+    "startSec": 4.6,
+    "endSec": 4.8
+  },
+  {
+    "word": "band",
+    "startSec": 4.8,
+    "endSec": 5
+  },
+  {
+    "word": "120",
+    "startSec": 5,
+    "endSec": 5.5
+  },
+  {
+    "word": "se",
+    "startSec": 5.5,
+    "endSec": 5.6
+  },
+  {
+    "word": "127",
+    "startSec": 5.6,
+    "endSec": 6.2
+  },
+  {
+    "word": "rupaye",
+    "startSec": 6.2,
+    "endSec": 6.4
+  },
+  {
+    "word": "hai.",
+    "startSec": 6.4,
+    "endSec": 6.6
+  },
+  {
+    "word": "Total",
+    "startSec": 6.7,
+    "endSec": 7
+  },
+  {
+    "word": "issue",
+    "startSec": 7,
+    "endSec": 7.2
+  },
+  {
+    "word": "size",
+    "startSec": 7.2,
+    "endSec": 7.4
+  },
+  {
+    "word": "1,329.57",
+    "startSec": 7.4,
+    "endSec": 10
+  },
+  {
+    "word": "crore",
+    "startSec": 10,
+    "endSec": 10.09
+  },
+  {
+    "word": "rupaye",
+    "startSec": 10.09,
+    "endSec": 10.2
+  },
+  {
+    "word": "hai.",
+    "startSec": 10.2,
+    "endSec": 10.4
+  },
+  {
+    "word": "Ismein",
+    "startSec": 10.4,
+    "endSec": 10.8
+  },
+  {
+    "word": "904.57",
+    "startSec": 10.8,
+    "endSec": 12.1
+  },
+  {
+    "word": "crore",
+    "startSec": 12.1,
+    "endSec": 12.24
+  },
+  {
+    "word": "rupaye",
+    "startSec": 12.24,
+    "endSec": 12.4
+  },
+  {
+    "word": "Offer",
+    "startSec": 12.4,
+    "endSec": 12.8
+  },
+  {
+    "word": "for",
+    "startSec": 12.8,
+    "endSec": 12.9
+  },
+  {
+    "word": "Sale",
+    "startSec": 12.9,
+    "endSec": 13.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 13.1,
+    "endSec": 13.4
+  },
+  {
+    "word": "Matlab",
+    "startSec": 13.4,
+    "endSec": 13.8
+  },
+  {
+    "word": "lagbhag",
+    "startSec": 13.8,
+    "endSec": 14.2
+  },
+  {
+    "word": "68",
+    "startSec": 14.2,
+    "endSec": 14.42
+  },
+  {
+    "word": "percent",
+    "startSec": 14.42,
+    "endSec": 15.2
+  },
+  {
+    "word": "paisa",
+    "startSec": 15.2,
+    "endSec": 15.4
+  },
+  {
+    "word": "purane",
+    "startSec": 15.4,
+    "endSec": 15.8
+  },
+  {
+    "word": "investors",
+    "startSec": 15.8,
+    "endSec": 16.2
+  },
+  {
+    "word": "ko",
+    "startSec": 16.2,
+    "endSec": 16.3
+  },
+  {
+    "word": "jayega.",
+    "startSec": 16.3,
+    "endSec": 16.7
+  },
+  {
+    "word": "FY26",
+    "startSec": 16.7,
+    "endSec": 17.4
+  },
+  {
+    "word": "mein",
+    "startSec": 17.4,
+    "endSec": 17.5
+  },
+  {
+    "word": "company",
+    "startSec": 17.5,
+    "endSec": 17.8
+  },
+  {
+    "word": "ka",
+    "startSec": 17.8,
+    "endSec": 17.9
+  },
+  {
+    "word": "revenue",
+    "startSec": 17.9,
+    "endSec": 18.2
+  },
+  {
+    "word": "1,293.77",
+    "startSec": 18.2,
+    "endSec": 19.8
+  },
+  {
+    "word": "crore",
+    "startSec": 19.8,
+    "endSec": 20.1
+  },
+  {
+    "word": "hua.",
+    "startSec": 20.1,
+    "endSec": 20.4
+  },
+  {
+    "word": "Lekin",
+    "startSec": 20.4,
+    "endSec": 20.8
+  },
+  {
+    "word": "net",
+    "startSec": 20.8,
+    "endSec": 21
+  },
+  {
+    "word": "loss",
+    "startSec": 21,
+    "endSec": 21.3
+  },
+  {
+    "word": "badhkar",
+    "startSec": 21.3,
+    "endSec": 21.6
+  },
+  {
+    "word": "148.88",
+    "startSec": 21.6,
+    "endSec": 23
+  },
+  {
+    "word": "crore",
+    "startSec": 23,
+    "endSec": 23.2
+  },
+  {
+    "word": "pahunch",
+    "startSec": 23.2,
+    "endSec": 23.4
+  },
+  {
+    "word": "gaya.",
+    "startSec": 23.4,
+    "endSec": 23.7
+  },
+  {
+    "word": "Company",
+    "startSec": 23.7,
+    "endSec": 24.1
+  },
+  {
+    "word": "ko",
+    "startSec": 24.1,
+    "endSec": 24.2
+  },
+  {
+    "word": "naye",
+    "startSec": 24.2,
+    "endSec": 24.4
+  },
+  {
+    "word": "growth",
+    "startSec": 24.4,
+    "endSec": 24.6
+  },
+  {
+    "word": "ke",
+    "startSec": 24.6,
+    "endSec": 24.7
+  },
+  {
+    "word": "liye",
+    "startSec": 24.7,
+    "endSec": 24.8
+  },
+  {
+    "word": "sirf",
+    "startSec": 24.8,
+    "endSec": 25
+  },
+  {
+    "word": "425",
+    "startSec": 25,
+    "endSec": 25.5
+  },
+  {
+    "word": "crore",
+    "startSec": 25.5,
+    "endSec": 25.8
+  },
+  {
+    "word": "milenge.",
+    "startSec": 25.8,
+    "endSec": 26.2
+  },
+  {
+    "word": "Matlab",
+    "startSec": 26.3,
+    "endSec": 26.7
+  },
+  {
+    "word": "aapka",
+    "startSec": 26.7,
+    "endSec": 27
+  },
+  {
+    "word": "zyada",
+    "startSec": 27,
+    "endSec": 27.3
+  },
+  {
+    "word": "paisa",
+    "startSec": 27.3,
+    "endSec": 27.7
+  },
+  {
+    "word": "investors",
+    "startSec": 27.7,
+    "endSec": 28.2
+  },
+  {
+    "word": "ke",
+    "startSec": 28.2,
+    "endSec": 28.4
+  },
+  {
+    "word": "exit",
+    "startSec": 28.4,
+    "endSec": 28.8
+  },
+  {
+    "word": "mein",
+    "startSec": 28.8,
+    "endSec": 28.9
+  },
+  {
+    "word": "ja",
+    "startSec": 28.9,
+    "endSec": 29
+  },
+  {
+    "word": "raha",
+    "startSec": 29,
+    "endSec": 29.2
+  },
+  {
+    "word": "hai.",
+    "startSec": 29.2,
+    "endSec": 29.3
+  },
+  {
+    "word": "Ye",
+    "startSec": 29.4,
+    "endSec": 29.6
+  },
+  {
+    "word": "us",
+    "startSec": 29.6,
+    "endSec": 29.7
+  },
+  {
+    "word": "dost",
+    "startSec": 29.7,
+    "endSec": 29.9
+  },
+  {
+    "word": "ko",
+    "startSec": 29.9,
+    "endSec": 30
+  },
+  {
+    "word": "bhejo",
+    "startSec": 30,
+    "endSec": 30.2
+  },
+  {
+    "word": "jo",
+    "startSec": 30.2,
+    "endSec": 30.4
+  },
+  {
+    "word": "sirf",
+    "startSec": 30.4,
+    "endSec": 30.7
+  },
+  {
+    "word": "brand",
+    "startSec": 30.7,
+    "endSec": 31.3
+  },
+  {
+    "word": "dekhkar",
+    "startSec": 31.3,
+    "endSec": 31.7
+  },
+  {
+    "word": "IPO",
+    "startSec": 31.7,
+    "endSec": 31.9
+  },
+  {
+    "word": "lagata",
+    "startSec": 31.9,
+    "endSec": 32.4
+  },
+  {
+    "word": "hai.",
+    "startSec": 32.4,
+    "endSec": 32.8
+  },
+  {
+    "word": "Ye",
+    "startSec": 32.8,
+    "endSec": 33.1
+  },
+  {
+    "word": "sirf",
+    "startSec": 33.1,
+    "endSec": 33.3
+  },
+  {
+    "word": "educational",
+    "startSec": 33.3,
+    "endSec": 33.8
+  },
+  {
+    "word": "jaankari",
+    "startSec": 33.8,
+    "endSec": 34.2
+  },
+  {
+    "word": "hai,",
+    "startSec": 34.2,
+    "endSec": 34.4
+  },
+  {
+    "word": "koi",
+    "startSec": 34.4,
+    "endSec": 34.5
+  },
+  {
+    "word": "investment",
+    "startSec": 34.5,
+    "endSec": 34.9
+  },
+  {
+    "word": "advice",
+    "startSec": 34.9,
+    "endSec": 35.2
+  },
+  {
+    "word": "nahi.",
+    "startSec": 35.2,
+    "endSec": 35.4
+  },
+  {
+    "word": "Aapka",
+    "startSec": 35.8,
+    "endSec": 36.3
+  },
+  {
+    "word": "kya",
+    "startSec": 36.3,
+    "endSec": 36.4
+  },
+  {
+    "word": "opinion",
+    "startSec": 36.4,
+    "endSec": 36.8
+  },
+  {
+    "word": "hai,",
+    "startSec": 36.8,
+    "endSec": 37
+  },
+  {
+    "word": "comment",
+    "startSec": 37.1,
+    "endSec": 37.4
+  },
+  {
+    "word": "karein",
+    "startSec": 37.4,
+    "endSec": 37.7
+  },
+  {
+    "word": "aur",
+    "startSec": 37.7,
+    "endSec": 37.9
+  },
+  {
+    "word": "follow",
+    "startSec": 37.9,
+    "endSec": 38.2
+  },
+  {
+    "word": "karein",
+    "startSec": 38.2,
+    "endSec": 38.5
+  },
+  {
+    "word": "techwith",
+    "startSec": 38.5,
+    "endSec": 39
+  },
+  {
+    "word": "genz!",
+    "startSec": 39,
+    "endSec": 39.4
+  }
+]

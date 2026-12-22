@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KaraokeWord,Impact,58,&H00FFFFFF&,&H000000FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,2,0,1,6,3,2,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.40,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}MAINE{\r} EK BAARI GATE
+Dialogue: 0,0:00:00.40,0:00:00.60,KaraokeWord,,0,0,0,,MAINE {\c&H0000FFFF&\fscx108\fscy108}EK{\r} BAARI GATE
+Dialogue: 0,0:00:00.60,0:00:00.90,KaraokeWord,,0,0,0,,MAINE EK {\c&H0000FFFF&\fscx108\fscy108}BAARI{\r} GATE
+Dialogue: 0,0:00:00.90,0:00:01.30,KaraokeWord,,0,0,0,,MAINE EK BAARI {\c&H0000FFFF&\fscx108\fscy108}GATE{\r}
+Dialogue: 0,0:00:01.30,0:00:01.50,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}PE{\r} DEKH HI LETA
+Dialogue: 0,0:00:01.50,0:00:01.90,KaraokeWord,,0,0,0,,PE {\c&H0000FFFF&\fscx108\fscy108}DEKH{\r} HI LETA
+Dialogue: 0,0:00:01.90,0:00:02.10,KaraokeWord,,0,0,0,,PE DEKH {\c&H0000FFFF&\fscx108\fscy108}HI{\r} LETA
+Dialogue: 0,0:00:02.10,0:00:02.50,KaraokeWord,,0,0,0,,PE DEKH HI {\c&H0000FFFF&\fscx108\fscy108}LETA{\r}
+Dialogue: 0,0:00:02.50,0:00:03.20,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}HU.{\r}
+Dialogue: 0,0:00:04.30,0:00:04.70,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}ABHI{\r} PATA CHAL JAYEGA
+Dialogue: 0,0:00:04.70,0:00:05.00,KaraokeWord,,0,0,0,,ABHI {\c&H0000FFFF&\fscx108\fscy108}PATA{\r} CHAL JAYEGA
+Dialogue: 0,0:00:05.00,0:00:05.30,KaraokeWord,,0,0,0,,ABHI PATA {\c&H0000FFFF&\fscx108\fscy108}CHAL{\r} JAYEGA
+Dialogue: 0,0:00:05.30,0:00:05.70,KaraokeWord,,0,0,0,,ABHI PATA CHAL {\c&H0000FFFF&\fscx108\fscy108}JAYEGA{\r}
+Dialogue: 0,0:00:05.70,0:00:06.10,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}DOODH{\r} KA DOODH PAANI
+Dialogue: 0,0:00:06.10,0:00:06.30,KaraokeWord,,0,0,0,,DOODH {\c&H0000FFFF&\fscx108\fscy108}KA{\r} DOODH PAANI
+Dialogue: 0,0:00:06.30,0:00:06.70,KaraokeWord,,0,0,0,,DOODH KA {\c&H0000FFFF&\fscx108\fscy108}DOODH{\r} PAANI
+Dialogue: 0,0:00:06.70,0:00:07.20,KaraokeWord,,0,0,0,,DOODH KA DOODH {\c&H0000FFFF&\fscx108\fscy108}PAANI{\r}
+Dialogue: 0,0:00:07.20,0:00:07.40,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}KA{\r} PAANI!
+Dialogue: 0,0:00:07.40,0:00:08.00,KaraokeWord,,0,0,0,,KA {\c&H0000FFFF&\fscx108\fscy108}PAANI!{\r}
+Dialogue: 0,0:00:08.40,0:00:08.70,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}KAUN{\r} AAYA GHAR MEIN
+Dialogue: 0,0:00:08.70,0:00:09.10,KaraokeWord,,0,0,0,,KAUN {\c&H0000FFFF&\fscx108\fscy108}AAYA{\r} GHAR MEIN
+Dialogue: 0,0:00:09.10,0:00:09.40,KaraokeWord,,0,0,0,,KAUN AAYA {\c&H0000FFFF&\fscx108\fscy108}GHAR{\r} MEIN
+Dialogue: 0,0:00:09.40,0:00:09.60,KaraokeWord,,0,0,0,,KAUN AAYA GHAR {\c&H0000FFFF&\fscx108\fscy108}MEIN{\r}
+Dialogue: 0,0:00:09.60,0:00:10.00,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}BATA?{\r}
+Dialogue: 0,0:00:10.40,0:00:10.60,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}O{\r} TERI! 4 MESSAGES
+Dialogue: 0,0:00:10.60,0:00:11.00,KaraokeWord,,0,0,0,,O {\c&H0000FFFF&\fscx108\fscy108}TERI!{\r} 4 MESSAGES
+Dialogue: 0,0:00:11.00,0:00:11.40,KaraokeWord,,0,0,0,,O TERI! {\c&H0000FFFF&\fscx108\fscy108}4{\r} MESSAGES
+Dialogue: 0,0:00:11.40,0:00:11.80,KaraokeWord,,0,0,0,,O TERI! 4 {\c&H0000FFFF&\fscx108\fscy108}MESSAGES{\r}
+Dialogue: 0,0:00:11.80,0:00:12.10,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}AAYE{\r} MOM KE! GATE
+Dialogue: 0,0:00:12.10,0:00:12.40,KaraokeWord,,0,0,0,,AAYE {\c&H0000FFFF&\fscx108\fscy108}MOM{\r} KE! GATE
+Dialogue: 0,0:00:12.40,0:00:12.80,KaraokeWord,,0,0,0,,AAYE MOM {\c&H0000FFFF&\fscx108\fscy108}KE!{\r} GATE
+Dialogue: 0,0:00:13.20,0:00:13.60,KaraokeWord,,0,0,0,,AAYE MOM KE! {\c&H0000FFFF&\fscx108\fscy108}GATE{\r}
+Dialogue: 0,0:00:13.60,0:00:14.00,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}LOCK{\r} HAI. GHAR KE
+Dialogue: 0,0:00:14.00,0:00:14.50,KaraokeWord,,0,0,0,,LOCK {\c&H0000FFFF&\fscx108\fscy108}HAI.{\r} GHAR KE
+Dialogue: 0,0:00:14.70,0:00:15.00,KaraokeWord,,0,0,0,,LOCK HAI. {\c&H0000FFFF&\fscx108\fscy108}GHAR{\r} KE
+Dialogue: 0,0:00:15.00,0:00:15.20,KaraokeWord,,0,0,0,,LOCK HAI. GHAR {\c&H0000FFFF&\fscx108\fscy108}KE{\r}
+Dialogue: 0,0:00:15.20,0:00:15.60,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}BAHAR{\r} KAUN HAI? AAAAAHHHH!
+Dialogue: 0,0:00:15.60,0:00:15.90,KaraokeWord,,0,0,0,,BAHAR {\c&H0000FFFF&\fscx108\fscy108}KAUN{\r} HAI? AAAAAHHHH!
+Dialogue: 0,0:00:15.90,0:00:16.40,KaraokeWord,,0,0,0,,BAHAR KAUN {\c&H0000FFFF&\fscx108\fscy108}HAI?{\r} AAAAAHHHH!
+Dialogue: 0,0:00:16.60,0:00:17.50,KaraokeWord,,0,0,0,,BAHAR KAUN HAI? {\c&H0000FFFF&\fscx108\fscy108}AAAAAHHHH!{\r}
+Dialogue: 0,0:00:17.50,0:00:18.00,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}BHAI{\r} RE!
+Dialogue: 0,0:00:18.00,0:00:18.60,KaraokeWord,,0,0,0,,BHAI {\c&H0000FFFF&\fscx108\fscy108}RE!{\r}
+Dialogue: 0,0:00:30.50,0:00:31.00,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GAME{\r} HI BAND HO
+Dialogue: 0,0:00:31.00,0:00:31.30,KaraokeWord,,0,0,0,,GAME {\c&H0000FFFF&\fscx108\fscy108}HI{\r} BAND HO
+Dialogue: 0,0:00:31.30,0:00:31.70,KaraokeWord,,0,0,0,,GAME HI {\c&H0000FFFF&\fscx108\fscy108}BAND{\r} HO
+Dialogue: 0,0:00:31.70,0:00:32.00,KaraokeWord,,0,0,0,,GAME HI BAND {\c&H0000FFFF&\fscx108\fscy108}HO{\r}
+Dialogue: 0,0:00:32.00,0:00:32.50,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GAYA?{\r}
+Dialogue: 0,0:00:33.00,0:00:33.40,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}GAME{\r} APNE AAP BAND
+Dialogue: 0,0:00:33.40,0:00:33.70,KaraokeWord,,0,0,0,,GAME {\c&H0000FFFF&\fscx108\fscy108}APNE{\r} AAP BAND
+Dialogue: 0,0:00:33.70,0:00:34.00,KaraokeWord,,0,0,0,,GAME APNE {\c&H0000FFFF&\fscx108\fscy108}AAP{\r} BAND
+Dialogue: 0,0:00:34.00,0:00:34.40,KaraokeWord,,0,0,0,,GAME APNE AAP {\c&H0000FFFF&\fscx108\fscy108}BAND{\r}
+Dialogue: 0,0:00:34.40,0:00:34.70,KaraokeWord,,0,0,0,,{\c&H0000FFFF&\fscx108\fscy108}HUA{\r} BHAI!
+Dialogue: 0,0:00:34.70,0:00:35.50,KaraokeWord,,0,0,0,,HUA {\c&H0000FFFF&\fscx108\fscy108}BHAI!{\r}

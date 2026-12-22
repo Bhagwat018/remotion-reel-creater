@@ -1,0 +1,763 @@
+{
+  "meta": {
+    "slug": "thand-kahan-gayi-el-nino-2026",
+    "topic": "Thand Kahan Gayi? Strong El Nino Dec 2026 Explained",
+    "title": "Thand Kahan Gayi? Strong El Nino Dec 2026 Explained",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "THAND\nGAYI?\n+2.3°C",
+    "coverBadge": "DEC 2026 ALERT",
+    "coverAlert": "PACIFIC HEATER ON",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 41.69,
+    "voiceFile": "reels/thand-kahan-gayi-el-nino-2026/voice.mp3",
+    "wordsFile": "reels/thand-kahan-gayi-el-nino-2026/words.json",
+    "voiceover": {
+      "text": "December aadha beet gaya, par thand kahan gayi? IMD ke mutabik North India mein kam cold waves hain. Iska asar aapki fasal aur bijli par padta hai. Asli wajah Pacific Ocean ka strong El Nino hai. Wahan paani normal se 2 point 3 degree garam hai. El Nino toh 0 point 5 degree par banta hai. Aamtaur par hawayein thanda paani upar laati hain. El Nino mein ye hawayein dheemi padti hain. Pacific duniya ke 32 percent hisse mein hai. Jaise bada heater poore kamre ko garam kare. Pahadon mein baraf kam, toh yahan thand kam. Ye us dost ko bhejiye jo thand dhundh raha hai. Ye sirf educational update hai, salah nahi. Aapke shehar mein thand kaisi hai? Aur sach jaanne follow karein techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-winter",
+      "type": "refstyle",
+      "startWord": {
+        "word": "December",
+        "nth": 1
+      },
+      "caption": {
+        "text": "December Aadha Gaya, Thand Kahan Gayi?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DEC 2026 • WINTER CHECK",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "December",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 2.79
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "THAND?",
+          "color": "red",
+          "x": 540,
+          "y": 590,
+          "size": 240,
+          "at": {
+            "word": "beet",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.97,
+          "endSec": 2.79
+        },
+        {
+          "type": "StickyTag",
+          "text": "NO COLD WAVE YET",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 870,
+          "size": 44,
+          "tilt": 1.5,
+          "at": {
+            "word": "thand",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.8,
+          "endSec": 2.79
+        },
+        {
+          "type": "Stamp",
+          "text": "MISSING!",
+          "color": "navy",
+          "x": 540,
+          "y": 1080,
+          "tilt": -5,
+          "at": {
+            "word": "kahan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.17,
+          "endSec": 2.79
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.79
+    },
+    {
+      "id": "why-matters",
+      "type": "refstyle",
+      "startWord": {
+        "word": "IMD",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Kam Cold Waves = Fasal & Bijli Asar",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "IMD WINTER OUTLOOK",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "IMD",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.84,
+          "endSec": 8.7
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 615,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Kam Cold Waves",
+              "status": "NORTH"
+            },
+            {
+              "icon": "x",
+              "text": "Fasal Aur Bijli",
+              "status": "ASAR"
+            }
+          ],
+          "at": {
+            "word": "North",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.74,
+          "endSec": 8.7
+        },
+        {
+          "type": "StickyTag",
+          "text": "WARMER NIGHTS AHEAD",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 910,
+          "size": 42,
+          "tilt": 1.5,
+          "at": {
+            "word": "fasal",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.96,
+          "endSec": 8.7
+        },
+        {
+          "type": "Stamp",
+          "text": "IMD ALERT",
+          "color": "navy",
+          "x": 540,
+          "y": 1105,
+          "tilt": -4,
+          "at": {
+            "word": "bijli",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.55,
+          "endSec": 8.7
+        }
+      ],
+      "startSec": 2.79,
+      "endSec": 8.7
+    },
+    {
+      "id": "el-nino-cause",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Asli",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Asli Wajah: Strong El Nino!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ROOT CAUSE • PACIFIC",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Asli",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 8.75,
+          "endSec": 11.54
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "EL NINO",
+          "color": "red",
+          "x": 540,
+          "y": 620,
+          "size": 190,
+          "at": {
+            "word": "Asli",
+            "nth": 1,
+            "offset": 0.25
+          },
+          "startSec": 9,
+          "endSec": 11.54
+        },
+        {
+          "type": "Arrow",
+          "dir": "up",
+          "color": "orange",
+          "size": 130,
+          "x": 540,
+          "y": 920,
+          "at": {
+            "word": "strong",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.47,
+          "endSec": 11.54
+        },
+        {
+          "type": "Stamp",
+          "text": "STRONG PHASE",
+          "color": "red",
+          "x": 540,
+          "y": 1140,
+          "tilt": -5,
+          "at": {
+            "word": "Nino",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.07,
+          "endSec": 11.54
+        }
+      ],
+      "startSec": 8.7,
+      "endSec": 11.54
+    },
+    {
+      "id": "temp-anomaly",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Wahan",
+        "nth": 1
+      },
+      "caption": {
+        "text": "+2.3°C Garam Paani (Limit: 0.5°C)",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "NOAA PACIFIC DATA",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Wahan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.59,
+          "endSec": 17.23
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "PACIFIC TEMP JUMP",
+          "value": 2.3,
+          "max": 3,
+          "prefix": "+",
+          "suffix": "°C",
+          "decimals": 1,
+          "sublabel": "NORMAL SE GARAM",
+          "color": "red",
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "2",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.94,
+          "endSec": 17.23
+        },
+        {
+          "type": "StickyTag",
+          "text": "EL NINO LIMIT: +0.5°C",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 945,
+          "size": 42,
+          "tilt": 1.5,
+          "at": {
+            "word": "0",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.33,
+          "endSec": 17.23
+        },
+        {
+          "type": "Stamp",
+          "text": "STRONG EL NINO",
+          "color": "red",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": {
+            "word": "banta",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 16.68,
+          "endSec": 17.23
+        }
+      ],
+      "startSec": 11.54,
+      "endSec": 17.23
+    },
+    {
+      "id": "trade-winds",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aamtaur",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Hawayein Dheemi = Thanda Paani Band",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "OCEAN MECHANISM",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Aamtaur",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.28,
+          "endSec": 22.99
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 615,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Normal: Thanda Paani",
+              "status": "UP"
+            },
+            {
+              "icon": "x",
+              "text": "El Nino: Hawayein",
+              "status": "SLOW"
+            }
+          ],
+          "at": {
+            "word": "hawayein",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 18.03,
+          "endSec": 22.99
+        },
+        {
+          "type": "StickyTag",
+          "text": "HAWAYEIN DHEEMI HUI",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 910,
+          "size": 42,
+          "tilt": 1.5,
+          "at": {
+            "word": "dheemi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 21.92,
+          "endSec": 22.99
+        },
+        {
+          "type": "Stamp",
+          "text": "HEAT LOCKED",
+          "color": "orange",
+          "x": 540,
+          "y": 1110,
+          "tilt": -4,
+          "at": {
+            "word": "padti",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.37,
+          "endSec": 22.99
+        }
+      ],
+      "startSec": 17.23,
+      "endSec": 22.99
+    },
+    {
+      "id": "pacific-heater",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Pacific",
+        "nth": 1
+      },
+      "caption": {
+        "text": "32% Earth = Bada Global Heater!",
+        "tone": "orange",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PACIFIC OCEAN SCALE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Pacific",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.04,
+          "endSec": 28.37
+        },
+        {
+          "type": "BigNumber",
+          "value": 32,
+          "suffix": "%",
+          "label": "EARTH SURFACE",
+          "color": "orange",
+          "size": 200,
+          "x": 540,
+          "y": 575,
+          "at": {
+            "word": "32",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.16,
+          "endSec": 28.37
+        },
+        {
+          "type": "ConcentrationBar",
+          "title": "PACIFIC VS REST",
+          "primaryLabel": "Pacific Ocean",
+          "primaryPct": 32,
+          "secondaryLabel": "Baaki Earth",
+          "color": "orange",
+          "x": 540,
+          "y": 965,
+          "at": {
+            "word": "hisse",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.83,
+          "endSec": 28.37
+        },
+        {
+          "type": "Stamp",
+          "text": "ROOM HEATER",
+          "color": "red",
+          "x": 540,
+          "y": 1165,
+          "tilt": -3,
+          "at": {
+            "word": "heater",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 26.4,
+          "endSec": 28.37
+        }
+      ],
+      "startSec": 22.99,
+      "endSec": 28.37
+    },
+    {
+      "id": "snow-payoff",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Pahadon",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Pahadon Mein Baraf Kam, Thand Kam!",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CHAIN REACTION",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Pahadon",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.42,
+          "endSec": 33.76
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "KYUN KAM THAND?",
+          "pods": [
+            {
+              "value": "KAM",
+              "label": "BARAF",
+              "sub": "Pahadon Mein",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "KAM",
+              "label": "THAND",
+              "sub": "Aapke Shehar",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "SEND",
+              "label": "DOST KO",
+              "sub": "Thand Search",
+              "color": "green",
+              "fill": "pgreen"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "Pahadon",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 28.57,
+          "endSec": 33.76
+        },
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH SWEATER FRIEND",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 970,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "bhejiye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 31.79,
+          "endSec": 33.76
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": {
+            "word": "dhundh",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.84,
+          "endSec": 33.76
+        }
+      ],
+      "startSec": 28.37,
+      "endSec": 33.76
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Aapke Shehar Mein Thand Kaisi Hai?",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • NOT ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 40,
+          "tilt": -1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.81,
+          "endSec": 41.69
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 615,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Thand Kaisi Hai?",
+              "status": "POLL"
+            },
+            {
+              "icon": "check",
+              "text": "Apna Shehar Likhein",
+              "status": "COMMENT"
+            }
+          ],
+          "at": {
+            "word": "sirf",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.96,
+          "endSec": 41.69
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT BELOW",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 910,
+          "size": 42,
+          "tilt": 1.5,
+          "at": {
+            "word": "shehar",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.8,
+          "endSec": 41.69
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1110,
+          "switchAt": 40.39,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 39.49,
+          "endSec": 41.69
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 40.39,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.58,
+              "t": 0.9
+            }
+          ],
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 39.49,
+          "endSec": 41.69
+        }
+      ],
+      "startSec": 33.76,
+      "endSec": 41.69
+    }
+  ]
+}

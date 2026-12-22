@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "slug": "oyo",
+    "title": "OYO IPO & ₹229 Crore Net Profit Turnaround!",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "coverIntro": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "OYO ka IPO aakhir aa raha hai, par kya aap invest karoge? Ek time par OYO heavy loss mein tha aur valuation gir gaya. Par ab OYO ne 17000 se zyada hotels ke saath model badla. Aur sabse bada twist yeh hai, company ne 229 crore ka net profit report kiya hai! Aise hi stock market breakdowns ke liye follow karo techwith genz!"
+    },
+    "instagramCaption": "OYO ka IPO aa raha hai — par kya ₹229 Cr Profit ke baad invest karna chahiye? 🏨📈\n\n• Heavy loss aur valuation crash se turnaround\n• 17,000+ hotels ke saath naya business model\n• ₹229 Crore ka Net Profit report kiya!\n\nAap OYO IPO mein invest karoge? Comment mein batao! 👇\nFollow @techwith.genz daily market breakdowns ke liye! 🔔\n\n#oyo #oyoipo #ipo #sharemarket #stockmarketindia #nifty50 #investing #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth",
+    "voiceFile": "reels/oyo/voice.mp3",
+    "wordsFile": "reels/oyo/words.json",
+    "durationSec": 20.22
+  },
+  "scenes": [
+    {
+      "id": "hook-oyo-ipo",
+      "type": "refstyle",
+      "startWord": {
+        "word": "OYO",
+        "nth": 1
+      },
+      "caption": {
+        "text": "OYO ka IPO aa raha hai!",
+        "tone": "ink",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "OYO IPO ALERT",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.17,
+          "tilt": -1.5,
+          "at": {
+            "word": "OYO",
+            "offset": 0
+          },
+          "startSec": 0.1,
+          "endSec": 2.95
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "rocket",
+          "x": 0.5,
+          "y": 0.35,
+          "at": {
+            "word": "IPO",
+            "offset": 0
+          },
+          "startSec": 0.6,
+          "endSec": 2.95
+        },
+        {
+          "type": "Stamp",
+          "text": "INVEST KAROGE?",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.58,
+          "tilt": -3,
+          "at": {
+            "word": "invest",
+            "offset": 0
+          },
+          "startSec": 2.2,
+          "endSec": 2.95
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.95
+    },
+    {
+      "id": "stakes-heavy-loss",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ek",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Heavy loss aur valuation crash",
+        "tone": "red",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "WarningSign",
+          "text": "HEAVY LOSS",
+          "x": 0.5,
+          "y": 0.22,
+          "at": {
+            "word": "Ek",
+            "offset": 0
+          },
+          "startSec": 3,
+          "endSec": 6.15
+        },
+        {
+          "type": "ChartCard",
+          "badge": "VALUATION CRASH",
+          "x": 0.5,
+          "y": 0.46,
+          "at": {
+            "word": "valuation",
+            "offset": 0
+          },
+          "startSec": 5.4,
+          "endSec": 6.15
+        }
+      ],
+      "startSec": 2.95,
+      "endSec": 6.15
+    },
+    {
+      "id": "mechanism-hotels",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Par",
+        "nth": 2
+      },
+      "caption": {
+        "text": "17,000+ hotels ke saath naya model",
+        "tone": "blue",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MODEL BADLA",
+          "fill": "blue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.2,
+          "tilt": 1.5,
+          "at": {
+            "word": "Par",
+            "offset": 0
+          },
+          "startSec": 6.2,
+          "endSec": 9.5
+        },
+        {
+          "type": "PriceCard",
+          "label": "HOTELS NETWORK",
+          "newValue": 17000,
+          "unit": "+ Hotels",
+          "x": 0.5,
+          "y": 0.4,
+          "at": {
+            "word": "17000",
+            "offset": 0
+          },
+          "startSec": 7.5,
+          "endSec": 9.5
+        },
+        {
+          "type": "Stamp",
+          "text": "ASSET-LIGHT",
+          "color": "green",
+          "x": 0.5,
+          "y": 0.58,
+          "tilt": -3,
+          "at": {
+            "word": "model",
+            "offset": 0
+          },
+          "startSec": 9.2,
+          "endSec": 9.5
+        }
+      ],
+      "startSec": 6.15,
+      "endSec": 9.5
+    },
+    {
+      "id": "pivot-twist",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aur",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Aur sabse bada twist...",
+        "tone": "ink",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PLOT TWIST",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.34,
+          "tilt": -2,
+          "at": {
+            "word": "Aur",
+            "offset": 0
+          },
+          "startSec": 10.7,
+          "endSec": 12.65
+        },
+        {
+          "type": "Arrow",
+          "dir": "down",
+          "x": 0.5,
+          "y": 0.5,
+          "at": {
+            "word": "twist",
+            "offset": 0
+          },
+          "startSec": 11.8,
+          "endSec": 12.65
+        }
+      ],
+      "startSec": 9.5,
+      "endSec": 12.65
+    },
+    {
+      "id": "reveal-profit",
+      "type": "refstyle",
+      "startWord": {
+        "word": "company",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹229 Crore ka Net Profit!",
+        "tone": "green",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "PriceCard",
+          "label": "NET PROFIT",
+          "newValue": 229,
+          "currency": "₹",
+          "unit": "Cr",
+          "x": 0.5,
+          "y": 0.28,
+          "at": {
+            "word": "company",
+            "offset": 0
+          },
+          "startSec": 12.7,
+          "endSec": 16.45
+        },
+        {
+          "type": "CoinFlow",
+          "x": 0.5,
+          "y": 0.46,
+          "at": {
+            "word": "229",
+            "offset": 0
+          },
+          "startSec": 13.4,
+          "endSec": 16.45
+        },
+        {
+          "type": "Stamp",
+          "text": "PROFITABLE",
+          "color": "green",
+          "x": 0.5,
+          "y": 0.58,
+          "tilt": -4,
+          "at": {
+            "word": "profit",
+            "offset": 0
+          },
+          "startSec": 15.2,
+          "endSec": 16.45
+        }
+      ],
+      "startSec": 12.65,
+      "endSec": 16.45
+    },
+    {
+      "id": "cta-follow",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aise",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Follow @techwith.genz!",
+        "tone": "ink",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "OYO IPO: YES OR NO?",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 0.24,
+          "tilt": -1.5,
+          "at": {
+            "word": "Aise",
+            "offset": 0
+          },
+          "startSec": 16.5,
+          "endSec": 20.22
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 0.52,
+          "at": {
+            "word": "follow",
+            "offset": 0
+          },
+          "startSec": 18.1,
+          "endSec": 20.22
+        },
+        {
+          "type": "Cursor",
+          "x": 0.62,
+          "y": 0.56,
+          "at": {
+            "word": "techwith",
+            "offset": 0
+          },
+          "startSec": 18.7,
+          "endSec": 20.22
+        }
+      ],
+      "startSec": 16.45,
+      "endSec": 20.22
+    }
+  ]
+}

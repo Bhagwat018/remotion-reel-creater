@@ -1,0 +1,18 @@
+{
+  "video_id": "nMmtSIsOZOA",
+  "title": "xQc Reacts to Grand Theft Auto VI Trailer",
+  "uploader": "xQc",
+  "duration": 531,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 87.8,
+      "start_sec": 69.8,
+      "end_sec": 114.8,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "01:09 - 01:54",
+      "section_syntax": "*69-114"
+    }
+  ]
+}

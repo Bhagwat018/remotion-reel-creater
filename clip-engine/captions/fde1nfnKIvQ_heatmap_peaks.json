@@ -1,0 +1,38 @@
+{
+  "video_id": "fde1nfnKIvQ",
+  "title": "PROPNIGHT ft. @tanmaybhat @GamerFleet @riderop7094",
+  "uploader": "Samay Raina",
+  "duration": 8334,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 41.7,
+      "start_sec": 23.7,
+      "end_sec": 68.7,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "00:23 - 01:08",
+      "section_syntax": "*23-68"
+    },
+    {
+      "rank": 2,
+      "center_sec": 125.0,
+      "start_sec": 107.0,
+      "end_sec": 152.0,
+      "duration": 45.0,
+      "intensity": 0.822,
+      "timestamp_str": "01:47 - 02:32",
+      "section_syntax": "*107-152"
+    },
+    {
+      "rank": 3,
+      "center_sec": 458.4,
+      "start_sec": 440.4,
+      "end_sec": 485.4,
+      "duration": 45.0,
+      "intensity": 0.673,
+      "timestamp_str": "07:20 - 08:05",
+      "section_syntax": "*440-485"
+    }
+  ]
+}

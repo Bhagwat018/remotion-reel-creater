@@ -51,7 +51,7 @@ export const resolveSceneTimings = (
     let endSec = scene.endSec;
 
     // If timing is missing and words exist, try to match scene.voice with words array
-    if ((startSec === undefined || endSec === undefined) && words && words.length > 0) {
+    if ((startSec === undefined || endSec === undefined) && words && words.length > 0 && scene.voice) {
       const sceneTokens = tokenize(scene.voice);
       if (sceneTokens.length > 0) {
         // Find matching sequence starting from wordSearchIndex
@@ -81,7 +81,7 @@ export const resolveSceneTimings = (
       startSec = currentCursorSec;
     }
     if (endSec === undefined) {
-      const wordCount = scene.voice.split(/\s+/).length;
+      const wordCount = (scene.voice || (scene as any).caption?.text || "").split(/\s+/).filter(Boolean).length || 5;
       const estimatedDuration = Math.max(2.5, wordCount / 2.5);
       endSec = startSec + estimatedDuration;
     }
@@ -111,13 +111,13 @@ export const resolveSceneTimings = (
  */
 export const computeReelDurationInFrames = (
   scenes: ResolvedScene[],
-  fps: number
+  fps: number,
+  tailSeconds = 0.5
 ): number => {
   if (!scenes || scenes.length === 0) {
     return fps * 5;
   }
   const lastScene = scenes[scenes.length - 1];
-  const tailSeconds = 0.5;
   return Math.max(30, Math.round((lastScene.endSec + tailSeconds) * fps));
 };
 
@@ -150,11 +150,11 @@ export const getSceneWords = (
   }
 
   // Fallback: split spoken text evenly across the scene duration
-  const rawWords = data.voice.split(/\s+/).filter(Boolean);
+  const rawWords = String(data.voice || (data as any).caption?.text || "").split(/\s+/).filter(Boolean);
   if (rawWords.length === 0) return [];
 
   const wordDuration = duration / rawWords.length;
-  return rawWords.map((word, i) => {
+  return rawWords.map((word: string, i: number) => {
     const wStart = startSec + i * wordDuration;
     const wEnd = wStart + wordDuration;
     return {

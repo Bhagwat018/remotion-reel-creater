@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "slug": "beard-growth-science-dht-2026",
+    "topic": "15 Saal vs 20 Saal Beard Science: DHT, Receptors & Shaving Myth",
+    "title": "15 Mein Full Beard, 20 Mein Patchy Kyon? Science Behind Beard Growth",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "15 vs 20\nBEARD\nSCIENCE",
+    "coverBadge": "BIOLOGY MYTH BUSTED",
+    "coverAlert": "DHT + RECEPTORS",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 40.25,
+    "voiceFile": "reels/beard-growth-science-dht-2026/voice.mp3",
+    "wordsFile": "reels/beard-growth-science-dht-2026/words.json"
+  },
+  "voiceover": {
+    "text": "15 mein ghani dadhi, par 20 mein patchy kyon? Log testosterone ki kami maante hain, par sach alag hai. Testosterone normal rehkar bhi genes poora khel badalte hain. Skin mein chhote androgen receptors hote hain, jo taale hain. DHT hormone chabi bankar taale kholta hai, tab dadhi ugti. Baar baar shaving se dadhi kabhi ghani nahi hoti. Razor sirf baal ka sira sapaat kaatta hai, jad nahi. 30 saal ki umr tak dadhi apne aap badhti hai. Matlab kam dadhi koi bimari nahi, bas receptor timing hai. Achhi neend, protein aur workout body ko support karte hain. Ye us dost ko bhejiye jo roz shave karta hai! Ye sirf jankari hai, koi medical salah nahi. Aapki dadhi kis umr mein aayi? Follow kijiye techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-age-gap",
+      "type": "refstyle",
+      "startWord": { "word": "15", "nth": 1 },
+      "caption": {
+        "text": "15 Mein Full, 20 Mein Patchy Kyon?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "AGE 15 VS AGE 20",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "15", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "AGE 15",
+          "leftValue": "FULL",
+          "leftColor": "green",
+          "rightLabel": "AGE 20",
+          "rightValue": "PATCHY",
+          "rightColor": "red",
+          "multiplierLabel": "KYON?",
+          "x": 540,
+          "y": 655,
+          "at": { "word": "ghani", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "BEARD SCIENCE EXPLAINED",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 970,
+          "size": 40,
+          "tilt": 1.3,
+          "at": { "word": "20", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "REAL REASON?",
+          "color": "red",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": { "word": "kyon", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "testosterone-myth",
+      "type": "refstyle",
+      "startWord": { "word": "Log", "nth": 1 },
+      "caption": {
+        "text": "Testosterone Kami Nahi, Sach Alag Hai",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SABSE BADA MYTH",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Log", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            { "icon": "x", "text": "Testosterone Kami", "status": "MYTH" },
+            { "icon": "check", "text": "Asli Wajah Alag", "status": "FACT" }
+          ],
+          "at": { "word": "testosterone", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SACH ALAG HAI!",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 925,
+          "size": 44,
+          "tilt": 1.4,
+          "at": { "word": "sach", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "NOT LOW T",
+          "color": "navy",
+          "x": 540,
+          "y": 1110,
+          "tilt": -4,
+          "at": { "word": "alag", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "genes-control",
+      "type": "refstyle",
+      "startWord": { "word": "Testosterone", "nth": 2 },
+      "caption": {
+        "text": "Normal Testosterone Par Genes Khel Badalte",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BLOOD LEVEL VS DNA",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.3,
+          "at": { "word": "Testosterone", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "TESTOSTERONE LEVEL",
+          "value": 100,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "sublabel": "NORMAL RANGE",
+          "color": "green",
+          "x": 540,
+          "y": 640,
+          "at": { "word": "normal", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "GENES POORA KHEL BADALTE HAIN",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 945,
+          "size": 38,
+          "tilt": 1.2,
+          "at": { "word": "genes", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "DNA DECIDES",
+          "color": "orange",
+          "x": 540,
+          "y": 1130,
+          "tilt": 3,
+          "at": { "word": "badalte", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "skin-receptors",
+      "type": "refstyle",
+      "startWord": { "word": "Skin", "nth": 1 },
+      "caption": {
+        "text": "Skin Ke Receptors = Chhote Taale",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FACIAL SKIN MECHANISM",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.4,
+          "at": { "word": "Skin", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "RECEPTOR",
+          "color": "navy",
+          "x": 540,
+          "y": 585,
+          "size": 165,
+          "at": { "word": "androgen", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 875,
+          "rows": [
+            { "icon": "check", "text": "Androgen Receptors", "status": "SKIN" },
+            { "icon": "check", "text": "Chhote Taale (Locks)", "status": "LOCK" }
+          ],
+          "at": { "word": "receptors", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "LOCK SYSTEM",
+          "color": "navy",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": { "word": "taale", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "dht-key-unlock",
+      "type": "refstyle",
+      "startWord": { "word": "DHT", "nth": 1 },
+      "caption": {
+        "text": "DHT Chabi Taale Kholti, Tab Dadhi",
+        "tone": "orange",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "KEY + LOCK BIOLOGY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "DHT", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "BEARD GROWTH FORMULA",
+          "pods": [
+            { "value": "DHT", "label": "CHABI", "sub": "Hormone", "color": "orange", "fill": "pyellow" },
+            { "value": "SKIN", "label": "TAALA", "sub": "Receptor", "color": "navy", "fill": "pblue" },
+            { "value": "GROW", "label": "DADHI", "sub": "Terminal", "color": "green", "fill": "pgreen" }
+          ],
+          "x": 540,
+          "y": 645,
+          "at": { "word": "hormone", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "DHT + RECEPTOR = GROWTH",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 960,
+          "size": 42,
+          "tilt": 1.3,
+          "at": { "word": "kholta", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "UNLOCKED!",
+          "color": "green",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": { "word": "ugti", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "shaving-myth",
+      "type": "refstyle",
+      "startWord": { "word": "Baar", "nth": 1 },
+      "caption": {
+        "text": "Shaving Se Dadhi Ghani Nahi Hoti!",
+        "tone": "red",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RAZOR MYTH BUSTED",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.3,
+          "at": { "word": "Baar", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 675,
+          "rows": [
+            { "icon": "x", "text": "Roz Shave = Ghani", "status": "MYTH" },
+            { "icon": "check", "text": "Sirf Sira Sapaat Cut", "status": "FACT" },
+            { "icon": "x", "text": "Jad Par Koi Asar", "status": "ZERO" }
+          ],
+          "at": { "word": "shaving", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "JAD KO TOUCH NAHI KARTA",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 1005,
+          "size": 40,
+          "tilt": 1.4,
+          "at": { "word": "jad", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "NO CHANGE",
+          "color": "red",
+          "x": 540,
+          "y": 1165,
+          "tilt": -4,
+          "at": { "word": "nahi", "nth": 2, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "age-30-timing",
+      "type": "refstyle",
+      "startWord": { "word": "30", "nth": 1 },
+      "caption": {
+        "text": "30 Saal Tak Natural Receptor Timing",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "NATURAL MATURATION",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "30", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 30,
+          "from": 15,
+          "suffix": " YRS",
+          "label": "BEARD GROWTH TIMELINE",
+          "color": "green",
+          "size": 190,
+          "countDur": 1.4,
+          "x": 540,
+          "y": 625,
+          "at": { "word": "30", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "KOI BIMARI NAHI • SIRF TIMING",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 945,
+          "size": 38,
+          "tilt": 1.3,
+          "at": { "word": "bimari", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "PATIENCE WINS",
+          "color": "green",
+          "x": 540,
+          "y": 1130,
+          "tilt": 3,
+          "at": { "word": "timing", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "habits-and-share",
+      "type": "refstyle",
+      "startWord": { "word": "Achhi", "nth": 1 },
+      "caption": {
+        "text": "Neend, Protein, Workout — Razor Dost Bhejo!",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DAILY SUPPORT HABITS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.4,
+          "at": { "word": "Achhi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "3 NATURAL SUPPORTS",
+          "pods": [
+            { "value": "SLEEP", "label": "NEEND", "sub": "Recovery", "color": "navy", "fill": "pblue" },
+            { "value": "DIET", "label": "PROTEIN", "sub": "Keratin", "color": "orange", "fill": "pyellow" },
+            { "value": "GYM", "label": "WORKOUT", "sub": "Blood Flow", "color": "green", "fill": "pgreen" }
+          ],
+          "x": 540,
+          "y": 645,
+          "at": { "word": "neend", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SEND TO ROZ SHAVE DOST!",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 960,
+          "size": 40,
+          "tilt": 1.2,
+          "at": { "word": "dost", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "SHARE NOW",
+          "color": "orange",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": { "word": "shave", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 2 },
+      "caption": {
+        "text": "Aapki Dadhi Kis Umr Mein Aayi?",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • NOT MEDICAL ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 36,
+          "tilt": -1.0,
+          "at": { "word": "Ye", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 605,
+          "rows": [
+            { "icon": "check", "text": "15-18 | 19-22 | 23+?", "status": "POLL" },
+            { "icon": "check", "text": "Apni Umr Likhein", "status": "COMMENT" }
+          ],
+          "at": { "word": "jankari", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT YOUR AGE BELOW",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 910,
+          "size": 40,
+          "tilt": 1.4,
+          "at": { "word": "umr", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1105,
+          "switchAt": 39.2,
+          "at": { "word": "Follow", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 39.2,
+          "path": [
+            { "x": 0.78, "y": 0.65, "t": 0 },
+            { "x": 0.56, "y": 0.58, "t": 0.5 }
+          ],
+          "at": { "word": "Follow", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

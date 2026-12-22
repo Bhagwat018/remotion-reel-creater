@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "slug": "oyo-prism-ipo",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "durationSec": 37.77,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "OYO (PRISM)\nIPO 2026",
+    "coverBadge": "SEBI APPROVED",
+    "coverAlert": "ISSUE SIZE HALVED",
+    "coverFooter": "Tech With GenZ",
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Ek time tha jab log bolte the OYO kabhi profit mein nahi aayega — par ab jo hua hai, woh sun kar aap bhi chaunk jaoge! OYO ki parent company PRISM ko SEBI se IPO ki approval mil chuki hai, aur launch fast-track ho raha hai! Par sabse smart move dekho: pehle OYO 6,650 crore rupaye maang raha tha, ab khud hi issue size aadha karke 3,350 crore kar diya! Aur ismein ek rupaye ka bhi OFS nahi hai — matlab promoters apna ek bhi share nahi bech rahe, poora paisa growth mein lagega! Profitable turnaround ke baad ab asli test listing day par hoga. Kya aap OYO mein apply karoge? Comment mein batao aur follow karo techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 8.55,
+      "caption": {
+        "text": "OYO ka profit turnaround!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "OYO PROFIT SHOCK",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "Ek"
+          },
+          "startSec": 0,
+          "endSec": 8.55
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "hotel",
+          "text": "PRISM / OYO",
+          "color": "#0F172A",
+          "x": 540,
+          "y": 680,
+          "at": {
+            "word": "OYO"
+          },
+          "startSec": 1.6,
+          "endSec": 8.55
+        },
+        {
+          "type": "Stamp",
+          "text": "PROFITABLE",
+          "color": "green",
+          "tilt": -6,
+          "x": 540,
+          "y": 1000,
+          "at": {
+            "word": "profit"
+          },
+          "startSec": 2.1,
+          "endSec": 8.55
+        }
+      ]
+    },
+    {
+      "id": "prism-sebi",
+      "type": "refstyle",
+      "startSec": 8.55,
+      "endSec": 13.75,
+      "caption": {
+        "text": "PRISM ko SEBI approval mil gayi",
+        "tone": "teal"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SEBI IPO APPROVAL",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "PRISM"
+          },
+          "startSec": 8.6,
+          "endSec": 13.75
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "building",
+              "text": "Parent: PRISM (OYO)",
+              "fill": "#F0FDFA",
+              "color": "#0F172A"
+            },
+            {
+              "icon": "check",
+              "text": "SEBI Approval Done",
+              "fill": "#DCFCE7",
+              "color": "#166534"
+            }
+          ],
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "SEBI"
+          },
+          "startSec": 9.1,
+          "endSec": 13.75
+        },
+        {
+          "type": "Stamp",
+          "text": "FAST-TRACK",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 970,
+          "at": {
+            "word": "fast-track"
+          },
+          "startSec": 12.2,
+          "endSec": 13.75
+        }
+      ]
+    },
+    {
+      "id": "issue-halved",
+      "type": "refstyle",
+      "startSec": 13.75,
+      "endSec": 23.25,
+      "caption": {
+        "text": "Issue size 6,650 Cr se 3,350 Cr!",
+        "tone": "blue"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SMART ISSUE CUT",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "smart"
+          },
+          "startSec": 13.8,
+          "endSec": 23.25
+        },
+        {
+          "type": "PriceCard",
+          "label": "IPO Issue Size (Cr)",
+          "old": "₹6,650 Cr",
+          "new": "₹3,350 Cr",
+          "oldValue": 6650,
+          "newValue": 3350,
+          "currency": "₹",
+          "unit": " Cr",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "6,650"
+          },
+          "startSec": 15.7,
+          "endSec": 23.25
+        },
+        {
+          "type": "BigNumber",
+          "value": "50% CUT",
+          "label": "Issue Size Halved",
+          "x": 540,
+          "y": 1100,
+          "at": {
+            "word": "aadha"
+          },
+          "startSec": 19.6,
+          "endSec": 23.25
+        }
+      ]
+    },
+    {
+      "id": "zero-ofs",
+      "type": "refstyle",
+      "startSec": 23.25,
+      "endSec": 28.65,
+      "caption": {
+        "text": "Zero OFS — 100% growth capital!",
+        "tone": "green"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ZERO OFS SIGNAL",
+          "fill": "#DCFCE7",
+          "color": "#166534",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "OFS"
+          },
+          "startSec": 23.3,
+          "endSec": 28.65
+        },
+        {
+          "type": "OfsSplitCard",
+          "freshPct": 100,
+          "ofsPct": 0,
+          "freshLabel": "Fresh Growth",
+          "ofsLabel": "Promoter Exit",
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "promoters"
+          },
+          "startSec": 24.5,
+          "endSec": 28.65
+        },
+        {
+          "type": "Stamp",
+          "text": "100% GROWTH",
+          "color": "green",
+          "tilt": -5,
+          "x": 540,
+          "y": 990,
+          "at": {
+            "word": "growth"
+          },
+          "startSec": 27.7,
+          "endSec": 28.65
+        }
+      ]
+    },
+    {
+      "id": "turnaround-cta",
+      "type": "refstyle",
+      "startSec": 28.65,
+      "endSec": 37.77,
+      "caption": {
+        "text": "Comment mein batao — Listing Day test!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "LISTING DAY TEST",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "Profitable"
+          },
+          "startSec": 28.7,
+          "endSec": 37.77
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "poll",
+              "text": "Poll: OYO (PRISM) IPO",
+              "fill": "#FEF3C7",
+              "color": "#92400E"
+            },
+            {
+              "icon": "chat",
+              "text": "Comment mein apna view batao!",
+              "fill": "#FFFFFF",
+              "color": "#0F172A"
+            }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": {
+            "word": "Comment"
+          },
+          "startSec": 34.7,
+          "endSec": 37.77
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 35.6,
+          "endSec": 37.77
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 35.6,
+          "endSec": 37.77
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

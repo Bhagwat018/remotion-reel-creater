@@ -1,0 +1,48 @@
+{
+  "genre": "Finance / IPO Fact-Check",
+  "tone": "Sharp, curious, analytical, friendly",
+  "emotionCurve": [
+    "curiosity",
+    "urgency",
+    "shock",
+    "clarity",
+    "aha_reveal",
+    "trust",
+    "loop"
+  ],
+  "coreMessage": "OYO cut its IPO valuation by 70% to $2.5B because 75% of the fresh issue pays off Singapore debt and FY26 profit included a ₹678 Cr tax credit.",
+  "openQuestion": "10 billion dollar ki OYO itni sasti kyun hui?",
+  "entities": [
+    "OYO",
+    "SoftBank",
+    "Ritesh Agarwal",
+    "Singapore Unit",
+    "techwith genz"
+  ],
+  "numbers": [
+    "10 billion dollar",
+    "11 December",
+    "3350 crore",
+    "2512 crore",
+    "994 crore",
+    "678 crore",
+    "70 percent"
+  ],
+  "actions": [
+    "sasti hui",
+    "khul raha hai",
+    "nahi bech rahe",
+    "karz chukane",
+    "profit dikhaya",
+    "kam rakhi hai",
+    "bhejo",
+    "follow karo"
+  ],
+  "ahaMoment": {
+    "time": 40.64,
+    "frame": 1219,
+    "text": "Isiliye OYO ne valuation 70 percent kam rakhi hai."
+  },
+  "language": "Roman Hinglish",
+  "disclaimerRequired": true
+}

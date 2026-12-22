@@ -1,0 +1,597 @@
+[
+  {
+    "word": "Kya",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "aapka",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "subah",
+    "startSec": 0.7,
+    "endSec": 1
+  },
+  {
+    "word": "ka",
+    "startSec": 1,
+    "endSec": 1.1
+  },
+  {
+    "word": "anda",
+    "startSec": 1.1,
+    "endSec": 1.4
+  },
+  {
+    "word": "sach",
+    "startSec": 1.4,
+    "endSec": 1.7
+  },
+  {
+    "word": "mein",
+    "startSec": 1.7,
+    "endSec": 1.8
+  },
+  {
+    "word": "non-veg",
+    "startSec": 1.8,
+    "endSec": 2.2
+  },
+  {
+    "word": "hai?",
+    "startSec": 2.2,
+    "endSec": 2.4
+  },
+  {
+    "word": "Aaj",
+    "startSec": 2.4,
+    "endSec": 2.8
+  },
+  {
+    "word": "science",
+    "startSec": 2.8,
+    "endSec": 3.2
+  },
+  {
+    "word": "se",
+    "startSec": 3.2,
+    "endSec": 3.4
+  },
+  {
+    "word": "is",
+    "startSec": 3.4,
+    "endSec": 3.6
+  },
+  {
+    "word": "sadiyon",
+    "startSec": 3.6,
+    "endSec": 4
+  },
+  {
+    "word": "purani",
+    "startSec": 4,
+    "endSec": 4.3
+  },
+  {
+    "word": "behas",
+    "startSec": 4.3,
+    "endSec": 4.6
+  },
+  {
+    "word": "ko",
+    "startSec": 4.6,
+    "endSec": 4.7
+  },
+  {
+    "word": "khatam",
+    "startSec": 4.7,
+    "endSec": 5
+  },
+  {
+    "word": "karte",
+    "startSec": 5,
+    "endSec": 5.3
+  },
+  {
+    "word": "hain!",
+    "startSec": 5.3,
+    "endSec": 5.4
+  },
+  {
+    "word": "Murgi",
+    "startSec": 5.8,
+    "endSec": 6.1
+  },
+  {
+    "word": "har",
+    "startSec": 6.1,
+    "endSec": 6.2
+  },
+  {
+    "word": "24",
+    "startSec": 6.2,
+    "endSec": 6.6
+  },
+  {
+    "word": "se",
+    "startSec": 6.6,
+    "endSec": 6.7
+  },
+  {
+    "word": "26",
+    "startSec": 6.7,
+    "endSec": 7.1
+  },
+  {
+    "word": "ghante",
+    "startSec": 7.1,
+    "endSec": 7.4
+  },
+  {
+    "word": "mein",
+    "startSec": 7.4,
+    "endSec": 7.6
+  },
+  {
+    "word": "khud",
+    "startSec": 7.6,
+    "endSec": 7.8
+  },
+  {
+    "word": "anda",
+    "startSec": 7.8,
+    "endSec": 8
+  },
+  {
+    "word": "deti",
+    "startSec": 8,
+    "endSec": 8.3
+  },
+  {
+    "word": "hai.",
+    "startSec": 8.3,
+    "endSec": 8.5
+  },
+  {
+    "word": "Iske",
+    "startSec": 8.7,
+    "endSec": 8.9
+  },
+  {
+    "word": "liye",
+    "startSec": 8.9,
+    "endSec": 9
+  },
+  {
+    "word": "murge",
+    "startSec": 9,
+    "endSec": 9.4
+  },
+  {
+    "word": "ki",
+    "startSec": 9.4,
+    "endSec": 9.5
+  },
+  {
+    "word": "zaroorat",
+    "startSec": 9.5,
+    "endSec": 9.8
+  },
+  {
+    "word": "nahi,",
+    "startSec": 9.8,
+    "endSec": 10
+  },
+  {
+    "word": "bazar",
+    "startSec": 10.3,
+    "endSec": 10.7
+  },
+  {
+    "word": "ke",
+    "startSec": 10.7,
+    "endSec": 10.9
+  },
+  {
+    "word": "ande",
+    "startSec": 10.9,
+    "endSec": 11.3
+  },
+  {
+    "word": "unfertilized",
+    "startSec": 11.3,
+    "endSec": 12.2
+  },
+  {
+    "word": "hain.",
+    "startSec": 12.2,
+    "endSec": 12.3
+  },
+  {
+    "word": "Safed",
+    "startSec": 13,
+    "endSec": 13.4
+  },
+  {
+    "word": "shell",
+    "startSec": 13.4,
+    "endSec": 13.6
+  },
+  {
+    "word": "ke",
+    "startSec": 13.6,
+    "endSec": 13.8
+  },
+  {
+    "word": "andar",
+    "startSec": 13.8,
+    "endSec": 14.2
+  },
+  {
+    "word": "white",
+    "startSec": 14.3,
+    "endSec": 14.7
+  },
+  {
+    "word": "albumen",
+    "startSec": 14.7,
+    "endSec": 15.2
+  },
+  {
+    "word": "mein",
+    "startSec": 15.2,
+    "endSec": 15.3
+  },
+  {
+    "word": "90",
+    "startSec": 15.3,
+    "endSec": 15.5
+  },
+  {
+    "word": "percent",
+    "startSec": 15.5,
+    "endSec": 16.2
+  },
+  {
+    "word": "paani",
+    "startSec": 16.2,
+    "endSec": 16.5
+  },
+  {
+    "word": "hai.",
+    "startSec": 16.5,
+    "endSec": 16.7
+  },
+  {
+    "word": "Baaki",
+    "startSec": 16.9,
+    "endSec": 17.2
+  },
+  {
+    "word": "10",
+    "startSec": 17.2,
+    "endSec": 17.33
+  },
+  {
+    "word": "percent",
+    "startSec": 17.33,
+    "endSec": 17.8
+  },
+  {
+    "word": "pure",
+    "startSec": 17.8,
+    "endSec": 18.2
+  },
+  {
+    "word": "protein",
+    "startSec": 18.2,
+    "endSec": 18.6
+  },
+  {
+    "word": "hai,",
+    "startSec": 18.6,
+    "endSec": 18.9
+  },
+  {
+    "word": "koi",
+    "startSec": 19.1,
+    "endSec": 19.3
+  },
+  {
+    "word": "meat",
+    "startSec": 19.3,
+    "endSec": 19.7
+  },
+  {
+    "word": "ya",
+    "startSec": 19.7,
+    "endSec": 19.8
+  },
+  {
+    "word": "cell",
+    "startSec": 19.8,
+    "endSec": 20.1
+  },
+  {
+    "word": "nahi.",
+    "startSec": 20.1,
+    "endSec": 20.4
+  },
+  {
+    "word": "Yellow",
+    "startSec": 20.5,
+    "endSec": 20.8
+  },
+  {
+    "word": "yolk",
+    "startSec": 20.8,
+    "endSec": 21
+  },
+  {
+    "word": "par",
+    "startSec": 21,
+    "endSec": 21.2
+  },
+  {
+    "word": "chhota",
+    "startSec": 21.2,
+    "endSec": 21.7
+  },
+  {
+    "word": "white",
+    "startSec": 21.7,
+    "endSec": 21.9
+  },
+  {
+    "word": "spot",
+    "startSec": 21.9,
+    "endSec": 22.3
+  },
+  {
+    "word": "blastodisc",
+    "startSec": 22.3,
+    "endSec": 23.4
+  },
+  {
+    "word": "bas",
+    "startSec": 23.4,
+    "endSec": 23.7
+  },
+  {
+    "word": "single",
+    "startSec": 23.7,
+    "endSec": 24.2
+  },
+  {
+    "word": "cell",
+    "startSec": 24.2,
+    "endSec": 24.5
+  },
+  {
+    "word": "hai.",
+    "startSec": 24.5,
+    "endSec": 24.7
+  },
+  {
+    "word": "Fertilized",
+    "startSec": 24.9,
+    "endSec": 25.4
+  },
+  {
+    "word": "na",
+    "startSec": 25.4,
+    "endSec": 25.6
+  },
+  {
+    "word": "hone",
+    "startSec": 25.6,
+    "endSec": 25.9
+  },
+  {
+    "word": "se",
+    "startSec": 25.9,
+    "endSec": 26
+  },
+  {
+    "word": "ismein",
+    "startSec": 26,
+    "endSec": 26.3
+  },
+  {
+    "word": "kabhi",
+    "startSec": 26.3,
+    "endSec": 26.6
+  },
+  {
+    "word": "chooza",
+    "startSec": 26.6,
+    "endSec": 26.9
+  },
+  {
+    "word": "ban",
+    "startSec": 26.9,
+    "endSec": 27.2
+  },
+  {
+    "word": "hi",
+    "startSec": 27.2,
+    "endSec": 27.4
+  },
+  {
+    "word": "nahi",
+    "startSec": 27.4,
+    "endSec": 27.5
+  },
+  {
+    "word": "sakta.",
+    "startSec": 27.5,
+    "endSec": 28
+  },
+  {
+    "word": "Isliye",
+    "startSec": 28.4,
+    "endSec": 29
+  },
+  {
+    "word": "science",
+    "startSec": 29.1,
+    "endSec": 29.7
+  },
+  {
+    "word": "ise",
+    "startSec": 29.7,
+    "endSec": 30
+  },
+  {
+    "word": "doodh",
+    "startSec": 30,
+    "endSec": 30.3
+  },
+  {
+    "word": "jaisa",
+    "startSec": 30.3,
+    "endSec": 30.6
+  },
+  {
+    "word": "animal",
+    "startSec": 30.6,
+    "endSec": 31
+  },
+  {
+    "word": "byproduct,",
+    "startSec": 31,
+    "endSec": 31.7
+  },
+  {
+    "word": "ovo-vegetarian",
+    "startSec": 31.8,
+    "endSec": 32.6
+  },
+  {
+    "word": "maanta",
+    "startSec": 32.6,
+    "endSec": 33
+  },
+  {
+    "word": "hai.",
+    "startSec": 33,
+    "endSec": 33.1
+  },
+  {
+    "word": "Ye",
+    "startSec": 33.2,
+    "endSec": 33.4
+  },
+  {
+    "word": "reel",
+    "startSec": 33.4,
+    "endSec": 33.7
+  },
+  {
+    "word": "us",
+    "startSec": 33.7,
+    "endSec": 33.9
+  },
+  {
+    "word": "dost",
+    "startSec": 33.9,
+    "endSec": 34.1
+  },
+  {
+    "word": "ko",
+    "startSec": 34.1,
+    "endSec": 34.2
+  },
+  {
+    "word": "bhejiye",
+    "startSec": 34.2,
+    "endSec": 34.5
+  },
+  {
+    "word": "jo",
+    "startSec": 34.5,
+    "endSec": 34.7
+  },
+  {
+    "word": "ande",
+    "startSec": 34.7,
+    "endSec": 35
+  },
+  {
+    "word": "par",
+    "startSec": 35,
+    "endSec": 35.1
+  },
+  {
+    "word": "behas",
+    "startSec": 35.1,
+    "endSec": 35.3
+  },
+  {
+    "word": "kare.",
+    "startSec": 35.3,
+    "endSec": 35.6
+  },
+  {
+    "word": "Anda",
+    "startSec": 36.1,
+    "endSec": 36.4
+  },
+  {
+    "word": "veg",
+    "startSec": 36.4,
+    "endSec": 36.6
+  },
+  {
+    "word": "hai",
+    "startSec": 36.6,
+    "endSec": 36.7
+  },
+  {
+    "word": "ya",
+    "startSec": 36.7,
+    "endSec": 36.8
+  },
+  {
+    "word": "non-veg,",
+    "startSec": 36.8,
+    "endSec": 37.3
+  },
+  {
+    "word": "comment",
+    "startSec": 37.4,
+    "endSec": 37.7
+  },
+  {
+    "word": "kijiye",
+    "startSec": 37.7,
+    "endSec": 38.1
+  },
+  {
+    "word": "aur",
+    "startSec": 38.1,
+    "endSec": 38.3
+  },
+  {
+    "word": "follow",
+    "startSec": 38.3,
+    "endSec": 38.6
+  },
+  {
+    "word": "kijiye",
+    "startSec": 38.6,
+    "endSec": 38.9
+  },
+  {
+    "word": "techwith",
+    "startSec": 38.9,
+    "endSec": 39.1
+  },
+  {
+    "word": "genz!",
+    "startSec": 39.1,
+    "endSec": 39.5
+  }
+]

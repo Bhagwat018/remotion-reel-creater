@@ -1,0 +1,342 @@
+{
+  "words": [
+    {
+      "word": "N",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "aki",
+      "start": 0.08,
+      "end": 0.34
+    },
+    {
+      "word": "J",
+      "start": 0.34,
+      "end": 0.42
+    },
+    {
+      "word": "al",
+      "start": 0.54,
+      "end": 0.59
+    },
+    {
+      "word": "ang",
+      "start": 0.59,
+      "end": 0.85
+    },
+    {
+      "word": "Ki",
+      "start": 0.85,
+      "end": 1.02
+    },
+    {
+      "word": "Ag",
+      "start": 1.02,
+      "end": 1.19
+    },
+    {
+      "word": "Me",
+      "start": 1.19,
+      "end": 1.36
+    },
+    {
+      "word": "Ch",
+      "start": 1.36,
+      "end": 1.53
+    },
+    {
+      "word": "le",
+      "start": 1.53,
+      "end": 1.7
+    },
+    {
+      "word": ".",
+      "start": 1.7,
+      "end": 1.96
+    },
+    {
+      "word": "Mel",
+      "start": 1.96,
+      "end": 2.16
+    },
+    {
+      "word": "kar",
+      "start": 2.16,
+      "end": 2.48
+    },
+    {
+      "word": "V",
+      "start": 2.48,
+      "end": 2.56
+    },
+    {
+      "word": "ade",
+      "start": 2.82,
+      "end": 2.82
+    },
+    {
+      "word": "j",
+      "start": 2.83,
+      "end": 2.9
+    },
+    {
+      "word": "N",
+      "start": 2.9,
+      "end": 2.98
+    },
+    {
+      "word": "aki",
+      "start": 2.98,
+      "end": 3.24
+    },
+    {
+      "word": "J",
+      "start": 3.24,
+      "end": 3.32
+    },
+    {
+      "word": "al",
+      "start": 3.32,
+      "end": 3.48
+    },
+    {
+      "word": "ang",
+      "start": 3.5,
+      "end": 3.74
+    },
+    {
+      "word": "Ki",
+      "start": 3.77,
+      "end": 3.92
+    },
+    {
+      "word": "Ag",
+      "start": 3.92,
+      "end": 4.09
+    },
+    {
+      "word": "Me",
+      "start": 4.09,
+      "end": 4.26
+    },
+    {
+      "word": "Ch",
+      "start": 4.26,
+      "end": 4.39
+    },
+    {
+      "word": "le",
+      "start": 4.43,
+      "end": 4.6
+    },
+    {
+      "word": ".",
+      "start": 4.6,
+      "end": 4.83
+    },
+    {
+      "word": "Ek",
+      "start": 7.0,
+      "end": 5.24
+    },
+    {
+      "word": "at",
+      "start": 7.0,
+      "end": 5.48
+    },
+    {
+      "word": "in",
+      "start": 7.0,
+      "end": 5.72
+    },
+    {
+      "word": "Bul",
+      "start": 7.0,
+      "end": 6.08
+    },
+    {
+      "word": "and",
+      "start": 7.0,
+      "end": 6.44
+    },
+    {
+      "word": "iy",
+      "start": 7.0,
+      "end": 6.68
+    },
+    {
+      "word": "o",
+      "start": 7.0,
+      "end": 6.8
+    },
+    {
+      "word": "Ki",
+      "start": 7.0,
+      "end": 7.04
+    },
+    {
+      "word": "Rah",
+      "start": 7.04,
+      "end": 7.38
+    },
+    {
+      "word": "ale",
+      "start": 7.54,
+      "end": 7.72
+    },
+    {
+      "word": "Ki",
+      "start": 7.77,
+      "end": 8.0
+    },
+    {
+      "word": "Ind",
+      "start": 8.0,
+      "end": 8.36
+    },
+    {
+      "word": "os",
+      "start": 8.36,
+      "end": 8.58
+    },
+    {
+      "word": ".",
+      "start": 8.59,
+      "end": 9.0
+    },
+    {
+      "word": "If",
+      "start": 9.0,
+      "end": 9.19
+    },
+    {
+      "word": "you",
+      "start": 9.19,
+      "end": 9.25
+    },
+    {
+      "word": "are",
+      "start": 9.54,
+      "end": 9.69
+    },
+    {
+      "word": "7",
+      "start": 9.77,
+      "end": 10.06
+    },
+    {
+      "word": "then",
+      "start": 10.06,
+      "end": 10.44
+    },
+    {
+      "word": "you",
+      "start": 10.44,
+      "end": 10.71
+    },
+    {
+      "word": "both",
+      "start": 10.72,
+      "end": 11.02
+    },
+    {
+      "word": "will",
+      "start": 11.02,
+      "end": 11.48
+    },
+    {
+      "word": "go",
+      "start": 11.48,
+      "end": 11.68
+    },
+    {
+      "word": ".",
+      "start": 11.83,
+      "end": 12.0
+    },
+    {
+      "word": "You",
+      "start": 14.0,
+      "end": 12.56
+    },
+    {
+      "word": "will",
+      "start": 14.0,
+      "end": 13.31
+    },
+    {
+      "word": "go",
+      "start": 14.0,
+      "end": 13.68
+    },
+    {
+      "word": "back",
+      "start": 14.0,
+      "end": 14.42
+    },
+    {
+      "word": ".",
+      "start": 14.54,
+      "end": 15.0
+    },
+    {
+      "word": "You",
+      "start": 23.0,
+      "end": 16.35
+    },
+    {
+      "word": "will",
+      "start": 23.0,
+      "end": 18.15
+    },
+    {
+      "word": "go",
+      "start": 23.0,
+      "end": 19.05
+    },
+    {
+      "word": "from",
+      "start": 23.0,
+      "end": 20.85
+    },
+    {
+      "word": "here",
+      "start": 23.0,
+      "end": 22.65
+    },
+    {
+      "word": ".",
+      "start": 23.05,
+      "end": 24.0
+    }
+  ],
+  "segments": [
+    {
+      "text": "Naki Jalang Ki Ag Me Chle. Melkar Vadej Naki Jalang Ki Ag Me Chle.",
+      "start": 0.0,
+      "end": 5.0
+    },
+    {
+      "text": "Ekatin Bulandiyo Ki Rahale Ki Indos.",
+      "start": 7.0,
+      "end": 9.0
+    },
+    {
+      "text": "If you are 7 then you both will go.",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "text": "You will go back.",
+      "start": 14.0,
+      "end": 15.0
+    },
+    {
+      "text": "You will go from here.",
+      "start": 23.0,
+      "end": 24.0
+    }
+  ],
+  "source": "whisper-cli"
+}

@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "slug": "rbi-scam-refund-rule-2027",
+    "title": "OTP Khud Bataya, Phir Bhi Scam Paisa Wapas? RBI 2027 Rule",
+    "topic": "RBI 1 Jan 2027 Small-Value Digital Fraud Compensation & 5-Day Liability Rule",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverBadge": "1 JAN 2027 RBI RULE",
+    "coverHeroTitle": "OTP SCAM\n85% REFUND",
+    "coverAlert": "MAX ₹25,000 • 5 DAYS",
+    "coverFooter": "Report Bank + 1930 • @techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 41.99,
+    "voiceFile": "reels/rbi-scam-refund-rule-2027/voice.mp3",
+    "wordsFile": "reels/rbi-scam-refund-rule-2027/words.json",
+    "instagramCaption": "OTP khud bataya, phir bhi scam paisa wapas mil sakta hai?! 🚨💸\n\nIndia mein har saal ₹22,000 crore+ cyber scam hota hai. 1 January 2027 se RBI ka naya Digital Fraud Compensation Rule laagu ho raha hai:\n• Customer mistake (link/OTP) par bhi: Net loss ka 85% ya ₹25,000 (jo kam ho) — sirf ₹50,000 tak ke loss par, life mein ek baar\n• Bank ya 3rd-party breach: Zero liability (100% refund)\n• Mandatory rule: 5 din ke andar Bank + 1930 helpline / cybercrime portal par report zaroori!\n\n(Educational purpose only • Not legal or financial advice)\n\nYe reel us dost ko bhejo jo har anjaan link click karta hai! 👇\nKya aapne 1930 number phone mein save kiya? Comment karo!\nFollow @techwith.genz agle 2027 finance rules ke liye! 🔔\n\n#sharemarket #stockmarketindia #rbi #cyberfraud #upiscam #scamalert #1930 #personalfinance #fintech #techwithgenz #viralreels #reelsindia #moneytips #financialfreedom #digitalindia"
+  },
+  "voiceover": {
+    "text": "OTP khud bataya, phir bhi scam paisa wapas milega? India mein saalana 22,000 crore ka cyber scam hota hai. 1 January 2027 se RBI naya rule la raha hai. Galti tumhari ho, jaise fake link ya OTP share. Tab bhi net nuksan ka 85 percent wapas mil sakta hai. Refund limit 25,000 rupaye aur life mein ek baar. Yeh 50,000 tak ke chhote scam par laagu hoga. Galti bank ya third party ki ho toh zero liability. Bas 5 din mein bank ko batao. Saath hi 1930 par turant report karo. Yeh sirf education hai, koi kanooni salah nahi. Yeh unhe bhejo jo har link click karte hain. 1930 save kiya? Agle rule ke liye follow karo techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-otp-scam-refund",
+      "type": "refstyle",
+      "startWord": { "word": "OTP", "nth": 1 },
+      "caption": {
+        "text": "OTP Khud Bataya, Phir Bhi Paisa Wapas?",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RBI DIGITAL SCAM SHOCK",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 44,
+          "tilt": -1.4,
+          "at": { "word": "OTP", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 85,
+          "from": 0,
+          "suffix": "%?",
+          "label": "SCAM PAISA WAPAS",
+          "color": "red",
+          "size": 195,
+          "countDur": 0.9,
+          "x": 0.5,
+          "y": 590,
+          "at": { "word": "khud", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.86,
+          "y": 445,
+          "size": 135,
+          "at": { "word": "bataya,", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.54,
+          "y": 900,
+          "rowGap": 125,
+          "rows": [
+            { "icon": "x", "text": "OTP Khud Share Kiya", "fill": "ppink", "color": "ink", "tilt": -0.7 },
+            { "icon": "check", "text": "Phir Bhi Refund Chance!", "fill": "pgreen", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "scam", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "NEW RBI RULE",
+          "color": "navy",
+          "x": 0.5,
+          "y": 1170,
+          "tilt": -3.0,
+          "size": 56,
+          "at": { "word": "wapas", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "india-22000cr-scam",
+      "type": "refstyle",
+      "startWord": { "word": "India", "nth": 1 },
+      "caption": {
+        "text": "India Mein Saalana ₹22,000 Cr Scam!",
+        "tone": "red",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CYBER SCAM REALITY",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 44,
+          "tilt": 1.1,
+          "at": { "word": "India", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 22000,
+          "from": 0,
+          "prefix": "₹",
+          "suffix": " Cr",
+          "label": "HAR SAAL CYBER SCAM LOSS",
+          "color": "red",
+          "size": 165,
+          "countDur": 1.2,
+          "x": 0.5,
+          "y": 585,
+          "at": { "word": "India", "nth": 1, "offset": 0.2 }
+        },
+        {
+          "type": "ChartCard",
+          "x": 0.5,
+          "y": 980,
+          "w": 880,
+          "h": 340,
+          "badge": "SURGING CYBER FRAUD",
+          "at": { "word": "crore", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "LineChart",
+          "overlay": true,
+          "x": 0.5,
+          "y": 1005,
+          "w": 760,
+          "h": 200,
+          "points": [[0.0, 0.85], [0.25, 0.68], [0.5, 0.5], [0.75, 0.28], [1.0, 0.12]],
+          "color": "red",
+          "dots": [0, 1, 2, 3, 4],
+          "drawDur": 1.1,
+          "at": { "word": "cyber", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "rbi-jan-2027-rule",
+      "type": "refstyle",
+      "startWord": { "word": "1", "nth": 1 },
+      "caption": {
+        "text": "1 Jan 2027 Se RBI Naya Niyam",
+        "tone": "navy",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RBI OFFICIAL FRAMEWORK",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 0.5,
+          "y": 325,
+          "size": 44,
+          "tilt": -1.2,
+          "at": { "word": "1", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "2027",
+          "color": "navy",
+          "size": 210,
+          "x": 0.5,
+          "y": 560,
+          "at": { "word": "January", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 0.87,
+          "y": 445,
+          "size": 90,
+          "at": { "word": "naya", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "1 JAN 2027 LAUNCH",
+          "x": 0.5,
+          "y": 930,
+          "pods": [
+            { "value": "1 JAN", "label": "Start", "sub": "2027", "color": "navy", "fill": "pblue" },
+            { "value": "85%", "label": "Relief", "sub": "Net Loss", "color": "green", "fill": "pgreen" },
+            { "value": "5 DAYS", "label": "Report", "sub": "Must", "color": "red", "fill": "ppink" }
+          ],
+          "at": { "word": "RBI", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "GAME CHANGER",
+          "color": "green",
+          "x": 0.5,
+          "y": 1180,
+          "tilt": -2.5,
+          "size": 56,
+          "at": { "word": "rule", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "galti-tumhari-85-pct",
+      "type": "refstyle",
+      "startWord": { "word": "Galti", "nth": 1 },
+      "caption": {
+        "text": "Apni Galti Par Bhi 85% Refund Chance",
+        "tone": "green",
+        "tilt": 0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CASE 1 • TUMHARI GALTI",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 42,
+          "tilt": 1.0,
+          "at": { "word": "Galti", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.54,
+          "y": 530,
+          "rowGap": 120,
+          "rows": [
+            { "icon": "x", "text": "Fake Link Click Kiya", "fill": "ppink", "color": "ink", "tilt": -0.7 },
+            { "icon": "x", "text": "Galti Se OTP Diya", "fill": "ppink", "color": "ink", "tilt": 0.7 }
+          ],
+          "at": { "word": "fake", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "NET LOSS REFUND",
+          "value": 85,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "sublabel": "Recovery Ke Baad Bacha Loss",
+          "color": "green",
+          "x": 0.5,
+          "y": 935,
+          "at": { "word": "85", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Icon",
+          "overlay": true,
+          "kind": "check",
+          "x": 0.87,
+          "y": 790,
+          "size": 90,
+          "at": { "word": "percent", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "85% RELIEF!",
+          "color": "green",
+          "x": 0.5,
+          "y": 1180,
+          "tilt": -3.0,
+          "size": 58,
+          "at": { "word": "wapas", "nth": 2, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "refund-limits-25k-50k",
+      "type": "refstyle",
+      "startWord": { "word": "Refund", "nth": 1 },
+      "caption": {
+        "text": "Max ₹25,000 • Life Mein Ek Baar",
+        "tone": "orange",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STRICT REFUND CAPS",
+          "fill": "cream",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 44,
+          "tilt": -1.1,
+          "at": { "word": "Refund", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 25000,
+          "from": 0,
+          "prefix": "₹",
+          "label": "MAX REFUND LIMIT",
+          "color": "red",
+          "size": 175,
+          "countDur": 1.0,
+          "x": 0.5,
+          "y": 580,
+          "at": { "word": "Refund", "nth": 1, "offset": 0.15 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 445,
+          "size": 125,
+          "at": { "word": "50,000", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 1020,
+          "rows": [
+            { "icon": "check", "text": "Life Mein Sirf Ek Baar", "status": "1x ONLY" },
+            { "icon": "check", "text": "Sirf Chhote Scam Par", "status": "≤ ₹50,000" }
+          ],
+          "at": { "word": "life", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "ONCE IN LIFE",
+          "color": "red",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -2.5,
+          "size": 52,
+          "at": { "word": "scam", "nth": 3, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "bank-third-party-zero",
+      "type": "refstyle",
+      "startWord": { "word": "Galti", "nth": 2 },
+      "caption": {
+        "text": "Bank Ya 3rd Party Fault = Zero Liability",
+        "tone": "green",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CASE 2 • BANK / 3RD PARTY",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 0.5,
+          "y": 295,
+          "size": 42,
+          "tilt": 1.0,
+          "at": { "word": "Galti", "nth": 2, "offset": -0.4 }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "AAPKA LOSS",
+          "leftValue": "₹0",
+          "rightLabel": "REFUND",
+          "rightValue": "100%",
+          "multiplierLabel": "ZERO LIABILITY!",
+          "leftColor": "navy",
+          "rightColor": "green",
+          "x": 0.5,
+          "y": 635,
+          "at": { "word": "Galti", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "Icon",
+          "overlay": true,
+          "kind": "check",
+          "x": 0.88,
+          "y": 420,
+          "size": 86,
+          "at": { "word": "bank", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 1035,
+          "rows": [
+            { "icon": "check", "text": "Bank System Mistake", "status": "100% BACK" },
+            { "icon": "check", "text": "3rd Party / App Breach", "status": "100% BACK" }
+          ],
+          "at": { "word": "third", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "five-days-1930-report",
+      "type": "refstyle",
+      "startWord": { "word": "Bas", "nth": 1 },
+      "caption": {
+        "text": "5 Din Mein Bank Aur 1930 Report",
+        "tone": "red",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GOLDEN ACTION WINDOW",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 44,
+          "tilt": -1.1,
+          "at": { "word": "Bas", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 5,
+          "from": 0,
+          "suffix": " DAYS",
+          "label": "REPORT DEADLINE",
+          "color": "red",
+          "size": 185,
+          "countDur": 0.6,
+          "x": 0.5,
+          "y": 570,
+          "at": { "word": "5", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Icon",
+          "overlay": true,
+          "kind": "check",
+          "x": 0.87,
+          "y": 445,
+          "size": 90,
+          "at": { "word": "bank", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 985,
+          "rows": [
+            { "icon": "check", "text": "Bank Ko Inform Karein", "status": "≤ 5 DAYS" },
+            { "icon": "check", "text": "Cyber Helpline / Portal", "status": "1930" }
+          ],
+          "at": { "word": "1930", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "DIAL 1930 NOW",
+          "color": "red",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -2.5,
+          "size": 52,
+          "at": { "word": "report", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "disclaimer-and-share",
+      "type": "refstyle",
+      "startWord": { "word": "sirf", "nth": 1 },
+      "caption": {
+        "text": "Har Link Click Karne Wale Ko Bhejo!",
+        "tone": "navy",
+        "tilt": 0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • NOT LEGAL ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 38,
+          "tilt": -0.9,
+          "at": { "word": "sirf", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "PieBar3D",
+          "x": 0.5,
+          "y": 625,
+          "data": [
+            { "label": "Apni Galti (85%)", "value": 85, "color": "orange" },
+            { "label": "Bank Fault (100%)", "value": 100, "color": "green" }
+          ],
+          "at": { "word": "education", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 450,
+          "size": 125,
+          "at": { "word": "link", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 990,
+          "rowGap": 125,
+          "rows": [
+            { "icon": "check", "text": "Sirf Education Purpose", "fill": "pblue", "color": "ink", "tilt": -0.6 },
+            { "icon": "check", "text": "Dost Ko Share Karein", "fill": "ppink", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "bhejo", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "poll-follow-cta",
+      "type": "refstyle",
+      "startWord": { "word": "1930", "nth": 2 },
+      "caption": {
+        "text": "1930 Save Kiya? Follow @techwith.genz!",
+        "tone": "green",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "POLL • 1930 SAVE KIYA?",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "1930", "nth": 2, "offset": -0.65 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.54,
+          "y": 545,
+          "rowGap": 125,
+          "rows": [
+            { "icon": "check", "text": "YES — Abhi Save Kiya!", "fill": "pgreen", "color": "ink", "tilt": -0.6 },
+            { "icon": "x", "text": "NO — Abhi Save Karunga", "fill": "ppink", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "save", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 875,
+          "switchAt": 40.9,
+          "at": { "word": "Agle", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            { "x": 0.78, "y": 1070, "t": 0 },
+            { "x": 0.54, "y": 875, "t": 1.1 }
+          ],
+          "clickAt": 40.9,
+          "at": { "word": "rule", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "@TECHWITH.GENZ",
+          "color": "green",
+          "x": 0.5,
+          "y": 1120,
+          "tilt": -2.0,
+          "size": 52,
+          "at": { "word": "follow", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

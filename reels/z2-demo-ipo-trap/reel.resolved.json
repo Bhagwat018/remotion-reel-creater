@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "slug": "z2-demo-ipo-trap",
+    "title": "IPO Apply Karne Se Pehle Yeh 3 Second Rule Check Karo!",
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "coverIntro": false,
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Bhai, kisi bhi IPO mein 15 hazaar rupaye lagane se pehle yeh teen second ka rule check karo! Number one, agar company ka profit badh raha hai par EBITDA margin gir raha hai, toh samajh jao munafa dab raha hai! Number two, agar 70 percent se zyada OFS hai aur net loss history hai, toh red flag hai! Isse us dost ko bhejo jo bina dekhe apply karta hai, aur follow karo techwith genz!"
+    },
+    "instagramCaption": "Kisi bhi IPO mein ₹15,000 lagane se pehle yeh 3-Second Rule check karo! ⚡📉\n\n1️⃣ Sales badh rahi hai par EBITDA Margin gir raha hai? Munafa dab raha hai!\n2️⃣ 70%+ OFS + Net Loss History = Bada Red Flag!\n\nIsse us dost ko bhejo jo bina dekhe IPO apply karta hai! 📩👇\nFollow @techwith.genz daily smart investing rules ke liye! 🔔\n\n#sharemarket #stockmarketindia #nifty50 #investing #ipo #iponews #stockanalysis #techwithgenz #viralreels #reelsindia #fintech #moneytips #wealth",
+    "voiceFile": "reels/z2-demo-ipo-trap/voice.mp3",
+    "wordsFile": "reels/z2-demo-ipo-trap/words.json",
+    "durationSec": 22.96
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Bhai",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹15,000 Lagane Se Pehle Check Karo!",
+        "tone": "ink",
+        "tilt": -1.2,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BHAI, RUKO! IPO ALERT",
+          "fill": "yellow",
+          "slot": "tag",
+          "size": 44,
+          "at": {
+            "word": "Bhai",
+            "offset": 0
+          },
+          "startSec": 0.2,
+          "endSec": 6.25
+        },
+        {
+          "type": "BigNumber",
+          "value": 15000,
+          "prefix": "₹",
+          "color": "red",
+          "size": 260,
+          "y": 640,
+          "label": "LAGANE WALE HO?",
+          "at": {
+            "word": "15",
+            "offset": 0
+          },
+          "startSec": 1.8,
+          "endSec": 6.25
+        },
+        {
+          "type": "CoinFlow",
+          "y": 860,
+          "coinSize": 130,
+          "at": {
+            "word": "hazaar",
+            "offset": 0
+          },
+          "startSec": 1.94,
+          "endSec": 6.25
+        },
+        {
+          "type": "Stamp",
+          "text": "3-SEC RULE",
+          "color": "red",
+          "x": 0.5,
+          "y": 960,
+          "tilt": -5,
+          "at": {
+            "word": "teen",
+            "offset": 0
+          },
+          "startSec": 4.1,
+          "endSec": 6.25
+        }
+      ],
+      "startSec": 0,
+      "endSec": 6.25
+    },
+    {
+      "id": "rule-margin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Number",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Rule #1: Margin 18.3% ➝ 9.4% Gir Raha Hai!",
+        "tone": "amber",
+        "tilt": 1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RULE #1 • MARGIN CHECK",
+          "fill": "yellow",
+          "slot": "tag",
+          "size": 48,
+          "at": {
+            "word": "Number",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.3,
+          "endSec": 11.8
+        },
+        {
+          "type": "MarginSqueezeCurveCard",
+          "title": "EBITDA MARGIN SQUEEZE",
+          "fromPct": 18.3,
+          "toPct": 9.4,
+          "slot": "hero",
+          "at": {
+            "word": "profit",
+            "offset": 0
+          },
+          "startSec": 7.7,
+          "endSec": 11.8
+        },
+        {
+          "type": "Stamp",
+          "text": "AADHA!",
+          "color": "red",
+          "x": 0.74,
+          "y": 925,
+          "tilt": -6,
+          "at": {
+            "word": "gir",
+            "offset": 0
+          },
+          "startSec": 10.1,
+          "endSec": 11.8
+        }
+      ],
+      "startSec": 6.25,
+      "endSec": 11.8
+    },
+    {
+      "id": "rule-redflag",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Number",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Rule #2: 70%+ OFS + Loss = Red Flag!",
+        "tone": "red",
+        "tilt": -1,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RULE #2 • PROMOTER EXIT",
+          "fill": "yellow",
+          "slot": "tag",
+          "size": 48,
+          "at": {
+            "word": "Number",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 12.5,
+          "endSec": 17.55
+        },
+        {
+          "type": "OfsSplitCard",
+          "title": "ISSUE KA SPLIT",
+          "ofsPct": 70,
+          "freshPct": 30,
+          "ofsValue": "70%+",
+          "freshValue": "30%",
+          "slot": "hero",
+          "at": {
+            "word": "70",
+            "offset": 0
+          },
+          "startSec": 13.5,
+          "endSec": 17.55
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.88,
+          "y": 430,
+          "size": 190,
+          "at": {
+            "word": "loss",
+            "offset": 0
+          },
+          "startSec": 15.8,
+          "endSec": 17.55
+        },
+        {
+          "type": "Stamp",
+          "text": "RED FLAG!",
+          "color": "red",
+          "x": 0.3,
+          "y": 925,
+          "tilt": 5,
+          "at": {
+            "word": "red",
+            "offset": 0
+          },
+          "startSec": 16.8,
+          "endSec": 17.55
+        }
+      ],
+      "startSec": 11.8,
+      "endSec": 17.55
+    },
+    {
+      "id": "send-cta",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Isse",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Send To Dost Jo Apply Karta Hai!",
+        "tone": "ink",
+        "tilt": 0.8,
+        "y": 1480
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SEND TO A FRIEND",
+          "fill": "yellow",
+          "slot": "tag",
+          "size": 48,
+          "at": {
+            "word": "Isse",
+            "offset": 0
+          },
+          "startSec": 17.6,
+          "endSec": 22.96
+        },
+        {
+          "type": "ChecklistCard",
+          "y": 640,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Margin Rising",
+              "status": "STRONG"
+            },
+            {
+              "icon": "x",
+              "text": "70%+ OFS + Loss",
+              "status": "AVOID"
+            }
+          ],
+          "at": {
+            "word": "dost",
+            "offset": 0
+          },
+          "startSec": 18.1,
+          "endSec": 22.96
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 940,
+          "at": {
+            "word": "follow",
+            "offset": -0.3
+          },
+          "startSec": 20.4,
+          "endSec": 22.96
+        }
+      ],
+      "startSec": 17.55,
+      "endSec": 22.96
+    }
+  ]
+}

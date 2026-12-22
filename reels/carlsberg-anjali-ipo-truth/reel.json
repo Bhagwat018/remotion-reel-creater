@@ -1,0 +1,751 @@
+{
+  "meta": {
+    "slug": "carlsberg-anjali-ipo-truth",
+    "topic": "Carlsberg India vs Anjali Labtech IPO Reality Check",
+    "title": "Carlsberg vs Anjali Labtech IPO: ₹15,000 Ka Asli Sach!",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "bgm": false,
+    "coverIntro": true,
+    "coverHeroTitle": "CARLSBERG vs\nANJALI IPO!",
+    "coverBadge": "₹15,000 LOT FACT CHECK",
+    "coverAlert": "100% OFS vs 84% FRESH",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": true,
+      "overlayOpacity": 0.44
+    },
+    "durationSec": 48.29,
+    "voiceFile": "reels/carlsberg-anjali-ipo-truth/voice.mp3",
+    "wordsFile": "reels/carlsberg-anjali-ipo-truth/words.json"
+  },
+  "voiceover": {
+    "text": "15 hazaar mein do bade IPOs khule hain! Viral GMP chhodo, pehle RHP ka asli sach dekho! Carlsberg ka 3,673 crore issue 100 percent OFS hai. Company ko expansion mein ek rupaya nahi milega. Par iska FY26 profit 535 crore zaroor raha. Wahin Anjali Labtech mein 925 crore fresh issue hai. Ye 84 percent paisa seedha expansion mein lagega. Anjali ka profit 201 crore aur 43 percent margin hai. Retail quota dono mein 35 percent hai. Par Carlsberg ka retail pool 3 guna bada hai. Ek purana brand hai, doosra tez growth business. Ye sirf educational hai, koi investment advice nahi. Ye checklist apne IPO wale dost ko bhejo! Beer ya Diamond, comment karo aur follow karo techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-viral-clip",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "15",
+        "nth": 1
+      },
+      "caption": {
+        "text": "15,000 mein 2 bade IPOs!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "IS VIDEO KA ASLI SACH KYA HAI?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.2,
+          "at": {
+            "word": "15",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "SceneVideo",
+          "src": "reels/carlsberg-anjali-ipo-truth/hook.mp4",
+          "badge": "VIRAL CLIP",
+          "x": 315,
+          "y": 710,
+          "width": 330,
+          "height": 520,
+          "tilt": -1.5,
+          "at": {
+            "word": "15",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "CARLSBERG: ₹14,875",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 765,
+          "y": 545,
+          "size": 30,
+          "tilt": 1.3,
+          "at": {
+            "word": "hazaar",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "ANJALI: ₹14,553",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 765,
+          "y": 725,
+          "size": 30,
+          "tilt": -1.1,
+          "at": {
+            "word": "do",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "FACT CHECK",
+          "color": "red",
+          "x": 765,
+          "y": 925,
+          "size": 48,
+          "tilt": -4,
+          "at": {
+            "word": "GMP",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "GMP CHHODO, RHP KA SACH DEKHO",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 1125,
+          "size": 34,
+          "tilt": 0.9,
+          "at": {
+            "word": "RHP",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ofs-check",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Carlsberg",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹3,673 Cr 100% OFS — Company ko ₹0!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CARLSBERG INDIA: ₹3,672.8 CR IPO",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1.2,
+          "at": {
+            "word": "Carlsberg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OfsSplitCard",
+          "title": "PROMOTER EXIT (100% OFS)",
+          "ofsPct": 100,
+          "freshPct": 0,
+          "ofsValue": "100%",
+          "freshValue": "0%",
+          "ofsLabel": "OFS: PROMOTER KE PAAS",
+          "freshLabel": "FRESH: ₹0 COMPANY KO",
+          "stripText": "EXPANSION KE LIYE ₹0 MILA",
+          "x": 540,
+          "y": 690,
+          "at": {
+            "word": "Carlsberg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "CLOSES: 21 DEC | 35 SHARES / LOT",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 1085,
+          "size": 34,
+          "tilt": 1.1,
+          "at": {
+            "word": "Company",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "₹0 FRESH",
+          "color": "red",
+          "x": 790,
+          "y": 945,
+          "size": 50,
+          "tilt": -5,
+          "overlay": true,
+          "at": {
+            "word": "nahi",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-profit-check",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Par",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Carlsberg FY26 Profit: ₹535 Cr!",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CARLSBERG FY26 FINANCIALS",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.1,
+          "at": {
+            "word": "Par",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "RHP DATA (FY26)",
+          "pods": [
+            {
+              "value": "₹8,709 Cr",
+              "label": "REVENUE",
+              "color": "navy",
+              "fill": "#CED8F2"
+            },
+            {
+              "value": "₹535 Cr",
+              "label": "NET PROFIT",
+              "color": "green",
+              "fill": "#C6E2C0"
+            },
+            {
+              "value": "₹404-425",
+              "label": "PRICE BAND",
+              "color": "ink",
+              "fill": "#FADF70"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "Par",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "TUBORG & CARLSBERG BRANDS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 965,
+          "size": 36,
+          "tilt": 1.2,
+          "at": {
+            "word": "535",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "PROFITABLE",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "size": 58,
+          "tilt": -3,
+          "at": {
+            "word": "zaroor",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "anjali-fresh-issue",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Wahin",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Anjali: ₹925 Cr (84%) Fresh Issue!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ANJALI LABTECH: ₹1,100 CR IPO",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "Wahin",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "PieBar3D",
+          "data": [
+            {
+              "label": "FRESH (₹925 Cr)",
+              "value": 84,
+              "color": "green"
+            },
+            {
+              "label": "OFS (₹175 Cr)",
+              "value": 16,
+              "color": "navy"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "Wahin",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "MPCVD DIAMOND TECH EXPANSION",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 965,
+          "size": 36,
+          "tilt": 1.1,
+          "at": {
+            "word": "84",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "84% FRESH",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "size": 58,
+          "tilt": 3,
+          "at": {
+            "word": "expansion",
+            "nth": 2,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "anjali-margin-check",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Anjali",
+        "nth": 2
+      },
+      "caption": {
+        "text": "FY26 Profit ₹201 Cr • 43% Margin!",
+        "tone": "navy",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ANJALI LABTECH FY26 NUMBERS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.1,
+          "at": {
+            "word": "Anjali",
+            "nth": 2,
+            "offset": 0
+          }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "GROWTH & MARGINS (FY26)",
+          "pods": [
+            {
+              "value": "₹616 Cr",
+              "label": "REVENUE",
+              "color": "navy",
+              "fill": "#CED8F2"
+            },
+            {
+              "value": "₹201 Cr",
+              "label": "FY26 PAT",
+              "color": "green",
+              "fill": "#C6E2C0"
+            },
+            {
+              "value": "42.9%",
+              "label": "EBITDA",
+              "color": "ink",
+              "fill": "#FADF70"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "Anjali",
+            "nth": 2,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "CLOSES: 22 DEC | ₹512-₹539 BAND",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 965,
+          "size": 34,
+          "tilt": 1.2,
+          "at": {
+            "word": "201",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SOURCE: RHP / NSE, DEC 2026",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 1135,
+          "size": 30,
+          "tilt": -0.9,
+          "at": {
+            "word": "margin",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "retail-pool-battle",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Retail",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Carlsberg Retail Pool 3.3x Bada!",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RETAIL QUOTA: 35% IN BOTH",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.1,
+          "at": {
+            "word": "Retail",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "ANJALI POOL",
+          "leftValue": "₹385 Cr",
+          "rightLabel": "CARLSBERG",
+          "rightValue": "₹1,285 Cr",
+          "multiplierLabel": "3.3x POOL",
+          "leftColor": "navy",
+          "rightColor": "green",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Retail",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "8.64L LOTS VS 2.65L LOTS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 985,
+          "size": 34,
+          "tilt": 1.1,
+          "at": {
+            "word": "pool",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "3.3X BIGGER",
+          "color": "navy",
+          "x": 540,
+          "y": 1145,
+          "size": 54,
+          "tilt": -3,
+          "at": {
+            "word": "3",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "payoff-and-disclaimer",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Ek",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Brand Scale vs Fast Growth!",
+        "tone": "ink",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DONO IPOs KA CLEAR FARK",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.1,
+          "at": {
+            "word": "Ek",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Carlsberg: 100% OFS",
+              "status": "₹535 Cr PAT"
+            },
+            {
+              "icon": "check",
+              "text": "Anjali: 84% Fresh",
+              "status": "₹201 Cr PAT"
+            }
+          ],
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "Ek",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "GMP UNOFFICIAL HAI, KOI GUARANTEE NAHI",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 975,
+          "size": 33,
+          "tilt": 1.1,
+          "at": {
+            "word": "educational",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SIRF EDUCATIONAL. SEBI ADVISER NAHI.",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 1135,
+          "size": 30,
+          "tilt": -0.8,
+          "at": {
+            "word": "advice",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "send-and-cta",
+      "type": "refstyle",
+      "brollVideo": "reels/carlsberg-anjali-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "checklist",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Beer ya Diamond? Comment Karo!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "YE CHECKLIST APNE DOST KO BHEJO",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 36,
+          "tilt": -1.2,
+          "at": {
+            "word": "checklist",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Carlsberg (Closes 21 Dec)",
+              "status": "BEER"
+            },
+            {
+              "icon": "check",
+              "text": "Anjali (Closes 22 Dec)",
+              "status": "DIAMOND"
+            }
+          ],
+          "x": 540,
+          "y": 645,
+          "at": {
+            "word": "checklist",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SOURCE: RHP / NSE | EDUCATIONAL ONLY",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 945,
+          "size": 30,
+          "tilt": 1,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 1130,
+          "switchAt": 47.4,
+          "at": {
+            "word": "comment",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.68,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.59,
+              "t": 0.7
+            }
+          ],
+          "clickAt": 47.4,
+          "at": {
+            "word": "comment",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  ]
+}

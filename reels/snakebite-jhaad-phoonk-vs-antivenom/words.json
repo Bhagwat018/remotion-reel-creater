@@ -1,0 +1,607 @@
+[
+  {
+    "word": "Jhaad",
+    "startSec": 0,
+    "endSec": 0.31
+  },
+  {
+    "word": "phoonk",
+    "startSec": 0.31,
+    "endSec": 0.69
+  },
+  {
+    "word": "se",
+    "startSec": 0.69,
+    "endSec": 0.82
+  },
+  {
+    "word": "saanp",
+    "startSec": 0.82,
+    "endSec": 1.13
+  },
+  {
+    "word": "kaatne",
+    "startSec": 1.13,
+    "endSec": 1.51
+  },
+  {
+    "word": "par",
+    "startSec": 1.51,
+    "endSec": 1.7
+  },
+  {
+    "word": "jaan",
+    "startSec": 1.7,
+    "endSec": 1.95
+  },
+  {
+    "word": "bachti",
+    "startSec": 1.95,
+    "endSec": 2.32
+  },
+  {
+    "word": "hai?",
+    "startSec": 2.32,
+    "endSec": 2.51
+  },
+  {
+    "word": "Duniya",
+    "startSec": 2.73,
+    "endSec": 3.13
+  },
+  {
+    "word": "ki",
+    "startSec": 3.13,
+    "endSec": 3.26
+  },
+  {
+    "word": "aadhi",
+    "startSec": 3.26,
+    "endSec": 3.59
+  },
+  {
+    "word": "snakebite",
+    "startSec": 3.59,
+    "endSec": 4.18
+  },
+  {
+    "word": "maut",
+    "startSec": 4.18,
+    "endSec": 4.44
+  },
+  {
+    "word": "India",
+    "startSec": 4.44,
+    "endSec": 4.77
+  },
+  {
+    "word": "mein",
+    "startSec": 4.77,
+    "endSec": 5.04
+  },
+  {
+    "word": "hoti",
+    "startSec": 5.04,
+    "endSec": 5.3
+  },
+  {
+    "word": "hain.",
+    "startSec": 5.3,
+    "endSec": 5.56
+  },
+  {
+    "word": "Har",
+    "startSec": 5.78,
+    "endSec": 5.98
+  },
+  {
+    "word": "saal",
+    "startSec": 5.98,
+    "endSec": 6.25
+  },
+  {
+    "word": "kareeb",
+    "startSec": 6.25,
+    "endSec": 6.66
+  },
+  {
+    "word": "58",
+    "startSec": 6.66,
+    "endSec": 6.8
+  },
+  {
+    "word": "hazaar",
+    "startSec": 6.8,
+    "endSec": 7.2
+  },
+  {
+    "word": "log",
+    "startSec": 7.2,
+    "endSec": 7.41
+  },
+  {
+    "word": "jaan",
+    "startSec": 7.41,
+    "endSec": 7.68
+  },
+  {
+    "word": "gawaate",
+    "startSec": 7.68,
+    "endSec": 8.15
+  },
+  {
+    "word": "hain.",
+    "startSec": 8.15,
+    "endSec": 8.43
+  },
+  {
+    "word": "India",
+    "startSec": 8.65,
+    "endSec": 8.98
+  },
+  {
+    "word": "mein",
+    "startSec": 8.98,
+    "endSec": 9.24
+  },
+  {
+    "word": "300",
+    "startSec": 9.24,
+    "endSec": 9.44
+  },
+  {
+    "word": "mein",
+    "startSec": 9.44,
+    "endSec": 9.7
+  },
+  {
+    "word": "sirf",
+    "startSec": 9.7,
+    "endSec": 9.96
+  },
+  {
+    "word": "60",
+    "startSec": 9.96,
+    "endSec": 10.1
+  },
+  {
+    "word": "saanp",
+    "startSec": 10.1,
+    "endSec": 10.42
+  },
+  {
+    "word": "zehreele",
+    "startSec": 10.42,
+    "endSec": 10.95
+  },
+  {
+    "word": "hain.",
+    "startSec": 10.95,
+    "endSec": 11.21
+  },
+  {
+    "word": "Zehreele",
+    "startSec": 11.43,
+    "endSec": 11.96
+  },
+  {
+    "word": "saanp",
+    "startSec": 11.96,
+    "endSec": 12.29
+  },
+  {
+    "word": "bhi",
+    "startSec": 12.29,
+    "endSec": 12.48
+  },
+  {
+    "word": "kai",
+    "startSec": 12.48,
+    "endSec": 12.68
+  },
+  {
+    "word": "baar",
+    "startSec": 12.68,
+    "endSec": 12.94
+  },
+  {
+    "word": "dry",
+    "startSec": 12.94,
+    "endSec": 13.14
+  },
+  {
+    "word": "bite",
+    "startSec": 13.14,
+    "endSec": 13.4
+  },
+  {
+    "word": "karte",
+    "startSec": 13.4,
+    "endSec": 13.73
+  },
+  {
+    "word": "hain.",
+    "startSec": 13.73,
+    "endSec": 14
+  },
+  {
+    "word": "Bina",
+    "startSec": 14.22,
+    "endSec": 14.52
+  },
+  {
+    "word": "zeher",
+    "startSec": 14.52,
+    "endSec": 14.89
+  },
+  {
+    "word": "patient",
+    "startSec": 14.89,
+    "endSec": 15.42
+  },
+  {
+    "word": "khud",
+    "startSec": 15.42,
+    "endSec": 15.72
+  },
+  {
+    "word": "bachta,",
+    "startSec": 15.72,
+    "endSec": 16.17
+  },
+  {
+    "word": "jhaad",
+    "startSec": 16.17,
+    "endSec": 16.54
+  },
+  {
+    "word": "phoonk",
+    "startSec": 16.54,
+    "endSec": 16.99
+  },
+  {
+    "word": "se",
+    "startSec": 16.99,
+    "endSec": 17.14
+  },
+  {
+    "word": "nahi.",
+    "startSec": 17.14,
+    "endSec": 17.44
+  },
+  {
+    "word": "Chhupa",
+    "startSec": 17.66,
+    "endSec": 18.1
+  },
+  {
+    "word": "khatra",
+    "startSec": 18.1,
+    "endSec": 18.53
+  },
+  {
+    "word": "krait",
+    "startSec": 18.53,
+    "endSec": 18.9
+  },
+  {
+    "word": "raat",
+    "startSec": 18.9,
+    "endSec": 19.19
+  },
+  {
+    "word": "mein",
+    "startSec": 19.19,
+    "endSec": 19.48
+  },
+  {
+    "word": "bina",
+    "startSec": 19.48,
+    "endSec": 19.77
+  },
+  {
+    "word": "dard",
+    "startSec": 19.77,
+    "endSec": 20.06
+  },
+  {
+    "word": "kaatta",
+    "startSec": 20.06,
+    "endSec": 20.5
+  },
+  {
+    "word": "hai.",
+    "startSec": 20.5,
+    "endSec": 20.72
+  },
+  {
+    "word": "2",
+    "startSec": 20.94,
+    "endSec": 21.09
+  },
+  {
+    "word": "se",
+    "startSec": 21.09,
+    "endSec": 21.23
+  },
+  {
+    "word": "6",
+    "startSec": 21.23,
+    "endSec": 21.38
+  },
+  {
+    "word": "ghante",
+    "startSec": 21.38,
+    "endSec": 21.82
+  },
+  {
+    "word": "mein",
+    "startSec": 21.82,
+    "endSec": 22.11
+  },
+  {
+    "word": "iska",
+    "startSec": 22.11,
+    "endSec": 22.41
+  },
+  {
+    "word": "zeher",
+    "startSec": 22.41,
+    "endSec": 22.77
+  },
+  {
+    "word": "saans",
+    "startSec": 22.77,
+    "endSec": 23.14
+  },
+  {
+    "word": "rok",
+    "startSec": 23.14,
+    "endSec": 23.36
+  },
+  {
+    "word": "deta.",
+    "startSec": 23.36,
+    "endSec": 23.65
+  },
+  {
+    "word": "40",
+    "startSec": 23.87,
+    "endSec": 24.02
+  },
+  {
+    "word": "percent",
+    "startSec": 24.02,
+    "endSec": 24.52
+  },
+  {
+    "word": "log",
+    "startSec": 24.52,
+    "endSec": 24.74
+  },
+  {
+    "word": "tantrik",
+    "startSec": 24.74,
+    "endSec": 25.25
+  },
+  {
+    "word": "ke",
+    "startSec": 25.25,
+    "endSec": 25.39
+  },
+  {
+    "word": "paas",
+    "startSec": 25.39,
+    "endSec": 25.68
+  },
+  {
+    "word": "golden",
+    "startSec": 25.68,
+    "endSec": 26.12
+  },
+  {
+    "word": "hour",
+    "startSec": 26.12,
+    "endSec": 26.41
+  },
+  {
+    "word": "khote.",
+    "startSec": 26.41,
+    "endSec": 26.77
+  },
+  {
+    "word": "Asli",
+    "startSec": 26.99,
+    "endSec": 27.2
+  },
+  {
+    "word": "ilaj",
+    "startSec": 27.2,
+    "endSec": 27.42
+  },
+  {
+    "word": "sirf",
+    "startSec": 27.42,
+    "endSec": 27.63
+  },
+  {
+    "word": "antivenom",
+    "startSec": 27.63,
+    "endSec": 28.12
+  },
+  {
+    "word": "hai",
+    "startSec": 28.12,
+    "endSec": 28.28
+  },
+  {
+    "word": "jo",
+    "startSec": 28.28,
+    "endSec": 28.38
+  },
+  {
+    "word": "hospital",
+    "startSec": 28.38,
+    "endSec": 28.81
+  },
+  {
+    "word": "mein",
+    "startSec": 28.81,
+    "endSec": 29.03
+  },
+  {
+    "word": "milta.",
+    "startSec": 29.03,
+    "endSec": 29.29
+  },
+  {
+    "word": "Ye",
+    "startSec": 29.51,
+    "endSec": 29.67
+  },
+  {
+    "word": "us",
+    "startSec": 29.67,
+    "endSec": 29.83
+  },
+  {
+    "word": "dost",
+    "startSec": 29.83,
+    "endSec": 30.14
+  },
+  {
+    "word": "ko",
+    "startSec": 30.14,
+    "endSec": 30.3
+  },
+  {
+    "word": "bhejo",
+    "startSec": 30.3,
+    "endSec": 30.69
+  },
+  {
+    "word": "jo",
+    "startSec": 30.69,
+    "endSec": 30.85
+  },
+  {
+    "word": "jhaad",
+    "startSec": 30.85,
+    "endSec": 31.24
+  },
+  {
+    "word": "phoonk",
+    "startSec": 31.24,
+    "endSec": 31.72
+  },
+  {
+    "word": "maanta",
+    "startSec": 31.72,
+    "endSec": 32.19
+  },
+  {
+    "word": "hai!",
+    "startSec": 32.19,
+    "endSec": 32.43
+  },
+  {
+    "word": "Ye",
+    "startSec": 32.65,
+    "endSec": 32.77
+  },
+  {
+    "word": "sirf",
+    "startSec": 32.77,
+    "endSec": 33.02
+  },
+  {
+    "word": "health",
+    "startSec": 33.02,
+    "endSec": 33.39
+  },
+  {
+    "word": "jaankari",
+    "startSec": 33.39,
+    "endSec": 33.89
+  },
+  {
+    "word": "hai,",
+    "startSec": 33.89,
+    "endSec": 34.08
+  },
+  {
+    "word": "emergency",
+    "startSec": 34.08,
+    "endSec": 34.63
+  },
+  {
+    "word": "mein",
+    "startSec": 34.63,
+    "endSec": 34.88
+  },
+  {
+    "word": "turant",
+    "startSec": 34.88,
+    "endSec": 35.25
+  },
+  {
+    "word": "hospital",
+    "startSec": 35.25,
+    "endSec": 35.75
+  },
+  {
+    "word": "jaayein.",
+    "startSec": 35.75,
+    "endSec": 36.18
+  },
+  {
+    "word": "Jhaad",
+    "startSec": 36.4,
+    "endSec": 36.74
+  },
+  {
+    "word": "phoonk",
+    "startSec": 36.74,
+    "endSec": 37.15
+  },
+  {
+    "word": "ya",
+    "startSec": 37.15,
+    "endSec": 37.29
+  },
+  {
+    "word": "antivenom?",
+    "startSec": 37.29,
+    "endSec": 37.91
+  },
+  {
+    "word": "Comment",
+    "startSec": 38.13,
+    "endSec": 38.54
+  },
+  {
+    "word": "karke",
+    "startSec": 38.54,
+    "endSec": 38.83
+  },
+  {
+    "word": "follow",
+    "startSec": 38.83,
+    "endSec": 39.18
+  },
+  {
+    "word": "kijiye",
+    "startSec": 39.18,
+    "endSec": 39.53
+  },
+  {
+    "word": "techwith",
+    "startSec": 39.53,
+    "endSec": 40
+  },
+  {
+    "word": "genz!",
+    "startSec": 40,
+    "endSec": 40.23
+  }
+]

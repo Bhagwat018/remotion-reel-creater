@@ -1,0 +1,81 @@
+{
+  "slug": "dec-7-ipo-reality",
+  "genre": "Stock Market & IPO Reality Check Explainer",
+  "tone": "Urgent, Curious, Fact-First, Neutral Educational",
+  "emotionCurve": "shock_paradox -> calendar_scale -> contrast_tension -> hype_vs_zero -> today_surprise -> midpoint_downsize -> sme_comparison -> payoff_clarity -> aha_valuation -> share_and_debate",
+  "coreMessage": "Across the 7 December Week-1 IPOs, massive subscription did not guarantee listing pops: 218x Matangi Rubber listed flat at 0% due to rich valuation while 100% fresh-issue Monomark Engineering surged 24% on Dec 9 and undersubscribed Swara Baby downsized from Rs 800 Cr.",
+  "openQuestion": "218 guna bhara IPO bina kamai kyun khula?",
+  "ahaMoment": {
+    "timestampSec": 33.3,
+    "frame": 999,
+    "word": "isliye",
+    "reason": "Explains the hook paradox: Matangi Rubber's full valuation left zero room for listing pop despite 218x subscription, while Monomark's 100% fresh issue jumped 24%."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Indian IPO and stock market performance claims require strict SEBI-safe educational framing, verified primary/exchange sources, and an explicit non-advice disclaimer."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Roman Hinglish",
+    "headingFont": "Montserrat (700, 800)",
+    "bodyFont": "Poppins (500, 600, 700)"
+  },
+  "entities": [
+    { "name": "Matangi Rubber Ltd", "visualIdentity": "Indigo-vermilion rubber tyre ring badge with 218x gauge and 0% NSE flatline" },
+    { "name": "Foodlink F&B Holdings", "visualIdentity": "Saffron hospitality cloche emblem with +0.52% micro-gain bar" },
+    { "name": "Monomark Engineering", "visualIdentity": "Jade industrial gear & blueprint card with 100% fresh vault & +24% surge tower" },
+    { "name": "Swara Baby Products", "visualIdentity": "Coral-indigo hygiene shield with Rs 800 Cr -> Rs 631.7 Cr scissor slash & 0.70x tank" },
+    { "name": "A J Packaging (SME)", "visualIdentity": "Amber metal container vector with +11.1% SME gain meter" },
+    { "name": "Integris Medtech", "visualIdentity": "Cobalt ECG heartbeat card with Dec 9 allotment tracker" },
+    { "name": "Vishwas Refoils (SME)", "visualIdentity": "Golden droplet-leaf emblem with Dec 10 listing countdown" },
+    { "name": "Tech With GenZ", "visualIdentity": "High-contrast indigo CTA pill with cursor tap and loop ring" }
+  ],
+  "numbers": [
+    { "value": "218x", "meaning": "Matangi Rubber total subscription (218.26x)" },
+    { "value": "0%", "meaning": "Matangi Rubber NSE listing change (flat at Rs 172)" },
+    { "value": "7", "meaning": "December Week-1 IPOs reviewed" },
+    { "value": "0.5%", "meaning": "Foodlink F&B listing change (+0.52%, Rs 192 vs Rs 191)" },
+    { "value": "9 Dec", "meaning": "Today's listing date for Monomark & Swara Baby, allotment for Integris" },
+    { "value": "24%", "meaning": "Monomark Engineering BSE listing gain (Rs 80.60 vs Rs 65)" },
+    { "value": "800 Cr", "meaning": "Swara Baby planned RHP size before 21% cut to Rs 631.71 Cr" },
+    { "value": "11%", "meaning": "A J Packaging SME listing gain (+11.11%, Rs 200 vs Rs 180)" }
+  ],
+  "actionsAndStates": [
+    "khula (listed/opened)",
+    "bhara (oversubscribed)",
+    "badha (gained)",
+    "ghata (downsized)",
+    "allotment aaj (Dec 9 status)",
+    "kal khulega (Dec 10 listing)",
+    "ruki (growth stalled)",
+    "bhejo (forward to friend)",
+    "follow (CTA tap)"
+  ],
+  "relationships": [
+    "218x Demand -> 0% Listing (paradox drop)",
+    "100% Fresh Issue Monomark (+24%) vs Full-Priced Matangi (0%) (cause->effect)",
+    "Rs 800 Cr Planned -> Rs 631.71 Cr Downsized (before/after slash)",
+    "7 IPOs Scoreboard across Mainboard & SME (grid comparison)"
+  ],
+  "beats": [
+    { "shot": 1, "startFrame": 0, "endFrame": 96, "idea": "Hook: 218x subscribed IPO opened without profit" },
+    { "shot": 2, "startFrame": 96, "endFrame": 180, "idea": "7 IPOs arrived in December Week 1" },
+    { "shot": 3, "startFrame": 180, "endFrame": 225, "idea": "Every IPO delivered a very different result" },
+    { "shot": 4, "startFrame": 225, "endFrame": 288, "idea": "Matangi Rubber subscribed 218x" },
+    { "shot": 5, "startFrame": 288, "endFrame": 336, "idea": "Still opened flat at 0% on NSE" },
+    { "shot": 6, "startFrame": 336, "endFrame": 405, "idea": "Foodlink gained only 0.5%" },
+    { "shot": 7, "startFrame": 405, "endFrame": 482, "idea": "Today Dec 9 Monomark Engineering listed" },
+    { "shot": 8, "startFrame": 482, "endFrame": 558, "idea": "100% fresh issue jumped 24%" },
+    { "shot": 9, "startFrame": 558, "endFrame": 636, "idea": "Midpoint Twist: Swara Baby Rs 800 Cr size cut" },
+    { "shot": 10, "startFrame": 636, "endFrame": 691, "idea": "0.70x weak demand led to near-flat opening" },
+    { "shot": 11, "startFrame": 691, "endFrame": 780, "idea": "SME IPO AJ Packaging climbed 11%" },
+    { "shot": 12, "startFrame": 780, "endFrame": 834, "idea": "Integris Medtech allotment is today Dec 9" },
+    { "shot": 13, "startFrame": 834, "endFrame": 885, "idea": "Vishwas Refoils lists tomorrow Dec 10" },
+    { "shot": 14, "startFrame": 885, "endFrame": 957, "idea": "Payoff: Crowd hype alone does not create listing profit" },
+    { "shot": 15, "startFrame": 957, "endFrame": 1047, "idea": "AHA Climax: Matangi was already priced full, stalling gains" },
+    { "shot": 16, "startFrame": 1047, "endFrame": 1131, "idea": "Forward to friend who tracks IPOs" },
+    { "shot": 17, "startFrame": 1131, "endFrame": 1182, "idea": "Educational disclaimer and verified sources" },
+    { "shot": 18, "startFrame": 1182, "endFrame": 1230, "idea": "Open poll: Which company looks strongest to you?" },
+    { "shot": 19, "startFrame": 1230, "endFrame": 1327, "idea": "Comment & Follow Tech With GenZ + Loop to f0" }
+  ]
+}

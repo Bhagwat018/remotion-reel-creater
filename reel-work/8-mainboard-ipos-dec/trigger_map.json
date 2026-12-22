@@ -1,0 +1,18 @@
+[
+  { "keyword": "8", "triggerFrame": 6, "component": "BigEightCounter", "enterAnim": "springPop", "idleAnim": "float", "sfx": "pop" },
+  { "keyword": "7", "triggerFrame": 84, "component": "CalendarStripDec", "enterAnim": "slideUp", "idleAnim": "pulse", "sfx": "whoosh" },
+  { "keyword": "Gujarat", "triggerFrame": 182, "component": "GujaratVictoryCard", "enterAnim": "slideLeft", "idleAnim": "float", "sfx": "pop" },
+  { "keyword": "Milestone", "triggerFrame": 218, "component": "MilestoneGearsCard", "enterAnim": "slideRight", "idleAnim": "spinGear", "sfx": "pop" },
+  { "keyword": "Mehta", "triggerFrame": 272, "component": "MehtaHitechCard", "enterAnim": "springPop", "idleAnim": "float", "sfx": "pop" },
+  { "keyword": "Veritas", "triggerFrame": 308, "component": "VeritasFinanceCard", "enterAnim": "slideUp", "idleAnim": "pulse", "sfx": "pop" },
+  { "keyword": "InCred", "triggerFrame": 356, "component": "InCredCard", "enterAnim": "slideLeft", "idleAnim": "float", "sfx": "pop" },
+  { "keyword": "Fibe", "triggerFrame": 388, "component": "FibeCard", "enterAnim": "slideRight", "idleAnim": "float", "sfx": "pop" },
+  { "keyword": "Lalbaba", "triggerFrame": 452, "component": "LalbabaCard", "enterAnim": "slideLeft", "idleAnim": "float", "sfx": "whoosh" },
+  { "keyword": "OYO", "triggerFrame": 506, "component": "OyoSpotlightHero", "enterAnim": "zoomPunch", "idleAnim": "pulseRing", "sfx": "thud" },
+  { "keyword": "3,350", "triggerFrame": 565, "component": "OyoCroreCounter", "enterAnim": "countUp", "idleAnim": "shimmer", "sfx": "ding" },
+  { "keyword": "12", "triggerFrame": 675, "component": "PriceBandTag12_13", "enterAnim": "stampSlam", "idleAnim": "sparkle", "sfx": "ding" },
+  { "keyword": "chhoti", "triggerFrame": 755, "component": "SmallPriceBigBrandScale", "enterAnim": "springPop", "idleAnim": "tilt", "sfx": "pop" },
+  { "keyword": "dost", "triggerFrame": 858, "component": "SharePaperPlane", "enterAnim": "flyIn", "idleAnim": "bob", "sfx": "whoosh" },
+  { "keyword": "salah", "triggerFrame": 1005, "component": "DisclaimerShield", "enterAnim": "springPop", "idleAnim": "pulse", "sfx": "pop" },
+  { "keyword": "follow", "triggerFrame": 1120, "component": "FollowTechWithGenz", "enterAnim": "springPop", "idleAnim": "pulse", "sfx": "ding" }
+]

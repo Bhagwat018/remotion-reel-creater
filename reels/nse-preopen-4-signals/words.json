@@ -1,0 +1,552 @@
+[
+  {
+    "word": "9:15",
+    "startSec": 0.1,
+    "endSec": 0.7
+  },
+  {
+    "word": "se",
+    "startSec": 0.7,
+    "endSec": 0.8
+  },
+  {
+    "word": "pehle",
+    "startSec": 0.8,
+    "endSec": 1
+  },
+  {
+    "word": "smart",
+    "startSec": 1,
+    "endSec": 1.4
+  },
+  {
+    "word": "traders",
+    "startSec": 1.4,
+    "endSec": 1.8
+  },
+  {
+    "word": "kya",
+    "startSec": 1.8,
+    "endSec": 2.2
+  },
+  {
+    "word": "dekhte",
+    "startSec": 2.2,
+    "endSec": 2.5
+  },
+  {
+    "word": "hain?",
+    "startSec": 2.5,
+    "endSec": 2.7
+  },
+  {
+    "word": "NSE",
+    "startSec": 2.8,
+    "endSec": 3.2
+  },
+  {
+    "word": "subah",
+    "startSec": 3.2,
+    "endSec": 3.4
+  },
+  {
+    "word": "9:00",
+    "startSec": 3.4,
+    "endSec": 3.7
+  },
+  {
+    "word": "se",
+    "startSec": 3.7,
+    "endSec": 3.9
+  },
+  {
+    "word": "9:15",
+    "startSec": 3.9,
+    "endSec": 4.4
+  },
+  {
+    "word": "pre-open",
+    "startSec": 4.5,
+    "endSec": 5
+  },
+  {
+    "word": "chalata",
+    "startSec": 5,
+    "endSec": 5.4
+  },
+  {
+    "word": "hai.",
+    "startSec": 5.4,
+    "endSec": 5.6
+  },
+  {
+    "word": "Is",
+    "startSec": 5.6,
+    "endSec": 5.9
+  },
+  {
+    "word": "15",
+    "startSec": 5.9,
+    "endSec": 6.2
+  },
+  {
+    "word": "minute",
+    "startSec": 6.2,
+    "endSec": 6.5
+  },
+  {
+    "word": "mein",
+    "startSec": 6.5,
+    "endSec": 6.6
+  },
+  {
+    "word": "ye",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "4",
+    "startSec": 6.8,
+    "endSec": 7.1
+  },
+  {
+    "word": "signals",
+    "startSec": 7.1,
+    "endSec": 7.6
+  },
+  {
+    "word": "dekhiye.",
+    "startSec": 7.6,
+    "endSec": 8
+  },
+  {
+    "word": "Pehla,",
+    "startSec": 8.2,
+    "endSec": 8.7
+  },
+  {
+    "word": "Nasdaq",
+    "startSec": 8.8,
+    "endSec": 9.3
+  },
+  {
+    "word": "aur",
+    "startSec": 9.3,
+    "endSec": 9.4
+  },
+  {
+    "word": "Dow",
+    "startSec": 9.4,
+    "endSec": 9.6
+  },
+  {
+    "word": "Jones",
+    "startSec": 9.6,
+    "endSec": 9.9
+  },
+  {
+    "word": "dekhiye.",
+    "startSec": 9.9,
+    "endSec": 10.3
+  },
+  {
+    "word": "Ye",
+    "startSec": 10.4,
+    "endSec": 10.6
+  },
+  {
+    "word": "raat",
+    "startSec": 10.6,
+    "endSec": 10.9
+  },
+  {
+    "word": "bhar",
+    "startSec": 10.9,
+    "endSec": 11
+  },
+  {
+    "word": "ka",
+    "startSec": 11,
+    "endSec": 11.2
+  },
+  {
+    "word": "global",
+    "startSec": 11.2,
+    "endSec": 11.5
+  },
+  {
+    "word": "mood",
+    "startSec": 11.5,
+    "endSec": 11.7
+  },
+  {
+    "word": "batate",
+    "startSec": 11.7,
+    "endSec": 12
+  },
+  {
+    "word": "hain.",
+    "startSec": 12,
+    "endSec": 12.1
+  },
+  {
+    "word": "Doosra,",
+    "startSec": 12.4,
+    "endSec": 12.9
+  },
+  {
+    "word": "SGX",
+    "startSec": 13,
+    "endSec": 13.6
+  },
+  {
+    "word": "Nifty",
+    "startSec": 13.6,
+    "endSec": 13.9
+  },
+  {
+    "word": "ab",
+    "startSec": 13.9,
+    "endSec": 14.1
+  },
+  {
+    "word": "GIFT",
+    "startSec": 14.1,
+    "endSec": 14.3
+  },
+  {
+    "word": "Nifty",
+    "startSec": 14.3,
+    "endSec": 14.6
+  },
+  {
+    "word": "hai.",
+    "startSec": 14.6,
+    "endSec": 14.8
+  },
+  {
+    "word": "2023",
+    "startSec": 14.9,
+    "endSec": 15.5
+  },
+  {
+    "word": "se",
+    "startSec": 15.5,
+    "endSec": 15.7
+  },
+  {
+    "word": "ye",
+    "startSec": 15.7,
+    "endSec": 15.8
+  },
+  {
+    "word": "Gujarat",
+    "startSec": 15.8,
+    "endSec": 16.2
+  },
+  {
+    "word": "se",
+    "startSec": 16.2,
+    "endSec": 16.4
+  },
+  {
+    "word": "opening",
+    "startSec": 16.4,
+    "endSec": 16.7
+  },
+  {
+    "word": "sanket",
+    "startSec": 16.7,
+    "endSec": 17
+  },
+  {
+    "word": "deta",
+    "startSec": 17,
+    "endSec": 17.3
+  },
+  {
+    "word": "hai.",
+    "startSec": 17.3,
+    "endSec": 17.4
+  },
+  {
+    "word": "Teesra,",
+    "startSec": 17.8,
+    "endSec": 18.2
+  },
+  {
+    "word": "India",
+    "startSec": 18.4,
+    "endSec": 18.7
+  },
+  {
+    "word": "VIX",
+    "startSec": 18.7,
+    "endSec": 19
+  },
+  {
+    "word": "bazaar",
+    "startSec": 19,
+    "endSec": 19.4
+  },
+  {
+    "word": "ka",
+    "startSec": 19.4,
+    "endSec": 19.5
+  },
+  {
+    "word": "darr",
+    "startSec": 19.5,
+    "endSec": 19.7
+  },
+  {
+    "word": "naapta",
+    "startSec": 19.7,
+    "endSec": 20.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 20.1,
+    "endSec": 20.4
+  },
+  {
+    "word": "15",
+    "startSec": 20.4,
+    "endSec": 20.7
+  },
+  {
+    "word": "ke",
+    "startSec": 20.7,
+    "endSec": 20.8
+  },
+  {
+    "word": "upar",
+    "startSec": 20.8,
+    "endSec": 21
+  },
+  {
+    "word": "matlab",
+    "startSec": 21,
+    "endSec": 21.3
+  },
+  {
+    "word": "badi",
+    "startSec": 21.3,
+    "endSec": 21.6
+  },
+  {
+    "word": "halchal,",
+    "startSec": 21.6,
+    "endSec": 22
+  },
+  {
+    "word": "disha",
+    "startSec": 22.1,
+    "endSec": 22.5
+  },
+  {
+    "word": "nahi.",
+    "startSec": 22.5,
+    "endSec": 22.8
+  },
+  {
+    "word": "Chautha,",
+    "startSec": 23.2,
+    "endSec": 23.6
+  },
+  {
+    "word": "NSE",
+    "startSec": 23.6,
+    "endSec": 24
+  },
+  {
+    "word": "par",
+    "startSec": 24,
+    "endSec": 24.2
+  },
+  {
+    "word": "badhte",
+    "startSec": 24.2,
+    "endSec": 24.5
+  },
+  {
+    "word": "girte",
+    "startSec": 24.5,
+    "endSec": 24.7
+  },
+  {
+    "word": "shares",
+    "startSec": 24.7,
+    "endSec": 25.1
+  },
+  {
+    "word": "giniye.",
+    "startSec": 25.1,
+    "endSec": 25.4
+  },
+  {
+    "word": "Zyada",
+    "startSec": 25.7,
+    "endSec": 26.1
+  },
+  {
+    "word": "shares",
+    "startSec": 26.1,
+    "endSec": 26.4
+  },
+  {
+    "word": "badhein",
+    "startSec": 26.4,
+    "endSec": 26.6
+  },
+  {
+    "word": "toh",
+    "startSec": 26.6,
+    "endSec": 26.8
+  },
+  {
+    "word": "tezi",
+    "startSec": 26.8,
+    "endSec": 27.2
+  },
+  {
+    "word": "asli",
+    "startSec": 27.2,
+    "endSec": 27.5
+  },
+  {
+    "word": "hoti",
+    "startSec": 27.5,
+    "endSec": 27.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 27.8,
+    "endSec": 28
+  },
+  {
+    "word": "Ye",
+    "startSec": 28,
+    "endSec": 28.2
+  },
+  {
+    "word": "us",
+    "startSec": 28.2,
+    "endSec": 28.4
+  },
+  {
+    "word": "dost",
+    "startSec": 28.4,
+    "endSec": 28.6
+  },
+  {
+    "word": "ko",
+    "startSec": 28.6,
+    "endSec": 28.7
+  },
+  {
+    "word": "bhejiye",
+    "startSec": 28.7,
+    "endSec": 29
+  },
+  {
+    "word": "jo",
+    "startSec": 29,
+    "endSec": 29.1
+  },
+  {
+    "word": "9:15",
+    "startSec": 29.1,
+    "endSec": 29.6
+  },
+  {
+    "word": "dekhta",
+    "startSec": 29.6,
+    "endSec": 29.9
+  },
+  {
+    "word": "hai.",
+    "startSec": 29.9,
+    "endSec": 30.1
+  },
+  {
+    "word": "Ye",
+    "startSec": 30.1,
+    "endSec": 30.4
+  },
+  {
+    "word": "sirf",
+    "startSec": 30.4,
+    "endSec": 30.6
+  },
+  {
+    "word": "jankari",
+    "startSec": 30.6,
+    "endSec": 31
+  },
+  {
+    "word": "hai,",
+    "startSec": 31,
+    "endSec": 31.1
+  },
+  {
+    "word": "koi",
+    "startSec": 31.1,
+    "endSec": 31.3
+  },
+  {
+    "word": "salah",
+    "startSec": 31.3,
+    "endSec": 31.6
+  },
+  {
+    "word": "nahi.",
+    "startSec": 31.6,
+    "endSec": 31.8
+  },
+  {
+    "word": "Aap",
+    "startSec": 31.9,
+    "endSec": 32.1
+  },
+  {
+    "word": "pehle",
+    "startSec": 32.1,
+    "endSec": 32.4
+  },
+  {
+    "word": "kya",
+    "startSec": 32.4,
+    "endSec": 32.5
+  },
+  {
+    "word": "dekhte",
+    "startSec": 32.5,
+    "endSec": 32.8
+  },
+  {
+    "word": "hain?",
+    "startSec": 32.8,
+    "endSec": 32.9
+  },
+  {
+    "word": "Follow",
+    "startSec": 33,
+    "endSec": 33.4
+  },
+  {
+    "word": "kijiye",
+    "startSec": 33.4,
+    "endSec": 33.7
+  },
+  {
+    "word": "techwith",
+    "startSec": 33.7,
+    "endSec": 34.1
+  },
+  {
+    "word": "genz!",
+    "startSec": 34.1,
+    "endSec": 34.5
+  }
+]

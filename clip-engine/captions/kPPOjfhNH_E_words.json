@@ -1,0 +1,6437 @@
+{
+  "words": [
+    {
+      "word": "GT",
+      "start": 0.2,
+      "end": 0.23
+    },
+    {
+      "word": "-",
+      "start": 0.34,
+      "end": 0.34
+    },
+    {
+      "word": "S",
+      "start": 0.4,
+      "end": 0.45
+    },
+    {
+      "word": "6",
+      "start": 0.45,
+      "end": 0.79
+    },
+    {
+      "word": "trailer",
+      "start": 0.8,
+      "end": 1.41
+    },
+    {
+      "word": ".",
+      "start": 1.98,
+      "end": 1.99
+    },
+    {
+      "word": "Yeah",
+      "start": 2.2,
+      "end": 2.25
+    },
+    {
+      "word": ",",
+      "start": 2.37,
+      "end": 2.37
+    },
+    {
+      "word": "I",
+      "start": 2.4,
+      "end": 2.43
+    },
+    {
+      "word": "can",
+      "start": 2.43,
+      "end": 2.61
+    },
+    {
+      "word": "'t",
+      "start": 2.66,
+      "end": 2.73
+    },
+    {
+      "word": "see",
+      "start": 2.73,
+      "end": 2.91
+    },
+    {
+      "word": "GT",
+      "start": 2.91,
+      "end": 3.03
+    },
+    {
+      "word": "-",
+      "start": 3.03,
+      "end": 3.04
+    },
+    {
+      "word": "S",
+      "start": 3.11,
+      "end": 3.15
+    },
+    {
+      "word": "6",
+      "start": 3.15,
+      "end": 3.33
+    },
+    {
+      "word": "trailer",
+      "start": 3.33,
+      "end": 3.41
+    },
+    {
+      "word": ".",
+      "start": 3.99,
+      "end": 3.99
+    },
+    {
+      "word": "I",
+      "start": 6.0,
+      "end": 6.0
+    },
+    {
+      "word": "got",
+      "start": 6.0,
+      "end": 6.0
+    },
+    {
+      "word": "some",
+      "start": 6.0,
+      "end": 6.0
+    },
+    {
+      "word": "trouble",
+      "start": 6.2,
+      "end": 6.2
+    },
+    {
+      "word": "in",
+      "start": 6.4,
+      "end": 6.49
+    },
+    {
+      "word": "the",
+      "start": 6.49,
+      "end": 6.92
+    },
+    {
+      "word": "army",
+      "start": 6.92,
+      "end": 7.41
+    },
+    {
+      "word": ".",
+      "start": 7.99,
+      "end": 7.99
+    },
+    {
+      "word": "T",
+      "start": 8.0,
+      "end": 8.04
+    },
+    {
+      "word": "ind",
+      "start": 8.16,
+      "end": 8.16
+    },
+    {
+      "word": "y",
+      "start": 8.2,
+      "end": 8.2
+    },
+    {
+      "word": "won",
+      "start": 8.32,
+      "end": 8.32
+    },
+    {
+      "word": "the",
+      "start": 8.4,
+      "end": 8.44
+    },
+    {
+      "word": "best",
+      "start": 8.44,
+      "end": 8.6
+    },
+    {
+      "word": "at",
+      "start": 8.6,
+      "end": 8.68
+    },
+    {
+      "word": "turn",
+      "start": 8.68,
+      "end": 8.79
+    },
+    {
+      "word": ".",
+      "start": 8.83,
+      "end": 9.0
+    },
+    {
+      "word": "Oh",
+      "start": 9.2,
+      "end": 9.21
+    },
+    {
+      "word": ",",
+      "start": 9.4,
+      "end": 9.44
+    },
+    {
+      "word": "boy",
+      "start": 9.44,
+      "end": 9.77
+    },
+    {
+      "word": ".",
+      "start": 9.77,
+      "end": 10.03
+    },
+    {
+      "word": "Crazy",
+      "start": 10.11,
+      "end": 10.41
+    },
+    {
+      "word": ".",
+      "start": 10.99,
+      "end": 10.99
+    },
+    {
+      "word": "They",
+      "start": 11.2,
+      "end": 11.23
+    },
+    {
+      "word": "don",
+      "start": 11.4,
+      "end": 11.42
+    },
+    {
+      "word": "'t",
+      "start": 11.42,
+      "end": 11.54
+    },
+    {
+      "word": "give",
+      "start": 11.54,
+      "end": 11.78
+    },
+    {
+      "word": "allowance",
+      "start": 11.78,
+      "end": 12.33
+    },
+    {
+      "word": "to",
+      "start": 12.33,
+      "end": 12.41
+    },
+    {
+      "word": "anything",
+      "start": 12.93,
+      "end": 12.93
+    },
+    {
+      "word": "to",
+      "start": 13.01,
+      "end": 13.05
+    },
+    {
+      "word": "people",
+      "start": 13.05,
+      "end": 13.4
+    },
+    {
+      "word": "like",
+      "start": 13.4,
+      "end": 13.58
+    },
+    {
+      "word": "me",
+      "start": 13.65,
+      "end": 13.77
+    },
+    {
+      "word": ".",
+      "start": 13.77,
+      "end": 14.0
+    },
+    {
+      "word": "This",
+      "start": 14.2,
+      "end": 14.26
+    },
+    {
+      "word": "is",
+      "start": 14.39,
+      "end": 14.39
+    },
+    {
+      "word": "...",
+      "start": 14.4,
+      "end": 15.0
+    },
+    {
+      "word": "Mot",
+      "start": 15.2,
+      "end": 15.25
+    },
+    {
+      "word": "ani",
+      "start": 15.4,
+      "end": 15.49
+    },
+    {
+      "word": "is",
+      "start": 15.49,
+      "end": 15.6
+    },
+    {
+      "word": "like",
+      "start": 15.65,
+      "end": 15.92
+    },
+    {
+      "word": "a",
+      "start": 15.97,
+      "end": 16.04
+    },
+    {
+      "word": "heavy",
+      "start": 16.12,
+      "end": 16.41
+    },
+    {
+      "word": "gun",
+      "start": 16.72,
+      "end": 16.72
+    },
+    {
+      "word": ".",
+      "start": 16.99,
+      "end": 16.99
+    },
+    {
+      "word": "Jason",
+      "start": 17.4,
+      "end": 17.62
+    },
+    {
+      "word": ".",
+      "start": 17.65,
+      "end": 17.99
+    },
+    {
+      "word": "Yeah",
+      "start": 24.0,
+      "end": 24.0
+    },
+    {
+      "word": ",",
+      "start": 24.0,
+      "end": 24.0
+    },
+    {
+      "word": "that",
+      "start": 24.0,
+      "end": 24.0
+    },
+    {
+      "word": "'s",
+      "start": 24.0,
+      "end": 24.0
+    },
+    {
+      "word": "it",
+      "start": 24.4,
+      "end": 24.56
+    },
+    {
+      "word": "!",
+      "start": 24.56,
+      "end": 25.41
+    },
+    {
+      "word": "Yeah",
+      "start": 31.0,
+      "end": 31.0
+    },
+    {
+      "word": ",",
+      "start": 31.0,
+      "end": 31.0
+    },
+    {
+      "word": "man",
+      "start": 31.0,
+      "end": 31.0
+    },
+    {
+      "word": ".",
+      "start": 31.4,
+      "end": 32.0
+    },
+    {
+      "word": "How",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "did",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "Mot",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "ani",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "get",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "hit",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "by",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "a",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "ball",
+      "start": 49.0,
+      "end": 49.0
+    },
+    {
+      "word": "?",
+      "start": 49.4,
+      "end": 50.41
+    },
+    {
+      "word": "How",
+      "start": 51.39,
+      "end": 51.42
+    },
+    {
+      "word": "much",
+      "start": 51.42,
+      "end": 51.99
+    },
+    {
+      "word": "is",
+      "start": 51.99,
+      "end": 52.27
+    },
+    {
+      "word": "it",
+      "start": 52.27,
+      "end": 52.41
+    },
+    {
+      "word": "?",
+      "start": 52.98,
+      "end": 52.99
+    },
+    {
+      "word": "Fuck",
+      "start": 53.4,
+      "end": 53.57
+    },
+    {
+      "word": "!",
+      "start": 53.57,
+      "end": 53.99
+    },
+    {
+      "word": "Look",
+      "start": 54.2,
+      "end": 54.25
+    },
+    {
+      "word": "at",
+      "start": 54.37,
+      "end": 54.37
+    },
+    {
+      "word": "the",
+      "start": 54.4,
+      "end": 54.55
+    },
+    {
+      "word": "ball",
+      "start": 54.55,
+      "end": 54.79
+    },
+    {
+      "word": ".",
+      "start": 54.84,
+      "end": 55.0
+    },
+    {
+      "word": "It",
+      "start": 55.15,
+      "end": 55.15
+    },
+    {
+      "word": "'s",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "word": "a",
+      "start": 55.37,
+      "end": 55.37
+    },
+    {
+      "word": "bench",
+      "start": 55.41,
+      "end": 55.75
+    },
+    {
+      "word": ".",
+      "start": 55.75,
+      "end": 56.0
+    },
+    {
+      "word": "It",
+      "start": 56.16,
+      "end": 56.16
+    },
+    {
+      "word": "'s",
+      "start": 56.32,
+      "end": 56.32
+    },
+    {
+      "word": "a",
+      "start": 56.4,
+      "end": 56.4
+    },
+    {
+      "word": "j",
+      "start": 56.4,
+      "end": 56.48
+    },
+    {
+      "word": "ade",
+      "start": 56.48,
+      "end": 56.72
+    },
+    {
+      "word": ".",
+      "start": 56.72,
+      "end": 57.0
+    },
+    {
+      "word": "It",
+      "start": 60.15,
+      "end": 60.15
+    },
+    {
+      "word": "'s",
+      "start": 60.3,
+      "end": 60.3
+    },
+    {
+      "word": "a",
+      "start": 60.37,
+      "end": 60.37
+    },
+    {
+      "word": "b",
+      "start": 60.4,
+      "end": 60.44
+    },
+    {
+      "word": "ison",
+      "start": 60.44,
+      "end": 60.74
+    },
+    {
+      "word": ".",
+      "start": 60.74,
+      "end": 61.0
+    },
+    {
+      "word": "Oh",
+      "start": 68.0,
+      "end": 68.0
+    },
+    {
+      "word": "!",
+      "start": 68.4,
+      "end": 69.0
+    },
+    {
+      "word": "This",
+      "start": 69.2,
+      "end": 69.21
+    },
+    {
+      "word": "is",
+      "start": 69.33,
+      "end": 69.33
+    },
+    {
+      "word": "the",
+      "start": 69.4,
+      "end": 69.49
+    },
+    {
+      "word": "time",
+      "start": 69.49,
+      "end": 69.71
+    },
+    {
+      "word": "when",
+      "start": 69.71,
+      "end": 69.92
+    },
+    {
+      "word": "you",
+      "start": 69.92,
+      "end": 70.04
+    },
+    {
+      "word": "get",
+      "start": 70.14,
+      "end": 70.25
+    },
+    {
+      "word": "hit",
+      "start": 70.25,
+      "end": 70.4
+    },
+    {
+      "word": "by",
+      "start": 70.4,
+      "end": 70.41
+    },
+    {
+      "word": "a",
+      "start": 70.57,
+      "end": 70.57
+    },
+    {
+      "word": "ball",
+      "start": 70.57,
+      "end": 70.58
+    },
+    {
+      "word": ".",
+      "start": 70.99,
+      "end": 70.99
+    },
+    {
+      "word": "But",
+      "start": 71.19,
+      "end": 71.19
+    },
+    {
+      "word": "the",
+      "start": 71.38,
+      "end": 71.38
+    },
+    {
+      "word": "ball",
+      "start": 71.41,
+      "end": 71.61
+    },
+    {
+      "word": "doesn",
+      "start": 71.65,
+      "end": 71.92
+    },
+    {
+      "word": "'t",
+      "start": 71.97,
+      "end": 72.04
+    },
+    {
+      "word": "say",
+      "start": 72.14,
+      "end": 72.26
+    },
+    {
+      "word": "anything",
+      "start": 72.26,
+      "end": 72.41
+    },
+    {
+      "word": ".",
+      "start": 72.99,
+      "end": 72.99
+    },
+    {
+      "word": "I",
+      "start": 73.07,
+      "end": 73.07
+    },
+    {
+      "word": "don",
+      "start": 73.3,
+      "end": 73.3
+    },
+    {
+      "word": "'t",
+      "start": 73.4,
+      "end": 73.45
+    },
+    {
+      "word": "know",
+      "start": 73.45,
+      "end": 73.75
+    },
+    {
+      "word": ".",
+      "start": 73.75,
+      "end": 74.0
+    },
+    {
+      "word": "Yes",
+      "start": 74.15,
+      "end": 74.15
+    },
+    {
+      "word": ",",
+      "start": 74.2,
+      "end": 74.25
+    },
+    {
+      "word": "it",
+      "start": 74.35,
+      "end": 74.35
+    },
+    {
+      "word": "'s",
+      "start": 74.4,
+      "end": 74.45
+    },
+    {
+      "word": "the",
+      "start": 74.45,
+      "end": 74.6
+    },
+    {
+      "word": "time",
+      "start": 74.6,
+      "end": 74.79
+    },
+    {
+      "word": "when",
+      "start": 74.84,
+      "end": 75.0
+    },
+    {
+      "word": "you",
+      "start": 75.0,
+      "end": 75.15
+    },
+    {
+      "word": "get",
+      "start": 75.15,
+      "end": 75.3
+    },
+    {
+      "word": "hit",
+      "start": 75.3,
+      "end": 75.4
+    },
+    {
+      "word": "by",
+      "start": 75.55,
+      "end": 75.55
+    },
+    {
+      "word": "a",
+      "start": 75.55,
+      "end": 75.56
+    },
+    {
+      "word": "ball",
+      "start": 75.8,
+      "end": 75.8
+    },
+    {
+      "word": ".",
+      "start": 75.99,
+      "end": 75.99
+    },
+    {
+      "word": "That",
+      "start": 76.3,
+      "end": 76.3
+    },
+    {
+      "word": "'s",
+      "start": 76.4,
+      "end": 76.45
+    },
+    {
+      "word": "why",
+      "start": 76.45,
+      "end": 76.68
+    },
+    {
+      "word": "I",
+      "start": 76.68,
+      "end": 76.75
+    },
+    {
+      "word": "got",
+      "start": 76.75,
+      "end": 76.98
+    },
+    {
+      "word": "hit",
+      "start": 76.98,
+      "end": 77.21
+    },
+    {
+      "word": "by",
+      "start": 77.21,
+      "end": 77.36
+    },
+    {
+      "word": "a",
+      "start": 77.36,
+      "end": 77.4
+    },
+    {
+      "word": "band",
+      "start": 77.73,
+      "end": 77.73
+    },
+    {
+      "word": ".",
+      "start": 77.99,
+      "end": 77.99
+    },
+    {
+      "word": "Yeah",
+      "start": 81.0,
+      "end": 81.0
+    },
+    {
+      "word": ",",
+      "start": 81.0,
+      "end": 81.0
+    },
+    {
+      "word": "that",
+      "start": 81.0,
+      "end": 81.0
+    },
+    {
+      "word": "'s",
+      "start": 81.0,
+      "end": 81.0
+    },
+    {
+      "word": "a",
+      "start": 81.0,
+      "end": 81.0
+    },
+    {
+      "word": "good",
+      "start": 81.38,
+      "end": 81.38
+    },
+    {
+      "word": "point",
+      "start": 81.4,
+      "end": 82.38
+    },
+    {
+      "word": ".",
+      "start": 82.38,
+      "end": 82.41
+    },
+    {
+      "word": "Are",
+      "start": 85.0,
+      "end": 85.0
+    },
+    {
+      "word": "we",
+      "start": 85.0,
+      "end": 85.0
+    },
+    {
+      "word": "gonna",
+      "start": 85.1,
+      "end": 85.1
+    },
+    {
+      "word": "be",
+      "start": 85.4,
+      "end": 85.52
+    },
+    {
+      "word": "okay",
+      "start": 85.52,
+      "end": 86.36
+    },
+    {
+      "word": "?",
+      "start": 86.36,
+      "end": 86.41
+    },
+    {
+      "word": "St",
+      "start": 87.18,
+      "end": 87.18
+    },
+    {
+      "word": "uck",
+      "start": 87.4,
+      "end": 87.45
+    },
+    {
+      "word": "together",
+      "start": 87.45,
+      "end": 88.17
+    },
+    {
+      "word": "through",
+      "start": 88.17,
+      "end": 88.41
+    },
+    {
+      "word": "everything",
+      "start": 89.01,
+      "end": 89.7
+    },
+    {
+      "word": ".",
+      "start": 89.7,
+      "end": 90.0
+    },
+    {
+      "word": "It",
+      "start": 90.11,
+      "end": 90.11
+    },
+    {
+      "word": "'s",
+      "start": 90.2,
+      "end": 90.21
+    },
+    {
+      "word": "gotta",
+      "start": 90.4,
+      "end": 90.51
+    },
+    {
+      "word": "get",
+      "start": 90.51,
+      "end": 90.68
+    },
+    {
+      "word": "to",
+      "start": 90.68,
+      "end": 90.79
+    },
+    {
+      "word": ".",
+      "start": 90.79,
+      "end": 91.0
+    },
+    {
+      "word": "Oh",
+      "start": 95.0,
+      "end": 95.0
+    },
+    {
+      "word": "!",
+      "start": 95.4,
+      "end": 96.0
+    },
+    {
+      "word": "It",
+      "start": 111.0,
+      "end": 111.0
+    },
+    {
+      "word": "'s",
+      "start": 111.0,
+      "end": 111.0
+    },
+    {
+      "word": "gonna",
+      "start": 111.0,
+      "end": 111.0
+    },
+    {
+      "word": "be",
+      "start": 111.0,
+      "end": 111.0
+    },
+    {
+      "word": "great",
+      "start": 111.0,
+      "end": 111.0
+    },
+    {
+      "word": ".",
+      "start": 111.4,
+      "end": 112.41
+    },
+    {
+      "word": "Even",
+      "start": 113.33,
+      "end": 113.33
+    },
+    {
+      "word": "today",
+      "start": 113.41,
+      "end": 113.74
+    },
+    {
+      "word": ".",
+      "start": 113.74,
+      "end": 114.0
+    },
+    {
+      "word": "It",
+      "start": 118.0,
+      "end": 118.0
+    },
+    {
+      "word": "'s",
+      "start": 118.0,
+      "end": 118.0
+    },
+    {
+      "word": "shit",
+      "start": 118.35,
+      "end": 118.35
+    },
+    {
+      "word": ".",
+      "start": 118.4,
+      "end": 119.41
+    },
+    {
+      "word": "A",
+      "start": 120.18,
+      "end": 120.18
+    },
+    {
+      "word": "ks",
+      "start": 120.4,
+      "end": 120.55
+    },
+    {
+      "word": "ha",
+      "start": 120.55,
+      "end": 120.92
+    },
+    {
+      "word": "software",
+      "start": 120.92,
+      "end": 122.42
+    },
+    {
+      "word": ".",
+      "start": 122.42,
+      "end": 123.0
+    },
+    {
+      "word": "I",
+      "start": 123.09,
+      "end": 123.09
+    },
+    {
+      "word": "don",
+      "start": 123.37,
+      "end": 123.37
+    },
+    {
+      "word": "'t",
+      "start": 123.4,
+      "end": 123.55
+    },
+    {
+      "word": "know",
+      "start": 123.55,
+      "end": 123.92
+    },
+    {
+      "word": "what",
+      "start": 123.93,
+      "end": 124.31
+    },
+    {
+      "word": "to",
+      "start": 124.31,
+      "end": 124.41
+    },
+    {
+      "word": "do",
+      "start": 124.69,
+      "end": 124.69
+    },
+    {
+      "word": ".",
+      "start": 124.99,
+      "end": 124.99
+    },
+    {
+      "word": "A",
+      "start": 125.0,
+      "end": 125.06
+    },
+    {
+      "word": "ks",
+      "start": 125.18,
+      "end": 125.18
+    },
+    {
+      "word": "ha",
+      "start": 125.3,
+      "end": 125.3
+    },
+    {
+      "word": "software",
+      "start": 125.41,
+      "end": 125.79
+    },
+    {
+      "word": ".",
+      "start": 125.84,
+      "end": 126.0
+    },
+    {
+      "word": "I",
+      "start": 126.09,
+      "end": 126.09
+    },
+    {
+      "word": "don",
+      "start": 126.37,
+      "end": 126.37
+    },
+    {
+      "word": "'t",
+      "start": 126.4,
+      "end": 126.55
+    },
+    {
+      "word": "know",
+      "start": 126.55,
+      "end": 126.92
+    },
+    {
+      "word": "what",
+      "start": 126.93,
+      "end": 127.31
+    },
+    {
+      "word": "to",
+      "start": 127.31,
+      "end": 127.41
+    },
+    {
+      "word": "do",
+      "start": 127.69,
+      "end": 127.69
+    },
+    {
+      "word": ".",
+      "start": 127.99,
+      "end": 127.99
+    },
+    {
+      "word": "I",
+      "start": 128.09,
+      "end": 128.09
+    },
+    {
+      "word": "don",
+      "start": 128.37,
+      "end": 128.37
+    },
+    {
+      "word": "'t",
+      "start": 128.4,
+      "end": 128.55
+    },
+    {
+      "word": "know",
+      "start": 128.55,
+      "end": 128.92
+    },
+    {
+      "word": "what",
+      "start": 128.93,
+      "end": 129.31
+    },
+    {
+      "word": "to",
+      "start": 129.31,
+      "end": 129.41
+    },
+    {
+      "word": "do",
+      "start": 129.69,
+      "end": 129.69
+    },
+    {
+      "word": ".",
+      "start": 129.99,
+      "end": 129.99
+    },
+    {
+      "word": "A",
+      "start": 136.0,
+      "end": 136.0
+    },
+    {
+      "word": "ks",
+      "start": 136.0,
+      "end": 136.0
+    },
+    {
+      "word": "ha",
+      "start": 136.0,
+      "end": 136.0
+    },
+    {
+      "word": "software",
+      "start": 136.0,
+      "end": 136.0
+    },
+    {
+      "word": ".",
+      "start": 136.4,
+      "end": 137.0
+    },
+    {
+      "word": "You",
+      "start": 137.25,
+      "end": 137.26
+    },
+    {
+      "word": "don",
+      "start": 137.4,
+      "end": 137.56
+    },
+    {
+      "word": "'t",
+      "start": 137.56,
+      "end": 137.75
+    },
+    {
+      "word": "understand",
+      "start": 137.75,
+      "end": 138.41
+    },
+    {
+      "word": ".",
+      "start": 138.99,
+      "end": 138.99
+    },
+    {
+      "word": "If",
+      "start": 140.0,
+      "end": 140.0
+    },
+    {
+      "word": "you",
+      "start": 140.2,
+      "end": 140.25
+    },
+    {
+      "word": "hit",
+      "start": 140.4,
+      "end": 141.0
+    },
+    {
+      "word": "me",
+      "start": 141.0,
+      "end": 141.41
+    },
+    {
+      "word": ",",
+      "start": 141.99,
+      "end": 141.99
+    },
+    {
+      "word": "then",
+      "start": 142.36,
+      "end": 142.36
+    },
+    {
+      "word": "you",
+      "start": 142.41,
+      "end": 142.61
+    },
+    {
+      "word": "won",
+      "start": 142.65,
+      "end": 142.9
+    },
+    {
+      "word": "'t",
+      "start": 142.9,
+      "end": 143.04
+    },
+    {
+      "word": "leave",
+      "start": 143.12,
+      "end": 143.41
+    },
+    {
+      "word": "me",
+      "start": 143.51,
+      "end": 143.55
+    },
+    {
+      "word": ".",
+      "start": 143.99,
+      "end": 143.99
+    },
+    {
+      "word": "You",
+      "start": 144.25,
+      "end": 144.26
+    },
+    {
+      "word": "don",
+      "start": 144.4,
+      "end": 144.56
+    },
+    {
+      "word": "'t",
+      "start": 144.56,
+      "end": 144.75
+    },
+    {
+      "word": "understand",
+      "start": 144.75,
+      "end": 145.41
+    },
+    {
+      "word": ".",
+      "start": 145.99,
+      "end": 145.99
+    },
+    {
+      "word": "You",
+      "start": 146.14,
+      "end": 146.14
+    },
+    {
+      "word": "don",
+      "start": 146.25,
+      "end": 146.26
+    },
+    {
+      "word": "'t",
+      "start": 146.37,
+      "end": 146.37
+    },
+    {
+      "word": "understand",
+      "start": 146.41,
+      "end": 146.79
+    },
+    {
+      "word": ".",
+      "start": 146.83,
+      "end": 147.0
+    },
+    {
+      "word": "If",
+      "start": 147.2,
+      "end": 147.2
+    },
+    {
+      "word": "you",
+      "start": 147.4,
+      "end": 147.5
+    },
+    {
+      "word": "don",
+      "start": 147.5,
+      "end": 147.79
+    },
+    {
+      "word": "'t",
+      "start": 147.84,
+      "end": 147.99
+    },
+    {
+      "word": "understand",
+      "start": 147.99,
+      "end": 148.41
+    },
+    {
+      "word": ",",
+      "start": 149.0,
+      "end": 149.0
+    },
+    {
+      "word": "then",
+      "start": 149.36,
+      "end": 149.36
+    },
+    {
+      "word": "you",
+      "start": 149.41,
+      "end": 149.61
+    },
+    {
+      "word": "won",
+      "start": 149.65,
+      "end": 149.9
+    },
+    {
+      "word": "'t",
+      "start": 149.9,
+      "end": 150.04
+    },
+    {
+      "word": "leave",
+      "start": 150.12,
+      "end": 150.41
+    },
+    {
+      "word": "me",
+      "start": 150.51,
+      "end": 150.55
+    },
+    {
+      "word": ".",
+      "start": 150.99,
+      "end": 150.99
+    },
+    {
+      "word": "You",
+      "start": 151.14,
+      "end": 151.14
+    },
+    {
+      "word": "don",
+      "start": 151.25,
+      "end": 151.26
+    },
+    {
+      "word": "'t",
+      "start": 151.37,
+      "end": 151.37
+    },
+    {
+      "word": "understand",
+      "start": 151.41,
+      "end": 151.79
+    },
+    {
+      "word": ".",
+      "start": 151.83,
+      "end": 152.0
+    },
+    {
+      "word": "You",
+      "start": 152.14,
+      "end": 152.14
+    },
+    {
+      "word": "don",
+      "start": 152.25,
+      "end": 152.26
+    },
+    {
+      "word": "'t",
+      "start": 152.37,
+      "end": 152.37
+    },
+    {
+      "word": "understand",
+      "start": 152.41,
+      "end": 152.79
+    },
+    {
+      "word": ".",
+      "start": 152.83,
+      "end": 153.0
+    },
+    {
+      "word": "You",
+      "start": 153.14,
+      "end": 153.14
+    },
+    {
+      "word": "don",
+      "start": 153.25,
+      "end": 153.26
+    },
+    {
+      "word": "'t",
+      "start": 153.37,
+      "end": 153.37
+    },
+    {
+      "word": "understand",
+      "start": 153.41,
+      "end": 153.79
+    },
+    {
+      "word": ".",
+      "start": 153.83,
+      "end": 154.0
+    },
+    {
+      "word": "You",
+      "start": 154.2,
+      "end": 154.26
+    },
+    {
+      "word": "'re",
+      "start": 154.4,
+      "end": 154.52
+    },
+    {
+      "word": "making",
+      "start": 154.52,
+      "end": 155.03
+    },
+    {
+      "word": "two",
+      "start": 155.14,
+      "end": 155.3
+    },
+    {
+      "word": "parts",
+      "start": 155.3,
+      "end": 155.41
+    },
+    {
+      "word": ".",
+      "start": 155.99,
+      "end": 155.99
+    },
+    {
+      "word": "When",
+      "start": 156.38,
+      "end": 156.38
+    },
+    {
+      "word": "will",
+      "start": 156.41,
+      "end": 156.76
+    },
+    {
+      "word": "you",
+      "start": 156.76,
+      "end": 157.03
+    },
+    {
+      "word": "save",
+      "start": 157.03,
+      "end": 157.41
+    },
+    {
+      "word": "him",
+      "start": 157.7,
+      "end": 157.7
+    },
+    {
+      "word": "?",
+      "start": 157.99,
+      "end": 157.99
+    },
+    {
+      "word": "You",
+      "start": 159.0,
+      "end": 159.0
+    },
+    {
+      "word": "'re",
+      "start": 159.0,
+      "end": 159.0
+    },
+    {
+      "word": "alone",
+      "start": 159.4,
+      "end": 159.68
+    },
+    {
+      "word": ",",
+      "start": 159.68,
+      "end": 160.0
+    },
+    {
+      "word": "Prem",
+      "start": 160.0,
+      "end": 160.41
+    },
+    {
+      "word": ".",
+      "start": 160.98,
+      "end": 160.99
+    },
+    {
+      "word": "How",
+      "start": 161.25,
+      "end": 161.26
+    },
+    {
+      "word": "long",
+      "start": 161.4,
+      "end": 161.66
+    },
+    {
+      "word": "will",
+      "start": 161.66,
+      "end": 162.03
+    },
+    {
+      "word": "you",
+      "start": 162.14,
+      "end": 162.32
+    },
+    {
+      "word": "live",
+      "start": 162.32,
+      "end": 162.41
+    },
+    {
+      "word": "?",
+      "start": 162.99,
+      "end": 162.99
+    },
+    {
+      "word": "How",
+      "start": 163.25,
+      "end": 163.26
+    },
+    {
+      "word": "long",
+      "start": 163.4,
+      "end": 163.66
+    },
+    {
+      "word": "will",
+      "start": 163.66,
+      "end": 164.03
+    },
+    {
+      "word": "you",
+      "start": 164.14,
+      "end": 164.32
+    },
+    {
+      "word": "live",
+      "start": 164.32,
+      "end": 164.41
+    },
+    {
+      "word": "?",
+      "start": 164.99,
+      "end": 164.99
+    },
+    {
+      "word": "Till",
+      "start": 165.4,
+      "end": 165.66
+    },
+    {
+      "word": "I",
+      "start": 165.66,
+      "end": 165.79
+    },
+    {
+      "word": "'m",
+      "start": 165.84,
+      "end": 166.15
+    },
+    {
+      "word": "alive",
+      "start": 166.15,
+      "end": 166.41
+    },
+    {
+      "word": ",",
+      "start": 167.0,
+      "end": 167.0
+    },
+    {
+      "word": "I",
+      "start": 167.1,
+      "end": 167.1
+    },
+    {
+      "word": "won",
+      "start": 167.39,
+      "end": 167.4
+    },
+    {
+      "word": "'t",
+      "start": 167.4,
+      "end": 167.59
+    },
+    {
+      "word": "let",
+      "start": 167.59,
+      "end": 167.89
+    },
+    {
+      "word": "anything",
+      "start": 167.89,
+      "end": 168.41
+    },
+    {
+      "word": "happen",
+      "start": 169.01,
+      "end": 169.27
+    },
+    {
+      "word": "to",
+      "start": 169.27,
+      "end": 169.46
+    },
+    {
+      "word": "me",
+      "start": 169.46,
+      "end": 169.58
+    },
+    {
+      "word": ".",
+      "start": 169.67,
+      "end": 170.0
+    },
+    {
+      "word": "Don",
+      "start": 170.25,
+      "end": 170.26
+    },
+    {
+      "word": "'t",
+      "start": 170.4,
+      "end": 170.47
+    },
+    {
+      "word": "leave",
+      "start": 170.47,
+      "end": 170.92
+    },
+    {
+      "word": "me",
+      "start": 170.93,
+      "end": 171.12
+    },
+    {
+      "word": ",",
+      "start": 171.14,
+      "end": 171.32
+    },
+    {
+      "word": "Prem",
+      "start": 171.32,
+      "end": 171.41
+    },
+    {
+      "word": ".",
+      "start": 171.99,
+      "end": 171.99
+    },
+    {
+      "word": "Otherwise",
+      "start": 173.4,
+      "end": 173.62
+    },
+    {
+      "word": ",",
+      "start": 173.65,
+      "end": 173.99
+    },
+    {
+      "word": "you",
+      "start": 173.99,
+      "end": 174.17
+    },
+    {
+      "word": "'ll",
+      "start": 174.17,
+      "end": 174.34
+    },
+    {
+      "word": "be",
+      "start": 174.34,
+      "end": 174.41
+    },
+    {
+      "word": "ruined",
+      "start": 174.8,
+      "end": 174.8
+    },
+    {
+      "word": ".",
+      "start": 174.99,
+      "end": 174.99
+    },
+    {
+      "word": "You",
+      "start": 175.37,
+      "end": 175.37
+    },
+    {
+      "word": "'re",
+      "start": 175.41,
+      "end": 175.74
+    },
+    {
+      "word": "going",
+      "start": 175.74,
+      "end": 176.36
+    },
+    {
+      "word": "to",
+      "start": 176.36,
+      "end": 176.41
+    },
+    {
+      "word": "be",
+      "start": 176.61,
+      "end": 176.61
+    },
+    {
+      "word": "ruined",
+      "start": 177.01,
+      "end": 177.58
+    },
+    {
+      "word": ".",
+      "start": 177.67,
+      "end": 178.0
+    },
+    {
+      "word": "You",
+      "start": 178.2,
+      "end": 178.25
+    },
+    {
+      "word": "'re",
+      "start": 178.4,
+      "end": 178.49
+    },
+    {
+      "word": "going",
+      "start": 178.49,
+      "end": 178.9
+    },
+    {
+      "word": "to",
+      "start": 178.9,
+      "end": 179.04
+    },
+    {
+      "word": "be",
+      "start": 179.12,
+      "end": 179.22
+    },
+    {
+      "word": "ruined",
+      "start": 179.22,
+      "end": 179.41
+    },
+    {
+      "word": ".",
+      "start": 179.99,
+      "end": 179.99
+    },
+    {
+      "word": "Hey",
+      "start": 189.0,
+      "end": 189.0
+    },
+    {
+      "word": "!",
+      "start": 189.4,
+      "end": 190.41
+    },
+    {
+      "word": "Hey",
+      "start": 191.0,
+      "end": 191.0
+    },
+    {
+      "word": "!",
+      "start": 191.0,
+      "end": 191.0
+    },
+    {
+      "word": "What",
+      "start": 191.4,
+      "end": 191.44
+    },
+    {
+      "word": "are",
+      "start": 191.44,
+      "end": 191.77
+    },
+    {
+      "word": "you",
+      "start": 191.77,
+      "end": 192.03
+    },
+    {
+      "word": "doing",
+      "start": 192.11,
+      "end": 192.41
+    },
+    {
+      "word": "?",
+      "start": 192.99,
+      "end": 192.99
+    },
+    {
+      "word": "You",
+      "start": 193.2,
+      "end": 193.23
+    },
+    {
+      "word": "'re",
+      "start": 193.4,
+      "end": 193.46
+    },
+    {
+      "word": "doing",
+      "start": 193.46,
+      "end": 193.84
+    },
+    {
+      "word": "an",
+      "start": 193.84,
+      "end": 194.0
+    },
+    {
+      "word": "ass",
+      "start": 194.0,
+      "end": 194.22
+    },
+    {
+      "word": "-",
+      "start": 194.23,
+      "end": 194.3
+    },
+    {
+      "word": "w",
+      "start": 194.3,
+      "end": 194.37
+    },
+    {
+      "word": "ating",
+      "start": 194.37,
+      "end": 194.41
+    },
+    {
+      "word": ",",
+      "start": 194.87,
+      "end": 194.87
+    },
+    {
+      "word": "ass",
+      "start": 195.01,
+      "end": 195.14
+    },
+    {
+      "word": "-",
+      "start": 195.14,
+      "end": 195.21
+    },
+    {
+      "word": "w",
+      "start": 195.21,
+      "end": 195.28
+    },
+    {
+      "word": "ating",
+      "start": 195.28,
+      "end": 195.58
+    },
+    {
+      "word": ".",
+      "start": 195.67,
+      "end": 196.0
+    },
+    {
+      "word": "Wow",
+      "start": 196.4,
+      "end": 196.5
+    },
+    {
+      "word": "!",
+      "start": 196.5,
+      "end": 197.0
+    },
+    {
+      "word": "Play",
+      "start": 197.4,
+      "end": 197.61
+    },
+    {
+      "word": "as",
+      "start": 197.61,
+      "end": 197.91
+    },
+    {
+      "word": "Prem",
+      "start": 197.91,
+      "end": 198.41
+    },
+    {
+      "word": ".",
+      "start": 198.99,
+      "end": 198.99
+    },
+    {
+      "word": "Let",
+      "start": 199.33,
+      "end": 199.33
+    },
+    {
+      "word": "'s",
+      "start": 199.4,
+      "end": 199.55
+    },
+    {
+      "word": "play",
+      "start": 199.55,
+      "end": 199.98
+    },
+    {
+      "word": "as",
+      "start": 199.98,
+      "end": 200.21
+    },
+    {
+      "word": "Prem",
+      "start": 200.21,
+      "end": 200.41
+    },
+    {
+      "word": ".",
+      "start": 200.99,
+      "end": 200.99
+    },
+    {
+      "word": "Very",
+      "start": 201.36,
+      "end": 201.36
+    },
+    {
+      "word": "good",
+      "start": 201.41,
+      "end": 201.72
+    },
+    {
+      "word": ".",
+      "start": 201.72,
+      "end": 202.0
+    },
+    {
+      "word": "You",
+      "start": 205.2,
+      "end": 205.23
+    },
+    {
+      "word": "'re",
+      "start": 205.4,
+      "end": 205.46
+    },
+    {
+      "word": "doing",
+      "start": 205.46,
+      "end": 205.79
+    },
+    {
+      "word": "an",
+      "start": 205.84,
+      "end": 205.99
+    },
+    {
+      "word": "ass",
+      "start": 205.99,
+      "end": 206.22
+    },
+    {
+      "word": "-",
+      "start": 206.22,
+      "end": 206.29
+    },
+    {
+      "word": "w",
+      "start": 206.29,
+      "end": 206.36
+    },
+    {
+      "word": "ating",
+      "start": 206.36,
+      "end": 206.41
+    },
+    {
+      "word": ".",
+      "start": 206.99,
+      "end": 206.99
+    },
+    {
+      "word": "You",
+      "start": 207.2,
+      "end": 207.23
+    },
+    {
+      "word": "'re",
+      "start": 207.4,
+      "end": 207.46
+    },
+    {
+      "word": "doing",
+      "start": 207.46,
+      "end": 207.79
+    },
+    {
+      "word": "an",
+      "start": 207.84,
+      "end": 207.99
+    },
+    {
+      "word": "ass",
+      "start": 207.99,
+      "end": 208.22
+    },
+    {
+      "word": "-",
+      "start": 208.22,
+      "end": 208.29
+    },
+    {
+      "word": "w",
+      "start": 208.29,
+      "end": 208.36
+    },
+    {
+      "word": "ating",
+      "start": 208.36,
+      "end": 208.41
+    },
+    {
+      "word": ".",
+      "start": 208.99,
+      "end": 208.99
+    },
+    {
+      "word": "You",
+      "start": 209.2,
+      "end": 209.23
+    },
+    {
+      "word": "'re",
+      "start": 209.4,
+      "end": 209.46
+    },
+    {
+      "word": "doing",
+      "start": 209.46,
+      "end": 209.79
+    },
+    {
+      "word": "an",
+      "start": 209.84,
+      "end": 209.99
+    },
+    {
+      "word": "ass",
+      "start": 209.99,
+      "end": 210.22
+    },
+    {
+      "word": "-",
+      "start": 210.22,
+      "end": 210.29
+    },
+    {
+      "word": "w",
+      "start": 210.29,
+      "end": 210.36
+    },
+    {
+      "word": "ating",
+      "start": 210.36,
+      "end": 210.41
+    },
+    {
+      "word": ".",
+      "start": 210.99,
+      "end": 210.99
+    },
+    {
+      "word": "You",
+      "start": 211.2,
+      "end": 211.23
+    },
+    {
+      "word": "'re",
+      "start": 211.4,
+      "end": 211.46
+    },
+    {
+      "word": "doing",
+      "start": 211.46,
+      "end": 211.79
+    },
+    {
+      "word": "an",
+      "start": 211.84,
+      "end": 211.99
+    },
+    {
+      "word": "ass",
+      "start": 211.99,
+      "end": 212.22
+    },
+    {
+      "word": "-",
+      "start": 212.22,
+      "end": 212.29
+    },
+    {
+      "word": "w",
+      "start": 212.29,
+      "end": 212.36
+    },
+    {
+      "word": "ating",
+      "start": 212.36,
+      "end": 212.41
+    },
+    {
+      "word": ".",
+      "start": 212.99,
+      "end": 212.99
+    },
+    {
+      "word": "You",
+      "start": 213.2,
+      "end": 213.23
+    },
+    {
+      "word": "'re",
+      "start": 213.4,
+      "end": 213.46
+    },
+    {
+      "word": "doing",
+      "start": 213.46,
+      "end": 213.79
+    },
+    {
+      "word": "an",
+      "start": 213.84,
+      "end": 213.99
+    },
+    {
+      "word": "ass",
+      "start": 213.99,
+      "end": 214.22
+    },
+    {
+      "word": "-",
+      "start": 214.22,
+      "end": 214.29
+    },
+    {
+      "word": "w",
+      "start": 214.29,
+      "end": 214.36
+    },
+    {
+      "word": "ating",
+      "start": 214.36,
+      "end": 214.41
+    },
+    {
+      "word": ".",
+      "start": 214.99,
+      "end": 214.99
+    },
+    {
+      "word": "You",
+      "start": 215.2,
+      "end": 215.23
+    },
+    {
+      "word": "'re",
+      "start": 215.4,
+      "end": 215.46
+    },
+    {
+      "word": "doing",
+      "start": 215.46,
+      "end": 215.79
+    },
+    {
+      "word": "an",
+      "start": 215.84,
+      "end": 215.99
+    },
+    {
+      "word": "ass",
+      "start": 215.99,
+      "end": 216.22
+    },
+    {
+      "word": "-",
+      "start": 216.22,
+      "end": 216.29
+    },
+    {
+      "word": "w",
+      "start": 216.29,
+      "end": 216.36
+    },
+    {
+      "word": "ating",
+      "start": 216.36,
+      "end": 216.41
+    },
+    {
+      "word": ".",
+      "start": 216.99,
+      "end": 216.99
+    },
+    {
+      "word": "You",
+      "start": 217.2,
+      "end": 217.23
+    },
+    {
+      "word": "'re",
+      "start": 217.4,
+      "end": 217.46
+    },
+    {
+      "word": "doing",
+      "start": 217.46,
+      "end": 217.79
+    },
+    {
+      "word": "an",
+      "start": 217.84,
+      "end": 217.99
+    },
+    {
+      "word": "ass",
+      "start": 217.99,
+      "end": 218.22
+    },
+    {
+      "word": "-",
+      "start": 218.22,
+      "end": 218.29
+    },
+    {
+      "word": "w",
+      "start": 218.29,
+      "end": 218.36
+    },
+    {
+      "word": "ating",
+      "start": 218.36,
+      "end": 218.41
+    },
+    {
+      "word": ".",
+      "start": 218.99,
+      "end": 218.99
+    },
+    {
+      "word": "You",
+      "start": 219.2,
+      "end": 219.23
+    },
+    {
+      "word": "'re",
+      "start": 219.4,
+      "end": 219.46
+    },
+    {
+      "word": "doing",
+      "start": 219.46,
+      "end": 219.79
+    },
+    {
+      "word": "an",
+      "start": 219.84,
+      "end": 219.99
+    },
+    {
+      "word": "ass",
+      "start": 219.99,
+      "end": 220.22
+    },
+    {
+      "word": "-",
+      "start": 220.22,
+      "end": 220.29
+    },
+    {
+      "word": "w",
+      "start": 220.29,
+      "end": 220.36
+    },
+    {
+      "word": "ating",
+      "start": 220.36,
+      "end": 220.41
+    },
+    {
+      "word": ".",
+      "start": 220.99,
+      "end": 220.99
+    },
+    {
+      "word": "You",
+      "start": 221.2,
+      "end": 221.23
+    },
+    {
+      "word": "'re",
+      "start": 221.4,
+      "end": 221.46
+    },
+    {
+      "word": "doing",
+      "start": 221.46,
+      "end": 221.79
+    },
+    {
+      "word": "an",
+      "start": 221.84,
+      "end": 221.99
+    },
+    {
+      "word": "ass",
+      "start": 221.99,
+      "end": 222.22
+    },
+    {
+      "word": "-",
+      "start": 222.22,
+      "end": 222.29
+    },
+    {
+      "word": "w",
+      "start": 222.29,
+      "end": 222.36
+    },
+    {
+      "word": "ating",
+      "start": 222.36,
+      "end": 222.41
+    },
+    {
+      "word": ".",
+      "start": 222.99,
+      "end": 222.99
+    },
+    {
+      "word": "You",
+      "start": 223.2,
+      "end": 223.23
+    },
+    {
+      "word": "'re",
+      "start": 223.4,
+      "end": 223.46
+    },
+    {
+      "word": "doing",
+      "start": 223.46,
+      "end": 223.79
+    },
+    {
+      "word": "an",
+      "start": 223.84,
+      "end": 223.99
+    },
+    {
+      "word": "ass",
+      "start": 223.99,
+      "end": 224.22
+    },
+    {
+      "word": "-",
+      "start": 224.22,
+      "end": 224.29
+    },
+    {
+      "word": "w",
+      "start": 224.29,
+      "end": 224.36
+    },
+    {
+      "word": "ating",
+      "start": 224.36,
+      "end": 224.41
+    },
+    {
+      "word": ".",
+      "start": 224.99,
+      "end": 224.99
+    },
+    {
+      "word": "You",
+      "start": 225.2,
+      "end": 225.23
+    },
+    {
+      "word": "'re",
+      "start": 225.4,
+      "end": 225.46
+    },
+    {
+      "word": "doing",
+      "start": 225.46,
+      "end": 225.79
+    },
+    {
+      "word": "an",
+      "start": 225.84,
+      "end": 225.99
+    },
+    {
+      "word": "ass",
+      "start": 225.99,
+      "end": 226.22
+    },
+    {
+      "word": "-",
+      "start": 226.22,
+      "end": 226.29
+    },
+    {
+      "word": "w",
+      "start": 226.29,
+      "end": 226.36
+    },
+    {
+      "word": "ating",
+      "start": 226.36,
+      "end": 226.41
+    },
+    {
+      "word": ".",
+      "start": 226.99,
+      "end": 226.99
+    },
+    {
+      "word": "You",
+      "start": 227.2,
+      "end": 227.23
+    },
+    {
+      "word": "'re",
+      "start": 227.4,
+      "end": 227.46
+    },
+    {
+      "word": "doing",
+      "start": 227.46,
+      "end": 227.79
+    },
+    {
+      "word": "an",
+      "start": 227.84,
+      "end": 227.99
+    },
+    {
+      "word": "ass",
+      "start": 227.99,
+      "end": 228.22
+    },
+    {
+      "word": "-",
+      "start": 228.22,
+      "end": 228.29
+    },
+    {
+      "word": "w",
+      "start": 228.29,
+      "end": 228.36
+    },
+    {
+      "word": "ating",
+      "start": 228.36,
+      "end": 228.41
+    },
+    {
+      "word": ".",
+      "start": 228.99,
+      "end": 228.99
+    },
+    {
+      "word": "You",
+      "start": 229.11,
+      "end": 229.11
+    },
+    {
+      "word": "'re",
+      "start": 229.2,
+      "end": 229.21
+    },
+    {
+      "word": "doing",
+      "start": 229.4,
+      "end": 229.41
+    },
+    {
+      "word": "an",
+      "start": 229.41,
+      "end": 229.48
+    },
+    {
+      "word": "ass",
+      "start": 229.48,
+      "end": 229.59
+    },
+    {
+      "word": "-",
+      "start": 229.59,
+      "end": 229.6
+    },
+    {
+      "word": "w",
+      "start": 229.65,
+      "end": 229.65
+    },
+    {
+      "word": "ating",
+      "start": 229.66,
+      "end": 229.79
+    },
+    {
+      "word": ".",
+      "start": 229.83,
+      "end": 230.0
+    },
+    {
+      "word": "You",
+      "start": 230.11,
+      "end": 230.11
+    },
+    {
+      "word": "'re",
+      "start": 230.2,
+      "end": 230.21
+    },
+    {
+      "word": "doing",
+      "start": 230.4,
+      "end": 230.41
+    },
+    {
+      "word": "an",
+      "start": 230.41,
+      "end": 230.48
+    },
+    {
+      "word": "ass",
+      "start": 230.48,
+      "end": 230.59
+    },
+    {
+      "word": "-",
+      "start": 230.59,
+      "end": 230.6
+    },
+    {
+      "word": "w",
+      "start": 230.65,
+      "end": 230.65
+    },
+    {
+      "word": "ating",
+      "start": 230.66,
+      "end": 230.79
+    },
+    {
+      "word": ".",
+      "start": 230.83,
+      "end": 231.0
+    },
+    {
+      "word": "You",
+      "start": 231.11,
+      "end": 231.11
+    },
+    {
+      "word": "'re",
+      "start": 231.2,
+      "end": 231.21
+    },
+    {
+      "word": "doing",
+      "start": 231.4,
+      "end": 231.41
+    },
+    {
+      "word": "an",
+      "start": 231.41,
+      "end": 231.48
+    },
+    {
+      "word": "ass",
+      "start": 231.48,
+      "end": 231.59
+    },
+    {
+      "word": "-",
+      "start": 231.59,
+      "end": 231.6
+    },
+    {
+      "word": "w",
+      "start": 231.65,
+      "end": 231.65
+    },
+    {
+      "word": "ating",
+      "start": 231.66,
+      "end": 231.79
+    },
+    {
+      "word": ".",
+      "start": 231.83,
+      "end": 232.0
+    },
+    {
+      "word": "You",
+      "start": 232.11,
+      "end": 232.11
+    },
+    {
+      "word": "'re",
+      "start": 232.2,
+      "end": 232.21
+    },
+    {
+      "word": "doing",
+      "start": 232.4,
+      "end": 232.41
+    },
+    {
+      "word": "an",
+      "start": 232.41,
+      "end": 232.48
+    },
+    {
+      "word": "ass",
+      "start": 232.48,
+      "end": 232.59
+    },
+    {
+      "word": "-",
+      "start": 232.59,
+      "end": 232.6
+    },
+    {
+      "word": "w",
+      "start": 232.65,
+      "end": 232.65
+    },
+    {
+      "word": "ating",
+      "start": 232.66,
+      "end": 232.79
+    },
+    {
+      "word": ".",
+      "start": 232.83,
+      "end": 233.0
+    },
+    {
+      "word": "You",
+      "start": 233.11,
+      "end": 233.11
+    },
+    {
+      "word": "'re",
+      "start": 233.2,
+      "end": 233.21
+    },
+    {
+      "word": "doing",
+      "start": 233.4,
+      "end": 233.41
+    },
+    {
+      "word": "an",
+      "start": 233.41,
+      "end": 233.48
+    },
+    {
+      "word": "ass",
+      "start": 233.48,
+      "end": 233.59
+    },
+    {
+      "word": "-",
+      "start": 233.59,
+      "end": 233.6
+    },
+    {
+      "word": "w",
+      "start": 233.65,
+      "end": 233.65
+    },
+    {
+      "word": "ating",
+      "start": 233.66,
+      "end": 233.79
+    },
+    {
+      "word": ".",
+      "start": 233.83,
+      "end": 234.0
+    },
+    {
+      "word": "You",
+      "start": 234.11,
+      "end": 234.11
+    },
+    {
+      "word": "'re",
+      "start": 234.2,
+      "end": 234.21
+    },
+    {
+      "word": "doing",
+      "start": 234.4,
+      "end": 234.41
+    },
+    {
+      "word": "an",
+      "start": 234.41,
+      "end": 234.48
+    },
+    {
+      "word": "ass",
+      "start": 234.48,
+      "end": 234.59
+    },
+    {
+      "word": "-",
+      "start": 234.59,
+      "end": 234.6
+    },
+    {
+      "word": "w",
+      "start": 234.65,
+      "end": 234.65
+    },
+    {
+      "word": "ating",
+      "start": 234.66,
+      "end": 234.79
+    },
+    {
+      "word": ".",
+      "start": 234.83,
+      "end": 235.0
+    },
+    {
+      "word": "You",
+      "start": 235.11,
+      "end": 235.11
+    },
+    {
+      "word": "'re",
+      "start": 235.2,
+      "end": 235.21
+    },
+    {
+      "word": "doing",
+      "start": 235.4,
+      "end": 235.41
+    },
+    {
+      "word": "an",
+      "start": 235.41,
+      "end": 235.48
+    },
+    {
+      "word": "ass",
+      "start": 235.48,
+      "end": 235.59
+    },
+    {
+      "word": "-",
+      "start": 235.59,
+      "end": 235.6
+    },
+    {
+      "word": "w",
+      "start": 235.65,
+      "end": 235.65
+    },
+    {
+      "word": "ating",
+      "start": 235.66,
+      "end": 235.79
+    },
+    {
+      "word": ".",
+      "start": 235.83,
+      "end": 236.0
+    },
+    {
+      "word": "You",
+      "start": 236.11,
+      "end": 236.11
+    },
+    {
+      "word": "'re",
+      "start": 236.2,
+      "end": 236.21
+    },
+    {
+      "word": "doing",
+      "start": 236.4,
+      "end": 236.41
+    },
+    {
+      "word": "an",
+      "start": 236.41,
+      "end": 236.48
+    },
+    {
+      "word": "ass",
+      "start": 236.48,
+      "end": 236.59
+    },
+    {
+      "word": "-",
+      "start": 236.59,
+      "end": 236.6
+    },
+    {
+      "word": "w",
+      "start": 236.65,
+      "end": 236.65
+    },
+    {
+      "word": "ating",
+      "start": 236.66,
+      "end": 236.79
+    },
+    {
+      "word": ".",
+      "start": 236.83,
+      "end": 237.0
+    },
+    {
+      "word": "You",
+      "start": 237.11,
+      "end": 237.11
+    },
+    {
+      "word": "'re",
+      "start": 237.2,
+      "end": 237.21
+    },
+    {
+      "word": "doing",
+      "start": 237.4,
+      "end": 237.41
+    },
+    {
+      "word": "an",
+      "start": 237.41,
+      "end": 237.48
+    },
+    {
+      "word": "ass",
+      "start": 237.48,
+      "end": 237.59
+    },
+    {
+      "word": "-",
+      "start": 237.59,
+      "end": 237.6
+    },
+    {
+      "word": "w",
+      "start": 237.65,
+      "end": 237.65
+    },
+    {
+      "word": "ating",
+      "start": 237.66,
+      "end": 237.79
+    },
+    {
+      "word": ".",
+      "start": 237.83,
+      "end": 238.0
+    },
+    {
+      "word": "You",
+      "start": 238.11,
+      "end": 238.11
+    },
+    {
+      "word": "'re",
+      "start": 238.2,
+      "end": 238.21
+    },
+    {
+      "word": "doing",
+      "start": 238.4,
+      "end": 238.41
+    },
+    {
+      "word": "an",
+      "start": 238.41,
+      "end": 238.48
+    },
+    {
+      "word": "ass",
+      "start": 238.48,
+      "end": 238.59
+    },
+    {
+      "word": "-",
+      "start": 238.59,
+      "end": 238.6
+    },
+    {
+      "word": "w",
+      "start": 238.65,
+      "end": 238.65
+    },
+    {
+      "word": "ating",
+      "start": 238.66,
+      "end": 238.79
+    },
+    {
+      "word": ".",
+      "start": 238.83,
+      "end": 239.0
+    },
+    {
+      "word": "You",
+      "start": 239.11,
+      "end": 239.11
+    },
+    {
+      "word": "'re",
+      "start": 239.2,
+      "end": 239.21
+    },
+    {
+      "word": "doing",
+      "start": 239.4,
+      "end": 239.41
+    },
+    {
+      "word": "an",
+      "start": 239.41,
+      "end": 239.48
+    },
+    {
+      "word": "ass",
+      "start": 239.48,
+      "end": 239.59
+    },
+    {
+      "word": "-",
+      "start": 239.59,
+      "end": 239.6
+    },
+    {
+      "word": "w",
+      "start": 239.65,
+      "end": 239.65
+    },
+    {
+      "word": "ating",
+      "start": 239.66,
+      "end": 239.79
+    },
+    {
+      "word": ".",
+      "start": 239.83,
+      "end": 240.0
+    },
+    {
+      "word": "You",
+      "start": 240.11,
+      "end": 240.11
+    },
+    {
+      "word": "'re",
+      "start": 240.2,
+      "end": 240.21
+    },
+    {
+      "word": "doing",
+      "start": 240.4,
+      "end": 240.41
+    },
+    {
+      "word": "an",
+      "start": 240.41,
+      "end": 240.48
+    },
+    {
+      "word": "ass",
+      "start": 240.48,
+      "end": 240.59
+    },
+    {
+      "word": "-",
+      "start": 240.59,
+      "end": 240.6
+    },
+    {
+      "word": "w",
+      "start": 240.65,
+      "end": 240.65
+    },
+    {
+      "word": "ating",
+      "start": 240.66,
+      "end": 240.79
+    },
+    {
+      "word": ".",
+      "start": 240.83,
+      "end": 241.0
+    },
+    {
+      "word": "You",
+      "start": 241.11,
+      "end": 241.11
+    },
+    {
+      "word": "'re",
+      "start": 241.2,
+      "end": 241.21
+    },
+    {
+      "word": "doing",
+      "start": 241.4,
+      "end": 241.41
+    },
+    {
+      "word": "an",
+      "start": 241.41,
+      "end": 241.48
+    },
+    {
+      "word": "ass",
+      "start": 241.48,
+      "end": 241.59
+    },
+    {
+      "word": "-",
+      "start": 241.59,
+      "end": 241.6
+    },
+    {
+      "word": "w",
+      "start": 241.65,
+      "end": 241.65
+    },
+    {
+      "word": "ating",
+      "start": 241.66,
+      "end": 241.79
+    },
+    {
+      "word": ".",
+      "start": 241.83,
+      "end": 242.0
+    },
+    {
+      "word": "You",
+      "start": 242.11,
+      "end": 242.11
+    },
+    {
+      "word": "'re",
+      "start": 242.2,
+      "end": 242.21
+    },
+    {
+      "word": "doing",
+      "start": 242.4,
+      "end": 242.41
+    },
+    {
+      "word": "an",
+      "start": 242.41,
+      "end": 242.48
+    },
+    {
+      "word": "ass",
+      "start": 242.48,
+      "end": 242.59
+    },
+    {
+      "word": "-",
+      "start": 242.59,
+      "end": 242.6
+    },
+    {
+      "word": "w",
+      "start": 242.65,
+      "end": 242.65
+    },
+    {
+      "word": "ating",
+      "start": 242.66,
+      "end": 242.79
+    },
+    {
+      "word": ".",
+      "start": 242.83,
+      "end": 243.0
+    },
+    {
+      "word": "You",
+      "start": 243.11,
+      "end": 243.11
+    },
+    {
+      "word": "'re",
+      "start": 243.2,
+      "end": 243.21
+    },
+    {
+      "word": "doing",
+      "start": 243.4,
+      "end": 243.41
+    },
+    {
+      "word": "an",
+      "start": 243.41,
+      "end": 243.48
+    },
+    {
+      "word": "ass",
+      "start": 243.48,
+      "end": 243.59
+    },
+    {
+      "word": "-",
+      "start": 243.59,
+      "end": 243.6
+    },
+    {
+      "word": "w",
+      "start": 243.65,
+      "end": 243.65
+    },
+    {
+      "word": "ating",
+      "start": 243.66,
+      "end": 243.79
+    },
+    {
+      "word": ".",
+      "start": 243.83,
+      "end": 244.0
+    },
+    {
+      "word": "You",
+      "start": 244.11,
+      "end": 244.11
+    },
+    {
+      "word": "'re",
+      "start": 244.2,
+      "end": 244.21
+    },
+    {
+      "word": "doing",
+      "start": 244.4,
+      "end": 244.41
+    },
+    {
+      "word": "an",
+      "start": 244.41,
+      "end": 244.48
+    },
+    {
+      "word": "ass",
+      "start": 244.48,
+      "end": 244.59
+    },
+    {
+      "word": "-",
+      "start": 244.59,
+      "end": 244.6
+    },
+    {
+      "word": "w",
+      "start": 244.65,
+      "end": 244.65
+    },
+    {
+      "word": "ating",
+      "start": 244.66,
+      "end": 244.79
+    },
+    {
+      "word": ".",
+      "start": 244.83,
+      "end": 245.0
+    },
+    {
+      "word": "You",
+      "start": 245.11,
+      "end": 245.11
+    },
+    {
+      "word": "'re",
+      "start": 245.2,
+      "end": 245.21
+    },
+    {
+      "word": "doing",
+      "start": 245.4,
+      "end": 245.41
+    },
+    {
+      "word": "an",
+      "start": 245.41,
+      "end": 245.48
+    },
+    {
+      "word": "ass",
+      "start": 245.48,
+      "end": 245.59
+    },
+    {
+      "word": "-",
+      "start": 245.59,
+      "end": 245.6
+    },
+    {
+      "word": "w",
+      "start": 245.65,
+      "end": 245.65
+    },
+    {
+      "word": "ating",
+      "start": 245.66,
+      "end": 245.79
+    },
+    {
+      "word": ".",
+      "start": 245.83,
+      "end": 246.0
+    },
+    {
+      "word": "You",
+      "start": 246.11,
+      "end": 246.11
+    },
+    {
+      "word": "'re",
+      "start": 246.2,
+      "end": 246.21
+    },
+    {
+      "word": "doing",
+      "start": 246.4,
+      "end": 246.41
+    },
+    {
+      "word": "an",
+      "start": 246.41,
+      "end": 246.48
+    },
+    {
+      "word": "ass",
+      "start": 246.48,
+      "end": 246.59
+    },
+    {
+      "word": "-",
+      "start": 246.59,
+      "end": 246.6
+    },
+    {
+      "word": "w",
+      "start": 246.65,
+      "end": 246.65
+    },
+    {
+      "word": "ating",
+      "start": 246.66,
+      "end": 246.79
+    },
+    {
+      "word": ".",
+      "start": 246.83,
+      "end": 247.0
+    },
+    {
+      "word": "You",
+      "start": 247.11,
+      "end": 247.11
+    },
+    {
+      "word": "'re",
+      "start": 247.2,
+      "end": 247.21
+    },
+    {
+      "word": "doing",
+      "start": 247.4,
+      "end": 247.41
+    },
+    {
+      "word": "an",
+      "start": 247.41,
+      "end": 247.48
+    },
+    {
+      "word": "ass",
+      "start": 247.48,
+      "end": 247.59
+    },
+    {
+      "word": "-",
+      "start": 247.59,
+      "end": 247.6
+    },
+    {
+      "word": "w",
+      "start": 247.65,
+      "end": 247.65
+    },
+    {
+      "word": "ating",
+      "start": 247.66,
+      "end": 247.79
+    },
+    {
+      "word": ".",
+      "start": 247.83,
+      "end": 248.0
+    },
+    {
+      "word": "You",
+      "start": 248.11,
+      "end": 248.11
+    },
+    {
+      "word": "'re",
+      "start": 248.2,
+      "end": 248.21
+    },
+    {
+      "word": "doing",
+      "start": 248.4,
+      "end": 248.41
+    },
+    {
+      "word": "an",
+      "start": 248.41,
+      "end": 248.48
+    },
+    {
+      "word": "ass",
+      "start": 248.48,
+      "end": 248.59
+    },
+    {
+      "word": "-",
+      "start": 248.59,
+      "end": 248.6
+    },
+    {
+      "word": "w",
+      "start": 248.65,
+      "end": 248.65
+    },
+    {
+      "word": "ating",
+      "start": 248.66,
+      "end": 248.79
+    },
+    {
+      "word": ".",
+      "start": 248.83,
+      "end": 249.0
+    },
+    {
+      "word": "You",
+      "start": 249.11,
+      "end": 249.11
+    },
+    {
+      "word": "'re",
+      "start": 249.2,
+      "end": 249.21
+    },
+    {
+      "word": "doing",
+      "start": 249.4,
+      "end": 249.41
+    },
+    {
+      "word": "an",
+      "start": 249.41,
+      "end": 249.48
+    },
+    {
+      "word": "ass",
+      "start": 249.48,
+      "end": 249.59
+    },
+    {
+      "word": "-",
+      "start": 249.59,
+      "end": 249.6
+    },
+    {
+      "word": "w",
+      "start": 249.65,
+      "end": 249.65
+    },
+    {
+      "word": "ating",
+      "start": 249.66,
+      "end": 249.79
+    },
+    {
+      "word": ".",
+      "start": 249.83,
+      "end": 250.0
+    },
+    {
+      "word": "You",
+      "start": 250.11,
+      "end": 250.11
+    },
+    {
+      "word": "'re",
+      "start": 250.2,
+      "end": 250.21
+    },
+    {
+      "word": "doing",
+      "start": 250.4,
+      "end": 250.41
+    },
+    {
+      "word": "an",
+      "start": 250.41,
+      "end": 250.48
+    },
+    {
+      "word": "ass",
+      "start": 250.48,
+      "end": 250.59
+    },
+    {
+      "word": "-",
+      "start": 250.59,
+      "end": 250.6
+    },
+    {
+      "word": "w",
+      "start": 250.65,
+      "end": 250.65
+    },
+    {
+      "word": "ating",
+      "start": 250.66,
+      "end": 250.79
+    },
+    {
+      "word": ".",
+      "start": 250.83,
+      "end": 251.0
+    },
+    {
+      "word": "You",
+      "start": 251.11,
+      "end": 251.11
+    },
+    {
+      "word": "'re",
+      "start": 251.2,
+      "end": 251.21
+    },
+    {
+      "word": "doing",
+      "start": 251.4,
+      "end": 251.41
+    },
+    {
+      "word": "an",
+      "start": 251.41,
+      "end": 251.48
+    },
+    {
+      "word": "ass",
+      "start": 251.48,
+      "end": 251.59
+    },
+    {
+      "word": "-",
+      "start": 251.59,
+      "end": 251.6
+    },
+    {
+      "word": "w",
+      "start": 251.65,
+      "end": 251.65
+    },
+    {
+      "word": "ating",
+      "start": 251.66,
+      "end": 251.79
+    },
+    {
+      "word": ".",
+      "start": 251.83,
+      "end": 252.0
+    },
+    {
+      "word": "You",
+      "start": 252.11,
+      "end": 252.11
+    },
+    {
+      "word": "'re",
+      "start": 252.2,
+      "end": 252.21
+    },
+    {
+      "word": "doing",
+      "start": 252.4,
+      "end": 252.41
+    },
+    {
+      "word": "an",
+      "start": 252.41,
+      "end": 252.48
+    },
+    {
+      "word": "ass",
+      "start": 252.48,
+      "end": 252.59
+    },
+    {
+      "word": "-",
+      "start": 252.59,
+      "end": 252.6
+    },
+    {
+      "word": "w",
+      "start": 252.65,
+      "end": 252.65
+    },
+    {
+      "word": "ating",
+      "start": 252.66,
+      "end": 252.79
+    },
+    {
+      "word": ".",
+      "start": 252.83,
+      "end": 253.0
+    },
+    {
+      "word": "You",
+      "start": 253.11,
+      "end": 253.11
+    },
+    {
+      "word": "'re",
+      "start": 253.2,
+      "end": 253.21
+    },
+    {
+      "word": "doing",
+      "start": 253.4,
+      "end": 253.41
+    },
+    {
+      "word": "an",
+      "start": 253.41,
+      "end": 253.48
+    },
+    {
+      "word": "ass",
+      "start": 253.48,
+      "end": 253.59
+    },
+    {
+      "word": "-",
+      "start": 253.59,
+      "end": 253.6
+    },
+    {
+      "word": "w",
+      "start": 253.65,
+      "end": 253.65
+    },
+    {
+      "word": "ating",
+      "start": 253.66,
+      "end": 253.79
+    },
+    {
+      "word": ".",
+      "start": 253.83,
+      "end": 254.0
+    },
+    {
+      "word": "You",
+      "start": 264.11,
+      "end": 264.11
+    },
+    {
+      "word": "'re",
+      "start": 264.2,
+      "end": 264.21
+    },
+    {
+      "word": "doing",
+      "start": 264.4,
+      "end": 264.41
+    },
+    {
+      "word": "an",
+      "start": 264.41,
+      "end": 264.48
+    },
+    {
+      "word": "ass",
+      "start": 264.48,
+      "end": 264.59
+    },
+    {
+      "word": "-",
+      "start": 264.59,
+      "end": 264.6
+    },
+    {
+      "word": "w",
+      "start": 264.65,
+      "end": 264.65
+    },
+    {
+      "word": "ating",
+      "start": 264.66,
+      "end": 264.79
+    },
+    {
+      "word": ".",
+      "start": 264.83,
+      "end": 265.0
+    },
+    {
+      "word": "You",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "'re",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "doing",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "an",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "ass",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "-",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "w",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "ating",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": ".",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "word": "You",
+      "start": 265.11,
+      "end": 265.11
+    },
+    {
+      "word": "'re",
+      "start": 265.2,
+      "end": 265.21
+    },
+    {
+      "word": "doing",
+      "start": 265.4,
+      "end": 265.41
+    },
+    {
+      "word": "an",
+      "start": 265.41,
+      "end": 265.48
+    },
+    {
+      "word": "ass",
+      "start": 265.48,
+      "end": 265.59
+    },
+    {
+      "word": "-",
+      "start": 265.59,
+      "end": 265.6
+    },
+    {
+      "word": "w",
+      "start": 265.65,
+      "end": 265.65
+    },
+    {
+      "word": "ating",
+      "start": 265.66,
+      "end": 265.79
+    },
+    {
+      "word": ".",
+      "start": 265.83,
+      "end": 266.0
+    },
+    {
+      "word": "You",
+      "start": 266.11,
+      "end": 266.11
+    },
+    {
+      "word": "'re",
+      "start": 266.2,
+      "end": 266.21
+    },
+    {
+      "word": "doing",
+      "start": 266.4,
+      "end": 266.41
+    },
+    {
+      "word": "an",
+      "start": 266.41,
+      "end": 266.48
+    },
+    {
+      "word": "ass",
+      "start": 266.48,
+      "end": 266.59
+    },
+    {
+      "word": "-",
+      "start": 266.59,
+      "end": 266.6
+    },
+    {
+      "word": "w",
+      "start": 266.65,
+      "end": 266.65
+    },
+    {
+      "word": "ating",
+      "start": 266.66,
+      "end": 266.79
+    },
+    {
+      "word": ".",
+      "start": 266.83,
+      "end": 267.0
+    },
+    {
+      "word": "You",
+      "start": 267.11,
+      "end": 267.11
+    },
+    {
+      "word": "'re",
+      "start": 267.2,
+      "end": 267.21
+    },
+    {
+      "word": "doing",
+      "start": 267.4,
+      "end": 267.41
+    },
+    {
+      "word": "an",
+      "start": 267.41,
+      "end": 267.48
+    },
+    {
+      "word": "ass",
+      "start": 267.48,
+      "end": 267.59
+    },
+    {
+      "word": "-",
+      "start": 267.59,
+      "end": 267.6
+    },
+    {
+      "word": "w",
+      "start": 267.65,
+      "end": 267.65
+    },
+    {
+      "word": "ating",
+      "start": 267.66,
+      "end": 267.79
+    },
+    {
+      "word": ".",
+      "start": 267.83,
+      "end": 268.0
+    },
+    {
+      "word": "You",
+      "start": 268.11,
+      "end": 268.11
+    },
+    {
+      "word": "'re",
+      "start": 268.2,
+      "end": 268.21
+    },
+    {
+      "word": "doing",
+      "start": 268.4,
+      "end": 268.41
+    },
+    {
+      "word": "an",
+      "start": 268.41,
+      "end": 268.48
+    },
+    {
+      "word": "ass",
+      "start": 268.48,
+      "end": 268.59
+    },
+    {
+      "word": "-",
+      "start": 268.59,
+      "end": 268.6
+    },
+    {
+      "word": "w",
+      "start": 268.65,
+      "end": 268.65
+    },
+    {
+      "word": "ating",
+      "start": 268.66,
+      "end": 268.79
+    },
+    {
+      "word": ".",
+      "start": 268.83,
+      "end": 269.0
+    },
+    {
+      "word": "You",
+      "start": 269.11,
+      "end": 269.11
+    },
+    {
+      "word": "'re",
+      "start": 269.2,
+      "end": 269.21
+    },
+    {
+      "word": "doing",
+      "start": 269.4,
+      "end": 269.41
+    },
+    {
+      "word": "an",
+      "start": 269.41,
+      "end": 269.48
+    },
+    {
+      "word": "ass",
+      "start": 269.48,
+      "end": 269.59
+    },
+    {
+      "word": "-",
+      "start": 269.59,
+      "end": 269.6
+    },
+    {
+      "word": "w",
+      "start": 269.65,
+      "end": 269.65
+    },
+    {
+      "word": "ating",
+      "start": 269.66,
+      "end": 269.79
+    },
+    {
+      "word": ".",
+      "start": 269.83,
+      "end": 270.0
+    },
+    {
+      "word": "You",
+      "start": 270.11,
+      "end": 270.11
+    },
+    {
+      "word": "'re",
+      "start": 270.2,
+      "end": 270.21
+    },
+    {
+      "word": "doing",
+      "start": 270.4,
+      "end": 270.41
+    },
+    {
+      "word": "an",
+      "start": 270.41,
+      "end": 270.48
+    },
+    {
+      "word": "ass",
+      "start": 270.48,
+      "end": 270.59
+    },
+    {
+      "word": "-",
+      "start": 270.59,
+      "end": 270.6
+    },
+    {
+      "word": "w",
+      "start": 270.65,
+      "end": 270.65
+    },
+    {
+      "word": "ating",
+      "start": 270.66,
+      "end": 270.79
+    },
+    {
+      "word": ".",
+      "start": 270.83,
+      "end": 271.0
+    },
+    {
+      "word": "You",
+      "start": 271.11,
+      "end": 271.11
+    },
+    {
+      "word": "'re",
+      "start": 271.2,
+      "end": 271.21
+    },
+    {
+      "word": "doing",
+      "start": 271.4,
+      "end": 271.41
+    },
+    {
+      "word": "an",
+      "start": 271.41,
+      "end": 271.48
+    },
+    {
+      "word": "ass",
+      "start": 271.48,
+      "end": 271.59
+    },
+    {
+      "word": "-",
+      "start": 271.59,
+      "end": 271.6
+    },
+    {
+      "word": "w",
+      "start": 271.65,
+      "end": 271.65
+    },
+    {
+      "word": "ating",
+      "start": 271.66,
+      "end": 271.79
+    },
+    {
+      "word": ".",
+      "start": 271.83,
+      "end": 272.0
+    },
+    {
+      "word": "You",
+      "start": 272.11,
+      "end": 272.11
+    },
+    {
+      "word": "'re",
+      "start": 272.2,
+      "end": 272.21
+    },
+    {
+      "word": "doing",
+      "start": 272.4,
+      "end": 272.41
+    },
+    {
+      "word": "an",
+      "start": 272.41,
+      "end": 272.48
+    },
+    {
+      "word": "ass",
+      "start": 272.48,
+      "end": 272.59
+    },
+    {
+      "word": "-",
+      "start": 272.59,
+      "end": 272.6
+    },
+    {
+      "word": "w",
+      "start": 272.65,
+      "end": 272.65
+    },
+    {
+      "word": "ating",
+      "start": 272.66,
+      "end": 272.79
+    },
+    {
+      "word": ".",
+      "start": 272.83,
+      "end": 273.0
+    },
+    {
+      "word": "You",
+      "start": 273.11,
+      "end": 273.11
+    },
+    {
+      "word": "'re",
+      "start": 273.2,
+      "end": 273.21
+    },
+    {
+      "word": "doing",
+      "start": 273.4,
+      "end": 273.41
+    },
+    {
+      "word": "an",
+      "start": 273.41,
+      "end": 273.48
+    },
+    {
+      "word": "ass",
+      "start": 273.48,
+      "end": 273.59
+    },
+    {
+      "word": "-",
+      "start": 273.59,
+      "end": 273.6
+    },
+    {
+      "word": "w",
+      "start": 273.65,
+      "end": 273.65
+    },
+    {
+      "word": "ating",
+      "start": 273.66,
+      "end": 273.79
+    },
+    {
+      "word": ".",
+      "start": 273.83,
+      "end": 274.0
+    },
+    {
+      "word": "You",
+      "start": 274.11,
+      "end": 274.11
+    },
+    {
+      "word": "'re",
+      "start": 274.2,
+      "end": 274.21
+    },
+    {
+      "word": "doing",
+      "start": 274.4,
+      "end": 274.41
+    },
+    {
+      "word": "an",
+      "start": 274.41,
+      "end": 274.48
+    },
+    {
+      "word": "ass",
+      "start": 274.48,
+      "end": 274.59
+    },
+    {
+      "word": "-",
+      "start": 274.59,
+      "end": 274.6
+    },
+    {
+      "word": "w",
+      "start": 274.65,
+      "end": 274.65
+    },
+    {
+      "word": "ating",
+      "start": 274.66,
+      "end": 274.79
+    },
+    {
+      "word": ".",
+      "start": 274.83,
+      "end": 275.0
+    },
+    {
+      "word": "You",
+      "start": 275.11,
+      "end": 275.11
+    },
+    {
+      "word": "'re",
+      "start": 275.2,
+      "end": 275.21
+    },
+    {
+      "word": "doing",
+      "start": 275.4,
+      "end": 275.41
+    },
+    {
+      "word": "an",
+      "start": 275.41,
+      "end": 275.48
+    },
+    {
+      "word": "ass",
+      "start": 275.48,
+      "end": 275.59
+    },
+    {
+      "word": "-",
+      "start": 275.59,
+      "end": 275.6
+    },
+    {
+      "word": "w",
+      "start": 275.65,
+      "end": 275.65
+    },
+    {
+      "word": "ating",
+      "start": 275.66,
+      "end": 275.79
+    },
+    {
+      "word": ".",
+      "start": 275.83,
+      "end": 276.0
+    },
+    {
+      "word": "You",
+      "start": 276.11,
+      "end": 276.11
+    },
+    {
+      "word": "'re",
+      "start": 276.2,
+      "end": 276.21
+    },
+    {
+      "word": "doing",
+      "start": 276.4,
+      "end": 276.41
+    },
+    {
+      "word": "an",
+      "start": 276.41,
+      "end": 276.48
+    },
+    {
+      "word": "ass",
+      "start": 276.48,
+      "end": 276.59
+    },
+    {
+      "word": "-",
+      "start": 276.59,
+      "end": 276.6
+    },
+    {
+      "word": "w",
+      "start": 276.65,
+      "end": 276.65
+    },
+    {
+      "word": "ating",
+      "start": 276.66,
+      "end": 276.79
+    },
+    {
+      "word": ".",
+      "start": 276.83,
+      "end": 277.0
+    },
+    {
+      "word": "You",
+      "start": 277.11,
+      "end": 277.11
+    },
+    {
+      "word": "'re",
+      "start": 277.2,
+      "end": 277.21
+    },
+    {
+      "word": "doing",
+      "start": 277.4,
+      "end": 277.41
+    },
+    {
+      "word": "an",
+      "start": 277.41,
+      "end": 277.48
+    },
+    {
+      "word": "ass",
+      "start": 277.48,
+      "end": 277.59
+    },
+    {
+      "word": "-",
+      "start": 277.59,
+      "end": 277.6
+    },
+    {
+      "word": "w",
+      "start": 277.65,
+      "end": 277.65
+    },
+    {
+      "word": "ating",
+      "start": 277.66,
+      "end": 277.79
+    },
+    {
+      "word": ".",
+      "start": 277.83,
+      "end": 278.0
+    },
+    {
+      "word": "You",
+      "start": 278.11,
+      "end": 278.11
+    },
+    {
+      "word": "'re",
+      "start": 278.2,
+      "end": 278.21
+    },
+    {
+      "word": "doing",
+      "start": 278.4,
+      "end": 278.41
+    },
+    {
+      "word": "an",
+      "start": 278.41,
+      "end": 278.48
+    },
+    {
+      "word": "ass",
+      "start": 278.48,
+      "end": 278.59
+    },
+    {
+      "word": "-",
+      "start": 278.59,
+      "end": 278.6
+    },
+    {
+      "word": "w",
+      "start": 278.65,
+      "end": 278.65
+    },
+    {
+      "word": "ating",
+      "start": 278.66,
+      "end": 278.79
+    },
+    {
+      "word": ".",
+      "start": 278.83,
+      "end": 279.0
+    },
+    {
+      "word": "You",
+      "start": 279.11,
+      "end": 279.11
+    },
+    {
+      "word": "'re",
+      "start": 279.2,
+      "end": 279.21
+    },
+    {
+      "word": "doing",
+      "start": 279.4,
+      "end": 279.41
+    },
+    {
+      "word": "an",
+      "start": 279.41,
+      "end": 279.48
+    },
+    {
+      "word": "ass",
+      "start": 279.48,
+      "end": 279.59
+    },
+    {
+      "word": "-",
+      "start": 279.59,
+      "end": 279.6
+    },
+    {
+      "word": "w",
+      "start": 279.65,
+      "end": 279.65
+    },
+    {
+      "word": "ating",
+      "start": 279.66,
+      "end": 279.79
+    },
+    {
+      "word": ".",
+      "start": 279.83,
+      "end": 280.0
+    },
+    {
+      "word": "You",
+      "start": 280.11,
+      "end": 280.11
+    },
+    {
+      "word": "'re",
+      "start": 280.2,
+      "end": 280.21
+    },
+    {
+      "word": "doing",
+      "start": 280.4,
+      "end": 280.41
+    },
+    {
+      "word": "an",
+      "start": 280.41,
+      "end": 280.48
+    },
+    {
+      "word": "ass",
+      "start": 280.48,
+      "end": 280.59
+    },
+    {
+      "word": "-",
+      "start": 280.59,
+      "end": 280.6
+    },
+    {
+      "word": "w",
+      "start": 280.65,
+      "end": 280.65
+    },
+    {
+      "word": "ating",
+      "start": 280.66,
+      "end": 280.79
+    },
+    {
+      "word": ".",
+      "start": 280.83,
+      "end": 281.0
+    },
+    {
+      "word": "You",
+      "start": 281.11,
+      "end": 281.11
+    },
+    {
+      "word": "'re",
+      "start": 281.2,
+      "end": 281.21
+    },
+    {
+      "word": "doing",
+      "start": 281.4,
+      "end": 281.41
+    },
+    {
+      "word": "an",
+      "start": 281.41,
+      "end": 281.48
+    },
+    {
+      "word": "ass",
+      "start": 281.48,
+      "end": 281.59
+    },
+    {
+      "word": "-",
+      "start": 281.59,
+      "end": 281.6
+    },
+    {
+      "word": "w",
+      "start": 281.65,
+      "end": 281.65
+    },
+    {
+      "word": "ating",
+      "start": 281.66,
+      "end": 281.79
+    },
+    {
+      "word": ".",
+      "start": 281.83,
+      "end": 282.0
+    },
+    {
+      "word": "You",
+      "start": 282.11,
+      "end": 282.11
+    },
+    {
+      "word": "'re",
+      "start": 282.2,
+      "end": 282.21
+    },
+    {
+      "word": "doing",
+      "start": 282.4,
+      "end": 282.41
+    },
+    {
+      "word": "an",
+      "start": 282.41,
+      "end": 282.48
+    },
+    {
+      "word": "ass",
+      "start": 282.48,
+      "end": 282.59
+    },
+    {
+      "word": "-",
+      "start": 282.59,
+      "end": 282.6
+    },
+    {
+      "word": "w",
+      "start": 282.65,
+      "end": 282.65
+    },
+    {
+      "word": "ating",
+      "start": 282.66,
+      "end": 282.79
+    },
+    {
+      "word": ".",
+      "start": 282.83,
+      "end": 283.0
+    },
+    {
+      "word": "You",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "'re",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "doing",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "an",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "ass",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "-",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "w",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": "ating",
+      "start": 295.0,
+      "end": 295.0
+    },
+    {
+      "word": ".",
+      "start": 295.4,
+      "end": 296.0
+    },
+    {
+      "word": "You",
+      "start": 296.11,
+      "end": 296.11
+    },
+    {
+      "word": "'re",
+      "start": 296.2,
+      "end": 296.21
+    },
+    {
+      "word": "doing",
+      "start": 296.4,
+      "end": 296.41
+    },
+    {
+      "word": "an",
+      "start": 296.41,
+      "end": 296.48
+    },
+    {
+      "word": "ass",
+      "start": 296.48,
+      "end": 296.59
+    },
+    {
+      "word": "-",
+      "start": 296.59,
+      "end": 296.6
+    },
+    {
+      "word": "w",
+      "start": 296.65,
+      "end": 296.65
+    },
+    {
+      "word": "ating",
+      "start": 296.66,
+      "end": 296.79
+    },
+    {
+      "word": ".",
+      "start": 296.83,
+      "end": 297.0
+    },
+    {
+      "word": "You",
+      "start": 297.11,
+      "end": 297.11
+    },
+    {
+      "word": "'re",
+      "start": 297.2,
+      "end": 297.21
+    },
+    {
+      "word": "doing",
+      "start": 297.4,
+      "end": 297.41
+    },
+    {
+      "word": "an",
+      "start": 297.41,
+      "end": 297.48
+    },
+    {
+      "word": "ass",
+      "start": 297.48,
+      "end": 297.59
+    },
+    {
+      "word": "-",
+      "start": 297.59,
+      "end": 297.6
+    },
+    {
+      "word": "w",
+      "start": 297.65,
+      "end": 297.65
+    },
+    {
+      "word": "ating",
+      "start": 297.66,
+      "end": 297.79
+    },
+    {
+      "word": ".",
+      "start": 297.83,
+      "end": 298.0
+    },
+    {
+      "word": "You",
+      "start": 298.11,
+      "end": 298.11
+    },
+    {
+      "word": "'re",
+      "start": 298.2,
+      "end": 298.21
+    },
+    {
+      "word": "doing",
+      "start": 298.4,
+      "end": 298.41
+    },
+    {
+      "word": "an",
+      "start": 298.41,
+      "end": 298.48
+    },
+    {
+      "word": "ass",
+      "start": 298.48,
+      "end": 298.59
+    },
+    {
+      "word": "-",
+      "start": 298.59,
+      "end": 298.6
+    },
+    {
+      "word": "w",
+      "start": 298.65,
+      "end": 298.65
+    },
+    {
+      "word": "ating",
+      "start": 298.66,
+      "end": 298.79
+    },
+    {
+      "word": ".",
+      "start": 298.83,
+      "end": 299.0
+    },
+    {
+      "word": "You",
+      "start": 299.11,
+      "end": 299.11
+    },
+    {
+      "word": "'re",
+      "start": 299.2,
+      "end": 299.21
+    },
+    {
+      "word": "doing",
+      "start": 299.4,
+      "end": 299.41
+    },
+    {
+      "word": "an",
+      "start": 299.41,
+      "end": 299.48
+    },
+    {
+      "word": "ass",
+      "start": 299.48,
+      "end": 299.59
+    },
+    {
+      "word": "-",
+      "start": 299.59,
+      "end": 299.6
+    },
+    {
+      "word": "w",
+      "start": 299.65,
+      "end": 299.65
+    },
+    {
+      "word": "ating",
+      "start": 299.66,
+      "end": 299.79
+    },
+    {
+      "word": ".",
+      "start": 299.83,
+      "end": 300.0
+    },
+    {
+      "word": "You",
+      "start": 300.11,
+      "end": 300.11
+    },
+    {
+      "word": "'re",
+      "start": 300.2,
+      "end": 300.21
+    },
+    {
+      "word": "doing",
+      "start": 300.4,
+      "end": 300.41
+    },
+    {
+      "word": "an",
+      "start": 300.41,
+      "end": 300.48
+    },
+    {
+      "word": "ass",
+      "start": 300.48,
+      "end": 300.59
+    },
+    {
+      "word": "-",
+      "start": 300.59,
+      "end": 300.6
+    },
+    {
+      "word": "w",
+      "start": 300.65,
+      "end": 300.65
+    },
+    {
+      "word": "ating",
+      "start": 300.66,
+      "end": 300.79
+    },
+    {
+      "word": ".",
+      "start": 300.83,
+      "end": 301.0
+    },
+    {
+      "word": "You",
+      "start": 301.11,
+      "end": 301.11
+    },
+    {
+      "word": "'re",
+      "start": 301.2,
+      "end": 301.21
+    },
+    {
+      "word": "doing",
+      "start": 301.4,
+      "end": 301.41
+    },
+    {
+      "word": "an",
+      "start": 301.41,
+      "end": 301.48
+    },
+    {
+      "word": "ass",
+      "start": 301.48,
+      "end": 301.59
+    },
+    {
+      "word": "-",
+      "start": 301.59,
+      "end": 301.6
+    },
+    {
+      "word": "w",
+      "start": 301.65,
+      "end": 301.65
+    },
+    {
+      "word": "ating",
+      "start": 301.66,
+      "end": 301.79
+    },
+    {
+      "word": ".",
+      "start": 301.83,
+      "end": 302.0
+    },
+    {
+      "word": "You",
+      "start": 302.11,
+      "end": 302.11
+    },
+    {
+      "word": "'re",
+      "start": 302.2,
+      "end": 302.21
+    },
+    {
+      "word": "doing",
+      "start": 302.4,
+      "end": 302.41
+    },
+    {
+      "word": "an",
+      "start": 302.41,
+      "end": 302.48
+    },
+    {
+      "word": "ass",
+      "start": 302.48,
+      "end": 302.59
+    },
+    {
+      "word": "-",
+      "start": 302.59,
+      "end": 302.6
+    },
+    {
+      "word": "w",
+      "start": 302.65,
+      "end": 302.65
+    },
+    {
+      "word": "ating",
+      "start": 302.66,
+      "end": 302.79
+    },
+    {
+      "word": ".",
+      "start": 302.83,
+      "end": 303.0
+    },
+    {
+      "word": "You",
+      "start": 303.11,
+      "end": 303.11
+    },
+    {
+      "word": "'re",
+      "start": 303.2,
+      "end": 303.21
+    },
+    {
+      "word": "doing",
+      "start": 303.4,
+      "end": 303.41
+    },
+    {
+      "word": "an",
+      "start": 303.41,
+      "end": 303.48
+    },
+    {
+      "word": "ass",
+      "start": 303.48,
+      "end": 303.59
+    },
+    {
+      "word": "-",
+      "start": 303.59,
+      "end": 303.6
+    },
+    {
+      "word": "w",
+      "start": 303.65,
+      "end": 303.65
+    },
+    {
+      "word": "ating",
+      "start": 303.66,
+      "end": 303.79
+    },
+    {
+      "word": ".",
+      "start": 303.83,
+      "end": 304.0
+    },
+    {
+      "word": "You",
+      "start": 304.11,
+      "end": 304.11
+    },
+    {
+      "word": "'re",
+      "start": 304.2,
+      "end": 304.21
+    },
+    {
+      "word": "doing",
+      "start": 304.4,
+      "end": 304.41
+    },
+    {
+      "word": "an",
+      "start": 304.41,
+      "end": 304.48
+    },
+    {
+      "word": "ass",
+      "start": 304.48,
+      "end": 304.59
+    },
+    {
+      "word": "-",
+      "start": 304.59,
+      "end": 304.6
+    },
+    {
+      "word": "w",
+      "start": 304.65,
+      "end": 304.65
+    },
+    {
+      "word": "ating",
+      "start": 304.66,
+      "end": 304.79
+    },
+    {
+      "word": ".",
+      "start": 304.83,
+      "end": 305.0
+    },
+    {
+      "word": "You",
+      "start": 305.11,
+      "end": 305.11
+    },
+    {
+      "word": "'re",
+      "start": 305.2,
+      "end": 305.21
+    },
+    {
+      "word": "doing",
+      "start": 305.4,
+      "end": 305.41
+    },
+    {
+      "word": "an",
+      "start": 305.41,
+      "end": 305.48
+    },
+    {
+      "word": "ass",
+      "start": 305.48,
+      "end": 305.59
+    },
+    {
+      "word": "-",
+      "start": 305.59,
+      "end": 305.6
+    },
+    {
+      "word": "w",
+      "start": 305.65,
+      "end": 305.65
+    },
+    {
+      "word": "ating",
+      "start": 305.66,
+      "end": 305.79
+    },
+    {
+      "word": ".",
+      "start": 305.83,
+      "end": 306.0
+    },
+    {
+      "word": "You",
+      "start": 306.11,
+      "end": 306.11
+    },
+    {
+      "word": "'re",
+      "start": 306.2,
+      "end": 306.21
+    },
+    {
+      "word": "doing",
+      "start": 306.4,
+      "end": 306.41
+    },
+    {
+      "word": "an",
+      "start": 306.41,
+      "end": 306.48
+    },
+    {
+      "word": "ass",
+      "start": 306.48,
+      "end": 306.59
+    },
+    {
+      "word": "-",
+      "start": 306.59,
+      "end": 306.6
+    },
+    {
+      "word": "w",
+      "start": 306.65,
+      "end": 306.65
+    },
+    {
+      "word": "ating",
+      "start": 306.66,
+      "end": 306.79
+    },
+    {
+      "word": ".",
+      "start": 306.83,
+      "end": 307.0
+    },
+    {
+      "word": "You",
+      "start": 307.11,
+      "end": 307.11
+    },
+    {
+      "word": "'re",
+      "start": 307.2,
+      "end": 307.21
+    },
+    {
+      "word": "doing",
+      "start": 307.4,
+      "end": 307.41
+    },
+    {
+      "word": "an",
+      "start": 307.41,
+      "end": 307.48
+    },
+    {
+      "word": "ass",
+      "start": 307.48,
+      "end": 307.59
+    },
+    {
+      "word": "-",
+      "start": 307.59,
+      "end": 307.6
+    },
+    {
+      "word": "w",
+      "start": 307.65,
+      "end": 307.65
+    },
+    {
+      "word": "ating",
+      "start": 307.66,
+      "end": 307.79
+    },
+    {
+      "word": ".",
+      "start": 307.83,
+      "end": 308.0
+    },
+    {
+      "word": "You",
+      "start": 308.11,
+      "end": 308.11
+    },
+    {
+      "word": "'re",
+      "start": 308.2,
+      "end": 308.21
+    },
+    {
+      "word": "doing",
+      "start": 308.4,
+      "end": 308.41
+    },
+    {
+      "word": "an",
+      "start": 308.41,
+      "end": 308.48
+    },
+    {
+      "word": "ass",
+      "start": 308.48,
+      "end": 308.59
+    },
+    {
+      "word": "-",
+      "start": 308.59,
+      "end": 308.6
+    },
+    {
+      "word": "w",
+      "start": 308.65,
+      "end": 308.65
+    },
+    {
+      "word": "ating",
+      "start": 308.66,
+      "end": 308.79
+    },
+    {
+      "word": ".",
+      "start": 308.83,
+      "end": 309.0
+    },
+    {
+      "word": "You",
+      "start": 309.11,
+      "end": 309.11
+    },
+    {
+      "word": "'re",
+      "start": 309.2,
+      "end": 309.21
+    },
+    {
+      "word": "doing",
+      "start": 309.4,
+      "end": 309.41
+    },
+    {
+      "word": "an",
+      "start": 309.41,
+      "end": 309.48
+    },
+    {
+      "word": "ass",
+      "start": 309.48,
+      "end": 309.59
+    },
+    {
+      "word": "-",
+      "start": 309.59,
+      "end": 309.6
+    },
+    {
+      "word": "w",
+      "start": 309.65,
+      "end": 309.65
+    },
+    {
+      "word": "ating",
+      "start": 309.66,
+      "end": 309.79
+    },
+    {
+      "word": ".",
+      "start": 309.83,
+      "end": 310.0
+    },
+    {
+      "word": "You",
+      "start": 310.11,
+      "end": 310.11
+    },
+    {
+      "word": "'re",
+      "start": 310.2,
+      "end": 310.21
+    },
+    {
+      "word": "doing",
+      "start": 310.4,
+      "end": 310.41
+    },
+    {
+      "word": "an",
+      "start": 310.41,
+      "end": 310.48
+    },
+    {
+      "word": "ass",
+      "start": 310.48,
+      "end": 310.59
+    },
+    {
+      "word": "-",
+      "start": 310.59,
+      "end": 310.6
+    },
+    {
+      "word": "w",
+      "start": 310.65,
+      "end": 310.65
+    },
+    {
+      "word": "ating",
+      "start": 310.66,
+      "end": 310.79
+    },
+    {
+      "word": ".",
+      "start": 310.83,
+      "end": 311.0
+    },
+    {
+      "word": "You",
+      "start": 311.11,
+      "end": 311.11
+    },
+    {
+      "word": "'re",
+      "start": 311.2,
+      "end": 311.21
+    },
+    {
+      "word": "doing",
+      "start": 311.4,
+      "end": 311.41
+    },
+    {
+      "word": "an",
+      "start": 311.41,
+      "end": 311.48
+    },
+    {
+      "word": "ass",
+      "start": 311.48,
+      "end": 311.59
+    },
+    {
+      "word": "-",
+      "start": 311.59,
+      "end": 311.6
+    },
+    {
+      "word": "w",
+      "start": 311.65,
+      "end": 311.65
+    },
+    {
+      "word": "ating",
+      "start": 311.66,
+      "end": 311.79
+    },
+    {
+      "word": ".",
+      "start": 311.83,
+      "end": 312.0
+    },
+    {
+      "word": "You",
+      "start": 312.11,
+      "end": 312.11
+    },
+    {
+      "word": "'re",
+      "start": 312.2,
+      "end": 312.21
+    },
+    {
+      "word": "doing",
+      "start": 312.4,
+      "end": 312.41
+    },
+    {
+      "word": "an",
+      "start": 312.41,
+      "end": 312.48
+    },
+    {
+      "word": "ass",
+      "start": 312.48,
+      "end": 312.59
+    },
+    {
+      "word": "-",
+      "start": 312.59,
+      "end": 312.6
+    },
+    {
+      "word": "w",
+      "start": 312.65,
+      "end": 312.65
+    },
+    {
+      "word": "ating",
+      "start": 312.66,
+      "end": 312.79
+    },
+    {
+      "word": ".",
+      "start": 312.83,
+      "end": 313.0
+    },
+    {
+      "word": "You",
+      "start": 313.11,
+      "end": 313.11
+    },
+    {
+      "word": "'re",
+      "start": 313.2,
+      "end": 313.21
+    },
+    {
+      "word": "doing",
+      "start": 313.4,
+      "end": 313.41
+    },
+    {
+      "word": "an",
+      "start": 313.41,
+      "end": 313.48
+    },
+    {
+      "word": "ass",
+      "start": 313.48,
+      "end": 313.59
+    },
+    {
+      "word": "-",
+      "start": 313.59,
+      "end": 313.6
+    },
+    {
+      "word": "w",
+      "start": 313.65,
+      "end": 313.65
+    },
+    {
+      "word": "ating",
+      "start": 313.66,
+      "end": 313.79
+    },
+    {
+      "word": ".",
+      "start": 313.83,
+      "end": 314.0
+    },
+    {
+      "word": "You",
+      "start": 314.11,
+      "end": 314.11
+    },
+    {
+      "word": "'re",
+      "start": 314.2,
+      "end": 314.21
+    },
+    {
+      "word": "doing",
+      "start": 314.4,
+      "end": 314.41
+    },
+    {
+      "word": "an",
+      "start": 314.41,
+      "end": 314.48
+    },
+    {
+      "word": "ass",
+      "start": 314.48,
+      "end": 314.59
+    },
+    {
+      "word": "-",
+      "start": 314.59,
+      "end": 314.6
+    },
+    {
+      "word": "w",
+      "start": 314.65,
+      "end": 314.65
+    },
+    {
+      "word": "ating",
+      "start": 314.66,
+      "end": 314.79
+    },
+    {
+      "word": ".",
+      "start": 314.83,
+      "end": 315.0
+    },
+    {
+      "word": "Music",
+      "start": 325.41,
+      "end": 331.28
+    },
+    {
+      "word": "]",
+      "start": 331.28,
+      "end": 334.0
+    },
+    {
+      "word": "Music",
+      "start": 335.0,
+      "end": 339.99
+    },
+    {
+      "word": "]",
+      "start": 339.99,
+      "end": 341.0
+    },
+    {
+      "word": "Music",
+      "start": 344.45,
+      "end": 361.56
+    },
+    {
+      "word": "]",
+      "start": 361.56,
+      "end": 365.0
+    },
+    {
+      "word": "Music",
+      "start": 367.05,
+      "end": 373.57
+    },
+    {
+      "word": "]",
+      "start": 373.57,
+      "end": 375.0
+    },
+    {
+      "word": "Music",
+      "start": 377.05,
+      "end": 383.57
+    },
+    {
+      "word": "]",
+      "start": 383.57,
+      "end": 385.0
+    },
+    {
+      "word": "Music",
+      "start": 387.05,
+      "end": 393.57
+    },
+    {
+      "word": "]",
+      "start": 393.57,
+      "end": 395.0
+    },
+    {
+      "word": "Music",
+      "start": 397.05,
+      "end": 403.57
+    },
+    {
+      "word": "]",
+      "start": 403.57,
+      "end": 405.0
+    },
+    {
+      "word": "Music",
+      "start": 407.05,
+      "end": 413.57
+    },
+    {
+      "word": "]",
+      "start": 413.57,
+      "end": 415.0
+    },
+    {
+      "word": "Music",
+      "start": 417.05,
+      "end": 423.57
+    },
+    {
+      "word": "]",
+      "start": 423.57,
+      "end": 425.0
+    },
+    {
+      "word": "Music",
+      "start": 425.57,
+      "end": 428.41
+    },
+    {
+      "word": "]",
+      "start": 428.42,
+      "end": 429.0
+    },
+    {
+      "word": "Music",
+      "start": 429.4,
+      "end": 430.41
+    },
+    {
+      "word": "]",
+      "start": 430.99,
+      "end": 430.99
+    },
+    {
+      "word": "Music",
+      "start": 431.57,
+      "end": 434.41
+    },
+    {
+      "word": "]",
+      "start": 434.42,
+      "end": 435.0
+    },
+    {
+      "word": "Music",
+      "start": 435.4,
+      "end": 436.41
+    },
+    {
+      "word": "]",
+      "start": 436.99,
+      "end": 436.99
+    }
+  ],
+  "segments": [
+    {
+      "text": "GT-S6 trailer.",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "text": "Yeah, I can't see GT-S6 trailer.",
+      "start": 2.0,
+      "end": 4.0
+    },
+    {
+      "text": "I got some trouble in the army.",
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "text": "Tindy won the best at turn.",
+      "start": 8.0,
+      "end": 9.0
+    },
+    {
+      "text": "Oh, boy. Crazy.",
+      "start": 9.0,
+      "end": 11.0
+    },
+    {
+      "text": "They don't give allowance to anything to people like me.",
+      "start": 11.0,
+      "end": 14.0
+    },
+    {
+      "text": "This is...",
+      "start": 14.0,
+      "end": 15.0
+    },
+    {
+      "text": "Motani is like a heavy gun.",
+      "start": 15.0,
+      "end": 17.0
+    },
+    {
+      "text": "Jason.",
+      "start": 17.0,
+      "end": 18.0
+    },
+    {
+      "text": "Yeah, that's it!",
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "text": "Yeah, man.",
+      "start": 31.0,
+      "end": 32.0
+    },
+    {
+      "text": "How did Motani get hit by a ball?",
+      "start": 49.0,
+      "end": 51.0
+    },
+    {
+      "text": "How much is it?",
+      "start": 51.0,
+      "end": 53.0
+    },
+    {
+      "text": "Fuck!",
+      "start": 53.0,
+      "end": 54.0
+    },
+    {
+      "text": "Look at the ball.",
+      "start": 54.0,
+      "end": 55.0
+    },
+    {
+      "text": "It's a bench.",
+      "start": 55.0,
+      "end": 56.0
+    },
+    {
+      "text": "It's a jade.",
+      "start": 56.0,
+      "end": 57.0
+    },
+    {
+      "text": "It's a bison.",
+      "start": 60.0,
+      "end": 61.0
+    },
+    {
+      "text": "Oh!",
+      "start": 68.0,
+      "end": 69.0
+    },
+    {
+      "text": "This is the time when you get hit by a ball.",
+      "start": 69.0,
+      "end": 71.0
+    },
+    {
+      "text": "But the ball doesn't say anything.",
+      "start": 71.0,
+      "end": 73.0
+    },
+    {
+      "text": "I don't know.",
+      "start": 73.0,
+      "end": 74.0
+    },
+    {
+      "text": "Yes, it's the time when you get hit by a ball.",
+      "start": 74.0,
+      "end": 76.0
+    },
+    {
+      "text": "That's why I got hit by a band.",
+      "start": 76.0,
+      "end": 78.0
+    },
+    {
+      "text": "Yeah, that's a good point.",
+      "start": 81.0,
+      "end": 83.0
+    },
+    {
+      "text": "Are we gonna be okay?",
+      "start": 85.0,
+      "end": 87.0
+    },
+    {
+      "text": "Stuck together through everything.",
+      "start": 87.0,
+      "end": 90.0
+    },
+    {
+      "text": "It's gotta get to.",
+      "start": 90.0,
+      "end": 91.0
+    },
+    {
+      "text": "Oh!",
+      "start": 95.0,
+      "end": 96.0
+    },
+    {
+      "text": "It's gonna be great.",
+      "start": 111.0,
+      "end": 113.0
+    },
+    {
+      "text": "Even today.",
+      "start": 113.0,
+      "end": 114.0
+    },
+    {
+      "text": "It's shit.",
+      "start": 118.0,
+      "end": 120.0
+    },
+    {
+      "text": "Aksha software.",
+      "start": 120.0,
+      "end": 123.0
+    },
+    {
+      "text": "I don't know what to do.",
+      "start": 123.0,
+      "end": 125.0
+    },
+    {
+      "text": "Aksha software.",
+      "start": 125.0,
+      "end": 126.0
+    },
+    {
+      "text": "I don't know what to do.",
+      "start": 126.0,
+      "end": 128.0
+    },
+    {
+      "text": "I don't know what to do.",
+      "start": 128.0,
+      "end": 130.0
+    },
+    {
+      "text": "Aksha software.",
+      "start": 136.0,
+      "end": 137.0
+    },
+    {
+      "text": "You don't understand.",
+      "start": 137.0,
+      "end": 139.0
+    },
+    {
+      "text": "If you hit me,",
+      "start": 140.0,
+      "end": 142.0
+    },
+    {
+      "text": "then you won't leave me.",
+      "start": 142.0,
+      "end": 144.0
+    },
+    {
+      "text": "You don't understand.",
+      "start": 144.0,
+      "end": 146.0
+    },
+    {
+      "text": "You don't understand.",
+      "start": 146.0,
+      "end": 147.0
+    },
+    {
+      "text": "If you don't understand,",
+      "start": 147.0,
+      "end": 149.0
+    },
+    {
+      "text": "then you won't leave me.",
+      "start": 149.0,
+      "end": 151.0
+    },
+    {
+      "text": "You don't understand.",
+      "start": 151.0,
+      "end": 152.0
+    },
+    {
+      "text": "You don't understand.",
+      "start": 152.0,
+      "end": 153.0
+    },
+    {
+      "text": "You don't understand.",
+      "start": 153.0,
+      "end": 154.0
+    },
+    {
+      "text": "You're making two parts.",
+      "start": 154.0,
+      "end": 156.0
+    },
+    {
+      "text": "When will you save him?",
+      "start": 156.0,
+      "end": 158.0
+    },
+    {
+      "text": "You're alone, Prem.",
+      "start": 159.0,
+      "end": 161.0
+    },
+    {
+      "text": "How long will you live?",
+      "start": 161.0,
+      "end": 163.0
+    },
+    {
+      "text": "How long will you live?",
+      "start": 163.0,
+      "end": 165.0
+    },
+    {
+      "text": "Till I'm alive,",
+      "start": 165.0,
+      "end": 167.0
+    },
+    {
+      "text": "I won't let anything happen to me.",
+      "start": 167.0,
+      "end": 170.0
+    },
+    {
+      "text": "Don't leave me, Prem.",
+      "start": 170.0,
+      "end": 172.0
+    },
+    {
+      "text": "Otherwise, you'll be ruined.",
+      "start": 173.0,
+      "end": 175.0
+    },
+    {
+      "text": "You're going to be ruined.",
+      "start": 175.0,
+      "end": 178.0
+    },
+    {
+      "text": "You're going to be ruined.",
+      "start": 178.0,
+      "end": 180.0
+    },
+    {
+      "text": "Hey! Hey!",
+      "start": 189.0,
+      "end": 191.0
+    },
+    {
+      "text": "What are you doing?",
+      "start": 191.0,
+      "end": 193.0
+    },
+    {
+      "text": "You're doing an ass-wating, ass-wating.",
+      "start": 193.0,
+      "end": 196.0
+    },
+    {
+      "text": "Wow!",
+      "start": 196.0,
+      "end": 197.0
+    },
+    {
+      "text": "Play as Prem.",
+      "start": 197.0,
+      "end": 199.0
+    },
+    {
+      "text": "Let's play as Prem.",
+      "start": 199.0,
+      "end": 201.0
+    },
+    {
+      "text": "Very good.",
+      "start": 201.0,
+      "end": 202.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 205.0,
+      "end": 207.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 207.0,
+      "end": 209.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 209.0,
+      "end": 211.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 211.0,
+      "end": 213.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 213.0,
+      "end": 215.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 215.0,
+      "end": 217.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 217.0,
+      "end": 219.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 219.0,
+      "end": 221.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 221.0,
+      "end": 223.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 223.0,
+      "end": 225.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 225.0,
+      "end": 227.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 227.0,
+      "end": 229.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 229.0,
+      "end": 230.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 230.0,
+      "end": 231.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 231.0,
+      "end": 232.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 232.0,
+      "end": 233.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 233.0,
+      "end": 234.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 234.0,
+      "end": 235.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 235.0,
+      "end": 236.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 236.0,
+      "end": 237.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 237.0,
+      "end": 238.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 238.0,
+      "end": 239.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 239.0,
+      "end": 240.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 240.0,
+      "end": 241.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 241.0,
+      "end": 242.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 242.0,
+      "end": 243.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 243.0,
+      "end": 244.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 244.0,
+      "end": 245.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 245.0,
+      "end": 246.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 246.0,
+      "end": 247.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 247.0,
+      "end": 248.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 248.0,
+      "end": 249.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 249.0,
+      "end": 250.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 250.0,
+      "end": 251.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 251.0,
+      "end": 252.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 252.0,
+      "end": 253.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 253.0,
+      "end": 254.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 264.0,
+      "end": 265.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 265.0,
+      "end": 265.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 265.0,
+      "end": 266.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 266.0,
+      "end": 267.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 267.0,
+      "end": 268.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 268.0,
+      "end": 269.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 269.0,
+      "end": 270.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 270.0,
+      "end": 271.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 271.0,
+      "end": 272.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 272.0,
+      "end": 273.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 273.0,
+      "end": 274.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 274.0,
+      "end": 275.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 275.0,
+      "end": 276.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 276.0,
+      "end": 277.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 277.0,
+      "end": 278.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 278.0,
+      "end": 279.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 279.0,
+      "end": 280.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 280.0,
+      "end": 281.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 281.0,
+      "end": 282.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 282.0,
+      "end": 283.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 295.0,
+      "end": 296.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 296.0,
+      "end": 297.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 297.0,
+      "end": 298.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 298.0,
+      "end": 299.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 299.0,
+      "end": 300.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 300.0,
+      "end": 301.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 301.0,
+      "end": 302.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 302.0,
+      "end": 303.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 303.0,
+      "end": 304.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 304.0,
+      "end": 305.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 305.0,
+      "end": 306.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 306.0,
+      "end": 307.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 307.0,
+      "end": 308.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 308.0,
+      "end": 309.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 309.0,
+      "end": 310.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 310.0,
+      "end": 311.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 311.0,
+      "end": 312.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 312.0,
+      "end": 313.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 313.0,
+      "end": 314.0
+    },
+    {
+      "text": "You're doing an ass-wating.",
+      "start": 314.0,
+      "end": 315.0
+    },
+    {
+      "text": "[Music]",
+      "start": 325.0,
+      "end": 334.0
+    },
+    {
+      "text": "[Music]",
+      "start": 334.0,
+      "end": 341.0
+    },
+    {
+      "text": "[Music]",
+      "start": 341.0,
+      "end": 365.0
+    },
+    {
+      "text": "[Music]",
+      "start": 365.0,
+      "end": 375.0
+    },
+    {
+      "text": "[Music]",
+      "start": 375.0,
+      "end": 385.0
+    },
+    {
+      "text": "[Music]",
+      "start": 385.0,
+      "end": 395.0
+    },
+    {
+      "text": "[Music]",
+      "start": 395.0,
+      "end": 405.0
+    },
+    {
+      "text": "[Music]",
+      "start": 405.0,
+      "end": 415.0
+    },
+    {
+      "text": "[Music]",
+      "start": 415.0,
+      "end": 425.0
+    },
+    {
+      "text": "[Music]",
+      "start": 425.0,
+      "end": 429.0
+    },
+    {
+      "text": "[Music]",
+      "start": 429.0,
+      "end": 431.0
+    },
+    {
+      "text": "[Music]",
+      "start": 431.0,
+      "end": 435.0
+    },
+    {
+      "text": "[Music]",
+      "start": 435.0,
+      "end": 437.0
+    }
+  ],
+  "source": "whisper-cli"
+}

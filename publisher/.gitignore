@@ -1,0 +1,5 @@
+credentials/
+data/
+uploads/
+.DS_Store
+.json

@@ -1,0 +1,507 @@
+{
+  "meta": {
+    "slug": "gold-silver-rate-swing-dec-2026",
+    "title": "Sona & Chandi Roz Kyon Gir Rahe Hain? (14 Dec 2026 Reality)",
+    "topic": "Gold & Silver Volatility Dec 2026: IBJA Rates, US Fed Hike & Showroom Bill Reality",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "coverBadge": "14 Dec 2026 • IBJA",
+    "coverAlert": "Daily Tezi-Mandi Sach!",
+    "coverFooter": "Fed + Dollar + GST Reality",
+    "bgm": false,
+    "coverIntro": false,
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 38,
+    "voiceFile": "reels/gold-silver-rate-swing-dec-2026/voice.mp3",
+    "wordsFile": "reels/gold-silver-rate-swing-dec-2026/words.json",
+    "instagramCaption": "Sona aur Chandi roz kyon gir rahe hain? 🪙📉\n\n14 Dec 2026 ko IBJA par:\n• 24K Gold (999): ₹1,25,673 / 10g (~₹1.26L)\n• 22K Gold (916): ₹1,15,579 / 10g (~₹1.15L)\n• Silver (999): ₹1,49,999 / kg (~₹1.50L)\n\nAsli wajah: US Fed ka 25 bps rate hike + strong dollar! Aur showroom bill mein upar se 15% tak making + 3% GST lagta hai — lene se pehle BIS 916 aur HUID zaroor check karein.\n\n(Educational only • Not financial advice)\n\nAapke shehar mein gold rate kya hai? Comment karein! 👇\nFollow @techwith.genz daily market sach ke liye! 🔔\n\n#goldrate #silverrate #goldpriceindia #sharemarket #stockmarketindia #investing #usfed #ibja #hallmark #huid #techwithgenz #viralreels #reelsindia #fintech #moneytips"
+  },
+  "voiceover": {
+    "text": "Sona aur chandi roz kyon gir rahe hain? 14 December ko 24 carat gold kareeb 1 lakh 26 hazaar hai! Par 22 carat gold 1 lakh 15 hazaar ke paas hai! Chandi bhi girkar 1 lakh 50 hazaar kilo aa gayi. Wajah hai US Fed ka 25 basis point rate hike! Strong dollar se bina byaaj wale gold par dabav badha. Showroom bill mein upar se 15 percent tak making lagti hai! Saath hi poore bill par 3 percent GST bhi judta hai! Isliye lene se pehle HUID hallmark zaroor check karein. Ye sirf jankari hai, koi kharidne ki salah nahi. Ye us dost ko bhejein jo sona lene wala hai! Aapke shehar mein gold rate kya hai? Sona chandi ka sach janne follow karein techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-gold-silver-drop",
+      "type": "refstyle",
+      "startWord": { "word": "Sona", "nth": 1 },
+      "caption": {
+        "text": "Sona Chandi Roz Kyon Gir Rahe?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GOLD & SILVER VOLATILITY",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 46,
+          "tilt": -1.5,
+          "at": { "word": "Sona", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Ingot",
+          "metal": "gold",
+          "label": "GOLD • SILVER",
+          "x": 0.5,
+          "y": 635,
+          "scaleFactor": 0.95,
+          "at": { "word": "Sona", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CoinFlow",
+          "from": 0.24,
+          "to": 0.76,
+          "fromSymbol": "Au",
+          "toSymbol": "Ag",
+          "y": 875,
+          "coinSize": 108,
+          "at": { "word": "chandi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 1005,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "Sona Aur Chandi Volatile!", "fill": "ppink", "color": "ink", "tilt": -0.8 }
+          ],
+          "at": { "word": "gir", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "DAILY SWING!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1150,
+          "tilt": -4,
+          "size": 64,
+          "at": { "word": "roz", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "ibja-24k-rate",
+      "type": "refstyle",
+      "startWord": { "word": "14", "nth": 1 },
+      "caption": {
+        "text": "14 Dec: 24K Gold ₹1.26 Lakh",
+        "tone": "ink",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "14 DEC 2026 • IBJA RATE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": -1.0,
+          "at": { "word": "14", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 1.26,
+          "from": 1.0,
+          "decimals": 2,
+          "prefix": "₹",
+          "suffix": "L",
+          "label": "24K GOLD (999) / 10g",
+          "color": "navy",
+          "size": 210,
+          "x": 0.5,
+          "y": 620,
+          "countDur": 1.4,
+          "at": { "word": "14", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "Ingot",
+          "metal": "gold",
+          "label": "999 PURE",
+          "x": 0.3,
+          "y": 990,
+          "scaleFactor": 0.85,
+          "at": { "word": "gold", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "BENCHMARK",
+          "color": "green",
+          "x": 0.68,
+          "y": 990,
+          "tilt": 4,
+          "size": 54,
+          "at": { "word": "hazaar", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "gold-22k-vs-24k",
+      "type": "refstyle",
+      "startWord": { "word": "Par", "nth": 1 },
+      "caption": {
+        "text": "22K Jewellery Rate: ₹1.15 Lakh",
+        "tone": "navy",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "24K VS 22K PURITY GAP",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": 1.2,
+          "at": { "word": "Par", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "PriceCard",
+          "label": "GOLD 22K (916)",
+          "oldValue": 1.26,
+          "newValue": 1.15,
+          "unit": "L / 10g",
+          "currency": "INR",
+          "decimals": 2,
+          "x": 0.5,
+          "y": 620,
+          "countDur": 1.1,
+          "at": { "word": "Par", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 1005,
+          "rowGap": 145,
+          "rows": [
+            { "icon": "check", "text": "24K (999): ₹1.26 Lakh", "fill": "pyellow", "color": "ink", "tilt": -0.8 },
+            { "icon": "check", "text": "22K (916): ₹1.15 Lakh", "fill": "pgreen", "color": "ink", "tilt": 0.8 }
+          ],
+          "at": { "word": "carat", "nth": 2, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "silver-drop-150k",
+      "type": "refstyle",
+      "startWord": { "word": "Chandi", "nth": 1 },
+      "caption": {
+        "text": "Chandi Girkar ₹1.50 Lakh/Kg",
+        "tone": "red",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SILVER (999) • PER KG",
+          "fill": "cream",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": -1.5,
+          "at": { "word": "Chandi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "PriceCard",
+          "label": "SILVER 999",
+          "oldValue": 1.57,
+          "newValue": 1.5,
+          "unit": "L / Kg",
+          "currency": "INR",
+          "decimals": 2,
+          "x": 0.5,
+          "y": 625,
+          "countDur": 1.2,
+          "at": { "word": "Chandi", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 970,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "Silver: ₹1.57L se ₹1.50L / Kg", "fill": "ppink", "color": "ink", "tilt": -0.6 }
+          ],
+          "at": { "word": "girkar", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CoinFlow",
+          "from": 0.2,
+          "to": 0.45,
+          "fromSymbol": "Ag",
+          "toSymbol": "₹",
+          "y": 1125,
+          "coinSize": 100,
+          "at": { "word": "1", "nth": 3, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "DOWN!",
+          "color": "red",
+          "x": 0.7,
+          "y": 1125,
+          "tilt": -6,
+          "size": 68,
+          "at": { "word": "kilo", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "us-fed-25bps-hike",
+      "type": "refstyle",
+      "startWord": { "word": "Wajah", "nth": 1 },
+      "caption": {
+        "text": "Asli Wajah: US Fed +25 Bps Hike!",
+        "tone": "red",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GLOBAL TRIGGER • DEC 9 FOMC",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": 1.0,
+          "at": { "word": "Wajah", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "US FED RATE HIKE",
+          "value": 25,
+          "max": 50,
+          "prefix": "+",
+          "suffix": " bps",
+          "sublabel": "4.00% - 4.25% RANGE",
+          "color": "red",
+          "decimals": 0,
+          "x": 0.5,
+          "y": 640,
+          "at": { "word": "Wajah", "nth": 1, "offset": 0.15 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 980,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "2027 Mein Aur Hike Signal", "fill": "pyellow", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "25", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "RATE HIKE!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1130,
+          "tilt": -4,
+          "size": 60,
+          "at": { "word": "hike!", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "strong-dollar-pressure",
+      "type": "refstyle",
+      "startWord": { "word": "Strong", "nth": 1 },
+      "caption": {
+        "text": "Strong Dollar = Gold Par Dabav",
+        "tone": "navy",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DOLLAR UP -> METALS DOWN",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1.2,
+          "at": { "word": "Strong", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChartCard",
+          "x": 0.5,
+          "y": 700,
+          "w": 880,
+          "h": 395,
+          "badge": "GOLD VS DOLLAR",
+          "at": { "word": "Strong", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "LineChart",
+          "overlay": true,
+          "x": 0.5,
+          "y": 715,
+          "w": 750,
+          "h": 260,
+          "color": "red",
+          "points": [[0, 0.22], [0.25, 0.3], [0.5, 0.52], [0.75, 0.68], [1, 0.85]],
+          "dots": [0, 2, 4],
+          "drawDur": 1.2,
+          "at": { "word": "Strong", "nth": 1, "offset": 0.2 }
+        },
+        {
+          "type": "CoinFlow",
+          "from": 0.24,
+          "to": 0.76,
+          "fromSymbol": "$",
+          "toSymbol": "₹",
+          "y": 1015,
+          "coinSize": 108,
+          "at": { "word": "byaaj", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "0% INTEREST",
+          "color": "navy",
+          "x": 0.5,
+          "y": 1140,
+          "tilt": -3,
+          "size": 52,
+          "at": { "word": "dabav", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "showroom-bill-gst-huid",
+      "type": "refstyle",
+      "startWord": { "word": "Showroom", "nth": 1 },
+      "caption": {
+        "text": "Showroom Bill: Making + 3% GST + HUID",
+        "tone": "orange",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHOWROOM BILL REALITY",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1.5,
+          "at": { "word": "Showroom", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "EXTRA BILL CHARGES",
+          "x": 0.5,
+          "y": 635,
+          "pods": [
+            { "label": "MAKING", "value": "15%", "sub": "UP TO", "color": "orange", "fill": "pyellow" },
+            { "label": "TAX", "value": "3%", "sub": "GST", "color": "red", "fill": "ppink" },
+            { "label": "HALLMARK", "value": "HUID", "sub": "BIS 916", "color": "green", "fill": "pgreen" }
+          ],
+          "at": { "word": "Showroom", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.88,
+          "y": 425,
+          "size": 160,
+          "at": { "word": "GST", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 1055,
+          "rows": [
+            { "icon": "check", "text": "15% Tak Making + 3% GST", "status": "CHECK BILL" },
+            { "icon": "check", "text": "BIS 916 & HUID Verify", "status": "MUST DO" }
+          ],
+          "at": { "word": "poore", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "disclaimer-send-cta",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 1 },
+      "caption": {
+        "text": "City Rate Comment • Follow Us!",
+        "tone": "green",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL ONLY • NOT ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 40,
+          "tilt": -1.0,
+          "at": { "word": "Ye", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.57,
+          "y": 545,
+          "rowGap": 150,
+          "rows": [
+            { "icon": "check", "text": "Gold Lene Wale Dost Ko Send", "fill": "pyellow", "color": "ink", "tilt": -0.6 },
+            { "icon": "check", "text": "Comment: City Gold Rate?", "fill": "pgreen", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "Ye", "nth": 1, "offset": 0.15 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 935,
+          "switchAt": 36.4,
+          "at": { "word": "Ye", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            { "x": 0.78, "y": 1100, "t": 0 },
+            { "x": 0.54, "y": 935, "t": 1.3 }
+          ],
+          "clickAt": 36.4,
+          "at": { "word": "Aapke", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "@TECHWITH.GENZ",
+          "color": "green",
+          "x": 0.5,
+          "y": 1125,
+          "tilt": -2.0,
+          "size": 52,
+          "at": { "word": "follow", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "video_id": "dShzOTXnxqE",
+  "title": "I PLAYED GTA 6 FANMADES",
+  "uploader": "Techno Gamerz",
+  "duration": 1417,
+  "peaks": [
+    {
+      "rank": 1,
+      "center_sec": 1169.8,
+      "start_sec": 1151.8,
+      "end_sec": 1196.8,
+      "duration": 45.0,
+      "intensity": 1.0,
+      "timestamp_str": "19:11 - 19:56",
+      "section_syntax": "*1151-1196"
+    },
+    {
+      "rank": 2,
+      "center_sec": 163.1,
+      "start_sec": 145.1,
+      "end_sec": 190.1,
+      "duration": 45.0,
+      "intensity": 0.505,
+      "timestamp_str": "02:25 - 03:10",
+      "section_syntax": "*145-190"
+    },
+    {
+      "rank": 3,
+      "center_sec": 361.6,
+      "start_sec": 343.6,
+      "end_sec": 388.6,
+      "duration": 45.0,
+      "intensity": 0.461,
+      "timestamp_str": "05:43 - 06:28",
+      "section_syntax": "*343-388"
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+[
+  {
+    "index": 0,
+    "word": "10",
+    "start": 0,
+    "end": 0.21,
+    "startFrame": 0,
+    "endFrame": 6
+  },
+  {
+    "index": 1,
+    "word": "billion",
+    "start": 0.21,
+    "end": 0.94,
+    "startFrame": 6,
+    "endFrame": 28
+  },
+  {
+    "index": 2,
+    "word": "dollar",
+    "start": 0.94,
+    "end": 1.56,
+    "startFrame": 28,
+    "endFrame": 47
+  },
+  {
+    "index": 3,
+    "word": "ki",
+    "start": 1.56,
+    "end": 1.77,
+    "startFrame": 47,
+    "endFrame": 53
+  },
+  {
+    "index": 4,
+    "word": "OYO",
+    "start": 1.77,
+    "end": 2.08,
+    "startFrame": 53,
+    "endFrame": 62
+  },
+  {
+    "index": 5,
+    "word": "itni",
+    "start": 2.08,
+    "end": 2.5,
+    "startFrame": 62,
+    "endFrame": 75
+  },
+  {
+    "index": 6,
+    "word": "sasti",
+    "start": 2.5,
+    "end": 3.02,
+    "startFrame": 75,
+    "endFrame": 91
+  },
+  {
+    "index": 7,
+    "word": "kyun",
+    "start": 3.02,
+    "end": 3.43,
+    "startFrame": 91,
+    "endFrame": 103
+  },
+  {
+    "index": 8,
+    "word": "hui?",
+    "start": 3.43,
+    "end": 3.74,
+    "startFrame": 103,
+    "endFrame": 112
+  },
+  {
+    "index": 9,
+    "word": "11",
+    "start": 3.96,
+    "end": 4.22,
+    "startFrame": 119,
+    "endFrame": 127
+  },
+  {
+    "index": 10,
+    "word": "December",
+    "start": 4.22,
+    "end": 5.28,
+    "startFrame": 127,
+    "endFrame": 158
+  },
+  {
+    "index": 11,
+    "word": "ko",
+    "start": 5.28,
+    "end": 5.55,
+    "startFrame": 158,
+    "endFrame": 167
+  },
+  {
+    "index": 12,
+    "word": "OYO",
+    "start": 5.55,
+    "end": 5.95,
+    "startFrame": 167,
+    "endFrame": 179
+  },
+  {
+    "index": 13,
+    "word": "ka",
+    "start": 5.95,
+    "end": 6.21,
+    "startFrame": 179,
+    "endFrame": 186
+  },
+  {
+    "index": 14,
+    "word": "IPO",
+    "start": 6.21,
+    "end": 6.61,
+    "startFrame": 186,
+    "endFrame": 198
+  },
+  {
+    "index": 15,
+    "word": "khul",
+    "start": 6.61,
+    "end": 7.14,
+    "startFrame": 198,
+    "endFrame": 214
+  },
+  {
+    "index": 16,
+    "word": "raha",
+    "start": 7.14,
+    "end": 7.67,
+    "startFrame": 214,
+    "endFrame": 230
+  },
+  {
+    "index": 17,
+    "word": "hai.",
+    "start": 7.67,
+    "end": 8.06,
+    "startFrame": 230,
+    "endFrame": 242
+  },
+  {
+    "index": 18,
+    "word": "SoftBank",
+    "start": 8.28,
+    "end": 9.05,
+    "startFrame": 248,
+    "endFrame": 272
+  },
+  {
+    "index": 19,
+    "word": "aur",
+    "start": 9.05,
+    "end": 9.34,
+    "startFrame": 272,
+    "endFrame": 280
+  },
+  {
+    "index": 20,
+    "word": "Ritesh",
+    "start": 9.34,
+    "end": 9.91,
+    "startFrame": 280,
+    "endFrame": 297
+  },
+  {
+    "index": 21,
+    "word": "Agarwal",
+    "start": 9.91,
+    "end": 10.58,
+    "startFrame": 297,
+    "endFrame": 317
+  },
+  {
+    "index": 22,
+    "word": "ek",
+    "start": 10.58,
+    "end": 10.78,
+    "startFrame": 317,
+    "endFrame": 323
+  },
+  {
+    "index": 23,
+    "word": "bhi",
+    "start": 10.78,
+    "end": 11.06,
+    "startFrame": 323,
+    "endFrame": 332
+  },
+  {
+    "index": 24,
+    "word": "share",
+    "start": 11.06,
+    "end": 11.54,
+    "startFrame": 332,
+    "endFrame": 346
+  },
+  {
+    "index": 25,
+    "word": "nahi",
+    "start": 11.54,
+    "end": 11.93,
+    "startFrame": 346,
+    "endFrame": 358
+  },
+  {
+    "index": 26,
+    "word": "bech",
+    "start": 11.93,
+    "end": 12.31,
+    "startFrame": 358,
+    "endFrame": 369
+  },
+  {
+    "index": 27,
+    "word": "rahe.",
+    "start": 12.31,
+    "end": 12.7,
+    "startFrame": 369,
+    "endFrame": 381
+  },
+  {
+    "index": 28,
+    "word": "Pura",
+    "start": 12.92,
+    "end": 13.38,
+    "startFrame": 388,
+    "endFrame": 401
+  },
+  {
+    "index": 29,
+    "word": "3350",
+    "start": 13.38,
+    "end": 13.85,
+    "startFrame": 401,
+    "endFrame": 416
+  },
+  {
+    "index": 30,
+    "word": "crore",
+    "start": 13.85,
+    "end": 14.43,
+    "startFrame": 416,
+    "endFrame": 433
+  },
+  {
+    "index": 31,
+    "word": "naye",
+    "start": 14.43,
+    "end": 14.89,
+    "startFrame": 433,
+    "endFrame": 447
+  },
+  {
+    "index": 32,
+    "word": "shares",
+    "start": 14.89,
+    "end": 15.59,
+    "startFrame": 447,
+    "endFrame": 468
+  },
+  {
+    "index": 33,
+    "word": "se",
+    "start": 15.59,
+    "end": 15.82,
+    "startFrame": 468,
+    "endFrame": 475
+  },
+  {
+    "index": 34,
+    "word": "aayega.",
+    "start": 15.82,
+    "end": 16.52,
+    "startFrame": 475,
+    "endFrame": 496
+  },
+  {
+    "index": 35,
+    "word": "Ismein",
+    "start": 16.74,
+    "end": 17.31,
+    "startFrame": 502,
+    "endFrame": 519
+  },
+  {
+    "index": 36,
+    "word": "2512",
+    "start": 17.31,
+    "end": 17.69,
+    "startFrame": 519,
+    "endFrame": 531
+  },
+  {
+    "index": 37,
+    "word": "crore",
+    "start": 17.69,
+    "end": 18.16,
+    "startFrame": 531,
+    "endFrame": 545
+  },
+  {
+    "index": 38,
+    "word": "Singapore",
+    "start": 18.16,
+    "end": 19.01,
+    "startFrame": 545,
+    "endFrame": 570
+  },
+  {
+    "index": 39,
+    "word": "unit",
+    "start": 19.01,
+    "end": 19.39,
+    "startFrame": 570,
+    "endFrame": 582
+  },
+  {
+    "index": 40,
+    "word": "ka",
+    "start": 19.39,
+    "end": 19.58,
+    "startFrame": 582,
+    "endFrame": 587
+  },
+  {
+    "index": 41,
+    "word": "karz",
+    "start": 19.58,
+    "end": 19.96,
+    "startFrame": 587,
+    "endFrame": 599
+  },
+  {
+    "index": 42,
+    "word": "chukane",
+    "start": 19.96,
+    "end": 20.62,
+    "startFrame": 599,
+    "endFrame": 619
+  },
+  {
+    "index": 43,
+    "word": "mein",
+    "start": 20.62,
+    "end": 21,
+    "startFrame": 619,
+    "endFrame": 630
+  },
+  {
+    "index": 44,
+    "word": "jayega.",
+    "start": 21,
+    "end": 21.56,
+    "startFrame": 630,
+    "endFrame": 647
+  },
+  {
+    "index": 45,
+    "word": "Matlab",
+    "start": 21.78,
+    "end": 22.3,
+    "startFrame": 653,
+    "endFrame": 669
+  },
+  {
+    "index": 46,
+    "word": "zyada",
+    "start": 22.3,
+    "end": 22.74,
+    "startFrame": 669,
+    "endFrame": 682
+  },
+  {
+    "index": 47,
+    "word": "paisa",
+    "start": 22.74,
+    "end": 23.18,
+    "startFrame": 682,
+    "endFrame": 695
+  },
+  {
+    "index": 48,
+    "word": "purana",
+    "start": 23.18,
+    "end": 23.7,
+    "startFrame": 695,
+    "endFrame": 711
+  },
+  {
+    "index": 49,
+    "word": "loan",
+    "start": 23.7,
+    "end": 24.05,
+    "startFrame": 711,
+    "endFrame": 722
+  },
+  {
+    "index": 50,
+    "word": "bharne",
+    "start": 24.05,
+    "end": 24.58,
+    "startFrame": 722,
+    "endFrame": 737
+  },
+  {
+    "index": 51,
+    "word": "mein",
+    "start": 24.58,
+    "end": 24.93,
+    "startFrame": 737,
+    "endFrame": 748
+  },
+  {
+    "index": 52,
+    "word": "lagega.",
+    "start": 24.93,
+    "end": 25.45,
+    "startFrame": 748,
+    "endFrame": 764
+  },
+  {
+    "index": 53,
+    "word": "Pichle",
+    "start": 25.67,
+    "end": 26.39,
+    "startFrame": 770,
+    "endFrame": 792
+  },
+  {
+    "index": 54,
+    "word": "saal",
+    "start": 26.39,
+    "end": 26.86,
+    "startFrame": 792,
+    "endFrame": 806
+  },
+  {
+    "index": 55,
+    "word": "OYO",
+    "start": 26.86,
+    "end": 27.22,
+    "startFrame": 806,
+    "endFrame": 817
+  },
+  {
+    "index": 56,
+    "word": "ne",
+    "start": 27.22,
+    "end": 27.46,
+    "startFrame": 817,
+    "endFrame": 824
+  },
+  {
+    "index": 57,
+    "word": "994",
+    "start": 27.46,
+    "end": 27.82,
+    "startFrame": 824,
+    "endFrame": 835
+  },
+  {
+    "index": 58,
+    "word": "crore",
+    "start": 27.82,
+    "end": 28.41,
+    "startFrame": 835,
+    "endFrame": 852
+  },
+  {
+    "index": 59,
+    "word": "profit",
+    "start": 28.41,
+    "end": 29.13,
+    "startFrame": 852,
+    "endFrame": 874
+  },
+  {
+    "index": 60,
+    "word": "dikhaya.",
+    "start": 29.13,
+    "end": 29.97,
+    "startFrame": 874,
+    "endFrame": 899
+  },
+  {
+    "index": 61,
+    "word": "Par",
+    "start": 30.19,
+    "end": 30.57,
+    "startFrame": 906,
+    "endFrame": 917
+  },
+  {
+    "index": 62,
+    "word": "ismein",
+    "start": 30.57,
+    "end": 31.33,
+    "startFrame": 917,
+    "endFrame": 940
+  },
+  {
+    "index": 63,
+    "word": "678",
+    "start": 31.33,
+    "end": 31.71,
+    "startFrame": 940,
+    "endFrame": 951
+  },
+  {
+    "index": 64,
+    "word": "crore",
+    "start": 31.71,
+    "end": 32.34,
+    "startFrame": 951,
+    "endFrame": 970
+  },
+  {
+    "index": 65,
+    "word": "ka",
+    "start": 32.34,
+    "end": 32.59,
+    "startFrame": 970,
+    "endFrame": 978
+  },
+  {
+    "index": 66,
+    "word": "tax",
+    "start": 32.59,
+    "end": 32.97,
+    "startFrame": 978,
+    "endFrame": 989
+  },
+  {
+    "index": 67,
+    "word": "credit",
+    "start": 32.97,
+    "end": 33.73,
+    "startFrame": 989,
+    "endFrame": 1012
+  },
+  {
+    "index": 68,
+    "word": "shamil",
+    "start": 33.73,
+    "end": 34.49,
+    "startFrame": 1012,
+    "endFrame": 1035
+  },
+  {
+    "index": 69,
+    "word": "tha.",
+    "start": 34.49,
+    "end": 34.87,
+    "startFrame": 1035,
+    "endFrame": 1046
+  },
+  {
+    "index": 70,
+    "word": "Matlab",
+    "start": 35.09,
+    "end": 35.7,
+    "startFrame": 1053,
+    "endFrame": 1071
+  },
+  {
+    "index": 71,
+    "word": "asli",
+    "start": 35.7,
+    "end": 36.11,
+    "startFrame": 1071,
+    "endFrame": 1083
+  },
+  {
+    "index": 72,
+    "word": "business",
+    "start": 36.11,
+    "end": 36.92,
+    "startFrame": 1083,
+    "endFrame": 1108
+  },
+  {
+    "index": 73,
+    "word": "profit",
+    "start": 36.92,
+    "end": 37.53,
+    "startFrame": 1108,
+    "endFrame": 1126
+  },
+  {
+    "index": 74,
+    "word": "isse",
+    "start": 37.53,
+    "end": 37.93,
+    "startFrame": 1126,
+    "endFrame": 1138
+  },
+  {
+    "index": 75,
+    "word": "kaafi",
+    "start": 37.93,
+    "end": 38.44,
+    "startFrame": 1138,
+    "endFrame": 1153
+  },
+  {
+    "index": 76,
+    "word": "kam",
+    "start": 38.44,
+    "end": 38.75,
+    "startFrame": 1153,
+    "endFrame": 1163
+  },
+  {
+    "index": 77,
+    "word": "hai.",
+    "start": 38.75,
+    "end": 39.05,
+    "startFrame": 1163,
+    "endFrame": 1172
+  },
+  {
+    "index": 78,
+    "word": "Isiliye",
+    "start": 39.27,
+    "end": 40.07,
+    "startFrame": 1178,
+    "endFrame": 1202
+  },
+  {
+    "index": 79,
+    "word": "OYO",
+    "start": 40.07,
+    "end": 40.41,
+    "startFrame": 1202,
+    "endFrame": 1212
+  },
+  {
+    "index": 80,
+    "word": "ne",
+    "start": 40.41,
+    "end": 40.64,
+    "startFrame": 1212,
+    "endFrame": 1219
+  },
+  {
+    "index": 81,
+    "word": "valuation",
+    "start": 40.64,
+    "end": 41.67,
+    "startFrame": 1219,
+    "endFrame": 1250
+  },
+  {
+    "index": 82,
+    "word": "70",
+    "start": 41.67,
+    "end": 41.9,
+    "startFrame": 1250,
+    "endFrame": 1257
+  },
+  {
+    "index": 83,
+    "word": "percent",
+    "start": 41.9,
+    "end": 42.69,
+    "startFrame": 1257,
+    "endFrame": 1281
+  },
+  {
+    "index": 84,
+    "word": "kam",
+    "start": 42.69,
+    "end": 43.04,
+    "startFrame": 1281,
+    "endFrame": 1291
+  },
+  {
+    "index": 85,
+    "word": "rakhi",
+    "start": 43.04,
+    "end": 43.61,
+    "startFrame": 1291,
+    "endFrame": 1308
+  },
+  {
+    "index": 86,
+    "word": "hai.",
+    "start": 43.61,
+    "end": 43.95,
+    "startFrame": 1308,
+    "endFrame": 1319
+  },
+  {
+    "index": 87,
+    "word": "Ye",
+    "start": 44.17,
+    "end": 44.37,
+    "startFrame": 1325,
+    "endFrame": 1331
+  },
+  {
+    "index": 88,
+    "word": "sirf",
+    "start": 44.37,
+    "end": 44.78,
+    "startFrame": 1331,
+    "endFrame": 1343
+  },
+  {
+    "index": 89,
+    "word": "education",
+    "start": 44.78,
+    "end": 45.71,
+    "startFrame": 1343,
+    "endFrame": 1371
+  },
+  {
+    "index": 90,
+    "word": "hai,",
+    "start": 45.71,
+    "end": 46.01,
+    "startFrame": 1371,
+    "endFrame": 1380
+  },
+  {
+    "index": 91,
+    "word": "koi",
+    "start": 46.01,
+    "end": 46.32,
+    "startFrame": 1380,
+    "endFrame": 1390
+  },
+  {
+    "index": 92,
+    "word": "investment",
+    "start": 46.32,
+    "end": 47.35,
+    "startFrame": 1390,
+    "endFrame": 1421
+  },
+  {
+    "index": 93,
+    "word": "advice",
+    "start": 47.35,
+    "end": 47.96,
+    "startFrame": 1421,
+    "endFrame": 1439
+  },
+  {
+    "index": 94,
+    "word": "nahi.",
+    "start": 47.96,
+    "end": 48.37,
+    "startFrame": 1439,
+    "endFrame": 1451
+  },
+  {
+    "index": 95,
+    "word": "Aapko",
+    "start": 48.59,
+    "end": 49.08,
+    "startFrame": 1458,
+    "endFrame": 1472
+  },
+  {
+    "index": 96,
+    "word": "OYO",
+    "start": 49.08,
+    "end": 49.37,
+    "startFrame": 1472,
+    "endFrame": 1481
+  },
+  {
+    "index": 97,
+    "word": "ka",
+    "start": 49.37,
+    "end": 49.56,
+    "startFrame": 1481,
+    "endFrame": 1487
+  },
+  {
+    "index": 98,
+    "word": "ye",
+    "start": 49.56,
+    "end": 49.76,
+    "startFrame": 1487,
+    "endFrame": 1493
+  },
+  {
+    "index": 99,
+    "word": "model",
+    "start": 49.76,
+    "end": 50.25,
+    "startFrame": 1493,
+    "endFrame": 1508
+  },
+  {
+    "index": 100,
+    "word": "kaisa",
+    "start": 50.25,
+    "end": 50.73,
+    "startFrame": 1508,
+    "endFrame": 1522
+  },
+  {
+    "index": 101,
+    "word": "laga?",
+    "start": 50.73,
+    "end": 51.12,
+    "startFrame": 1522,
+    "endFrame": 1534
+  },
+  {
+    "index": 102,
+    "word": "Ye",
+    "start": 51.34,
+    "end": 51.6,
+    "startFrame": 1540,
+    "endFrame": 1548
+  },
+  {
+    "index": 103,
+    "word": "us",
+    "start": 51.6,
+    "end": 51.85,
+    "startFrame": 1548,
+    "endFrame": 1556
+  },
+  {
+    "index": 104,
+    "word": "dost",
+    "start": 51.85,
+    "end": 52.37,
+    "startFrame": 1556,
+    "endFrame": 1571
+  },
+  {
+    "index": 105,
+    "word": "ko",
+    "start": 52.37,
+    "end": 52.63,
+    "startFrame": 1571,
+    "endFrame": 1579
+  },
+  {
+    "index": 106,
+    "word": "bhejo",
+    "start": 52.63,
+    "end": 53.27,
+    "startFrame": 1579,
+    "endFrame": 1598
+  },
+  {
+    "index": 107,
+    "word": "jo",
+    "start": 53.27,
+    "end": 53.52,
+    "startFrame": 1598,
+    "endFrame": 1606
+  },
+  {
+    "index": 108,
+    "word": "IPO",
+    "start": 53.52,
+    "end": 53.91,
+    "startFrame": 1606,
+    "endFrame": 1617
+  },
+  {
+    "index": 109,
+    "word": "dekh",
+    "start": 53.91,
+    "end": 54.42,
+    "startFrame": 1617,
+    "endFrame": 1633
+  },
+  {
+    "index": 110,
+    "word": "raha",
+    "start": 54.42,
+    "end": 54.94,
+    "startFrame": 1633,
+    "endFrame": 1648
+  },
+  {
+    "index": 111,
+    "word": "hai.",
+    "start": 54.94,
+    "end": 55.32,
+    "startFrame": 1648,
+    "endFrame": 1660
+  },
+  {
+    "index": 112,
+    "word": "Aise",
+    "start": 55.54,
+    "end": 55.88,
+    "startFrame": 1666,
+    "endFrame": 1676
+  },
+  {
+    "index": 113,
+    "word": "hi",
+    "start": 55.88,
+    "end": 56.05,
+    "startFrame": 1676,
+    "endFrame": 1682
+  },
+  {
+    "index": 114,
+    "word": "fact-checks",
+    "start": 56.05,
+    "end": 56.91,
+    "startFrame": 1682,
+    "endFrame": 1707
+  },
+  {
+    "index": 115,
+    "word": "ke",
+    "start": 56.91,
+    "end": 57.08,
+    "startFrame": 1707,
+    "endFrame": 1712
+  },
+  {
+    "index": 116,
+    "word": "liye",
+    "start": 57.08,
+    "end": 57.42,
+    "startFrame": 1712,
+    "endFrame": 1723
+  },
+  {
+    "index": 117,
+    "word": "follow",
+    "start": 57.42,
+    "end": 57.94,
+    "startFrame": 1723,
+    "endFrame": 1738
+  },
+  {
+    "index": 118,
+    "word": "karo",
+    "start": 57.94,
+    "end": 58.28,
+    "startFrame": 1738,
+    "endFrame": 1748
+  },
+  {
+    "index": 119,
+    "word": "techwith",
+    "start": 58.28,
+    "end": 58.97,
+    "startFrame": 1748,
+    "endFrame": 1769
+  },
+  {
+    "index": 120,
+    "word": "genz!",
+    "start": 58.97,
+    "end": 59.31,
+    "startFrame": 1769,
+    "endFrame": 1779
+  }
+]

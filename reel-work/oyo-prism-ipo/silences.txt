@@ -1,0 +1,4 @@
+[Parsed_silencedetect_0 @ 0x7829060900] silence_start: 34.313424
+[Parsed_silencedetect_0 @ 0x7829060900] silence_end: 34.645442 | silence_duration: 0.332018
+[Parsed_silencedetect_0 @ 0x7829060900] silence_start: 37.122358
+[Parsed_silencedetect_0 @ 0x7829060900] silence_end: 37.368005 | silence_duration: 0.245646

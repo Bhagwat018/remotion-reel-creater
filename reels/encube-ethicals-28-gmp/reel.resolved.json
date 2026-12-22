@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "slug": "encube-ethicals-28-gmp",
+    "title": "Encube Ethicals — 100% OFS Phir Bhi 28% GMP!",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "durationSec": 39.46,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "ENCUBE ETHICALS\n28% GMP!",
+    "coverBadge": "100% OFS",
+    "coverAlert": "75% PROFIT JUMP",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Market ka sabse bada rule hai — jab kisi IPO mein 100 percent OFS ho, toh investors door bhaagte hain! Par Encube Ethicals ne yeh rule poori tarah tod diya! 2,830 crore rupaye ka poora issue existing investors bech rahe hain, company ko ek rupaya nahi milega, phir bhi GMP 186 rupaye yaani lagbhag 28 percent upar bhaag raha hai! Kyunki Soframycin aur topical creams mein inki monopoly jaisi pakad hai, profit 75 percent jump hua aur karza almost zero hai! Isliye 657 rupaye ke share par demand fire hai! Yeh reel save karo aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/encube-ethicals-28-gmp/voice.mp3",
+    "wordsFile": "reels/encube-ethicals-28-gmp/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 10.55,
+      "caption": {
+        "text": "100% OFS phir bhi rule tod diya!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RULE BREAKER IPO",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "Market"
+          },
+          "startSec": 0.1,
+          "endSec": 10.55
+        },
+        {
+          "type": "OfsSplitCard",
+          "freshPct": 0,
+          "ofsPct": 100,
+          "freshLabel": "Fresh Issue",
+          "ofsLabel": "100% OFS",
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "OFS"
+          },
+          "startSec": 4.7,
+          "endSec": 10.55
+        },
+        {
+          "type": "Stamp",
+          "text": "RULE BROKEN",
+          "color": "green",
+          "tilt": -6,
+          "x": 540,
+          "y": 990,
+          "at": {
+            "word": "tod"
+          },
+          "startSec": 9.8,
+          "endSec": 10.55
+        }
+      ]
+    },
+    {
+      "id": "gmp-surge",
+      "type": "refstyle",
+      "startSec": 10.55,
+      "endSec": 23.55,
+      "caption": {
+        "text": "₹2,830 Cr OFS, phir bhi 28% GMP!",
+        "tone": "green"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "₹2,830 CR 100% OFS",
+          "fill": "#DCFCE7",
+          "color": "#166534",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "2,830"
+          },
+          "startSec": 10.6,
+          "endSec": 23.55
+        },
+        {
+          "type": "PriceCard",
+          "label": "GMP Premium",
+          "old": "₹0",
+          "new": "₹186",
+          "oldValue": 0,
+          "newValue": 186,
+          "currency": "₹",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "GMP"
+          },
+          "startSec": 18.9,
+          "endSec": 23.55
+        },
+        {
+          "type": "BigNumber",
+          "value": "+28% GMP",
+          "label": "Grey Market Surge",
+          "x": 540,
+          "y": 1060,
+          "at": {
+            "word": "28"
+          },
+          "startSec": 21.7,
+          "endSec": 23.55
+        }
+      ]
+    },
+    {
+      "id": "monopoly-moat",
+      "type": "refstyle",
+      "startSec": 23.55,
+      "endSec": 27.65,
+      "caption": {
+        "text": "Soframycin & topical creams monopoly!",
+        "tone": "teal"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "TOPICAL CREAM MONOPOLY",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "Soframycin"
+          },
+          "startSec": 23.6,
+          "endSec": 27.65
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Soframycin Brand Leader",
+              "fill": "#F0FDFA",
+              "color": "#0F172A"
+            },
+            {
+              "icon": "check",
+              "text": "Topical Creams Monopoly",
+              "fill": "#CCFBF1",
+              "color": "#115E59"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "monopoly"
+          },
+          "startSec": 26,
+          "endSec": 27.65
+        },
+        {
+          "type": "Stamp",
+          "text": "STRONG MOAT",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 980,
+          "at": {
+            "word": "pakad"
+          },
+          "startSec": 27,
+          "endSec": 27.65
+        }
+      ]
+    },
+    {
+      "id": "profit-zero-debt",
+      "type": "refstyle",
+      "startSec": 27.65,
+      "endSec": 32.85,
+      "caption": {
+        "text": "Profit +75% jump & almost zero debt!",
+        "tone": "blue"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "75% PROFIT JUMP",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "profit"
+          },
+          "startSec": 27.7,
+          "endSec": 32.85
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "chart",
+              "text": "Profit Growth: +75%",
+              "fill": "#DCFCE7",
+              "color": "#166534"
+            },
+            {
+              "icon": "check",
+              "text": "Debt: Almost Zero",
+              "fill": "#EFF6FF",
+              "color": "#1E3A8A"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "75"
+          },
+          "startSec": 28.2,
+          "endSec": 32.85
+        },
+        {
+          "type": "Stamp",
+          "text": "DEBT-FREE",
+          "color": "green",
+          "tilt": 4,
+          "x": 540,
+          "y": 980,
+          "at": {
+            "word": "zero"
+          },
+          "startSec": 31.4,
+          "endSec": 32.85
+        }
+      ]
+    },
+    {
+      "id": "demand-cta",
+      "type": "refstyle",
+      "startSec": 32.85,
+      "endSec": 39.46,
+      "caption": {
+        "text": "Save karo & follow Tech With GenZ!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "₹657 SHARE DEMAND",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "657"
+          },
+          "startSec": 32.9,
+          "endSec": 39.46
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "poll",
+              "text": "Poll: 100% OFS vs Strong Moat?",
+              "fill": "#FEF3C7",
+              "color": "#92400E"
+            },
+            {
+              "icon": "chat",
+              "text": "Save & Share this reel!",
+              "fill": "#FFFFFF",
+              "color": "#0F172A"
+            }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": {
+            "word": "save"
+          },
+          "startSec": 37,
+          "endSec": 39.46
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 37.6,
+          "endSec": 39.46
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 37.6,
+          "endSec": 39.46
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

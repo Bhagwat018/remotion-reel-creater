@@ -1,190 +1,253 @@
 import React from "react";
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio, interpolate, useCurrentFrame } from "remotion";
+import { ding } from "../lib/sfx";
 import { StatSceneProps } from "../schema";
 import { SceneLayout } from "../components/SceneLayout";
-import { resolveFontFamily, useTheme } from "../theme/theme";
+import { NeoStatCard } from "../components/neo/NeoStatCard";
+import { MotionDirection } from "../lib/directionalMotion";
+import { StarburstBadge } from "../components/StarburstBadge";
+import { EvidenceRenderer } from "../components/evidence/EvidenceRenderer";
+import { SmeVsMainboardScene } from "./beginnerIpo/SmeVsMainboardScene";
+import { BombaySubscriptionScene } from "./bombayCoated/BombaySubscriptionScene";
+import { LootStatScene } from "./digitalArrest/LootStatScene";
+import { DarkStoreWarStatScene } from "./darkStore/DarkStoreWarStatScene";
+import { ValuationRocketScene } from "./zeptoStory/ValuationRocketScene";
+import { UpiRecordVolumeScene } from "./upiFree/UpiRecordVolumeScene";
 
-export const StatScene: React.FC<StatSceneProps & { durationInFrames: number }> = ({
+export const StatScene: React.FC<
+  StatSceneProps & {
+    pills?: string[];
+    items?: string[];
+    subtext?: string;
+    badge?: string;
+    statNumber?: string;
+    statLabel?: string;
+    durationInFrames: number;
+    direction?: MotionDirection;
+    id?: string;
+    slug?: string;
+    brollVideo?: string;
+    bgImage?: string;
+  }
+> = ({
+  id,
+  direction,
   leadIn,
   headline,
   value,
+  statNumber,
   label,
+  statLabel,
+  subtext,
+  badge,
+  pills,
+  items,
   durationInFrames,
+  slug,
+  evidence,
+  brollVideo,
+  bgImage,
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const theme = useTheme();
 
-  // Parse numeric part and suffix (e.g. "10x" -> 10, "x")
-  const strVal = String(value);
-  const match = strVal.match(/^([\d.]+)(.*)$/);
-  const targetNum = match ? parseFloat(match[1]) : 10;
-  const suffix = match ? match[2] : "x";
+  // If scene has real-world evidence asset, render high-impact evidence view
+  if (evidence) {
+    return (
+      <SceneLayout
+        id={id}
+        direction={direction}
+        leadIn={leadIn}
+        headline={headline}
+        durationInFrames={durationInFrames}
+        slug={slug}
+      >
+        <EvidenceRenderer evidence={evidence} durationInFrames={durationInFrames} />
+      </SceneLayout>
+    );
+  }
 
-  // Dynamic spring entrance for the whole card
-  const cardSpring = spring({
-    frame: frame - 4,
-    fps,
-    config: { damping: 13, stiffness: 100 },
-  });
+  // Bespoke scene for UPI August Record Volume (2,451 CR)
+  if (slug === "upi-free-secret" || slug === "is-upi-really-free-hidden-charges" || id === "s2-volume" || id === "s4-chart") {
+    return <UpiRecordVolumeScene durationInFrames={durationInFrames} />;
+  }
 
-  // Count up animation over 24 frames
-  const countProgress = interpolate(frame, [6, 30], [0, targetNum], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+  // Bespoke scene for Zepto Valuation Rocket ($2.5M to $1.4B)
+  if (slug === "zepto-fail-to-unicorn" || id === "s4-valuation") {
+    return <ValuationRocketScene durationInFrames={durationInFrames} />;
+  }
 
-  const currentNumberDisplay = Number.isInteger(targetNum)
-    ? Math.round(countProgress)
-    : countProgress.toFixed(1);
+  // Bespoke scene for Dark Store Battle (2,751 vs 1,240)
+  if (slug === "dark-store-delivery" || slug === "zepto-blinkit-dark-store-economics" || id === "s4-battle") {
+    return <DarkStoreWarStatScene durationInFrames={durationInFrames} />;
+  }
 
-  // Animated speedometer / throughput pulse
-  const pulseBars = 8;
-  const activeBars = Math.min(pulseBars, Math.round((countProgress / (targetNum || 1)) * pulseBars));
+  // Bespoke scene for Digital Arrest ₹647 Crore / ₹1,200 Crore Loot
+  if (slug === "digital-arrest-scam" || slug === "digital-arrest-scam-reality-check" || id === "s2-crore-loot" || id === "s3-stat") {
+    return <LootStatScene durationInFrames={durationInFrames} />;
+  }
 
-  const labelFont = resolveFontFamily(label, theme.typography.ui);
+  // Bespoke scene for Bombay Coated Subscription Gauge
+  if (slug === "bombay-coated-ipo-last-day" || id === "s3-subscription-gauge") {
+    return <BombaySubscriptionScene durationInFrames={durationInFrames} />;
+  }
+
+  // Bespoke scene for SME vs Mainboard (Beginner IPOs / 500x Trap)
+  if (slug === "ipo-4-beginner-questions" || slug === "sme-ipo-500x-allotment-trap" || (id === "s5-sme" && headline?.includes("SME")) || id === "s2-stat") {
+    return <SmeVsMainboardScene durationInFrames={durationInFrames} />;
+  }
+
+  const rawVal = String(value || statNumber || "10x");
+  const displayLabel = label || statLabel || "Key Highlight Metric";
+
+  // Parse numeric prefix/suffix for animation if possible
+  // Matches "$115B", "70x", "21%", "450M+", etc.
+  const match = rawVal.match(/^([^0-9]*)([\d,.]+)(.*)$/);
+  const prefix = match ? match[1] : "";
+  const numStr = match ? match[2].replace(/,/g, "") : null;
+  const suffix = match ? match[3] : "";
+  const targetNum = numStr ? parseFloat(numStr) : null;
+
+  let currentDisplay = rawVal;
+  if (targetNum !== null && !isNaN(targetNum)) {
+    const countProgress = interpolate(frame, [4, 24], [0, targetNum], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    });
+    const formatted = Number.isInteger(targetNum)
+      ? Math.round(countProgress).toLocaleString()
+      : countProgress.toFixed(1);
+    currentDisplay = `${prefix}${formatted}${suffix}`;
+  }
+
+  // Supporting pills from props
+  const supportingPills = items && items.length > 0 ? items : pills || [];
 
   return (
     <SceneLayout
-      leadIn={leadIn}
+      id={id}
+      direction={direction}
+      leadIn={leadIn || "OFFICIAL DATA"}
       headline={headline}
       durationInFrames={durationInFrames}
+      brollVideo={brollVideo}
+      bgImage={bgImage}
     >
+      {/* Crisp ding notification audio when counter locks in */}
+      {frame === 24 && <Audio src={ding} volume={0.65} />}
       <div
         style={{
           width: "100%",
           display: "flex",
-          justifyContent: "center",
+          flexDirection: "column",
           alignItems: "center",
-          marginTop: 20,
+          gap: 22,
+          marginTop: 10,
         }}
       >
-        {/* Massive High-Tech Stat Glassmorphic Card */}
-        <div
-          style={{
-            width: 880,
-            backgroundColor: "rgba(12, 16, 26, 0.94)",
-            backdropFilter: "blur(20px)",
-            border: "2px solid rgba(56, 189, 248, 0.45)",
-            borderRadius: 32,
-            padding: "48px 40px",
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            gap: 24,
-            boxShadow: "0 25px 70px rgba(0, 0, 0, 0.5), 0 0 35px rgba(56, 189, 248, 0.15)",
-            transform: `scale(${Math.min(1, cardSpring)})`,
-            position: "relative",
-            overflow: "hidden",
-          }}
-        >
-          {/* Subtle tech background grid lines */}
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              backgroundImage: "radial-gradient(rgba(56, 189, 248, 0.08) 1.5px, transparent 1.5px)",
-              backgroundSize: "24px 24px",
-              opacity: 0.6,
-              pointerEvents: "none",
-            }}
+        <div style={{ position: "relative", width: "100%", display: "flex", justifyContent: "center" }}>
+          <NeoStatCard
+            value={currentDisplay}
+            label={displayLabel}
+            subtext={subtext || "Verified Market & Industry Data"}
+            badge={badge || "KEY METRIC ⚡"}
+            accentColor="#7c3aed"
+            delayFrames={4}
           />
+          <StarburstBadge
+            text={rawVal.includes("x") || rawVal.includes("%") ? "RECORD" : "DATA ⚡"}
+            subtext="VERIFIED"
+            color="#facc15"
+            position="none"
+            style={{ position: "absolute", top: -24, right: 40 }}
+            delayFrames={8}
+          />
+        </div>
 
-          {/* Top Metric Chip */}
+        {/* Dynamic Supporting Badges or Highlights Card */}
+        {supportingPills.length > 0 ? (
           <div
             style={{
-              display: "flex",
-              alignItems: "center",
-              gap: 8,
-              backgroundColor: "rgba(56, 189, 248, 0.12)",
-              border: "1px solid rgba(56, 189, 248, 0.35)",
-              borderRadius: 999,
-              padding: "8px 20px",
-              fontSize: 18,
-              fontWeight: 700,
-              color: "#38bdf8",
-              fontFamily: theme.typography.mono,
-              letterSpacing: "0.05em",
-              textTransform: "uppercase",
-              zIndex: 2,
-            }}
-          >
-            <span
-              style={{
-                width: 8,
-                height: 8,
-                borderRadius: "50%",
-                backgroundColor: "#22c55e",
-                boxShadow: "0 0 8px #22c55e",
-              }}
-            />
-            SPEED BENCHMARK METRIC
-          </div>
-
-          {/* Huge Glowing Number */}
-          <div
-            style={{
-              fontFamily: theme.typography.headline,
-              fontSize: 220,
-              lineHeight: 0.9,
-              color: "#38bdf8",
-              letterSpacing: "-0.03em",
-              textShadow: "0 0 50px rgba(56, 189, 248, 0.7), 0 10px 30px rgba(0, 0, 0, 0.8)",
-              zIndex: 2,
-              display: "flex",
-              alignItems: "baseline",
-            }}
-          >
-            <span>{currentNumberDisplay}</span>
-            <span style={{ fontSize: 130, color: "#818cf8", marginLeft: 4 }}>{suffix}</span>
-          </div>
-
-          {/* Animated Throughput Speedometer Bars */}
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: 12,
               width: "100%",
-              maxWidth: 680,
-              zIndex: 2,
+              maxWidth: 860,
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 14,
+              justifyContent: "center",
             }}
           >
-            {Array.from({ length: pulseBars }).map((_, barIdx) => {
-              const isFilled = barIdx < activeBars;
+            {supportingPills.map((pill, idx) => {
+              const bgColors = ["#fef08a", "#dcfce7", "#e0e7ff", "#fce7f3"];
               return (
                 <div
-                  key={barIdx}
+                  key={idx}
                   style={{
-                    flex: 1,
-                    height: 12,
-                    borderRadius: 6,
-                    backgroundColor: isFilled ? "#38bdf8" : "rgba(255, 255, 255, 0.1)",
-                    boxShadow: isFilled ? "0 0 12px #38bdf8" : "none",
-                    transition: "all 0.15s ease",
+                    backgroundColor: bgColors[idx % bgColors.length],
+                    border: "3px solid #000000",
+                    borderRadius: 16,
+                    padding: "12px 24px",
+                    fontFamily: "'JetBrains Mono', monospace",
+                    fontSize: 22,
+                    fontWeight: 800,
+                    color: "#000000",
+                    boxShadow: "4px 4px 0px #000000",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 10,
                   }}
-                />
+                >
+                  <span style={{ color: "#16a34a", fontSize: 24 }}>✔</span>
+                  <span>{pill}</span>
+                </div>
               );
             })}
           </div>
-
-          {/* Metric Description Label */}
+        ) : (
+          /* High-Impact Verification Banner */
           <div
             style={{
-              fontFamily: labelFont,
-              fontSize: 38,
-              fontWeight: 700,
-              color: "#f8fafc",
-              textAlign: "center",
-              maxWidth: 720,
-              lineHeight: 1.3,
-              zIndex: 2,
-              marginTop: 4,
+              width: "100%",
+              maxWidth: 820,
+              backgroundColor: "#fef08a",
+              border: "3.5px solid #000000",
+              borderRadius: 18,
+              padding: "18px 28px",
+              boxShadow: "5px 5px 0px #000000",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              boxSizing: "border-box",
             }}
           >
-            {label}
+            <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+              <span style={{ fontSize: 26 }}>⚡</span>
+              <span
+                style={{
+                  fontFamily: "'JetBrains Mono', monospace",
+                  fontSize: 21,
+                  fontWeight: 800,
+                  color: "#000000",
+                }}
+              >
+                MASSIVE INSTITUTIONAL DEMAND
+              </span>
+            </div>
+
+            <div
+              style={{
+                backgroundColor: "#22c55e",
+                color: "#ffffff",
+                border: "2px solid #000000",
+                borderRadius: 8,
+                padding: "4px 14px",
+                fontFamily: "'JetBrains Mono', monospace",
+                fontSize: 16,
+                fontWeight: 900,
+              }}
+            >
+              CONFIRMED
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </SceneLayout>
   );

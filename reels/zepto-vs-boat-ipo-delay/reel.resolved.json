@@ -1,0 +1,326 @@
+{
+  "meta": {
+    "slug": "zepto-vs-boat-ipo-delay",
+    "title": "Zepto vs boAt — Bade Startups Ne IPO Kyun Taal Diya?",
+    "theme": "refstyle",
+    "handle": "Tech With GenZ",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "bgm": false,
+    "durationSec": 32.55,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "coverIntro": true,
+    "coverHeroTitle": "ZEPTO vs boAt\nIPO DELAYED!",
+    "coverBadge": "STARTUP REALITY",
+    "coverAlert": "SHIFTED TO 2027",
+    "coverFooter": "Tech With GenZ",
+    "avatar": {
+      "enabled": false,
+      "position": "left"
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceover": {
+      "text": "Zepto aur boAt dono ka naam sunte hi lagta tha inka IPO listing day pe double ho jaayega — phir bhi dono ne apna launch kyun taal diya? Pehle Zepto ko dekho: 8,010 crore ke fresh issue ko SEBI se approval mil chuka hai, par company ne private pre-IPO funding utha kar public debut 2027 ke liye shift kar diya! Wahin boAt ne consumer hardware market mein sahi valuation na milne ki wajah se apna IPO hold par rakha hai. Matlab har bada startup abhi market mein aane ki jaldi mein nahi hai! Yeh reel save karo aur follow karo techwith genz!"
+    },
+    "voiceFile": "reels/zepto-vs-boat-ipo-delay/voice.mp3",
+    "wordsFile": "reels/zepto-vs-boat-ipo-delay/words.json"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 8.85,
+      "caption": {
+        "text": "Zepto aur boAt ne IPO kyun taal diya?",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ZEPTO vs boAt",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "Zepto"
+          },
+          "startSec": 0.1,
+          "endSec": 8.85
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "bolt",
+              "text": "Zepto — Quick Commerce",
+              "fill": "#FCE7F3",
+              "color": "#9D174D"
+            },
+            {
+              "icon": "headphones",
+              "text": "boAt — Consumer Audio",
+              "fill": "#EFF6FF",
+              "color": "#1E3A8A"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "boAt"
+          },
+          "startSec": 0.7,
+          "endSec": 8.85
+        },
+        {
+          "type": "Stamp",
+          "text": "LAUNCH DELAYED",
+          "color": "red",
+          "tilt": -6,
+          "x": 540,
+          "y": 980,
+          "at": {
+            "word": "taal"
+          },
+          "startSec": 7.1,
+          "endSec": 8.85
+        }
+      ]
+    },
+    {
+      "id": "zepto-shift",
+      "type": "refstyle",
+      "startSec": 8.85,
+      "endSec": 18.75,
+      "caption": {
+        "text": "Zepto ne debut 2027 shift kar diya!",
+        "tone": "teal"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ZEPTO ₹8,010 CR IPO",
+          "fill": "#CCFBF1",
+          "color": "#115E59",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "8,010"
+          },
+          "startSec": 8.9,
+          "endSec": 18.75
+        },
+        {
+          "type": "PriceCard",
+          "label": "Public Debut Shift",
+          "old": "2026",
+          "new": "2027",
+          "oldValue": 2026,
+          "newValue": 2027,
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "2027"
+          },
+          "startSec": 16.6,
+          "endSec": 18.75
+        },
+        {
+          "type": "Stamp",
+          "text": "PRE-IPO FUNDED",
+          "color": "green",
+          "tilt": -4,
+          "x": 540,
+          "y": 1000,
+          "at": {
+            "word": "funding"
+          },
+          "startSec": 14.6,
+          "endSec": 18.75
+        }
+      ]
+    },
+    {
+      "id": "boat-hold",
+      "type": "refstyle",
+      "startSec": 18.75,
+      "endSec": 25.75,
+      "caption": {
+        "text": "boAt ne sahi valuation ke liye hold rakha",
+        "tone": "blue"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "boAt VALUATION HOLD",
+          "fill": "#DBEAFE",
+          "color": "#1E40AF",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "boAt"
+          },
+          "startSec": 18.8,
+          "endSec": 25.75
+        },
+        {
+          "type": "GaugeMeter",
+          "value": 45,
+          "label": "Valuation Match",
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "valuation"
+          },
+          "startSec": 21.1,
+          "endSec": 25.75
+        },
+        {
+          "type": "Stamp",
+          "text": "ON HOLD",
+          "color": "amber",
+          "tilt": 4,
+          "x": 540,
+          "y": 990,
+          "at": {
+            "word": "hold"
+          },
+          "startSec": 23.6,
+          "endSec": 25.75
+        }
+      ]
+    },
+    {
+      "id": "startup-patience",
+      "type": "refstyle",
+      "startSec": 25.75,
+      "endSec": 28.85,
+      "caption": {
+        "text": "Bade startups jaldi mein nahi hain!",
+        "tone": "green"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PATIENCE > HYPE",
+          "fill": "#DCFCE7",
+          "color": "#166534",
+          "tilt": 2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "startup"
+          },
+          "startSec": 25.8,
+          "endSec": 28.85
+        },
+        {
+          "type": "BigNumber",
+          "value": "NO RUSH",
+          "label": "Big Startups Waiting",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "jaldi"
+          },
+          "startSec": 27.5,
+          "endSec": 28.85
+        },
+        {
+          "type": "Stamp",
+          "text": "SMART TIMING",
+          "color": "green",
+          "tilt": -5,
+          "x": 540,
+          "y": 990,
+          "at": {
+            "word": "nahi"
+          },
+          "startSec": 27.8,
+          "endSec": 28.85
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "refstyle",
+      "startSec": 28.85,
+      "endSec": 32.55,
+      "caption": {
+        "text": "Save karo & follow Tech With GenZ!",
+        "tone": "amber"
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SAVE & SHARE",
+          "fill": "#FEF3C7",
+          "color": "#92400E",
+          "tilt": -2,
+          "x": 540,
+          "y": 340,
+          "at": {
+            "word": "save"
+          },
+          "startSec": 28.9,
+          "endSec": 32.55
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "poll",
+              "text": "Poll: Zepto ya boAt?",
+              "fill": "#FEF3C7",
+              "color": "#92400E"
+            },
+            {
+              "icon": "chat",
+              "text": "Save & Share this reel!",
+              "fill": "#FFFFFF",
+              "color": "#0F172A"
+            }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": {
+            "word": "save"
+          },
+          "startSec": 28.9,
+          "endSec": 32.55
+        },
+        {
+          "type": "FollowButton",
+          "handle": "Tech With GenZ",
+          "x": 540,
+          "y": 920,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 30.1,
+          "endSec": 32.55
+        },
+        {
+          "type": "Cursor",
+          "x": 650,
+          "y": 950,
+          "at": {
+            "word": "follow"
+          },
+          "startSec": 30.1,
+          "endSec": 32.55
+        }
+      ],
+      "source": "Source: SEBI / DRHP, Dec 2026",
+      "disclaimer": "Sirf educational. SEBI-registered adviser nahi. Investment advice nahi."
+    }
+  ]
+}

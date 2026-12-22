@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "slug": "rbi-polymer-notes",
+    "title": "RBI Polymer Currency Notes (April 2027)",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 36,
+    "voiceFile": "reels/rbi-polymer-notes/voice.mp3",
+    "wordsFile": "reels/rbi-polymer-notes/words.json"
+  },
+  "voiceover": {
+    "text": "Kya April 2027 mein aapke purane 10 aur 20 ke note band ho jayenge? RBI ne bataya ki agle saal se plastic ke naye note aane wale hain. Pehle 10 aur 20 rupaye ke 100-100 crore naye note banenge. Ye naye note pani aur garmi se kharab nahi hote aur 3 guna zyada chalte hain. Duniya ke 60 desh pehle se aise note chala rahe hain. Par chinta mat karo, aapke purane kagaz ke note bilkul band nahi honge. Bas kisi ke kehne par purane note badalne mat jana aur inhe garm press se bachana. Ye video us dost ko bhejo jo har jhoothi khabar par vishwas kar leta hai. Aisi hi kaam ki jankari ke liye follow karo techwith genz!"
+  },
+  "scenes": []
+}

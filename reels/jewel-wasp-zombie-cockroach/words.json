@@ -1,0 +1,597 @@
+[
+  {
+    "word": "Ye",
+    "startSec": 0,
+    "endSec": 0.2
+  },
+  {
+    "word": "chhota",
+    "startSec": 0.2,
+    "endSec": 0.7
+  },
+  {
+    "word": "keeda",
+    "startSec": 0.7,
+    "endSec": 1.3
+  },
+  {
+    "word": "cockroach",
+    "startSec": 1.3,
+    "endSec": 1.8
+  },
+  {
+    "word": "ko",
+    "startSec": 1.8,
+    "endSec": 2
+  },
+  {
+    "word": "zombie",
+    "startSec": 2,
+    "endSec": 2.5
+  },
+  {
+    "word": "kaise",
+    "startSec": 2.5,
+    "endSec": 2.9
+  },
+  {
+    "word": "banata",
+    "startSec": 2.9,
+    "endSec": 3.2
+  },
+  {
+    "word": "hai?",
+    "startSec": 3.2,
+    "endSec": 3.4
+  },
+  {
+    "word": "Jewel",
+    "startSec": 3.5,
+    "endSec": 4
+  },
+  {
+    "word": "wasp",
+    "startSec": 4,
+    "endSec": 4.4
+  },
+  {
+    "word": "sirf",
+    "startSec": 4.4,
+    "endSec": 4.9
+  },
+  {
+    "word": "do",
+    "startSec": 4.9,
+    "endSec": 5
+  },
+  {
+    "word": "centimetre",
+    "startSec": 5,
+    "endSec": 5.6
+  },
+  {
+    "word": "ki",
+    "startSec": 5.6,
+    "endSec": 5.8
+  },
+  {
+    "word": "hoti",
+    "startSec": 5.8,
+    "endSec": 6
+  },
+  {
+    "word": "hai.",
+    "startSec": 6,
+    "endSec": 6.2
+  },
+  {
+    "word": "Jabki",
+    "startSec": 6.5,
+    "endSec": 6.8
+  },
+  {
+    "word": "cockroach",
+    "startSec": 6.8,
+    "endSec": 7.2
+  },
+  {
+    "word": "usse",
+    "startSec": 7.2,
+    "endSec": 7.5
+  },
+  {
+    "word": "do",
+    "startSec": 7.5,
+    "endSec": 7.8
+  },
+  {
+    "word": "guna",
+    "startSec": 7.8,
+    "endSec": 8
+  },
+  {
+    "word": "bada",
+    "startSec": 8,
+    "endSec": 8.2
+  },
+  {
+    "word": "hota",
+    "startSec": 8.2,
+    "endSec": 8.4
+  },
+  {
+    "word": "hai.",
+    "startSec": 8.4,
+    "endSec": 8.6
+  },
+  {
+    "word": "Pehle",
+    "startSec": 8.7,
+    "endSec": 9.1
+  },
+  {
+    "word": "ye",
+    "startSec": 9.2,
+    "endSec": 9.4
+  },
+  {
+    "word": "seene",
+    "startSec": 9.4,
+    "endSec": 9.7
+  },
+  {
+    "word": "mein",
+    "startSec": 9.7,
+    "endSec": 9.9
+  },
+  {
+    "word": "dank",
+    "startSec": 9.9,
+    "endSec": 10.2
+  },
+  {
+    "word": "maar",
+    "startSec": 10.2,
+    "endSec": 10.6
+  },
+  {
+    "word": "kar",
+    "startSec": 10.6,
+    "endSec": 11
+  },
+  {
+    "word": "taangein",
+    "startSec": 11,
+    "endSec": 11.3
+  },
+  {
+    "word": "rokti",
+    "startSec": 11.3,
+    "endSec": 11.7
+  },
+  {
+    "word": "hai.",
+    "startSec": 11.8,
+    "endSec": 12
+  },
+  {
+    "word": "Phir",
+    "startSec": 12,
+    "endSec": 12.5
+  },
+  {
+    "word": "dusra",
+    "startSec": 12.5,
+    "endSec": 12.9
+  },
+  {
+    "word": "dank",
+    "startSec": 13,
+    "endSec": 13.5
+  },
+  {
+    "word": "seedha",
+    "startSec": 13.5,
+    "endSec": 13.9
+  },
+  {
+    "word": "dimaag",
+    "startSec": 13.9,
+    "endSec": 14
+  },
+  {
+    "word": "ke",
+    "startSec": 14,
+    "endSec": 14.3
+  },
+  {
+    "word": "andar",
+    "startSec": 14.3,
+    "endSec": 14.6
+  },
+  {
+    "word": "lagta",
+    "startSec": 14.6,
+    "endSec": 14.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 14.8,
+    "endSec": 15.4
+  },
+  {
+    "word": "Zeher",
+    "startSec": 15.6,
+    "endSec": 16
+  },
+  {
+    "word": "bhaagne",
+    "startSec": 16,
+    "endSec": 16.3
+  },
+  {
+    "word": "wala",
+    "startSec": 16.3,
+    "endSec": 16.5
+  },
+  {
+    "word": "brain",
+    "startSec": 16.5,
+    "endSec": 16.8
+  },
+  {
+    "word": "signal",
+    "startSec": 16.8,
+    "endSec": 17.1
+  },
+  {
+    "word": "band",
+    "startSec": 17.1,
+    "endSec": 17.3
+  },
+  {
+    "word": "kar",
+    "startSec": 17.3,
+    "endSec": 17.6
+  },
+  {
+    "word": "deta",
+    "startSec": 17.6,
+    "endSec": 17.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 17.9,
+    "endSec": 18.5
+  },
+  {
+    "word": "Wasp",
+    "startSec": 18.6,
+    "endSec": 19.1
+  },
+  {
+    "word": "antenna",
+    "startSec": 19.1,
+    "endSec": 19.6
+  },
+  {
+    "word": "pakad",
+    "startSec": 19.6,
+    "endSec": 19.8
+  },
+  {
+    "word": "kar",
+    "startSec": 19.8,
+    "endSec": 20.1
+  },
+  {
+    "word": "use",
+    "startSec": 20.1,
+    "endSec": 20.2
+  },
+  {
+    "word": "bil",
+    "startSec": 20.2,
+    "endSec": 20.3
+  },
+  {
+    "word": "mein",
+    "startSec": 20.3,
+    "endSec": 20.6
+  },
+  {
+    "word": "le",
+    "startSec": 20.6,
+    "endSec": 20.7
+  },
+  {
+    "word": "jaati",
+    "startSec": 20.7,
+    "endSec": 21
+  },
+  {
+    "word": "hai.",
+    "startSec": 21,
+    "endSec": 21.4
+  },
+  {
+    "word": "Pair",
+    "startSec": 21.4,
+    "endSec": 21.7
+  },
+  {
+    "word": "par",
+    "startSec": 21.7,
+    "endSec": 22
+  },
+  {
+    "word": "ek",
+    "startSec": 22.1,
+    "endSec": 22.3
+  },
+  {
+    "word": "anda",
+    "startSec": 22.3,
+    "endSec": 22.6
+  },
+  {
+    "word": "aur",
+    "startSec": 22.6,
+    "endSec": 22.8
+  },
+  {
+    "word": "teen",
+    "startSec": 22.8,
+    "endSec": 22.9
+  },
+  {
+    "word": "din",
+    "startSec": 22.9,
+    "endSec": 23.5
+  },
+  {
+    "word": "mein",
+    "startSec": 23.7,
+    "endSec": 24.3
+  },
+  {
+    "word": "larva.",
+    "startSec": 24.3,
+    "endSec": 24.6
+  },
+  {
+    "word": "Larva",
+    "startSec": 24.6,
+    "endSec": 24.8
+  },
+  {
+    "word": "aath",
+    "startSec": 24.8,
+    "endSec": 25
+  },
+  {
+    "word": "din",
+    "startSec": 25,
+    "endSec": 25.3
+  },
+  {
+    "word": "tak",
+    "startSec": 25.3,
+    "endSec": 25.6
+  },
+  {
+    "word": "use",
+    "startSec": 25.6,
+    "endSec": 25.8
+  },
+  {
+    "word": "andar",
+    "startSec": 25.8,
+    "endSec": 26.1
+  },
+  {
+    "word": "se",
+    "startSec": 26.1,
+    "endSec": 26.3
+  },
+  {
+    "word": "khaata",
+    "startSec": 26.4,
+    "endSec": 26.7
+  },
+  {
+    "word": "hai.",
+    "startSec": 26.7,
+    "endSec": 27.1
+  },
+  {
+    "word": "Brain",
+    "startSec": 27.1,
+    "endSec": 27.3
+  },
+  {
+    "word": "hijack",
+    "startSec": 27.3,
+    "endSec": 27.4
+  },
+  {
+    "word": "hone",
+    "startSec": 27.4,
+    "endSec": 28
+  },
+  {
+    "word": "se",
+    "startSec": 28,
+    "endSec": 28.5
+  },
+  {
+    "word": "cockroach",
+    "startSec": 28.5,
+    "endSec": 28.8
+  },
+  {
+    "word": "zinda",
+    "startSec": 28.8,
+    "endSec": 28.9
+  },
+  {
+    "word": "rehkar",
+    "startSec": 28.9,
+    "endSec": 29.4
+  },
+  {
+    "word": "bhi",
+    "startSec": 29.4,
+    "endSec": 29.7
+  },
+  {
+    "word": "bhaagta",
+    "startSec": 29.8,
+    "endSec": 30
+  },
+  {
+    "word": "nahi.",
+    "startSec": 30,
+    "endSec": 30.1
+  },
+  {
+    "word": "Ye",
+    "startSec": 30.1,
+    "endSec": 30.3
+  },
+  {
+    "word": "us",
+    "startSec": 30.3,
+    "endSec": 30.4
+  },
+  {
+    "word": "dost",
+    "startSec": 30.4,
+    "endSec": 30.7
+  },
+  {
+    "word": "ko",
+    "startSec": 30.7,
+    "endSec": 30.9
+  },
+  {
+    "word": "bhejo",
+    "startSec": 30.9,
+    "endSec": 31.3
+  },
+  {
+    "word": "jo",
+    "startSec": 31.3,
+    "endSec": 31.4
+  },
+  {
+    "word": "cockroach",
+    "startSec": 31.4,
+    "endSec": 31.7
+  },
+  {
+    "word": "se",
+    "startSec": 31.7,
+    "endSec": 31.9
+  },
+  {
+    "word": "darta",
+    "startSec": 31.9,
+    "endSec": 32.2
+  },
+  {
+    "word": "hai!",
+    "startSec": 32.2,
+    "endSec": 32.5
+  },
+  {
+    "word": "Ye",
+    "startSec": 32.5,
+    "endSec": 32.8
+  },
+  {
+    "word": "sirf",
+    "startSec": 32.8,
+    "endSec": 33.1
+  },
+  {
+    "word": "nature",
+    "startSec": 33.1,
+    "endSec": 33.3
+  },
+  {
+    "word": "science",
+    "startSec": 33.3,
+    "endSec": 33.6
+  },
+  {
+    "word": "ki",
+    "startSec": 33.6,
+    "endSec": 34
+  },
+  {
+    "word": "ek",
+    "startSec": 34,
+    "endSec": 34.5
+  },
+  {
+    "word": "verified",
+    "startSec": 34.5,
+    "endSec": 34.6
+  },
+  {
+    "word": "jankari",
+    "startSec": 34.6,
+    "endSec": 34.9
+  },
+  {
+    "word": "hai.",
+    "startSec": 34.9,
+    "endSec": 35.1
+  },
+  {
+    "word": "Aisa",
+    "startSec": 35.1,
+    "endSec": 35.3
+  },
+  {
+    "word": "zombie",
+    "startSec": 35.3,
+    "endSec": 35.6
+  },
+  {
+    "word": "keeda",
+    "startSec": 35.6,
+    "endSec": 35.8
+  },
+  {
+    "word": "suna",
+    "startSec": 35.9,
+    "endSec": 36.2
+  },
+  {
+    "word": "tha?",
+    "startSec": 36.2,
+    "endSec": 36.6
+  },
+  {
+    "word": "Follow",
+    "startSec": 36.6,
+    "endSec": 36.8
+  },
+  {
+    "word": "karo",
+    "startSec": 36.8,
+    "endSec": 36.9
+  },
+  {
+    "word": "techwith",
+    "startSec": 36.9,
+    "endSec": 37.1
+  },
+  {
+    "word": "genz!",
+    "startSec": 37.1,
+    "endSec": 37.3
+  }
+]

@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "slug": "stolen-phone-imei-sanchar-saathi",
+    "title": "Phone Chori Ho Aur SIM Nikle Toh Kaise Milega? IMEI & Sanchar Saathi",
+    "topic": "Stolen Phone Recovery via 15-Digit IMEI & Sanchar Saathi CEIR Portal (*#06#)",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverBadge": "PHONE CHORI ALERT",
+    "coverHeroTitle": "SIM GAYI?\nIMEI HAI NA",
+    "coverAlert": "DIAL *#06# NOW",
+    "coverFooter": "Sanchar Saathi 24h Network Blacklist",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 34.4,
+    "voiceFile": "reels/stolen-phone-imei-sanchar-saathi/voice.mp3",
+    "wordsFile": "reels/stolen-phone-imei-sanchar-saathi/words.json",
+    "instagramCaption": "Phone chori ho aur chor SIM nikaal de... phir bhi phone kaise milta hai? 📱🚨\n\nChor SIM phenk sakta hai, par phone ka 15-digit IMEI number kabhi nahi badalta!\n\nChori hone par turant yeh karein:\n• Police complaint / FIR darj karein\n• sancharsaathi.gov.in (CEIR) par apna 15-digit IMEI block karein\n• 24 ghante mein phone India ke har network (Jio, Airtel, Vi, BSNL) par blacklist ho jata hai\n• Nayi SIM lagte hi police aur aapko traceability alert milta hai (14 lakh+ phones recover ho chuke hain!)\n\nAbhi *#06# dial karke apna IMEI number kahin likh lein. (Educational only)\n\nYe reel apne ghar walon aur doston ko zaroor bhejein! 👇\nKya aapka phone kabhi chori hua hai? Mila ya nahi? Comment karein!\nFollow @techwith.genz daily cyber & tech safety tips ke liye! 🔔\n\n#sancharsaathi #imei #phonestolen #cybersecurity #techwithgenz #digitalindia #onlinesafety #techsafety #ceir #techreels #viralreels #reelsindia #techtips #indiatech"
+  },
+  "voiceover": {
+    "text": "Phone chori ho aur SIM nikle toh kya hoga? Chor ko lagta hai ab phone kabhi nahi milega. Har phone mein apna 15 digit IMEI number hota hai. SIM nikal sakti hai, par IMEI kabhi nahi nikalta. Police report karke Sanchar Saathi par phone block karein. 24 ghante mein phone har network par blacklist hota hai. Nayi SIM lagte hi police aur aapko alert milta hai. Ab tak 14 lakh se zyada phones wapas mile hain. Abhi star hash zero six hash dial karke IMEI likhein. Ye sirf jankari hai, koi kanooni salah nahi. Ye reel ghar walon aur doston ko zaroor bhejein. Kya aapka phone kabhi chori hua hai? Aisi hi tech safety ke liye follow karein techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-phone-chori",
+      "type": "refstyle",
+      "startWord": { "word": "Phone", "nth": 1 },
+      "caption": {
+        "text": "Phone Chori, SIM Nikle Toh Kya?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PHONE CHORI • SIM NIKAL DI?",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": -1.4,
+          "at": { "word": "Phone", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "SIM",
+          "color": "red",
+          "size": 240,
+          "x": 0.42,
+          "y": 575,
+          "at": { "word": "Phone", "nth": 1, "offset": 0.2 }
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.82,
+          "y": 545,
+          "size": 165,
+          "at": { "word": "SIM", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.57,
+          "y": 875,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "x", "text": "SIM Nikli — Band?", "fill": "ppink", "color": "ink", "tilt": -0.8 },
+            { "icon": "check", "text": "Phir Bhi Phone Milega", "fill": "pgreen", "color": "ink", "tilt": 0.7 }
+          ],
+          "at": { "word": "nikle", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "MIL SAKTA HAI!",
+          "color": "green",
+          "x": 0.5,
+          "y": 1165,
+          "tilt": -3.5,
+          "size": 56,
+          "at": { "word": "milega.", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "imei-15-digit",
+      "type": "refstyle",
+      "startWord": { "word": "Har", "nth": 1 },
+      "caption": {
+        "text": "15 Digit IMEI Phone Ka Aadhar",
+        "tone": "navy",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PHONE KA ASLI AADHAR • IMEI",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": 1.0,
+          "at": { "word": "Har", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 15,
+          "from": 0,
+          "label": "DIGIT UNIQUE IMEI NUMBER",
+          "color": "navy",
+          "size": 205,
+          "countDur": 0.7,
+          "x": 0.5,
+          "y": 565,
+          "at": { "word": "Har", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "SIM CARD",
+          "leftValue": "REMOVABLE",
+          "rightLabel": "IMEI ID",
+          "rightValue": "PERMANENT",
+          "multiplierLabel": "FIXED!",
+          "leftColor": "red",
+          "rightColor": "green",
+          "x": 0.5,
+          "y": 960,
+          "at": { "word": "digit", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "KABHI NAHI BADALTA",
+          "color": "navy",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -2.5,
+          "size": 46,
+          "at": { "word": "nikalta.", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "sanchar-saathi-block",
+      "type": "refstyle",
+      "startWord": { "word": "Police", "nth": 1 },
+      "caption": {
+        "text": "Police Report + Sanchar Saathi Block",
+        "tone": "navy",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CHORI HONE PAR TURANT KAREIN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Police", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 695,
+          "rows": [
+            { "icon": "check", "text": "1. Police Report / FIR", "status": "STEP 1" },
+            { "icon": "check", "text": "2. sancharsaathi.gov.in", "status": "PORTAL" },
+            { "icon": "check", "text": "3. IMEI Block Submit", "status": "CEIR" }
+          ],
+          "at": { "word": "Police", "nth": 1, "offset": 0.08 }
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 0.87,
+          "y": 455,
+          "size": 110,
+          "overlay": true,
+          "at": { "word": "report", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "GOVT PORTAL • CEIR",
+          "color": "green",
+          "x": 0.5,
+          "y": 1125,
+          "tilt": -3.0,
+          "size": 52,
+          "at": { "word": "block", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "blacklist-24-hours",
+      "type": "refstyle",
+      "startWord": { "word": "24", "nth": 1 },
+      "caption": {
+        "text": "24 Ghante Mein All Network Blacklist",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ALL INDIA TELECOM NETWORKS",
+          "fill": "ppink",
+          "color": "red",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "24", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 24,
+          "from": 0,
+          "suffix": "h",
+          "label": "HAR NETWORK PAR BLACKLIST",
+          "color": "red",
+          "size": 195,
+          "countDur": 0.7,
+          "x": 0.5,
+          "y": 565,
+          "at": { "word": "24", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "NetworkGearCard",
+          "title": "PAN-INDIA NETWORK BLOCK",
+          "badge": "ALL SIMS",
+          "items": [
+            { "label": "JIO / AIRTEL", "sub": "Blocked", "color": "red" },
+            { "label": "VI / BSNL", "sub": "Blocked", "color": "red" },
+            { "label": "CELLULAR", "sub": "Zero Signal", "color": "navy" }
+          ],
+          "x": 0.5,
+          "y": 955,
+          "at": { "word": "ghante", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "BLACKLISTED!",
+          "color": "red",
+          "x": 0.78,
+          "y": 1175,
+          "tilt": -4.0,
+          "size": 52,
+          "at": { "word": "blacklist", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "new-sim-police-alert",
+      "type": "refstyle",
+      "startWord": { "word": "Nayi", "nth": 1 },
+      "caption": {
+        "text": "Nayi SIM Lagte Hi Police Alert",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CHOR KI SABSE BADI GALTI",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.1,
+          "at": { "word": "Nayi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "NAYI SIM LAGTE HI TRACE",
+          "x": 0.5,
+          "y": 605,
+          "pods": [
+            { "value": "NEW SIM", "label": "Phone On", "sub": "Tower Ping", "color": "red", "fill": "ppink" },
+            { "value": "POLICE", "label": "Station", "sub": "Trace Alert", "color": "navy", "fill": "pblue" },
+            { "value": "OWNER", "label": "Aapko", "sub": "SMS Update", "color": "green", "fill": "pgreen" }
+          ],
+          "at": { "word": "Nayi", "nth": 1, "offset": 0.08 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.57,
+          "y": 945,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "check", "text": "Police Ko Trace Alert", "fill": "pblue", "color": "ink", "tilt": -0.7 },
+            { "icon": "check", "text": "Aapko SMS Update", "fill": "pgreen", "color": "ink", "tilt": 0.7 }
+          ],
+          "at": { "word": "lagte", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "TRACED!",
+          "color": "green",
+          "x": 0.80,
+          "y": 1175,
+          "tilt": -4.0,
+          "size": 56,
+          "at": { "word": "alert", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "14-lakh-phones-recovered",
+      "type": "refstyle",
+      "startWord": { "word": "Ab", "nth": 1 },
+      "caption": {
+        "text": "14 Lakh+ Phones Wapas Mil Chuke",
+        "tone": "green",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "OFFICIAL PIB / DoT DATA",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "Ab", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 14,
+          "from": 0,
+          "suffix": "L+",
+          "label": "PHONES WAPAS MIL CHUKE HAIN",
+          "color": "green",
+          "size": 190,
+          "countDur": 0.8,
+          "x": 0.5,
+          "y": 555,
+          "at": { "word": "14", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChartCard",
+          "badge": "RECOVERY GROWTH",
+          "x": 0.5,
+          "y": 945,
+          "w": 880,
+          "h": 380,
+          "at": { "word": "14", "nth": 1, "offset": 0.08 }
+        },
+        {
+          "type": "LineChart",
+          "x": 0.5,
+          "y": 975,
+          "w": 780,
+          "h": 230,
+          "color": "green",
+          "points": [[0, 0.90], [0.25, 0.72], [0.5, 0.48], [0.75, 0.28], [1, 0.08]],
+          "dots": [0, 2, 4],
+          "drawDur": 1.3,
+          "overlay": true,
+          "at": { "word": "14", "nth": 1, "offset": 0.15 }
+        },
+        {
+          "type": "Stamp",
+          "text": "14 LAKH+ SAFE",
+          "color": "green",
+          "x": 0.78,
+          "y": 1175,
+          "tilt": -4.0,
+          "size": 50,
+          "at": { "word": "wapas", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "dial-star-hash-06",
+      "type": "refstyle",
+      "startWord": { "word": "Abhi", "nth": 1 },
+      "caption": {
+        "text": "Abhi *#06# Dial Karke IMEI Likhein",
+        "tone": "navy",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "AAJ HI YE CODE DIAL KAREIN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "Abhi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "*#06#",
+          "color": "navy",
+          "size": 215,
+          "x": 0.5,
+          "y": 545,
+          "at": { "word": "Abhi", "nth": 1, "offset": 0.1 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 875,
+          "rows": [
+            { "icon": "check", "text": "Dial *#06# On Phone", "status": "INSTANT" },
+            { "icon": "check", "text": "15-Digit IMEI Likh Lein", "status": "SAVE" }
+          ],
+          "at": { "word": "zero", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL ONLY • NOT LEGAL ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 0.5,
+          "y": 1170,
+          "size": 34,
+          "tilt": 0.8,
+          "at": { "word": "jankari", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "share-poll-follow-cta",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 2 },
+      "caption": {
+        "text": "Phone Chori Hua Hai? Comment!",
+        "tone": "green",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GHAR WALON KO ZAROOR BHEJEIN",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.0,
+          "at": { "word": "Ye", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.57,
+          "y": 555,
+          "rowGap": 130,
+          "rows": [
+            { "icon": "check", "text": "Ghar Walon Ko Bhejein", "fill": "ppink", "color": "ink", "tilt": -0.6 },
+            { "icon": "check", "text": "Phone Mila? Comment!", "fill": "pgreen", "color": "ink", "tilt": 0.6 }
+          ],
+          "at": { "word": "ghar", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 910,
+          "switchAt": 32.5,
+          "at": { "word": "Kya", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            { "x": 0.78, "y": 1090, "t": 0 },
+            { "x": 0.54, "y": 910, "t": 1.5 }
+          ],
+          "clickAt": 32.5,
+          "at": { "word": "Aisi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "@TECHWITH.GENZ",
+          "color": "green",
+          "x": 0.5,
+          "y": 1135,
+          "tilt": -2.0,
+          "size": 52,
+          "at": { "word": "follow", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

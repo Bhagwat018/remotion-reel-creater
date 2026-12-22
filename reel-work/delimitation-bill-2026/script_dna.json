@@ -1,0 +1,87 @@
+{
+  "slug": "delimitation-bill-2026",
+  "genre": "Civic & Parliamentary Explainer",
+  "tone": "Urgent, Curious, Fact-First, Neutral",
+  "emotionCurve": "shock_curiosity -> puzzle_tension -> coalition_twist -> scale_reveal -> aha_reassurance -> inclusive_milestone -> civic_status -> share_and_debate",
+  "coreMessage": "Parliament passed the 2026 Delimitation & 132nd Amendment Bill with 363-166 votes after guaranteeing a 2051 inter-state share freeze and 33% women's quota, though 14+ state assemblies must still ratify it.",
+  "openQuestion": "816 seats wala Delimitation Bill kaise pass hua jab BJP ke paas sirf 240 MP hain aur April mein bill ruk gaya tha?",
+  "ahaMoment": {
+    "timestampSec": 26.4,
+    "frame": 792,
+    "word": "2051",
+    "reason": "Inter-state seat share frozen until 2051 resolved Southern states' fear and won DMK & NCP backing."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Parliamentary & political legislation claims requiring verified primary sources and neutral educational framing."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Roman Hinglish",
+    "headingFont": "Sora (700)",
+    "bodyFont": "Inter (500, 600, 700)"
+  },
+  "entities": [
+    { "name": "Delimitation Bill 2026", "visualIdentity": "Olive-sage legislative dossier seal with hemicycle arc" },
+    { "name": "Parliament / Lok Sabha", "visualIdentity": "Concentric emerald seat chamber arc (543 -> 816 / 850)" },
+    { "name": "BJP (240 MPs)", "visualIdentity": "Marigold-bordered bar vs 353 special majority dashed mark" },
+    { "name": "DMK", "visualIdentity": "Cobalt-framed civic card with custom rising-sun horizon SVG" },
+    { "name": "NCP (SP)", "visualIdentity": "Royal-sage card with custom civic trumpet/clock emblem SVG" },
+    { "name": "South India States", "visualIdentity": "Peninsula balance scale SVG paired with emerald 2051 shield" },
+    { "name": "Women Reservation (33%)", "visualIdentity": "Segmented emerald donut + 9-seat matrix showing 1/3 ratio" },
+    { "name": "Rajya Sabha", "visualIdentity": "Terracotta-to-emerald upper-house approval stamp" },
+    { "name": "14 State Assemblies", "visualIdentity": "14-node ratification checklist matrix with pending amber pulse" },
+    { "name": "Tech With GenZ", "visualIdentity": "High-contrast forest civic CTA pill + animated tap cursor" }
+  ],
+  "numbers": [
+    { "value": "816", "meaning": "Projected total seats under 50% hike" },
+    { "value": "353", "meaning": "Two-thirds majority threshold required in Lok Sabha" },
+    { "value": "240", "meaning": "BJP's own Lok Sabha strength" },
+    { "value": "363", "meaning": "Final YES votes in Lok Sabha (Dec 1, 2026)" },
+    { "value": "166", "meaning": "Final NO votes in Lok Sabha" },
+    { "value": "543", "meaning": "Current elected Lok Sabha seats" },
+    { "value": "50%", "meaning": "Uniform state-wise seat expansion rate" },
+    { "value": "850", "meaning": "New maximum Lok Sabha ceiling" },
+    { "value": "2051", "meaning": "Year until which inter-state seat shares remain frozen" },
+    { "value": "33%", "meaning": "Women's reservation share unlocked" },
+    { "value": "14", "meaning": "Minimum state assemblies needed to ratify under Art. 368(2)" }
+  ],
+  "actionsAndStates": [
+    "pass",
+    "ruk gaya (stalled in April)",
+    "saath diya (crossed aisles)",
+    "badhengi (+50% scale)",
+    "wahi rahega (frozen till 2051)",
+    "maan gayin (South agreed)",
+    "baki hai (14 states pending)",
+    "bhejo (share forward)",
+    "follow (CTA tap)"
+  ],
+  "relationships": [
+    "April Failure -> December Passage (before/after)",
+    "240 BJP vs 353 Needed -> Bridged by DMK & NCP (gap->bridge)",
+    "363 YES vs 166 NO (A vs B split)",
+    "543 Current -> +50% -> 850 Ceiling (escalation)",
+    "2051 Share Lock -> South Agreement (cause->effect)",
+    "Lok Sabha -> Rajya Sabha -> 14 States (3-step pipeline)"
+  ],
+  "beats": [
+    { "shot": 1, "startFrame": 0, "endFrame": 86, "idea": "Hook: 816 seats Delimitation Bill" },
+    { "shot": 2, "startFrame": 86, "endFrame": 176, "idea": "April setback: stalled in Parliament" },
+    { "shot": 3, "startFrame": 176, "endFrame": 250, "idea": "353 votes threshold needed" },
+    { "shot": 4, "startFrame": 250, "endFrame": 332, "idea": "BJP only had 240 MPs" },
+    { "shot": 5, "startFrame": 332, "endFrame": 418, "idea": "DMK and NCP joined in" },
+    { "shot": 6, "startFrame": 418, "endFrame": 500, "idea": "363 votes in favour" },
+    { "shot": 7, "startFrame": 500, "endFrame": 563, "idea": "166 votes against" },
+    { "shot": 8, "startFrame": 563, "endFrame": 626, "idea": "Midpoint flip: 543 current seats" },
+    { "shot": 9, "startFrame": 626, "endFrame": 700, "idea": "50% seat hike per state" },
+    { "shot": 10, "startFrame": 700, "endFrame": 761, "idea": "850 Lok Sabha ceiling" },
+    { "shot": 11, "startFrame": 761, "endFrame": 850, "idea": "AHA Peak: State share locked till 2051" },
+    { "shot": 12, "startFrame": 850, "endFrame": 914, "idea": "Payoff: Southern parties agreed" },
+    { "shot": 13, "startFrame": 914, "endFrame": 985, "idea": "33% seats reserved for women" },
+    { "shot": 14, "startFrame": 985, "endFrame": 1035, "idea": "Rajya Sabha also passed" },
+    { "shot": 15, "startFrame": 1035, "endFrame": 1094, "idea": "14 states ratification still pending" },
+    { "shot": 16, "startFrame": 1094, "endFrame": 1156, "idea": "Send to news-loving friend" },
+    { "shot": 17, "startFrame": 1156, "endFrame": 1205, "idea": "Educational disclaimer & sources" },
+    { "shot": 18, "startFrame": 1205, "endFrame": 1308, "idea": "Open poll question + Follow Tech With GenZ + Loop" }
+  ]
+}

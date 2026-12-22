@@ -1,0 +1,27 @@
+{
+  "banned_palettes": [
+    "dark-navy-gold (#05080f + #fbbf24)",
+    "sage-grey-cream (#C0CDC9 + #ECE5D1)",
+    "black-neon-cyan"
+  ],
+  "banned_font_pairs": [
+    "Unbounded + Inter",
+    "Syne + DM Sans",
+    "Plus Jakarta Sans + Inter"
+  ],
+  "banned_layouts": [
+    "small pill + big white card + small pill + caption"
+  ],
+  "new_palette": {
+    "base": "#F7F5F0 (Warm Ivory Paper)",
+    "surface": "#FFFFFF",
+    "ink": "#18181B (Deep Charcoal)",
+    "accent_primary": "#0F766E (Emerald Teal)",
+    "accent_danger": "#E11D48 (Crimson Alert)",
+    "accent_amber": "#D97706 (Warm Amber)"
+  },
+  "new_font_pair": {
+    "heading": "Outfit (700)",
+    "body": "Manrope (500, 600, 700)"
+  }
+}

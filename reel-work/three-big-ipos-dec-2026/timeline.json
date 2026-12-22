@@ -1,0 +1,970 @@
+[
+  {
+    "index": 0,
+    "word": "Is",
+    "start": 0.0,
+    "end": 0.2,
+    "startFrame": 0,
+    "endFrame": 6
+  },
+  {
+    "index": 1,
+    "word": "hafte",
+    "start": 0.2,
+    "end": 0.6,
+    "startFrame": 6,
+    "endFrame": 18
+  },
+  {
+    "index": 2,
+    "word": "3",
+    "start": 0.6,
+    "end": 1.0,
+    "startFrame": 18,
+    "endFrame": 30
+  },
+  {
+    "index": 3,
+    "word": "bade",
+    "start": 1.0,
+    "end": 1.2,
+    "startFrame": 30,
+    "endFrame": 36
+  },
+  {
+    "index": 4,
+    "word": "IPOs",
+    "start": 1.2,
+    "end": 1.7,
+    "startFrame": 36,
+    "endFrame": 51
+  },
+  {
+    "index": 5,
+    "word": "ka",
+    "start": 1.7,
+    "end": 1.8,
+    "startFrame": 51,
+    "endFrame": 54
+  },
+  {
+    "index": 6,
+    "word": "paisa",
+    "start": 1.8,
+    "end": 2.2,
+    "startFrame": 54,
+    "endFrame": 66
+  },
+  {
+    "index": 7,
+    "word": "kahan",
+    "start": 2.2,
+    "end": 2.5,
+    "startFrame": 66,
+    "endFrame": 75
+  },
+  {
+    "index": 8,
+    "word": "jayega?",
+    "start": 2.5,
+    "end": 2.9,
+    "startFrame": 75,
+    "endFrame": 87
+  },
+  {
+    "index": 9,
+    "word": "Sabko",
+    "start": 3.2,
+    "end": 3.6,
+    "startFrame": 96,
+    "endFrame": 108
+  },
+  {
+    "index": 10,
+    "word": "lagta",
+    "start": 3.6,
+    "end": 3.8,
+    "startFrame": 108,
+    "endFrame": 114
+  },
+  {
+    "index": 11,
+    "word": "hai",
+    "start": 3.8,
+    "end": 3.85,
+    "startFrame": 114,
+    "endFrame": 116
+  },
+  {
+    "index": 12,
+    "word": "IPO",
+    "start": 3.85,
+    "end": 4.1,
+    "startFrame": 116,
+    "endFrame": 123
+  },
+  {
+    "index": 13,
+    "word": "se",
+    "start": 4.1,
+    "end": 4.3,
+    "startFrame": 123,
+    "endFrame": 129
+  },
+  {
+    "index": 14,
+    "word": "company",
+    "start": 4.3,
+    "end": 4.6,
+    "startFrame": 129,
+    "endFrame": 138
+  },
+  {
+    "index": 15,
+    "word": "badhti",
+    "start": 4.6,
+    "end": 5.0,
+    "startFrame": 138,
+    "endFrame": 150
+  },
+  {
+    "index": 16,
+    "word": "hai.",
+    "start": 5.0,
+    "end": 5.2,
+    "startFrame": 150,
+    "endFrame": 156
+  },
+  {
+    "index": 17,
+    "word": "Par",
+    "start": 5.3,
+    "end": 5.6,
+    "startFrame": 159,
+    "endFrame": 168
+  },
+  {
+    "index": 18,
+    "word": "asli",
+    "start": 5.6,
+    "end": 6.1,
+    "startFrame": 168,
+    "endFrame": 183
+  },
+  {
+    "index": 19,
+    "word": "kagaz",
+    "start": 6.1,
+    "end": 6.4,
+    "startFrame": 183,
+    "endFrame": 192
+  },
+  {
+    "index": 20,
+    "word": "mein",
+    "start": 6.4,
+    "end": 6.6,
+    "startFrame": 192,
+    "endFrame": 198
+  },
+  {
+    "index": 21,
+    "word": "kahani",
+    "start": 6.6,
+    "end": 7.2,
+    "startFrame": 198,
+    "endFrame": 216
+  },
+  {
+    "index": 22,
+    "word": "alag",
+    "start": 7.2,
+    "end": 7.6,
+    "startFrame": 216,
+    "endFrame": 228
+  },
+  {
+    "index": 23,
+    "word": "hai.",
+    "start": 7.6,
+    "end": 7.8,
+    "startFrame": 228,
+    "endFrame": 234
+  },
+  {
+    "index": 24,
+    "word": "Pehla",
+    "start": 7.8,
+    "end": 8.2,
+    "startFrame": 234,
+    "endFrame": 246
+  },
+  {
+    "index": 25,
+    "word": "Fibe,",
+    "start": 8.2,
+    "end": 8.4,
+    "startFrame": 246,
+    "endFrame": 252
+  },
+  {
+    "index": 26,
+    "word": "jo",
+    "start": 8.4,
+    "end": 8.7,
+    "startFrame": 252,
+    "endFrame": 261
+  },
+  {
+    "index": 27,
+    "word": "10",
+    "start": 8.7,
+    "end": 8.9,
+    "startFrame": 261,
+    "endFrame": 267
+  },
+  {
+    "index": 28,
+    "word": "December",
+    "start": 8.9,
+    "end": 9.3,
+    "startFrame": 267,
+    "endFrame": 279
+  },
+  {
+    "index": 29,
+    "word": "ko",
+    "start": 9.3,
+    "end": 9.4,
+    "startFrame": 279,
+    "endFrame": 282
+  },
+  {
+    "index": 30,
+    "word": "khulega.",
+    "start": 9.4,
+    "end": 10.0,
+    "startFrame": 282,
+    "endFrame": 300
+  },
+  {
+    "index": 31,
+    "word": "Ismein",
+    "start": 10.1,
+    "end": 10.5,
+    "startFrame": 303,
+    "endFrame": 315
+  },
+  {
+    "index": 32,
+    "word": "750",
+    "start": 10.5,
+    "end": 11.3,
+    "startFrame": 315,
+    "endFrame": 339
+  },
+  {
+    "index": 33,
+    "word": "crore",
+    "start": 11.3,
+    "end": 11.6,
+    "startFrame": 339,
+    "endFrame": 348
+  },
+  {
+    "index": 34,
+    "word": "company",
+    "start": 11.6,
+    "end": 11.9,
+    "startFrame": 348,
+    "endFrame": 357
+  },
+  {
+    "index": 35,
+    "word": "ke",
+    "start": 11.9,
+    "end": 12.1,
+    "startFrame": 357,
+    "endFrame": 363
+  },
+  {
+    "index": 36,
+    "word": "kaam",
+    "start": 12.1,
+    "end": 12.3,
+    "startFrame": 363,
+    "endFrame": 369
+  },
+  {
+    "index": 37,
+    "word": "aayenge.",
+    "start": 12.3,
+    "end": 12.8,
+    "startFrame": 369,
+    "endFrame": 384
+  },
+  {
+    "index": 38,
+    "word": "Par",
+    "start": 12.9,
+    "end": 13.1,
+    "startFrame": 387,
+    "endFrame": 393
+  },
+  {
+    "index": 39,
+    "word": "47",
+    "start": 13.1,
+    "end": 13.34,
+    "startFrame": 393,
+    "endFrame": 400
+  },
+  {
+    "index": 40,
+    "word": "percent",
+    "start": 13.34,
+    "end": 14.2,
+    "startFrame": 400,
+    "endFrame": 426
+  },
+  {
+    "index": 41,
+    "word": "hissa",
+    "start": 14.2,
+    "end": 14.5,
+    "startFrame": 426,
+    "endFrame": 435
+  },
+  {
+    "index": 42,
+    "word": "purane",
+    "start": 14.5,
+    "end": 15.1,
+    "startFrame": 435,
+    "endFrame": 453
+  },
+  {
+    "index": 43,
+    "word": "malik",
+    "start": 15.1,
+    "end": 15.4,
+    "startFrame": 453,
+    "endFrame": 462
+  },
+  {
+    "index": 44,
+    "word": "le",
+    "start": 15.4,
+    "end": 15.6,
+    "startFrame": 462,
+    "endFrame": 468
+  },
+  {
+    "index": 45,
+    "word": "jayenge.",
+    "start": 15.6,
+    "end": 16.2,
+    "startFrame": 468,
+    "endFrame": 486
+  },
+  {
+    "index": 46,
+    "word": "Doosra",
+    "start": 16.3,
+    "end": 16.8,
+    "startFrame": 489,
+    "endFrame": 504
+  },
+  {
+    "index": 47,
+    "word": "OYO,",
+    "start": 16.8,
+    "end": 17.2,
+    "startFrame": 504,
+    "endFrame": 516
+  },
+  {
+    "index": 48,
+    "word": "jo",
+    "start": 17.2,
+    "end": 17.4,
+    "startFrame": 516,
+    "endFrame": 522
+  },
+  {
+    "index": 49,
+    "word": "11",
+    "start": 17.4,
+    "end": 17.7,
+    "startFrame": 522,
+    "endFrame": 531
+  },
+  {
+    "index": 50,
+    "word": "December",
+    "start": 17.7,
+    "end": 18.0,
+    "startFrame": 531,
+    "endFrame": 540
+  },
+  {
+    "index": 51,
+    "word": "ko",
+    "start": 18.0,
+    "end": 18.1,
+    "startFrame": 540,
+    "endFrame": 543
+  },
+  {
+    "index": 52,
+    "word": "khulega.",
+    "start": 18.1,
+    "end": 18.6,
+    "startFrame": 543,
+    "endFrame": 558
+  },
+  {
+    "index": 53,
+    "word": "Ye",
+    "start": 18.8,
+    "end": 19.0,
+    "startFrame": 564,
+    "endFrame": 570
+  },
+  {
+    "index": 54,
+    "word": "poora",
+    "start": 19.0,
+    "end": 19.4,
+    "startFrame": 570,
+    "endFrame": 582
+  },
+  {
+    "index": 55,
+    "word": "3350",
+    "start": 19.4,
+    "end": 20.8,
+    "startFrame": 582,
+    "endFrame": 624
+  },
+  {
+    "index": 56,
+    "word": "crore",
+    "start": 20.8,
+    "end": 21.0,
+    "startFrame": 624,
+    "endFrame": 630
+  },
+  {
+    "index": 57,
+    "word": "ka",
+    "start": 21.0,
+    "end": 21.2,
+    "startFrame": 630,
+    "endFrame": 636
+  },
+  {
+    "index": 58,
+    "word": "naya",
+    "start": 21.2,
+    "end": 21.5,
+    "startFrame": 636,
+    "endFrame": 645
+  },
+  {
+    "index": 59,
+    "word": "paisa",
+    "start": 21.5,
+    "end": 21.8,
+    "startFrame": 645,
+    "endFrame": 654
+  },
+  {
+    "index": 60,
+    "word": "hai.",
+    "start": 21.8,
+    "end": 22.2,
+    "startFrame": 654,
+    "endFrame": 666
+  },
+  {
+    "index": 61,
+    "word": "Par",
+    "start": 22.2,
+    "end": 22.4,
+    "startFrame": 666,
+    "endFrame": 672
+  },
+  {
+    "index": 62,
+    "word": "75",
+    "start": 22.4,
+    "end": 22.62,
+    "startFrame": 672,
+    "endFrame": 679
+  },
+  {
+    "index": 63,
+    "word": "percent",
+    "start": 22.62,
+    "end": 23.4,
+    "startFrame": 679,
+    "endFrame": 702
+  },
+  {
+    "index": 64,
+    "word": "purana",
+    "start": 23.4,
+    "end": 24.0,
+    "startFrame": 702,
+    "endFrame": 720
+  },
+  {
+    "index": 65,
+    "word": "karz",
+    "start": 24.0,
+    "end": 24.4,
+    "startFrame": 720,
+    "endFrame": 732
+  },
+  {
+    "index": 66,
+    "word": "chukayega.",
+    "start": 24.4,
+    "end": 25.0,
+    "startFrame": 732,
+    "endFrame": 750
+  },
+  {
+    "index": 67,
+    "word": "Teesra",
+    "start": 25.0,
+    "end": 25.4,
+    "startFrame": 750,
+    "endFrame": 762
+  },
+  {
+    "index": 68,
+    "word": "Atomberg,",
+    "start": 25.5,
+    "end": 26.1,
+    "startFrame": 765,
+    "endFrame": 783
+  },
+  {
+    "index": 69,
+    "word": "jo",
+    "start": 26.1,
+    "end": 26.2,
+    "startFrame": 783,
+    "endFrame": 786
+  },
+  {
+    "index": 70,
+    "word": "11",
+    "start": 26.2,
+    "end": 26.5,
+    "startFrame": 786,
+    "endFrame": 795
+  },
+  {
+    "index": 71,
+    "word": "December",
+    "start": 26.5,
+    "end": 26.8,
+    "startFrame": 795,
+    "endFrame": 804
+  },
+  {
+    "index": 72,
+    "word": "ko",
+    "start": 26.8,
+    "end": 27.0,
+    "startFrame": 804,
+    "endFrame": 810
+  },
+  {
+    "index": 73,
+    "word": "aayega.",
+    "start": 27.0,
+    "end": 27.3,
+    "startFrame": 810,
+    "endFrame": 819
+  },
+  {
+    "index": 74,
+    "word": "Ismein",
+    "start": 27.4,
+    "end": 27.8,
+    "startFrame": 822,
+    "endFrame": 834
+  },
+  {
+    "index": 75,
+    "word": "68",
+    "start": 27.8,
+    "end": 28.02,
+    "startFrame": 834,
+    "endFrame": 841
+  },
+  {
+    "index": 76,
+    "word": "percent",
+    "start": 28.02,
+    "end": 28.8,
+    "startFrame": 841,
+    "endFrame": 864
+  },
+  {
+    "index": 77,
+    "word": "purane",
+    "start": 28.8,
+    "end": 29.2,
+    "startFrame": 864,
+    "endFrame": 876
+  },
+  {
+    "index": 78,
+    "word": "malik",
+    "start": 29.2,
+    "end": 29.5,
+    "startFrame": 876,
+    "endFrame": 885
+  },
+  {
+    "index": 79,
+    "word": "le",
+    "start": 29.5,
+    "end": 29.7,
+    "startFrame": 885,
+    "endFrame": 891
+  },
+  {
+    "index": 80,
+    "word": "jayenge.",
+    "start": 29.7,
+    "end": 30.1,
+    "startFrame": 891,
+    "endFrame": 903
+  },
+  {
+    "index": 81,
+    "word": "Aur",
+    "start": 30.2,
+    "end": 30.4,
+    "startFrame": 906,
+    "endFrame": 912
+  },
+  {
+    "index": 82,
+    "word": "naye",
+    "start": 30.4,
+    "end": 30.7,
+    "startFrame": 912,
+    "endFrame": 921
+  },
+  {
+    "index": 83,
+    "word": "paise",
+    "start": 30.7,
+    "end": 31.0,
+    "startFrame": 921,
+    "endFrame": 930
+  },
+  {
+    "index": 84,
+    "word": "se",
+    "start": 31.0,
+    "end": 31.2,
+    "startFrame": 930,
+    "endFrame": 936
+  },
+  {
+    "index": 85,
+    "word": "90",
+    "start": 31.2,
+    "end": 31.8,
+    "startFrame": 936,
+    "endFrame": 954
+  },
+  {
+    "index": 86,
+    "word": "crore",
+    "start": 31.8,
+    "end": 32.2,
+    "startFrame": 954,
+    "endFrame": 966
+  },
+  {
+    "index": 87,
+    "word": "karz",
+    "start": 32.2,
+    "end": 32.6,
+    "startFrame": 966,
+    "endFrame": 978
+  },
+  {
+    "index": 88,
+    "word": "chukega.",
+    "start": 32.6,
+    "end": 33.1,
+    "startFrame": 978,
+    "endFrame": 993
+  },
+  {
+    "index": 89,
+    "word": "Matlab",
+    "start": 33.2,
+    "end": 33.8,
+    "startFrame": 996,
+    "endFrame": 1014
+  },
+  {
+    "index": 90,
+    "word": "zyada",
+    "start": 33.9,
+    "end": 34.4,
+    "startFrame": 1017,
+    "endFrame": 1032
+  },
+  {
+    "index": 91,
+    "word": "paisa",
+    "start": 34.4,
+    "end": 34.7,
+    "startFrame": 1032,
+    "endFrame": 1041
+  },
+  {
+    "index": 92,
+    "word": "karz",
+    "start": 34.7,
+    "end": 35.2,
+    "startFrame": 1041,
+    "endFrame": 1056
+  },
+  {
+    "index": 93,
+    "word": "aur",
+    "start": 35.2,
+    "end": 35.3,
+    "startFrame": 1056,
+    "endFrame": 1059
+  },
+  {
+    "index": 94,
+    "word": "malikon",
+    "start": 35.3,
+    "end": 35.6,
+    "startFrame": 1059,
+    "endFrame": 1068
+  },
+  {
+    "index": 95,
+    "word": "mein",
+    "start": 35.6,
+    "end": 35.7,
+    "startFrame": 1068,
+    "endFrame": 1071
+  },
+  {
+    "index": 96,
+    "word": "jayega.",
+    "start": 35.7,
+    "end": 36.0,
+    "startFrame": 1071,
+    "endFrame": 1080
+  },
+  {
+    "index": 97,
+    "word": "Ye",
+    "start": 36.7,
+    "end": 37.0,
+    "startFrame": 1101,
+    "endFrame": 1110
+  },
+  {
+    "index": 98,
+    "word": "us",
+    "start": 37.0,
+    "end": 37.2,
+    "startFrame": 1110,
+    "endFrame": 1116
+  },
+  {
+    "index": 99,
+    "word": "dost",
+    "start": 37.2,
+    "end": 37.4,
+    "startFrame": 1116,
+    "endFrame": 1122
+  },
+  {
+    "index": 100,
+    "word": "ko",
+    "start": 37.4,
+    "end": 37.5,
+    "startFrame": 1122,
+    "endFrame": 1125
+  },
+  {
+    "index": 101,
+    "word": "bhejo",
+    "start": 37.5,
+    "end": 37.8,
+    "startFrame": 1125,
+    "endFrame": 1134
+  },
+  {
+    "index": 102,
+    "word": "jo",
+    "start": 37.8,
+    "end": 37.9,
+    "startFrame": 1134,
+    "endFrame": 1137
+  },
+  {
+    "index": 103,
+    "word": "sirf",
+    "start": 37.9,
+    "end": 38.2,
+    "startFrame": 1137,
+    "endFrame": 1146
+  },
+  {
+    "index": 104,
+    "word": "naam",
+    "start": 38.2,
+    "end": 38.4,
+    "startFrame": 1146,
+    "endFrame": 1152
+  },
+  {
+    "index": 105,
+    "word": "dekhta",
+    "start": 38.4,
+    "end": 38.7,
+    "startFrame": 1152,
+    "endFrame": 1161
+  },
+  {
+    "index": 106,
+    "word": "hai.",
+    "start": 38.7,
+    "end": 38.9,
+    "startFrame": 1161,
+    "endFrame": 1167
+  },
+  {
+    "index": 107,
+    "word": "Ye",
+    "start": 38.9,
+    "end": 39.1,
+    "startFrame": 1167,
+    "endFrame": 1173
+  },
+  {
+    "index": 108,
+    "word": "sirf",
+    "start": 39.1,
+    "end": 39.4,
+    "startFrame": 1173,
+    "endFrame": 1182
+  },
+  {
+    "index": 109,
+    "word": "jankari",
+    "start": 39.4,
+    "end": 39.9,
+    "startFrame": 1182,
+    "endFrame": 1197
+  },
+  {
+    "index": 110,
+    "word": "hai,",
+    "start": 39.9,
+    "end": 40.1,
+    "startFrame": 1197,
+    "endFrame": 1203
+  },
+  {
+    "index": 111,
+    "word": "koi",
+    "start": 40.1,
+    "end": 40.4,
+    "startFrame": 1203,
+    "endFrame": 1212
+  },
+  {
+    "index": 112,
+    "word": "salah",
+    "start": 40.4,
+    "end": 40.6,
+    "startFrame": 1212,
+    "endFrame": 1218
+  },
+  {
+    "index": 113,
+    "word": "nahi.",
+    "start": 40.6,
+    "end": 40.9,
+    "startFrame": 1218,
+    "endFrame": 1227
+  },
+  {
+    "index": 114,
+    "word": "Aap",
+    "start": 40.9,
+    "end": 41.1,
+    "startFrame": 1227,
+    "endFrame": 1233
+  },
+  {
+    "index": 115,
+    "word": "kaunsa",
+    "start": 41.1,
+    "end": 41.4,
+    "startFrame": 1233,
+    "endFrame": 1242
+  },
+  {
+    "index": 116,
+    "word": "dekhenge,",
+    "start": 41.4,
+    "end": 41.9,
+    "startFrame": 1242,
+    "endFrame": 1257
+  },
+  {
+    "index": 117,
+    "word": "follow",
+    "start": 42.1,
+    "end": 42.5,
+    "startFrame": 1263,
+    "endFrame": 1275
+  },
+  {
+    "index": 118,
+    "word": "karo",
+    "start": 42.5,
+    "end": 42.8,
+    "startFrame": 1275,
+    "endFrame": 1284
+  },
+  {
+    "index": 119,
+    "word": "techwith",
+    "start": 42.8,
+    "end": 43.2,
+    "startFrame": 1284,
+    "endFrame": 1296
+  },
+  {
+    "index": 120,
+    "word": "genz!",
+    "start": 43.2,
+    "end": 43.5,
+    "startFrame": 1296,
+    "endFrame": 1305
+  }
+]

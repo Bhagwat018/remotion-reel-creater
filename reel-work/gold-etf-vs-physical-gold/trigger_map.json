@@ -1,0 +1,21 @@
+[
+  { "keyword": "Gold", "triggerFrame": 0, "component": "IvoryGridBackdrop", "position": "full-bleed", "enterAnim": "instant", "idleAnim": "drift", "exitAnim": "none", "sfx": "whoosh" },
+  { "keyword": "pandrah", "triggerFrame": 45, "component": "FifteenKLossCounter", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "pulse", "exitAnim": "shrink", "sfx": "thud" },
+  { "keyword": "gayab!", "triggerFrame": 93, "component": "VanishingCoinArc", "position": "right-edge", "enterAnim": "slide-in", "idleAnim": "float", "exitAnim": "fade", "sfx": "whoosh" },
+  { "keyword": "Galat", "triggerFrame": 120, "component": "FormatTrapBanner", "position": "top-safe", "enterAnim": "slide-down", "idleAnim": "shimmer", "exitAnim": "slide-up", "sfx": "pop" },
+  { "keyword": "profit", "triggerFrame": 193, "component": "ProfitBiteMeter", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "wiggle", "exitAnim": "shrink", "sfx": "thud" },
+  { "keyword": "Physical", "triggerFrame": 271, "component": "JewelleryTagCard", "position": "left-hero", "enterAnim": "slide-right", "idleAnim": "float", "exitAnim": "slide-left", "sfx": "pop" },
+  { "keyword": "pandrah", "triggerFrame": 318, "component": "MakingChargeGauge", "position": "right-hero", "enterAnim": "spring-pop", "idleAnim": "needle-sweep", "exitAnim": "shrink", "sfx": "ding" },
+  { "keyword": "teen", "triggerFrame": 453, "component": "GstReceiptStack", "position": "middle-hero", "enterAnim": "slide-up", "idleAnim": "float", "exitAnim": "fade", "sfx": "pop" },
+  { "keyword": "GST", "triggerFrame": 484, "component": "TaxStampSlam", "position": "top-right", "enterAnim": "stamp-slam", "idleAnim": "pulse", "exitAnim": "shrink", "sfx": "stamp" },
+  { "keyword": "Digital", "triggerFrame": 552, "component": "PhoneVaultCard", "position": "left-hero", "enterAnim": "slide-right", "idleAnim": "float", "exitAnim": "slide-left", "sfx": "pop" },
+  { "keyword": "chaar", "triggerFrame": 725, "component": "SpreadGapSlider", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "oscillate", "exitAnim": "shrink", "sfx": "thud" },
+  { "keyword": "Gold", "triggerFrame": 805, "component": "EtfExchangeBadge", "position": "top-safe", "enterAnim": "slide-down", "idleAnim": "shimmer", "exitAnim": "fade", "sfx": "ding" },
+  { "keyword": "zero", "triggerFrame": 850, "component": "ZeroCostPillPair", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "pulse", "exitAnim": "shrink", "sfx": "ding" },
+  { "keyword": "aadha", "triggerFrame": 985, "component": "ExpenseRingMeter", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "rotate-ring", "exitAnim": "shrink", "sfx": "ding" },
+  { "keyword": "ek", "triggerFrame": 1099, "component": "OneLakhLeaderboard", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "bar-shimmer", "exitAnim": "fade", "sfx": "ding" },
+  { "keyword": "dost", "triggerFrame": 1277, "component": "ShareToFriendCard", "position": "middle-hero", "enterAnim": "slide-up", "idleAnim": "float", "exitAnim": "slide-down", "sfx": "whoosh" },
+  { "keyword": "kaunsa", "triggerFrame": 1378, "component": "GoldPollSelector", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "pulse", "exitAnim": "shrink", "sfx": "pop" },
+  { "keyword": "education", "triggerFrame": 1482, "component": "EducationShieldCard", "position": "middle-hero", "enterAnim": "slide-right", "idleAnim": "float", "exitAnim": "fade", "sfx": "pop" },
+  { "keyword": "techwith", "triggerFrame": 1624, "component": "TechWithGenzFollowHud", "position": "middle-hero", "enterAnim": "spring-pop", "idleAnim": "pulse", "exitAnim": "none", "sfx": "ding" }
+]

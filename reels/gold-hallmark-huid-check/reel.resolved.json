@@ -1,0 +1,843 @@
+{
+  "meta": {
+    "slug": "gold-hallmark-huid-check",
+    "topic": "BIS Gold Hallmark 3 Marks & 6-Digit HUID Verification",
+    "title": "Kya Aapka 22 Carat Sona Asli Hai Ya Dhokha?",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "ASLI SONA\nYA\nDHOKHA?",
+    "coverBadge": "GOLD HALLMARK",
+    "coverAlert": "6-DIGIT HUID",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 44.31,
+    "voiceFile": "reels/gold-hallmark-huid-check/voice.mp3",
+    "wordsFile": "reels/gold-hallmark-huid-check/words.json",
+    "voiceover": {
+      "text": "Kya aapka 22 carat sona asli hai ya dhokha? April 2023 se har gehne par teen nishaan zaroori hain. Pehla BIS logo, doosra purity, teesra 6 digit HUID code. 916 matlab hazar mein 916 hisse shuddh sona hota hai. Par 750 likha ho toh woh sirf 18 carat hai. Ek lakh ke sone mein 18 hazar se zyada farq padega. Isliye bill se pehle BIS Care app kholein. Verify HUID mein 6 digit code daalein aur purity dekhein. Saath hi dukaan ka BIS registration bhi zaroor check karein. Ye reel us dost ko bhejein jo gold khareedne wala hai. Ye sirf educational jaankari hai, koi financial salah nahi. Kya aapne kabhi HUID check kiya? Asli sona pehchanne follow karein techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-gold-purity",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kya",
+        "nth": 1
+      },
+      "caption": {
+        "text": "22 Carat Sona Asli Ya Dhokha?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GOLD PURITY CHECK",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.3,
+          "endSec": 3.25
+        },
+        {
+          "type": "Ingot",
+          "metal": "gold",
+          "label": "22K 916",
+          "x": 540,
+          "y": 625,
+          "scaleFactor": 1.35,
+          "at": {
+            "word": "22",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.9,
+          "endSec": 3.25
+        },
+        {
+          "type": "StickyTag",
+          "text": "ASLI HAI YA DHOKHA?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 925,
+          "size": 44,
+          "tilt": 1.4,
+          "at": {
+            "word": "sona",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.5,
+          "endSec": 3.25
+        },
+        {
+          "type": "Stamp",
+          "text": "22K CHECK!",
+          "color": "red",
+          "x": 540,
+          "y": 1125,
+          "tilt": -5,
+          "at": {
+            "word": "dhokha?",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.5,
+          "endSec": 3.25
+        }
+      ],
+      "startSec": 0,
+      "endSec": 3.25
+    },
+    {
+      "id": "april-2023-rule",
+      "type": "refstyle",
+      "startWord": {
+        "word": "April",
+        "nth": 1
+      },
+      "caption": {
+        "text": "April 2023 Se 3 Nishaan Zaroori",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MANDATORY BIS RULE",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "April",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.3,
+          "endSec": 6.95
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "APR 2023",
+          "color": "navy",
+          "x": 540,
+          "y": 565,
+          "size": 150,
+          "at": {
+            "word": "2023",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.7,
+          "endSec": 6.95
+        },
+        {
+          "type": "BigNumber",
+          "value": 3,
+          "label": "COMPULSORY MARKS",
+          "color": "green",
+          "size": 185,
+          "x": 540,
+          "y": 845,
+          "at": {
+            "word": "teen",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5.4,
+          "endSec": 6.95
+        },
+        {
+          "type": "Stamp",
+          "text": "HAR GEHNE PAR",
+          "color": "green",
+          "x": 540,
+          "y": 1125,
+          "tilt": 4,
+          "at": {
+            "word": "zaroori",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.1,
+          "endSec": 6.95
+        }
+      ],
+      "startSec": 3.25,
+      "endSec": 6.95
+    },
+    {
+      "id": "three-marks-huid",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Pehla",
+        "nth": 1
+      },
+      "caption": {
+        "text": "BIS Logo, Purity & 6-Digit HUID",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "HALLMARK KE 3 NISHAAN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Pehla",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7,
+          "endSec": 11.75
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "3 COMPULSORY MARKS",
+          "x": 540,
+          "y": 625,
+          "pods": [
+            {
+              "value": "1",
+              "label": "BIS",
+              "sub": "Logo",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "2",
+              "label": "Purity",
+              "sub": "22K916",
+              "color": "green",
+              "fill": "pgreen"
+            },
+            {
+              "value": "3",
+              "label": "HUID",
+              "sub": "6-Digit",
+              "color": "orange",
+              "fill": "pyellow"
+            }
+          ],
+          "at": {
+            "word": "BIS",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.4,
+          "endSec": 11.75
+        },
+        {
+          "type": "StickyTag",
+          "text": "HAR GEHNE KA UNIQUE ID",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 935,
+          "size": 40,
+          "tilt": 1.4,
+          "at": {
+            "word": "6",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.2,
+          "endSec": 11.75
+        },
+        {
+          "type": "Stamp",
+          "text": "HUID CODE",
+          "color": "navy",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": {
+            "word": "HUID",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11,
+          "endSec": 11.75
+        }
+      ],
+      "startSec": 6.95,
+      "endSec": 11.75
+    },
+    {
+      "id": "meaning-916",
+      "type": "refstyle",
+      "startWord": {
+        "word": "916",
+        "nth": 1
+      },
+      "caption": {
+        "text": "916 = 1000 Mein 916 Hisse Sona",
+        "tone": "green",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "22K916 KA MATLAB",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "916",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.8,
+          "endSec": 15.85
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "22 CARAT PURITY",
+          "value": 916,
+          "max": 1000,
+          "prefix": "",
+          "suffix": "/1000",
+          "sublabel": "916 Hisse Shuddh Sona",
+          "color": "green",
+          "x": 540,
+          "y": 625,
+          "at": {
+            "word": "hazar",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.8,
+          "endSec": 15.85
+        },
+        {
+          "type": "StickyTag",
+          "text": "HAZAR MEIN 916 SHUDDH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 935,
+          "size": 40,
+          "tilt": 1.5,
+          "at": {
+            "word": "shuddh",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.4,
+          "endSec": 15.85
+        },
+        {
+          "type": "Stamp",
+          "text": "22K = 916",
+          "color": "green",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": {
+            "word": "sona",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 14.8,
+          "endSec": 15.85
+        }
+      ],
+      "startSec": 11.75,
+      "endSec": 15.85
+    },
+    {
+      "id": "compare-750-vs-916",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Par",
+        "nth": 1
+      },
+      "caption": {
+        "text": "750 Likha Ho Toh Sirf 18 Carat",
+        "tone": "orange",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PURITY COMPARISON",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Par",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.9,
+          "endSec": 19.35
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "18 CARAT",
+          "leftValue": "750",
+          "rightLabel": "22 CARAT",
+          "rightValue": "916",
+          "multiplierLabel": "750 vs 916",
+          "leftColor": "red",
+          "rightColor": "green",
+          "x": 540,
+          "y": 645,
+          "at": {
+            "word": "750",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 16.1,
+          "endSec": 19.35
+        },
+        {
+          "type": "StickyTag",
+          "text": "750 SIRF 18 CARAT",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 955,
+          "size": 42,
+          "tilt": 1.4,
+          "at": {
+            "word": "18",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.9,
+          "endSec": 19.35
+        },
+        {
+          "type": "Stamp",
+          "text": "CHECK GRADE",
+          "color": "orange",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": {
+            "word": "carat",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 18.5,
+          "endSec": 19.35
+        }
+      ],
+      "startSec": 15.85,
+      "endSec": 19.35
+    },
+    {
+      "id": "one-lakh-loss-gap",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ek",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹1 Lakh Mein ₹18,000+ Ka Farq",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "₹1 LAKH SONE KA HISAAB",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Ek",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 19.4,
+          "endSec": 23.45
+        },
+        {
+          "type": "BigNumber",
+          "value": 18000,
+          "prefix": "₹",
+          "suffix": "+",
+          "label": "SEEDHA FARQ",
+          "color": "red",
+          "size": 185,
+          "x": 540,
+          "y": 615,
+          "at": {
+            "word": "18",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 20.5,
+          "endSec": 23.45
+        },
+        {
+          "type": "WarningSign",
+          "text": "NUKSAAN",
+          "size": 175,
+          "x": 540,
+          "y": 900,
+          "at": {
+            "word": "hazar",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 21.6,
+          "endSec": 23.45
+        },
+        {
+          "type": "Stamp",
+          "text": "18K TRAP!",
+          "color": "red",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "farq",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.2,
+          "endSec": 23.45
+        }
+      ],
+      "startSec": 19.35,
+      "endSec": 23.45
+    },
+    {
+      "id": "bis-care-verify",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Isliye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "BIS Care App Mein HUID Check Karein",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "BIS CARE APP CHECK",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Isliye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.5,
+          "endSec": 32.45
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 665,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Verify HUID: 6-Digit Code",
+              "status": "APP"
+            },
+            {
+              "icon": "check",
+              "text": "Purity Match Dekhein",
+              "status": "CHECK"
+            },
+            {
+              "icon": "check",
+              "text": "Dukaan BIS Registration",
+              "status": "MUST"
+            }
+          ],
+          "at": {
+            "word": "Verify",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 25.8,
+          "endSec": 32.45
+        },
+        {
+          "type": "StickyTag",
+          "text": "BILL SE PEHLE VERIFY",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 1005,
+          "size": 40,
+          "tilt": 1.4,
+          "at": {
+            "word": "dukaan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.5,
+          "endSec": 32.45
+        },
+        {
+          "type": "Stamp",
+          "text": "VERIFIED GOLD",
+          "color": "green",
+          "x": 540,
+          "y": 1155,
+          "tilt": -4,
+          "at": {
+            "word": "registration",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 30.5,
+          "endSec": 32.45
+        }
+      ],
+      "startSec": 23.45,
+      "endSec": 32.45
+    },
+    {
+      "id": "share-friend",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Gold Khareedne Wale Dost Ko Bhejein",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DOST KO BACHAO",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.5,
+          "endSec": 38.7
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "SHARE",
+          "color": "green",
+          "x": 540,
+          "y": 595,
+          "size": 215,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.2,
+          "endSec": 38.7
+        },
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • NOT ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 895,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "educational",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.1,
+          "endSec": 38.7
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "green",
+          "x": 540,
+          "y": 1110,
+          "tilt": -5,
+          "at": {
+            "word": "khareedne",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.7,
+          "endSec": 38.7
+        }
+      ],
+      "startSec": 32.45,
+      "endSec": 38.7
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kya",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Kya Aapne Kabhi HUID Check Kiya?",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "POLL • COMMENT BELOW",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1,
+          "at": {
+            "word": "Kya",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 38.7,
+          "endSec": 44.31
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 615,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "HUID Check Kiya?",
+              "status": "POLL"
+            },
+            {
+              "icon": "check",
+              "text": "Comment Mein Batayein",
+              "status": "HAAN/NA"
+            }
+          ],
+          "at": {
+            "word": "aapne",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.9,
+          "endSec": 44.31
+        },
+        {
+          "type": "StickyTag",
+          "text": "ASLI SONA PEHCHANO",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 910,
+          "size": 42,
+          "tilt": 1.5,
+          "at": {
+            "word": "Asli",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 40.5,
+          "endSec": 44.31
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1110,
+          "switchAt": 42.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 41.9,
+          "endSec": 44.31
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 42.3,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.58,
+              "t": 0.9
+            }
+          ],
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 41.9,
+          "endSec": 44.31
+        }
+      ],
+      "startSec": 38.7,
+      "endSec": 44.31
+    }
+  ]
+}

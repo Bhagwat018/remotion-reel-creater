@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "slug": "india-food-divide-line",
+    "topic": "India Food Divide Line: Roti vs Rice, Veg vs Non-Veg & 100cm Rain",
+    "title": "Ye 1 Line Decide Karti Hai India Kya Khata Hai!",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "1 LINE\nDIVIDES\nINDIA!",
+    "coverBadge": "NFHS-5 • NSSO DATA",
+    "coverAlert": "ROTI VS RICE • VEG VS NON-VEG",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceFile": "reels/india-food-divide-line/voice.mp3",
+    "wordsFile": "reels/india-food-divide-line/words.json",
+    "durationSec": 39.61,
+    "voiceover": {
+      "text": "Ye ek line decide karti hai aap kya khaoge? North aur south India ki plate bilkul alag hai. NSSO mein 11 states mein wheat sabse aage hai. Par east aur south mein chawal main staple hai. NFHS 5 mein Rajasthan 75 percent vegetarian nikla. Par Bengal aur Telangana mein 98 percent non veg hain. Kerala mein 90 percent log har hafte fish khaate hain. Jabki Haryana mein ye sirf 11 percent hai. Swiggy par 93 million biryani orders number one hain. Asli wajah hai 100 centimeter baarish ki line. Kam baarish mein gehu, zyada baarish mein chawal uga. Ye us dost ko bhejiye jo food debate karta hai. Ye educational data hai, koi salah nahi. Aap line ke upar hain ya neeche? Aur secrets ke liye follow karein techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-line",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Ye Ek Line Decide Karti Hai?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "INDIA FOOD MAP SECRET",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.5,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.1,
+          "endSec": 2.38
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "1 LINE",
+          "color": "red",
+          "x": 540,
+          "y": 625,
+          "size": 190,
+          "at": {
+            "word": "line",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.4,
+          "endSec": 2.38
+        },
+        {
+          "type": "StickyTag",
+          "text": "AAP KYA KHAOGE?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 870,
+          "size": 44,
+          "tilt": 1.4,
+          "at": {
+            "word": "aap",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.5,
+          "endSec": 2.38
+        },
+        {
+          "type": "Stamp",
+          "text": "HIDDEN DIVIDE",
+          "color": "navy",
+          "x": 540,
+          "y": 1090,
+          "tilt": -4,
+          "at": {
+            "word": "khaoge",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.9,
+          "endSec": 2.38
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.38
+    },
+    {
+      "id": "plate-divide",
+      "type": "refstyle",
+      "startWord": {
+        "word": "North",
+        "nth": 1
+      },
+      "caption": {
+        "text": "North Aur South Ki Plate Alag!",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "2 HALVES OF INDIA",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "North",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.43,
+          "endSec": 4.92
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "North India Plate",
+              "status": "ROTI"
+            },
+            {
+              "icon": "check",
+              "text": "South India Plate",
+              "status": "RICE"
+            }
+          ],
+          "at": {
+            "word": "south",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3,
+          "endSec": 4.92
+        },
+        {
+          "type": "StickyTag",
+          "text": "BILKUL ALAG HABITS",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 925,
+          "size": 42,
+          "tilt": 1.5,
+          "at": {
+            "word": "plate",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.8,
+          "endSec": 4.92
+        },
+        {
+          "type": "Stamp",
+          "text": "DATA PROVEN",
+          "color": "green",
+          "x": 540,
+          "y": 1120,
+          "tilt": -3.5,
+          "at": {
+            "word": "alag",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.4,
+          "endSec": 4.92
+        }
+      ],
+      "startSec": 2.38,
+      "endSec": 4.92
+    },
+    {
+      "id": "roti-vs-rice",
+      "type": "refstyle",
+      "startWord": {
+        "word": "NSSO",
+        "nth": 1
+      },
+      "caption": {
+        "text": "11 States Wheat vs East-South Chawal",
+        "tone": "orange",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "NSSO CONSUMPTION SURVEY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 40,
+          "tilt": -1.4,
+          "at": {
+            "word": "NSSO",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.97,
+          "endSec": 10.06
+        },
+        {
+          "type": "BigNumber",
+          "value": 11,
+          "suffix": " STATES",
+          "label": "WHEAT SABSE AAGE (>50%)",
+          "color": "orange",
+          "size": 170,
+          "countDur": 0.9,
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "11",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5.7,
+          "endSec": 10.06
+        },
+        {
+          "type": "StickyTag",
+          "text": "EAST & SOUTH: CHAWAL STAPLE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 910,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "aage",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.8,
+          "endSec": 10.06
+        },
+        {
+          "type": "Stamp",
+          "text": "ROTI VS RICE",
+          "color": "navy",
+          "x": 540,
+          "y": 1110,
+          "tilt": -4,
+          "at": {
+            "word": "staple",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 9.4,
+          "endSec": 10.06
+        }
+      ],
+      "startSec": 4.92,
+      "endSec": 10.06
+    },
+    {
+      "id": "veg-vs-nonveg",
+      "type": "refstyle",
+      "startWord": {
+        "word": "NFHS",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Rajasthan 75% Veg vs 98% Non-Veg",
+        "tone": "green",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "NFHS-5 DIET REPORT",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "NFHS",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.11,
+          "endSec": 16.65
+        },
+        {
+          "type": "PieBar3D",
+          "x": 540,
+          "y": 675,
+          "data": [
+            {
+              "label": "RAJASTHAN VEG",
+              "value": 75,
+              "color": "green"
+            },
+            {
+              "label": "BENGAL / TS",
+              "value": 98,
+              "color": "red"
+            }
+          ],
+          "at": {
+            "word": "Rajasthan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.89,
+          "endSec": 16.65
+        },
+        {
+          "type": "StickyTag",
+          "text": "BENGAL & TELANGANA: 98% NON-VEG",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 975,
+          "size": 38,
+          "tilt": 1.4,
+          "at": {
+            "word": "Telangana",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.39,
+          "endSec": 16.65
+        },
+        {
+          "type": "Stamp",
+          "text": "EXTREME CONTRAST",
+          "color": "red",
+          "x": 540,
+          "y": 1150,
+          "tilt": -3.5,
+          "at": {
+            "word": "non",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.88,
+          "endSec": 16.65
+        }
+      ],
+      "startSec": 10.06,
+      "endSec": 16.65
+    },
+    {
+      "id": "fish-weekly-gap",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kerala",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Weekly Fish: Kerala 90% vs Haryana 11%",
+        "tone": "navy",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "WEEKLY FISH / MEAT GAP",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Kerala",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 16.7,
+          "endSec": 21.79
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "HARYANA",
+          "leftValue": "11%",
+          "rightLabel": "KERALA",
+          "rightValue": "90%",
+          "multiplierLabel": "8X GAP!",
+          "leftColor": "orange",
+          "rightColor": "navy",
+          "x": 540,
+          "y": 680,
+          "at": {
+            "word": "90",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.28,
+          "endSec": 21.79
+        },
+        {
+          "type": "StickyTag",
+          "text": "HARYANA SIRF 11% WEEKLY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "Haryana",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 19.73,
+          "endSec": 21.79
+        },
+        {
+          "type": "Stamp",
+          "text": "NFHS-5 FACT",
+          "color": "navy",
+          "x": 540,
+          "y": 1155,
+          "tilt": -4,
+          "at": {
+            "word": "11",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 20.89,
+          "endSec": 21.79
+        }
+      ],
+      "startSec": 16.65,
+      "endSec": 21.79
+    },
+    {
+      "id": "swiggy-biryani",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Swiggy",
+        "nth": 1
+      },
+      "caption": {
+        "text": "93 Million Biryani Orders Number One!",
+        "tone": "orange",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SWIGGY 2025 REPORT",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Swiggy",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 21.84,
+          "endSec": 25.17
+        },
+        {
+          "type": "BigNumber",
+          "value": 93,
+          "suffix": "M",
+          "label": "BIRYANI ORDERS (#1 IN INDIA)",
+          "color": "orange",
+          "size": 195,
+          "countDur": 0.9,
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "93",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.4,
+          "endSec": 25.17
+        },
+        {
+          "type": "StickyTag",
+          "text": "SOUTH BIRYANI • NORTH PIZZA",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 920,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "biryani",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.3,
+          "endSec": 25.17
+        },
+        {
+          "type": "Stamp",
+          "text": "RANK #1 DISH",
+          "color": "orange",
+          "x": 540,
+          "y": 1120,
+          "tilt": -4,
+          "at": {
+            "word": "one",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.5,
+          "endSec": 25.17
+        }
+      ],
+      "startSec": 21.79,
+      "endSec": 25.17
+    },
+    {
+      "id": "rainfall-payoff",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Asli",
+        "nth": 1
+      },
+      "caption": {
+        "text": "100 cm Baarish Ne Plate Baanti!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ASLI GEOGRAPHY REASON",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Asli",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 25.22,
+          "endSec": 30.9
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "MONSOON RAINFALL LINE",
+          "value": 100,
+          "max": 150,
+          "prefix": "",
+          "suffix": " cm",
+          "decimals": 0,
+          "sublabel": "WHEAT VS RICE DIVIDE",
+          "color": "red",
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "100",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 26.1,
+          "endSec": 30.9
+        },
+        {
+          "type": "StickyTag",
+          "text": "KAM BAARISH = GEHU • ZYADA = CHAWAL",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 950,
+          "size": 36,
+          "tilt": 1.4,
+          "at": {
+            "word": "gehu",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.5,
+          "endSec": 30.9
+        },
+        {
+          "type": "Stamp",
+          "text": "CLIMATE RULE",
+          "color": "navy",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "chawal",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 29.6,
+          "endSec": 30.9
+        }
+      ],
+      "startSec": 25.17,
+      "endSec": 30.9
+    },
+    {
+      "id": "send-disclaimer",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 3
+      },
+      "caption": {
+        "text": "Food Debate Wale Dost Ko Bhejo!",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH FOODIE FRIEND",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 350,
+          "size": 40,
+          "tilt": -1.4,
+          "at": {
+            "word": "Ye",
+            "nth": 3,
+            "offset": 0
+          },
+          "startSec": 30.9,
+          "endSec": 35.2
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "PLATE SUMMARY",
+          "pods": [
+            {
+              "value": "100cm",
+              "label": "RAIN LINE",
+              "sub": "Geography",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "11",
+              "label": "WHEAT",
+              "sub": "NSSO States",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "98%",
+              "label": "NON-VEG",
+              "sub": "East & South",
+              "color": "red",
+              "fill": "ppink"
+            }
+          ],
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "bhejiye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 31,
+          "endSec": 35.2
+        },
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL DATA • NO ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 970,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "educational",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33,
+          "endSec": 35.2
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": {
+            "word": "salah",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.4,
+          "endSec": 35.2
+        }
+      ],
+      "startSec": 30.9,
+      "endSec": 35.2
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aap",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Line Ke Upar Hain Ya Neeche?",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "QUICK POLL • COMMENT",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 350,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Aap",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 35.25,
+          "endSec": 39.61
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Line Ke Upar (Roti)",
+              "status": "NORTH"
+            },
+            {
+              "icon": "check",
+              "text": "Line Ke Neeche (Rice)",
+              "status": "SOUTH"
+            }
+          ],
+          "at": {
+            "word": "upar",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 35.8,
+          "endSec": 39.61
+        },
+        {
+          "type": "StickyTag",
+          "text": "APNI SIDE COMMENT KAREIN",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 920,
+          "size": 40,
+          "tilt": 1.4,
+          "at": {
+            "word": "neeche",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.4,
+          "endSec": 39.61
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1120,
+          "switchAt": 38.6,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.1,
+          "endSec": 39.61
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 38.6,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.58,
+              "t": 0.9
+            }
+          ],
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.1,
+          "endSec": 39.61
+        }
+      ],
+      "startSec": 35.2,
+      "endSec": 39.61
+    }
+  ]
+}

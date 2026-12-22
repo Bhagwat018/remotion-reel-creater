@@ -1,0 +1,706 @@
+{
+  "meta": {
+    "slug": "egg-veg-or-nonveg-science",
+    "topic": "Anda Veg Hai Ya Non-Veg? Science & FSSAI Rule Explained",
+    "title": "Anda Veg Ya Non-Veg? Science Aur FSSAI Ka Final Sach",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "ANDA:\nVEG YA\nNON-VEG?",
+    "coverBadge": "SCIENCE FACT CHECK",
+    "coverAlert": "90% WATER + FSSAI",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 39,
+    "voiceFile": "reels/egg-veg-or-nonveg-science/voice.mp3",
+    "wordsFile": "reels/egg-veg-or-nonveg-science/words.json"
+  },
+  "voiceover": {
+    "text": "Anda veg ya non veg? Science kya kehti hai? Roz ghar mein isi baat par behas hoti hai. Ek ande ke teen hisse: chhilka, white aur yolk. Egg white mein nabbe percent paani aur sirf protein. Ismein koi jaan ya embryo cell nahi hota. Yolk mein jaan sirf fertilization ke baad aati hai. Murgi bina murge ke bhi roz anda deti hai. Bazaar ke ande unfertilized hote hain, chooza nahi banta. Science mein ye sirf protein aur minerals hai. Par FSSAI rule mein anda non veg maana jaata hai. Ye us dost ko bhejiye jo anda veg maanta hai! Ye sirf science aur rule ki jankari hai. Aap ise veg maante hain ya non veg? Simple science ke liye follow kijiye techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-egg-debate",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Anda",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Anda Veg Ya Non Veg? Science Answer",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GHAR GHAR KI BAHAS",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.4,
+          "at": {
+            "word": "Anda",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "VEG?",
+          "leftValue": "PROTEIN",
+          "leftColor": "green",
+          "rightLabel": "NON VEG?",
+          "rightValue": "ANIMAL",
+          "rightColor": "red",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "veg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SCIENCE KYA KEHTI HAI?",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 970,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "Science",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "FACT CHECK",
+          "color": "red",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "kehti",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "three-parts-egg",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Roz",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Ek Ande Ke 3 Main Parts",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ANDE KI ANATOMY",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.2,
+          "at": {
+            "word": "Roz",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "EK ANDE KE 3 HISSE",
+          "pods": [
+            {
+              "value": "01",
+              "label": "CHHILKA",
+              "sub": "Calcium",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "02",
+              "label": "WHITE",
+              "sub": "Albumen",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "03",
+              "label": "YOLK",
+              "sub": "Ovum",
+              "color": "red",
+              "fill": "ppink"
+            }
+          ],
+          "x": 540,
+          "y": 625,
+          "at": {
+            "word": "teen",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "HAR HISSE KA ALAG SCIENCE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 945,
+          "size": 40,
+          "tilt": 1.4,
+          "at": {
+            "word": "chhilka",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "3 LAYERS",
+          "color": "navy",
+          "x": 540,
+          "y": 1125,
+          "tilt": -4,
+          "at": {
+            "word": "yolk",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "egg-white-science",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Egg",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Egg White: 90% Paani + Protein",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EGG WHITE (ALBUMEN)",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Egg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "PieBar3D",
+          "data": [
+            {
+              "label": "PAANI",
+              "value": 90,
+              "color": "navy"
+            },
+            {
+              "label": "PROTEIN",
+              "value": 10,
+              "color": "green"
+            },
+            {
+              "label": "CELLS",
+              "value": 0,
+              "color": "red"
+            }
+          ],
+          "x": 540,
+          "y": 635,
+          "at": {
+            "word": "nabbe",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SIRF PROTEIN AUR PAANI",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 945,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "protein",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Icon",
+          "kind": "x",
+          "x": 200,
+          "y": 1125,
+          "size": 88,
+          "at": {
+            "word": "jaan",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "NO EMBRYO CELL",
+          "fill": "ppink",
+          "color": "red",
+          "x": 610,
+          "y": 1125,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "embryo",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "yolk-fertilization",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Yolk",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Yolk Mein Jaan Sirf Fertilization Se",
+        "tone": "orange",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "YOLK KA ASLI SACH",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Yolk",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.58,
+          "y": 0.305,
+          "rowGap": 0.085,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Unfertilized = No Life",
+              "fill": "ppink",
+              "color": "red"
+            },
+            {
+              "icon": "check",
+              "text": "Fertilization = Life",
+              "fill": "pgreen",
+              "color": "green"
+            }
+          ],
+          "at": {
+            "word": "jaan",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "BINA SPERM CELL DIVISION NAHI",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 955,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "fertilization",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "BIOLOGY RULE",
+          "color": "orange",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "aati",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hen-without-rooster",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Murgi",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Bazaar Ke Ande Unfertilized Hote Hain",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "POULTRY FARM REALITY",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 325,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Murgi",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 585,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Bina Murge Roz Anda",
+              "status": "NATURAL"
+            },
+            {
+              "icon": "x",
+              "text": "Market Egg Se Chooza",
+              "status": "NO CHICK"
+            }
+          ],
+          "at": {
+            "word": "murge",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "CHOOZA BANNE KA CHANCE",
+          "value": 0,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "sublabel": "Market Eggs = Unfertilized",
+          "color": "green",
+          "x": 540,
+          "y": 985,
+          "at": {
+            "word": "unfertilized",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "science-vs-fssai",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Science",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Science = Protein | FSSAI = Non Veg",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SCIENCE VS INDIAN RULE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Science",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "SCIENCE",
+          "leftValue": "PROTEIN",
+          "leftColor": "green",
+          "rightLabel": "FSSAI RULE",
+          "rightValue": "NON VEG",
+          "rightColor": "red",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "protein",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "FSSAI MARK: BROWN TRIANGLE",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 970,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "FSSAI",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "LAW = NON VEG",
+          "color": "red",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "non",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "send-to-friend",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Dost Ko Bhejo Jo Veg Maanta Hai",
+        "tone": "orange",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH THAT DOST!",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "BigNumber",
+          "value": 90,
+          "suffix": "%",
+          "label": "Egg White = Paani (No Cells)",
+          "color": "navy",
+          "size": 190,
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "JO ANDA VEG MAANTA HAI!",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 950,
+          "size": 42,
+          "tilt": 1.4,
+          "at": {
+            "word": "veg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "orange",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": {
+            "word": "maanta",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Aap Veg Maante Hain Ya Non Veg?",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • SCIENCE & FSSAI",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 36,
+          "tilt": -1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 595,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Science: Unfertilized Egg",
+              "status": "PROTEIN"
+            },
+            {
+              "icon": "x",
+              "text": "FSSAI Rule: Animal Origin",
+              "status": "NON VEG"
+            }
+          ],
+          "at": {
+            "word": "jankari",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT: VEG YA NON VEG?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 905,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "veg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1105,
+          "switchAt": 37.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 37.3,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.58,
+              "t": 0.5
+            }
+          ],
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  ]
+}

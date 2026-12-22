@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "slug": "der-tak-sone-sach",
+    "topic": "Der Tak Sone Wale Log vs Bijli Paani Traffic Science Sach",
+    "title": "Kya Der Tak Sone Se Duniya Bachti Hai? Asli Data Fact Check",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "LATE\nSLEEP\nMYTH!",
+    "coverBadge": "VIRAL FACT CHECK",
+    "coverAlert": "BIJLI + PAANI + TRAFFIC DATA",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": true,
+      "overlayOpacity": 0.44
+    },
+    "durationSec": 38.43,
+    "voiceFile": "reels/der-tak-sone-sach/voice.mp3",
+    "wordsFile": "reels/der-tak-sone-sach/words.json",
+    "voiceover": {
+      "text": "Kya der tak sone se sach mein duniya bachti hai? Is viral video ka asli sach data se samajhte hain. Grid India ke mutabik peak bijli raat 8 baje hoti hai. Raat ko jaagne se load kam nahi, aur badhta hai. Har shehri roz 135 litre paani use karta hai. Der se uthne par bhi paani kharch wahi rehta hai. TomTom index mein shaam ka traffic 115 percent jaata hai. Late nikalne wale shaam ki bheed aur badha dete hain. ICMR ke mutabik roz 8 ghante ki fixed neend zaroori hai. Ye reel sirf awareness ke liye hai. Ye us dost ko bhejo jo der tak sone ke bahaane banata hai. Early bird ya night owl, comment karo aur follow karo techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-viral-claim",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "Kya",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Der Tak Sone Se Duniya Bachti?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "IS VIDEO KA ASLI SACH KYA HAI?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.3,
+          "at": {
+            "word": "Kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 2.55
+        },
+        {
+          "type": "SceneVideo",
+          "src": "reels/der-tak-sone-sach/hook.mp4",
+          "badge": "VIRAL CLIP",
+          "x": 320,
+          "y": 710,
+          "width": 330,
+          "height": 520,
+          "tilt": -1.5,
+          "at": {
+            "word": "Kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 2.55
+        },
+        {
+          "type": "StickyTag",
+          "text": "BIJLI BACHTI?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 765,
+          "y": 545,
+          "size": 32,
+          "tilt": 1.4,
+          "at": {
+            "word": "der",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.4,
+          "endSec": 2.55
+        },
+        {
+          "type": "StickyTag",
+          "text": "PAANI BACHTA?",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 765,
+          "y": 710,
+          "size": 32,
+          "tilt": -1.2,
+          "at": {
+            "word": "sone",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.8,
+          "endSec": 2.55
+        },
+        {
+          "type": "StickyTag",
+          "text": "TRAFFIC KAM?",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 765,
+          "y": 875,
+          "size": 32,
+          "tilt": 1.3,
+          "at": {
+            "word": "duniya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.8,
+          "endSec": 2.55
+        },
+        {
+          "type": "Stamp",
+          "text": "FACT CHECK!",
+          "color": "red",
+          "x": 540,
+          "y": 1125,
+          "tilt": -3,
+          "at": {
+            "word": "bachti",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.1,
+          "endSec": 2.55
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.55
+    },
+    {
+      "id": "why-data-check",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "Is",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Viral Video Ka Asli Sach Data Se",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "IS VIDEO KA ASLI SACH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Is",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.6,
+          "endSec": 5.95
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Late Sleep = Qurbani",
+              "status": "MYTH"
+            },
+            {
+              "icon": "check",
+              "text": "Grid + Water + Traffic",
+              "status": "DATA"
+            }
+          ],
+          "at": {
+            "word": "video",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.2,
+          "endSec": 5.95
+        },
+        {
+          "type": "StickyTag",
+          "text": "3 OFFICIAL REPORTS SE SACH",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 955,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "data",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.4,
+          "endSec": 5.95
+        },
+        {
+          "type": "Stamp",
+          "text": "DATA CHECK",
+          "color": "navy",
+          "x": 540,
+          "y": 1135,
+          "tilt": 3,
+          "at": {
+            "word": "samajhte",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.9,
+          "endSec": 5.95
+        }
+      ],
+      "startSec": 2.55,
+      "endSec": 5.95
+    },
+    {
+      "id": "bijli-peak-8pm",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "Grid",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Peak Bijli Demand Raat 8 Baje",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FACT 1: GRID INDIA BIJLI DATA",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "Grid",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6,
+          "endSec": 12.85
+        },
+        {
+          "type": "BigNumber",
+          "value": 8,
+          "from": 1,
+          "prefix": "RAAT ",
+          "suffix": " PM",
+          "label": "PEAK ELECTRICITY DEMAND",
+          "color": "pyellow",
+          "size": 175,
+          "x": 540,
+          "y": 595,
+          "at": {
+            "word": "peak",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.3,
+          "endSec": 12.85
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 0.47,
+          "rowGap": 0.075,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Subah Load Kam Hota",
+              "fill": "ppink",
+              "color": "red",
+              "tilt": -1.1
+            },
+            {
+              "icon": "check",
+              "text": "Raat Jaagne Se Load Badhta",
+              "fill": "pgreen",
+              "color": "green",
+              "tilt": 1.1
+            }
+          ],
+          "at": {
+            "word": "Raat",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 9.6,
+          "endSec": 12.85
+        },
+        {
+          "type": "Stamp",
+          "text": "LOAD BADHTA HAI",
+          "color": "red",
+          "x": 540,
+          "y": 1165,
+          "tilt": -3,
+          "at": {
+            "word": "badhta",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.8,
+          "endSec": 12.85
+        }
+      ],
+      "startSec": 5.95,
+      "endSec": 12.85
+    },
+    {
+      "id": "water-135-litre",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "Har",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Roz 135 Litre Paani Kharch Fixed",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FACT 2: CPHEEO WATER BENCHMARK",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.2,
+          "at": {
+            "word": "Har",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.9,
+          "endSec": 18.65
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "DAILY WATER USE",
+          "value": 135,
+          "max": 200,
+          "prefix": "",
+          "suffix": " L",
+          "sublabel": "Per Person Per Day",
+          "color": "navy",
+          "x": 540,
+          "y": 615,
+          "at": {
+            "word": "Har",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.9,
+          "endSec": 18.65
+        },
+        {
+          "type": "StickyTag",
+          "text": "DER SE UTHNE PAR BHI USE SAME",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 935,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "kharch",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.1,
+          "endSec": 18.65
+        },
+        {
+          "type": "Stamp",
+          "text": "ZERO SAVING",
+          "color": "red",
+          "x": 540,
+          "y": 1130,
+          "tilt": -3,
+          "at": {
+            "word": "wahi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.4,
+          "endSec": 18.65
+        }
+      ],
+      "startSec": 12.85,
+      "endSec": 18.65
+    },
+    {
+      "id": "traffic-115-pct",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "TomTom",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Shaam Ka Traffic 115% Peak Par",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FACT 3: TOMTOM TRAFFIC INDEX",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "TomTom",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 18.7,
+          "endSec": 25.55
+        },
+        {
+          "type": "ChartCard",
+          "badge": "EVENING RUSH 115%",
+          "x": 540,
+          "y": 645,
+          "w": 880,
+          "h": 420,
+          "at": {
+            "word": "TomTom",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 18.7,
+          "endSec": 25.55
+        },
+        {
+          "type": "LineChart",
+          "points": [
+            [
+              0.06,
+              0.75
+            ],
+            [
+              0.28,
+              0.56
+            ],
+            [
+              0.52,
+              0.62
+            ],
+            [
+              0.76,
+              0.25
+            ],
+            [
+              0.94,
+              0.14
+            ]
+          ],
+          "color": "red",
+          "x": 540,
+          "y": 645,
+          "w": 880,
+          "h": 420,
+          "dots": [
+            3,
+            4
+          ],
+          "overlay": true,
+          "at": {
+            "word": "traffic",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20,
+          "endSec": 25.55
+        },
+        {
+          "type": "StickyTag",
+          "text": "LATE LOG SHAAM BHEED BADHATE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 960,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "Late",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.4,
+          "endSec": 25.55
+        },
+        {
+          "type": "Stamp",
+          "text": "115% PEAK JAM",
+          "color": "red",
+          "x": 540,
+          "y": 1140,
+          "tilt": -3,
+          "at": {
+            "word": "bheed",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.7,
+          "endSec": 25.55
+        }
+      ],
+      "startSec": 18.65,
+      "endSec": 25.55
+    },
+    {
+      "id": "payoff-8-hours",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "ICMR",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Roz 8 Ghante Fixed Neend Zaroori",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PAYOFF: ICMR SLEEP GUIDELINE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "ICMR",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 25.6,
+          "endSec": 31.65
+        },
+        {
+          "type": "BigNumber",
+          "value": 8,
+          "from": 1,
+          "suffix": " HRS",
+          "label": "FIXED DAILY SLEEP",
+          "color": "pgreen",
+          "size": 195,
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "ghante",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 27.4,
+          "endSec": 31.65
+        },
+        {
+          "type": "StickyTag",
+          "text": "FIXED SCHEDULE = BETTER HEALTH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 925,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "fixed",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 27.9,
+          "endSec": 31.65
+        },
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL & AWARENESS ONLY",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 1110,
+          "size": 34,
+          "tilt": -0.8,
+          "at": {
+            "word": "awareness",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 30.7,
+          "endSec": 31.65
+        }
+      ],
+      "startSec": 25.55,
+      "endSec": 31.65
+    },
+    {
+      "id": "send-and-cta-poll",
+      "type": "refstyle",
+      "brollVideo": "reels/der-tak-sone-sach/bg.mp4",
+      "startWord": {
+        "word": "Ye",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Early Bird Ya Night Owl? Comment!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH YOUR LATE-SLEEPER FRIEND",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 36,
+          "tilt": -1.2,
+          "at": {
+            "word": "Ye",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 31.7,
+          "endSec": 38.43
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 635,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Early Bird (Subah Team)",
+              "status": "COMMENT"
+            },
+            {
+              "icon": "check",
+              "text": "Night Owl (Raat Team)",
+              "status": "VOTE"
+            }
+          ],
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.1,
+          "endSec": 38.43
+        },
+        {
+          "type": "StickyTag",
+          "text": "FOLLOW FOR DAILY FACT CHECKS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 945,
+          "size": 38,
+          "tilt": 1.1,
+          "at": {
+            "word": "Early",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.8,
+          "endSec": 38.43
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1130,
+          "switchAt": 37.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.6,
+          "endSec": 38.43
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.68,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.59,
+              "t": 0.7
+            }
+          ],
+          "clickAt": 37.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.6,
+          "endSec": 38.43
+        }
+      ],
+      "startSec": 31.65,
+      "endSec": 38.43
+    }
+  ]
+}

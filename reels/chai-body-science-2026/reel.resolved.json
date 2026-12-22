@@ -1,0 +1,941 @@
+{
+  "meta": {
+    "slug": "chai-body-science-2026",
+    "topic": "Chai Peene Se Body Ke Andar Kya Hota Hai? Brain, Iron & ICMR Rule",
+    "title": "Roz Chai Peete Hi Body Mein Kya Hota Hai? Science & ICMR Rule",
+    "language": "Hinglish",
+    "voice": "rohan",
+    "voiceSpeed": 1.12,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "CHAI\nVS\nBODY",
+    "coverBadge": "PUBMED + ICMR FACTS",
+    "coverAlert": "60% IRON BLOCK RISK",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 40.53,
+    "voiceFile": "reels/chai-body-science-2026/voice.mp3",
+    "wordsFile": "reels/chai-body-science-2026/words.json",
+    "voiceover": {
+      "text": "Roz subah chai peete hi body mein kya hota hai? Chai zeher nahi, par galat time nuksan karta hai. Pehle caffeine dimaag ke neend signals block karta hai. Isse turant fresh aur active feel hota hai. PubMed ke hisab se tannins 60 percent iron rok sakte hain. Isse thakaan aur khoon ki kami ho sakti hai. Khali pet chai se stomach acid aur jalan badhti hai. ICMR guidelines kehti hain khaane ke ek ghante baad piyen. Din mein do cup aur subah gunguna paani best hai. Ye sirf educational info hai. Ye us dost ko bhejo jo khali pet chai peeta hai. Aap roz kitne cup chai peete hain? Daily science ke liye follow karo techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-chai-body",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Roz",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Subah Chai Peete Hi Body Reaction?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MORNING CHAI HABIT",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Roz",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 3.07
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "SUBAH CHAI",
+          "leftValue": "TASTE",
+          "leftColor": "navy",
+          "rightLabel": "BODY IMPACT",
+          "rightValue": "REALITY",
+          "rightColor": "red",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 660,
+          "at": {
+            "word": "chai",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.63,
+          "endSec": 3.07
+        },
+        {
+          "type": "StickyTag",
+          "text": "BODY MEIN KYA HOTA HAI?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 980,
+          "size": 42,
+          "tilt": 1.2,
+          "at": {
+            "word": "body",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.49,
+          "endSec": 3.07
+        },
+        {
+          "type": "Stamp",
+          "text": "SCIENCE CHECK",
+          "color": "red",
+          "x": 540,
+          "y": 1140,
+          "size": 64,
+          "tilt": -3.5,
+          "at": {
+            "word": "kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.12,
+          "endSec": 3.07
+        }
+      ],
+      "startSec": 0,
+      "endSec": 3.07
+    },
+    {
+      "id": "timing-matters",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Chai",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Chai Zeher Nahi Par Timing Matter",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "THE REAL TRUTH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": 1.2,
+          "at": {
+            "word": "Chai",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.12,
+          "endSec": 6.32
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Chai Zeher Nahi Hai",
+              "status": "SAFE"
+            },
+            {
+              "icon": "x",
+              "text": "Galat Time Pe Peena",
+              "status": "RISK"
+            }
+          ],
+          "x": 540,
+          "y": 630,
+          "at": {
+            "word": "zeher",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.43,
+          "endSec": 6.32
+        },
+        {
+          "type": "StickyTag",
+          "text": "TIMING = DIFFERENCE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 930,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "galat",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.36,
+          "endSec": 6.32
+        },
+        {
+          "type": "Stamp",
+          "text": "WRONG TIME = NUKSAN",
+          "color": "orange",
+          "x": 540,
+          "y": 1120,
+          "size": 56,
+          "tilt": 2.8,
+          "at": {
+            "word": "nuksan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5.06,
+          "endSec": 6.32
+        }
+      ],
+      "startSec": 3.07,
+      "endSec": 6.32
+    },
+    {
+      "id": "caffeine-brain",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Pehle",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Caffeine Sleep Signals Block Karta Hai",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STAGE 1: BRAIN SIGNAL",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 310,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Pehle",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.37,
+          "endSec": 13.33
+        },
+        {
+          "type": "ChartCard",
+          "badge": "SLEEP SIGNAL BLOCKED",
+          "w": 880,
+          "h": 420,
+          "x": 540,
+          "y": 675,
+          "at": {
+            "word": "caffeine",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.7,
+          "endSec": 13.33
+        },
+        {
+          "type": "LineChart",
+          "points": [
+            [
+              0,
+              0.22
+            ],
+            [
+              0.35,
+              0.32
+            ],
+            [
+              0.7,
+              0.68
+            ],
+            [
+              1,
+              0.86
+            ]
+          ],
+          "color": "green",
+          "w": 780,
+          "h": 300,
+          "x": 540,
+          "y": 700,
+          "drawDur": 2.2,
+          "overlay": true,
+          "at": {
+            "word": "dimaag",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.22,
+          "endSec": 13.33
+        },
+        {
+          "type": "StickyTag",
+          "text": "TURANT FRESH & ACTIVE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 980,
+          "size": 42,
+          "tilt": 1.4,
+          "at": {
+            "word": "fresh",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.62,
+          "endSec": 13.33
+        },
+        {
+          "type": "Stamp",
+          "text": "ALERT MODE ON",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "size": 62,
+          "tilt": -3,
+          "at": {
+            "word": "active",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.43,
+          "endSec": 13.33
+        }
+      ],
+      "startSec": 6.32,
+      "endSec": 13.33
+    },
+    {
+      "id": "tannins-iron-block",
+      "type": "refstyle",
+      "startWord": {
+        "word": "PubMed",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Tannins 60% Iron Rok Sakte Hain",
+        "tone": "red",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PUBMED STUDY DATA",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 325,
+          "size": 42,
+          "tilt": -1,
+          "at": {
+            "word": "PubMed",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 13.38,
+          "endSec": 16.95
+        },
+        {
+          "type": "ConcentrationBar",
+          "title": "MEAL IRON BLOCKED",
+          "primaryLabel": "Tannins Block",
+          "primaryPct": 60,
+          "secondaryLabel": "Absorbed",
+          "color": "red",
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "tannins",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.47,
+          "endSec": 16.95
+        },
+        {
+          "type": "BigNumber",
+          "value": 60,
+          "suffix": "%",
+          "label": "IRON ABSORPTION DROP",
+          "color": "red",
+          "size": 160,
+          "x": 540,
+          "y": 965,
+          "at": {
+            "word": "60",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.97,
+          "endSec": 16.95
+        },
+        {
+          "type": "StickyTag",
+          "text": "KHAANE KE SAATH CHAI RISK",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 1170,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "iron",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.62,
+          "endSec": 16.95
+        },
+        {
+          "type": "WarningSign",
+          "size": 150,
+          "text": "RISK",
+          "x": 890,
+          "y": 950,
+          "at": {
+            "word": "rok",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.91,
+          "endSec": 16.95
+        }
+      ],
+      "startSec": 13.33,
+      "endSec": 16.95
+    },
+    {
+      "id": "fatigue-anemia-risk",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Isse",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Iron Kami Se Thakaan Aur Kamzori",
+        "tone": "red",
+        "tilt": -1.3,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "LOW IRON IMPACT",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": 1.2,
+          "at": {
+            "word": "Isse",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17,
+          "endSec": 19.43
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "IRON ABSORPTION LOSS",
+          "value": 60,
+          "max": 100,
+          "prefix": "-",
+          "suffix": "%",
+          "sublabel": "Blood & Energy Impact",
+          "color": "red",
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "thakaan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.26,
+          "endSec": 19.43
+        },
+        {
+          "type": "CompareRows",
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Thakaan & Kamzori",
+              "fill": "ppink",
+              "color": "red"
+            },
+            {
+              "icon": "x",
+              "text": "Khoon Ki Kami Risk",
+              "fill": "pyellow",
+              "color": "ink"
+            }
+          ],
+          "x": 590,
+          "y": 955,
+          "rowGap": 0.08,
+          "at": {
+            "word": "khoon",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.91,
+          "endSec": 19.43
+        },
+        {
+          "type": "Stamp",
+          "text": "AVOID WITH MEALS",
+          "color": "red",
+          "x": 540,
+          "y": 1175,
+          "size": 54,
+          "tilt": -2.5,
+          "at": {
+            "word": "kami",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 18.36,
+          "endSec": 19.43
+        }
+      ],
+      "startSec": 16.95,
+      "endSec": 19.43
+    },
+    {
+      "id": "empty-stomach-acid",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Khali",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Khali Pet Chai Se Acidity Badhti Hai",
+        "tone": "orange",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MORNING MISTAKE",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 310,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Khali",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 19.43,
+          "endSec": 22.29
+        },
+        {
+          "type": "ChartCard",
+          "badge": "STOMACH ACID SPIKE",
+          "w": 880,
+          "h": 420,
+          "x": 540,
+          "y": 675,
+          "at": {
+            "word": "stomach",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.36,
+          "endSec": 22.29
+        },
+        {
+          "type": "LineChart",
+          "points": [
+            [
+              0,
+              0.82
+            ],
+            [
+              0.35,
+              0.72
+            ],
+            [
+              0.7,
+              0.34
+            ],
+            [
+              1,
+              0.14
+            ]
+          ],
+          "color": "red",
+          "w": 780,
+          "h": 300,
+          "x": 540,
+          "y": 700,
+          "drawDur": 1.6,
+          "overlay": true,
+          "at": {
+            "word": "acid",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.8,
+          "endSec": 22.29
+        },
+        {
+          "type": "StickyTag",
+          "text": "ACIDITY & PET JALAN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 980,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "jalan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 21.24,
+          "endSec": 22.29
+        },
+        {
+          "type": "Stamp",
+          "text": "EAT FIRST, THEN CHAI",
+          "color": "orange",
+          "x": 540,
+          "y": 1140,
+          "size": 56,
+          "tilt": -3.2,
+          "at": {
+            "word": "badhti",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 21.56,
+          "endSec": 22.29
+        }
+      ],
+      "startSec": 19.43,
+      "endSec": 22.29
+    },
+    {
+      "id": "icmr-smart-rules",
+      "type": "refstyle",
+      "startWord": {
+        "word": "ICMR",
+        "nth": 1
+      },
+      "caption": {
+        "text": "ICMR Rule: 1 Hr Gap, 2 Cup",
+        "tone": "green",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ICMR-NIN GUIDELINES",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.1,
+          "at": {
+            "word": "ICMR",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.34,
+          "endSec": 29.91
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "1 Ghante Baad Chai",
+              "status": "ICMR"
+            },
+            {
+              "icon": "check",
+              "text": "Din Mein 2 Cup",
+              "status": "LIMIT"
+            },
+            {
+              "icon": "check",
+              "text": "Subah Gunguna Paani",
+              "status": "BEST"
+            }
+          ],
+          "x": 540,
+          "y": 690,
+          "at": {
+            "word": "khaane",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.07,
+          "endSec": 29.91
+        },
+        {
+          "type": "StickyTag",
+          "text": "SMART TIMING = SAFE CHAI",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 1030,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "cup",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 27,
+          "endSec": 29.91
+        },
+        {
+          "type": "Stamp",
+          "text": "HEALTHY HABIT",
+          "color": "green",
+          "x": 540,
+          "y": 1175,
+          "size": 58,
+          "tilt": -2.8,
+          "at": {
+            "word": "gunguna",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.01,
+          "endSec": 29.91
+        }
+      ],
+      "startSec": 22.29,
+      "endSec": 29.91
+    },
+    {
+      "id": "disclaimer-and-share",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Chai Lover Dost Ko Abhi Bhejo",
+        "tone": "navy",
+        "tilt": 1.3,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL INFO ONLY",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.96,
+          "endSec": 35.35
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Khali Pet Bed Tea",
+              "status": "STOP"
+            },
+            {
+              "icon": "check",
+              "text": "1 Hr Baad Chai",
+              "status": "SMART"
+            }
+          ],
+          "x": 540,
+          "y": 635,
+          "at": {
+            "word": "educational",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 30.41,
+          "endSec": 35.35
+        },
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH CHAI LOVERS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 925,
+          "size": 42,
+          "tilt": 1.4,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.34,
+          "endSec": 35.35
+        },
+        {
+          "type": "Stamp",
+          "text": "TAG THAT FRIEND",
+          "color": "navy",
+          "x": 540,
+          "y": 1120,
+          "size": 58,
+          "tilt": -3,
+          "at": {
+            "word": "khali",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.46,
+          "endSec": 35.35
+        }
+      ],
+      "startSec": 29.91,
+      "endSec": 35.35
+    },
+    {
+      "id": "poll-and-follow-cta",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aap",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Kitne Cup? Follow @techwith.genz",
+        "tone": "green",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "COMMENT YOUR COUNT!",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Aap",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 35.4,
+          "endSec": 40.53
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "1-2 CUP",
+          "leftValue": "ICMR",
+          "leftColor": "green",
+          "rightLabel": "3+ CUP",
+          "rightValue": "AAP?",
+          "rightColor": "orange",
+          "multiplierLabel": "COMMENT!",
+          "x": 540,
+          "y": 620,
+          "at": {
+            "word": "cup",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.1,
+          "endSec": 40.53
+        },
+        {
+          "type": "StickyTag",
+          "text": "DAILY SCIENCE FACTS",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 930,
+          "size": 42,
+          "tilt": 1.1,
+          "at": {
+            "word": "Daily",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 37.33,
+          "endSec": 40.53
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1125,
+          "switchAt": 39.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.59,
+          "endSec": 40.53
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 820,
+              "y": 1210,
+              "t": 0
+            },
+            {
+              "x": 540,
+              "y": 1125,
+              "t": 0.7
+            }
+          ],
+          "clickAt": 39.3,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.59,
+          "endSec": 40.53
+        }
+      ],
+      "startSec": 35.35,
+      "endSec": 40.53
+    }
+  ]
+}

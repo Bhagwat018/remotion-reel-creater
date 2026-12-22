@@ -1,0 +1,72 @@
+[
+  {
+    "keyword": "UPI",
+    "triggerFrame": 28,
+    "timeSec": 1,
+    "component": "UpiPhoneMockup",
+    "anim": "spring-burst"
+  },
+  {
+    "keyword": "SEBI",
+    "triggerFrame": 97,
+    "timeSec": 3.3,
+    "component": "SebiApprovalRing",
+    "anim": "slam-shake"
+  },
+  {
+    "keyword": "PhonePe",
+    "triggerFrame": 163,
+    "timeSec": 5.5,
+    "component": "UpiHookHeadline",
+    "anim": "zoom-punch"
+  },
+  {
+    "keyword": "100",
+    "triggerFrame": 283,
+    "timeSec": 9.5,
+    "component": "OfsHundredCounter",
+    "anim": "count-0-to-100"
+  },
+  {
+    "keyword": "OFS",
+    "triggerFrame": 304,
+    "timeSec": 10.2,
+    "component": "OfsDonutSplit",
+    "anim": "ring-fill"
+  },
+  {
+    "keyword": "Walmart",
+    "triggerFrame": 334,
+    "timeSec": 11.2,
+    "component": "InvestorGiantsList(Walmart)",
+    "anim": "slide-left"
+  },
+  {
+    "keyword": "Microsoft",
+    "triggerFrame": 352,
+    "timeSec": 11.8,
+    "component": "InvestorGiantsList(Microsoft)",
+    "anim": "slide-right"
+  },
+  {
+    "keyword": "Tiger",
+    "triggerFrame": 373,
+    "timeSec": 12.5,
+    "component": "InvestorGiantsList(Tiger)",
+    "anim": "slide-bottom"
+  },
+  {
+    "keyword": "pause",
+    "triggerFrame": 595,
+    "timeSec": 19.9,
+    "component": "LaunchFlipCard",
+    "anim": "flip-pause"
+  },
+  {
+    "keyword": "follow",
+    "triggerFrame": 940,
+    "timeSec": 31.4,
+    "component": "FollowTechGenZBtn",
+    "anim": "pulse-pop"
+  }
+]

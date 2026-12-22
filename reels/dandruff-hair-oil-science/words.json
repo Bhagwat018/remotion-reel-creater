@@ -1,0 +1,592 @@
+[
+  {
+    "word": "Dandruff",
+    "startSec": 0.1,
+    "endSec": 0.7
+  },
+  {
+    "word": "mein",
+    "startSec": 0.7,
+    "endSec": 0.8
+  },
+  {
+    "word": "tel",
+    "startSec": 0.8,
+    "endSec": 1.1
+  },
+  {
+    "word": "lagana",
+    "startSec": 1.1,
+    "endSec": 1.5
+  },
+  {
+    "word": "usse",
+    "startSec": 1.5,
+    "endSec": 1.9
+  },
+  {
+    "word": "aur",
+    "startSec": 1.9,
+    "endSec": 2.2
+  },
+  {
+    "word": "badha",
+    "startSec": 2.2,
+    "endSec": 2.7
+  },
+  {
+    "word": "sakta",
+    "startSec": 2.7,
+    "endSec": 3.1
+  },
+  {
+    "word": "hai!",
+    "startSec": 3.1,
+    "endSec": 3.4
+  },
+  {
+    "word": "Duniya",
+    "startSec": 3.6,
+    "endSec": 4
+  },
+  {
+    "word": "ke",
+    "startSec": 4,
+    "endSec": 4.1
+  },
+  {
+    "word": "pachaas",
+    "startSec": 4.1,
+    "endSec": 4.55
+  },
+  {
+    "word": "percent",
+    "startSec": 4.55,
+    "endSec": 5
+  },
+  {
+    "word": "adults",
+    "startSec": 5,
+    "endSec": 5.2
+  },
+  {
+    "word": "ko",
+    "startSec": 5.2,
+    "endSec": 5.4
+  },
+  {
+    "word": "dandruff",
+    "startSec": 5.4,
+    "endSec": 5.7
+  },
+  {
+    "word": "hota",
+    "startSec": 5.7,
+    "endSec": 5.9
+  },
+  {
+    "word": "hai.",
+    "startSec": 5.9,
+    "endSec": 6
+  },
+  {
+    "word": "Log",
+    "startSec": 6.4,
+    "endSec": 6.6
+  },
+  {
+    "word": "dry",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "skin",
+    "startSec": 6.8,
+    "endSec": 7
+  },
+  {
+    "word": "samajhkar",
+    "startSec": 7,
+    "endSec": 7.5
+  },
+  {
+    "word": "sir",
+    "startSec": 7.5,
+    "endSec": 7.6
+  },
+  {
+    "word": "par",
+    "startSec": 7.6,
+    "endSec": 7.8
+  },
+  {
+    "word": "tel",
+    "startSec": 7.8,
+    "endSec": 8
+  },
+  {
+    "word": "lagate",
+    "startSec": 8,
+    "endSec": 8.4
+  },
+  {
+    "word": "hain.",
+    "startSec": 8.4,
+    "endSec": 8.6
+  },
+  {
+    "word": "Hamare",
+    "startSec": 8.6,
+    "endSec": 9
+  },
+  {
+    "word": "scalp",
+    "startSec": 9,
+    "endSec": 9.5
+  },
+  {
+    "word": "par",
+    "startSec": 9.5,
+    "endSec": 9.8
+  },
+  {
+    "word": "Malassezia",
+    "startSec": 10,
+    "endSec": 10.7
+  },
+  {
+    "word": "naam",
+    "startSec": 10.7,
+    "endSec": 10.9
+  },
+  {
+    "word": "ka",
+    "startSec": 10.9,
+    "endSec": 11.1
+  },
+  {
+    "word": "fungus",
+    "startSec": 11.1,
+    "endSec": 11.6
+  },
+  {
+    "word": "rehta",
+    "startSec": 11.6,
+    "endSec": 11.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 11.8,
+    "endSec": 12
+  },
+  {
+    "word": "Iska",
+    "startSec": 12,
+    "endSec": 12.4
+  },
+  {
+    "word": "favourite",
+    "startSec": 12.4,
+    "endSec": 12.8
+  },
+  {
+    "word": "khana",
+    "startSec": 12.8,
+    "endSec": 13.1
+  },
+  {
+    "word": "scalp",
+    "startSec": 13.3,
+    "endSec": 13.8
+  },
+  {
+    "word": "aur",
+    "startSec": 13.8,
+    "endSec": 13.9
+  },
+  {
+    "word": "hair",
+    "startSec": 13.9,
+    "endSec": 14.2
+  },
+  {
+    "word": "ka",
+    "startSec": 14.2,
+    "endSec": 14.4
+  },
+  {
+    "word": "oil",
+    "startSec": 14.4,
+    "endSec": 14.6
+  },
+  {
+    "word": "hai.",
+    "startSec": 14.6,
+    "endSec": 14.7
+  },
+  {
+    "word": "Ye",
+    "startSec": 15.1,
+    "endSec": 15.3
+  },
+  {
+    "word": "fungus",
+    "startSec": 15.3,
+    "endSec": 15.8
+  },
+  {
+    "word": "oil",
+    "startSec": 15.8,
+    "endSec": 16
+  },
+  {
+    "word": "khaakar",
+    "startSec": 16,
+    "endSec": 16.6
+  },
+  {
+    "word": "oleic",
+    "startSec": 16.8,
+    "endSec": 17.3
+  },
+  {
+    "word": "acid",
+    "startSec": 17.3,
+    "endSec": 17.7
+  },
+  {
+    "word": "chhodta",
+    "startSec": 17.7,
+    "endSec": 18.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 18.1,
+    "endSec": 18.2
+  },
+  {
+    "word": "Normal",
+    "startSec": 18.2,
+    "endSec": 18.7
+  },
+  {
+    "word": "skin",
+    "startSec": 18.7,
+    "endSec": 19
+  },
+  {
+    "word": "atthais",
+    "startSec": 19,
+    "endSec": 19.5
+  },
+  {
+    "word": "din",
+    "startSec": 19.5,
+    "endSec": 19.7
+  },
+  {
+    "word": "mein",
+    "startSec": 19.7,
+    "endSec": 19.8
+  },
+  {
+    "word": "aaram",
+    "startSec": 19.8,
+    "endSec": 20.2
+  },
+  {
+    "word": "se",
+    "startSec": 20.2,
+    "endSec": 20.3
+  },
+  {
+    "word": "badalti",
+    "startSec": 20.3,
+    "endSec": 20.7
+  },
+  {
+    "word": "hai.",
+    "startSec": 20.7,
+    "endSec": 20.9
+  },
+  {
+    "word": "Par",
+    "startSec": 20.9,
+    "endSec": 21.2
+  },
+  {
+    "word": "acid",
+    "startSec": 21.6,
+    "endSec": 22
+  },
+  {
+    "word": "jalan",
+    "startSec": 22,
+    "endSec": 22.3
+  },
+  {
+    "word": "se",
+    "startSec": 22.3,
+    "endSec": 22.4
+  },
+  {
+    "word": "skin",
+    "startSec": 22.4,
+    "endSec": 22.8
+  },
+  {
+    "word": "saat",
+    "startSec": 22.8,
+    "endSec": 23.3
+  },
+  {
+    "word": "din",
+    "startSec": 23.3,
+    "endSec": 23.5
+  },
+  {
+    "word": "mein",
+    "startSec": 23.5,
+    "endSec": 23.6
+  },
+  {
+    "word": "jhadti",
+    "startSec": 23.6,
+    "endSec": 23.9
+  },
+  {
+    "word": "hai.",
+    "startSec": 23.9,
+    "endSec": 24
+  },
+  {
+    "word": "Yehi",
+    "startSec": 24.6,
+    "endSec": 24.8
+  },
+  {
+    "word": "kachche",
+    "startSec": 24.8,
+    "endSec": 25.2
+  },
+  {
+    "word": "cells",
+    "startSec": 25.2,
+    "endSec": 25.6
+  },
+  {
+    "word": "tel",
+    "startSec": 25.6,
+    "endSec": 25.8
+  },
+  {
+    "word": "mein",
+    "startSec": 25.8,
+    "endSec": 25.9
+  },
+  {
+    "word": "milkar",
+    "startSec": 25.9,
+    "endSec": 26.2
+  },
+  {
+    "word": "dandruff",
+    "startSec": 26.2,
+    "endSec": 26.5
+  },
+  {
+    "word": "bante",
+    "startSec": 26.5,
+    "endSec": 26.8
+  },
+  {
+    "word": "hain.",
+    "startSec": 26.8,
+    "endSec": 26.9
+  },
+  {
+    "word": "Dermatologists",
+    "startSec": 27,
+    "endSec": 27.7
+  },
+  {
+    "word": "kehte",
+    "startSec": 27.7,
+    "endSec": 28
+  },
+  {
+    "word": "hain",
+    "startSec": 28,
+    "endSec": 28.1
+  },
+  {
+    "word": "oil",
+    "startSec": 28.1,
+    "endSec": 28.5
+  },
+  {
+    "word": "sirf",
+    "startSec": 28.5,
+    "endSec": 28.8
+  },
+  {
+    "word": "hair",
+    "startSec": 28.8,
+    "endSec": 29.2
+  },
+  {
+    "word": "ends",
+    "startSec": 29.2,
+    "endSec": 29.5
+  },
+  {
+    "word": "par",
+    "startSec": 29.5,
+    "endSec": 29.7
+  },
+  {
+    "word": "lagayein.",
+    "startSec": 29.7,
+    "endSec": 30
+  },
+  {
+    "word": "Ye",
+    "startSec": 30.1,
+    "endSec": 30.3
+  },
+  {
+    "word": "us",
+    "startSec": 30.3,
+    "endSec": 30.5
+  },
+  {
+    "word": "dost",
+    "startSec": 30.5,
+    "endSec": 30.8
+  },
+  {
+    "word": "ko",
+    "startSec": 30.8,
+    "endSec": 30.9
+  },
+  {
+    "word": "bhejiye",
+    "startSec": 30.9,
+    "endSec": 31.2
+  },
+  {
+    "word": "jo",
+    "startSec": 31.2,
+    "endSec": 31.4
+  },
+  {
+    "word": "roz",
+    "startSec": 31.4,
+    "endSec": 31.7
+  },
+  {
+    "word": "champi",
+    "startSec": 31.7,
+    "endSec": 32
+  },
+  {
+    "word": "karta",
+    "startSec": 32,
+    "endSec": 32.2
+  },
+  {
+    "word": "hai!",
+    "startSec": 32.2,
+    "endSec": 32.4
+  },
+  {
+    "word": "Ye",
+    "startSec": 32.4,
+    "endSec": 32.8
+  },
+  {
+    "word": "sirf",
+    "startSec": 32.8,
+    "endSec": 33.1
+  },
+  {
+    "word": "educational",
+    "startSec": 33.1,
+    "endSec": 33.6
+  },
+  {
+    "word": "jankari",
+    "startSec": 33.6,
+    "endSec": 34.1
+  },
+  {
+    "word": "hai,",
+    "startSec": 34.1,
+    "endSec": 34.4
+  },
+  {
+    "word": "medical",
+    "startSec": 34.5,
+    "endSec": 34.9
+  },
+  {
+    "word": "salah",
+    "startSec": 34.9,
+    "endSec": 35.3
+  },
+  {
+    "word": "nahi.",
+    "startSec": 35.4,
+    "endSec": 35.9
+  },
+  {
+    "word": "Kya",
+    "startSec": 35.9,
+    "endSec": 36.1
+  },
+  {
+    "word": "aap",
+    "startSec": 36.1,
+    "endSec": 36.2
+  },
+  {
+    "word": "bhi",
+    "startSec": 36.2,
+    "endSec": 36.5
+  },
+  {
+    "word": "tel",
+    "startSec": 36.6,
+    "endSec": 36.8
+  },
+  {
+    "word": "lagate",
+    "startSec": 36.8,
+    "endSec": 37.2
+  },
+  {
+    "word": "hain?",
+    "startSec": 37.2,
+    "endSec": 37.4
+  },
+  {
+    "word": "Follow",
+    "startSec": 37.6,
+    "endSec": 37.9
+  },
+  {
+    "word": "kijiye",
+    "startSec": 37.9,
+    "endSec": 38.3
+  },
+  {
+    "word": "techwith",
+    "startSec": 38.3,
+    "endSec": 38.7
+  },
+  {
+    "word": "genz!",
+    "startSec": 38.7,
+    "endSec": 39
+  }
+]

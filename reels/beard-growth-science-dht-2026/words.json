@@ -1,0 +1,627 @@
+[
+  {
+    "word": "15",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "mein",
+    "startSec": 0.4,
+    "endSec": 0.6
+  },
+  {
+    "word": "ghani",
+    "startSec": 0.6,
+    "endSec": 0.8
+  },
+  {
+    "word": "dadhi,",
+    "startSec": 0.8,
+    "endSec": 1.2
+  },
+  {
+    "word": "par",
+    "startSec": 1.3,
+    "endSec": 1.5
+  },
+  {
+    "word": "20",
+    "startSec": 1.5,
+    "endSec": 1.8
+  },
+  {
+    "word": "mein",
+    "startSec": 1.8,
+    "endSec": 1.9
+  },
+  {
+    "word": "patchy",
+    "startSec": 1.9,
+    "endSec": 2.3
+  },
+  {
+    "word": "kyon?",
+    "startSec": 2.3,
+    "endSec": 2.6
+  },
+  {
+    "word": "Log",
+    "startSec": 3,
+    "endSec": 3.2
+  },
+  {
+    "word": "testosterone",
+    "startSec": 3.2,
+    "endSec": 3.8
+  },
+  {
+    "word": "ki",
+    "startSec": 3.8,
+    "endSec": 3.9
+  },
+  {
+    "word": "kami",
+    "startSec": 3.9,
+    "endSec": 4.1
+  },
+  {
+    "word": "maante",
+    "startSec": 4.1,
+    "endSec": 4.4
+  },
+  {
+    "word": "hain,",
+    "startSec": 4.4,
+    "endSec": 4.5
+  },
+  {
+    "word": "par",
+    "startSec": 4.6,
+    "endSec": 4.8
+  },
+  {
+    "word": "sach",
+    "startSec": 4.8,
+    "endSec": 5.2
+  },
+  {
+    "word": "alag",
+    "startSec": 5.2,
+    "endSec": 5.6
+  },
+  {
+    "word": "hai.",
+    "startSec": 5.6,
+    "endSec": 5.9
+  },
+  {
+    "word": "Testosterone",
+    "startSec": 5.9,
+    "endSec": 6.8
+  },
+  {
+    "word": "normal",
+    "startSec": 6.8,
+    "endSec": 7.2
+  },
+  {
+    "word": "rehkar",
+    "startSec": 7.2,
+    "endSec": 7.5
+  },
+  {
+    "word": "bhi",
+    "startSec": 7.5,
+    "endSec": 7.8
+  },
+  {
+    "word": "genes",
+    "startSec": 7.8,
+    "endSec": 8.3
+  },
+  {
+    "word": "poora",
+    "startSec": 8.3,
+    "endSec": 8.5
+  },
+  {
+    "word": "khel",
+    "startSec": 8.5,
+    "endSec": 8.7
+  },
+  {
+    "word": "badalte",
+    "startSec": 8.7,
+    "endSec": 9.1
+  },
+  {
+    "word": "hain.",
+    "startSec": 9.1,
+    "endSec": 9.4
+  },
+  {
+    "word": "Skin",
+    "startSec": 9.6,
+    "endSec": 10
+  },
+  {
+    "word": "mein",
+    "startSec": 10,
+    "endSec": 10.1
+  },
+  {
+    "word": "chhote",
+    "startSec": 10.1,
+    "endSec": 10.6
+  },
+  {
+    "word": "androgen",
+    "startSec": 10.6,
+    "endSec": 11
+  },
+  {
+    "word": "receptors",
+    "startSec": 11,
+    "endSec": 11.4
+  },
+  {
+    "word": "hote",
+    "startSec": 11.4,
+    "endSec": 11.6
+  },
+  {
+    "word": "hain,",
+    "startSec": 11.6,
+    "endSec": 11.8
+  },
+  {
+    "word": "jo",
+    "startSec": 11.9,
+    "endSec": 12.2
+  },
+  {
+    "word": "taale",
+    "startSec": 12.2,
+    "endSec": 12.6
+  },
+  {
+    "word": "hain.",
+    "startSec": 12.6,
+    "endSec": 12.8
+  },
+  {
+    "word": "DHT",
+    "startSec": 12.9,
+    "endSec": 13.5
+  },
+  {
+    "word": "hormone",
+    "startSec": 13.5,
+    "endSec": 14
+  },
+  {
+    "word": "chabi",
+    "startSec": 14,
+    "endSec": 14.3
+  },
+  {
+    "word": "bankar",
+    "startSec": 14.3,
+    "endSec": 14.6
+  },
+  {
+    "word": "taale",
+    "startSec": 14.6,
+    "endSec": 14.9
+  },
+  {
+    "word": "kholta",
+    "startSec": 14.9,
+    "endSec": 15.2
+  },
+  {
+    "word": "hai,",
+    "startSec": 15.2,
+    "endSec": 15.5
+  },
+  {
+    "word": "tab",
+    "startSec": 15.6,
+    "endSec": 15.9
+  },
+  {
+    "word": "dadhi",
+    "startSec": 15.9,
+    "endSec": 16.2
+  },
+  {
+    "word": "ugti.",
+    "startSec": 16.2,
+    "endSec": 16.6
+  },
+  {
+    "word": "Baar",
+    "startSec": 17.2,
+    "endSec": 17.4
+  },
+  {
+    "word": "baar",
+    "startSec": 17.4,
+    "endSec": 17.6
+  },
+  {
+    "word": "shaving",
+    "startSec": 17.6,
+    "endSec": 17.9
+  },
+  {
+    "word": "se",
+    "startSec": 17.9,
+    "endSec": 18
+  },
+  {
+    "word": "dadhi",
+    "startSec": 18,
+    "endSec": 18.3
+  },
+  {
+    "word": "kabhi",
+    "startSec": 18.3,
+    "endSec": 18.5
+  },
+  {
+    "word": "ghani",
+    "startSec": 18.5,
+    "endSec": 18.8
+  },
+  {
+    "word": "nahi",
+    "startSec": 18.8,
+    "endSec": 19.1
+  },
+  {
+    "word": "hoti.",
+    "startSec": 19.1,
+    "endSec": 19.4
+  },
+  {
+    "word": "Razor",
+    "startSec": 19.5,
+    "endSec": 19.8
+  },
+  {
+    "word": "sirf",
+    "startSec": 19.8,
+    "endSec": 20.1
+  },
+  {
+    "word": "baal",
+    "startSec": 20.1,
+    "endSec": 20.4
+  },
+  {
+    "word": "ka",
+    "startSec": 20.4,
+    "endSec": 20.5
+  },
+  {
+    "word": "sira",
+    "startSec": 20.5,
+    "endSec": 20.8
+  },
+  {
+    "word": "sapaat",
+    "startSec": 20.8,
+    "endSec": 21.2
+  },
+  {
+    "word": "kaatta",
+    "startSec": 21.2,
+    "endSec": 21.5
+  },
+  {
+    "word": "hai,",
+    "startSec": 21.5,
+    "endSec": 21.6
+  },
+  {
+    "word": "jad",
+    "startSec": 21.6,
+    "endSec": 21.9
+  },
+  {
+    "word": "nahi.",
+    "startSec": 21.9,
+    "endSec": 22.1
+  },
+  {
+    "word": "30",
+    "startSec": 22.6,
+    "endSec": 22.9
+  },
+  {
+    "word": "saal",
+    "startSec": 22.9,
+    "endSec": 23.1
+  },
+  {
+    "word": "ki",
+    "startSec": 23.1,
+    "endSec": 23.3
+  },
+  {
+    "word": "umr",
+    "startSec": 23.3,
+    "endSec": 23.5
+  },
+  {
+    "word": "tak",
+    "startSec": 23.5,
+    "endSec": 23.6
+  },
+  {
+    "word": "dadhi",
+    "startSec": 23.6,
+    "endSec": 24
+  },
+  {
+    "word": "apne",
+    "startSec": 24,
+    "endSec": 24.5
+  },
+  {
+    "word": "aap",
+    "startSec": 24.5,
+    "endSec": 24.7
+  },
+  {
+    "word": "badhti",
+    "startSec": 24.7,
+    "endSec": 25.1
+  },
+  {
+    "word": "hai.",
+    "startSec": 25.1,
+    "endSec": 25.3
+  },
+  {
+    "word": "Matlab",
+    "startSec": 25.3,
+    "endSec": 25.6
+  },
+  {
+    "word": "kam",
+    "startSec": 25.6,
+    "endSec": 25.9
+  },
+  {
+    "word": "dadhi",
+    "startSec": 25.9,
+    "endSec": 26.1
+  },
+  {
+    "word": "koi",
+    "startSec": 26.1,
+    "endSec": 26.3
+  },
+  {
+    "word": "bimari",
+    "startSec": 26.3,
+    "endSec": 26.7
+  },
+  {
+    "word": "nahi,",
+    "startSec": 26.7,
+    "endSec": 27
+  },
+  {
+    "word": "bas",
+    "startSec": 27,
+    "endSec": 27.3
+  },
+  {
+    "word": "receptor",
+    "startSec": 27.3,
+    "endSec": 27.8
+  },
+  {
+    "word": "timing",
+    "startSec": 27.8,
+    "endSec": 28.2
+  },
+  {
+    "word": "hai.",
+    "startSec": 28.2,
+    "endSec": 28.4
+  },
+  {
+    "word": "Achhi",
+    "startSec": 28.6,
+    "endSec": 28.9
+  },
+  {
+    "word": "neend,",
+    "startSec": 28.9,
+    "endSec": 29.3
+  },
+  {
+    "word": "protein",
+    "startSec": 29.3,
+    "endSec": 29.9
+  },
+  {
+    "word": "aur",
+    "startSec": 29.9,
+    "endSec": 30.1
+  },
+  {
+    "word": "workout",
+    "startSec": 30.1,
+    "endSec": 30.6
+  },
+  {
+    "word": "body",
+    "startSec": 30.6,
+    "endSec": 30.8
+  },
+  {
+    "word": "ko",
+    "startSec": 30.8,
+    "endSec": 30.9
+  },
+  {
+    "word": "support",
+    "startSec": 30.9,
+    "endSec": 31.3
+  },
+  {
+    "word": "karte",
+    "startSec": 31.3,
+    "endSec": 31.6
+  },
+  {
+    "word": "hain.",
+    "startSec": 31.6,
+    "endSec": 31.8
+  },
+  {
+    "word": "Ye",
+    "startSec": 31.8,
+    "endSec": 32
+  },
+  {
+    "word": "us",
+    "startSec": 32,
+    "endSec": 32.2
+  },
+  {
+    "word": "dost",
+    "startSec": 32.2,
+    "endSec": 32.4
+  },
+  {
+    "word": "ko",
+    "startSec": 32.4,
+    "endSec": 32.5
+  },
+  {
+    "word": "bhejiye",
+    "startSec": 32.5,
+    "endSec": 32.8
+  },
+  {
+    "word": "jo",
+    "startSec": 32.8,
+    "endSec": 32.9
+  },
+  {
+    "word": "roz",
+    "startSec": 32.9,
+    "endSec": 33.3
+  },
+  {
+    "word": "shave",
+    "startSec": 33.3,
+    "endSec": 33.5
+  },
+  {
+    "word": "karta",
+    "startSec": 33.5,
+    "endSec": 33.8
+  },
+  {
+    "word": "hai!",
+    "startSec": 33.8,
+    "endSec": 34.1
+  },
+  {
+    "word": "Ye",
+    "startSec": 34.3,
+    "endSec": 34.5
+  },
+  {
+    "word": "sirf",
+    "startSec": 34.5,
+    "endSec": 34.6
+  },
+  {
+    "word": "jankari",
+    "startSec": 34.6,
+    "endSec": 35.1
+  },
+  {
+    "word": "hai,",
+    "startSec": 35.1,
+    "endSec": 35.3
+  },
+  {
+    "word": "koi",
+    "startSec": 35.3,
+    "endSec": 35.5
+  },
+  {
+    "word": "medical",
+    "startSec": 35.5,
+    "endSec": 35.9
+  },
+  {
+    "word": "salah",
+    "startSec": 35.9,
+    "endSec": 36.1
+  },
+  {
+    "word": "nahi.",
+    "startSec": 36.1,
+    "endSec": 36.5
+  },
+  {
+    "word": "Aapki",
+    "startSec": 36.5,
+    "endSec": 37
+  },
+  {
+    "word": "dadhi",
+    "startSec": 37,
+    "endSec": 37.4
+  },
+  {
+    "word": "kis",
+    "startSec": 37.4,
+    "endSec": 37.6
+  },
+  {
+    "word": "umr",
+    "startSec": 37.6,
+    "endSec": 37.8
+  },
+  {
+    "word": "mein",
+    "startSec": 37.8,
+    "endSec": 38
+  },
+  {
+    "word": "aayi?",
+    "startSec": 38,
+    "endSec": 38.2
+  },
+  {
+    "word": "Follow",
+    "startSec": 38.6,
+    "endSec": 38.9
+  },
+  {
+    "word": "kijiye",
+    "startSec": 38.9,
+    "endSec": 39.3
+  },
+  {
+    "word": "techwith",
+    "startSec": 39.3,
+    "endSec": 39.7
+  },
+  {
+    "word": "genz!",
+    "startSec": 39.7,
+    "endSec": 40.1
+  }
+]

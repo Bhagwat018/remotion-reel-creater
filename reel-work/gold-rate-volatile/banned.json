@@ -1,0 +1,108 @@
+{
+  "components": [
+    "AnimatedSticker",
+    "AnimatedText",
+    "ArchitectureFlow",
+    "AudioWaveformSpectrogram",
+    "AutoTechBadge",
+    "Background",
+    "Captions",
+    "ChatBubble",
+    "ChecklistVisual",
+    "CinematicCamera",
+    "CodeBlock",
+    "CodeSynthesizer",
+    "CodeWindow",
+    "CounterVisual",
+    "CoverThumbnail",
+    "Cursor",
+    "CyberParticles",
+    "DarkCard",
+    "DiagramVisual",
+    "FloatingBadge",
+    "GlitchVisual",
+    "Handle",
+    "HandlePill",
+    "Headline",
+    "KineticCaptions",
+    "LeadIn",
+    "MarketTickerTape",
+    "MemeGif",
+    "OrbitLoop",
+    "Pill",
+    "RoughHighlight",
+    "SafeZoneOverlay",
+    "SceneLayout",
+    "ShimmerSweep",
+    "SpeakingAvatar",
+    "Stamp",
+    "StarburstBadge",
+    "Stars",
+    "TechLogo",
+    "TerminalWindow",
+    "VisualRenderer",
+    "WarningVisual"
+  ],
+  "scenes": [
+    "BotScene",
+    "CardScene",
+    "ChartScene",
+    "CodeScene",
+    "CompareScene",
+    "CtaScene",
+    "DeadlockDiagramScene",
+    "DiagramScene",
+    "EvidenceScene",
+    "FlowScene",
+    "GmpGaugeScene",
+    "GridScene",
+    "KnobsScene",
+    "OrbitScene",
+    "PillsScene",
+    "QuoteScene",
+    "StackedScene",
+    "StampScene",
+    "StatScene",
+    "StepsScene",
+    "SubscriptionXrayScene",
+    "TerminalScene",
+    "TitleScene",
+    "ValuationBattleScene",
+    "VisualBrollScene"
+  ],
+  "customDirs": [
+    "lalbaba",
+    "oyo",
+    "oyo-prism-v2",
+    "oyo-prism-v3",
+    "phonepe",
+    "phonepe-v2",
+    "zepto-vs-boat-v2",
+    "zeptoboat"
+  ],
+  "bannedPalettes": [
+    "#C0CDC9 -> #E2E6E0 -> #CCD5D0 (refstyle sage)",
+    "#05080f (dark navy b-roll)",
+    "#ECE5D1 (cream paper card)"
+  ],
+  "bannedLayouts": [
+    "pill + big white card + pill + caption",
+    "single center column"
+  ],
+  "bannedFonts": [
+    "Inter + Space Grotesk (if used in refstyle)"
+  ],
+  "chosenNovelIdentity": {
+    "base": "#FFFBF2 (Warm Ivory/Alabaster)",
+    "accents": [
+      "#D97706 (Bullion Amber)",
+      "#0F766E (Vault Teal)",
+      "#DC2626 (Alert Crimson)"
+    ],
+    "fonts": [
+      "Syne (Display Heading)",
+      "Plus Jakarta Sans (Body/Numbers)"
+    ],
+    "motif": "Octagonal Bullion Bar / Faceted Diamond"
+  }
+}

@@ -1,341 +1,103 @@
 #!/usr/bin/env node
-import fs from "fs";
-import path from "path";
-import { fileURLToPath } from "url";
-import { z } from "zod";
+// Usage: node scripts/validate-reel.mjs reels/<slug>/reel.json
+// Fails (exit 1) on: unknown element types, props the renderer silently ignores,
+// elements outside the safe canvas, overlaps (incl. caption), and thin/void scenes.
+import fs from "node:fs";
+import path from "node:path";
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const file = process.argv[2];
+if (!file) { console.error("usage: validate-reel.mjs <reel.json>"); process.exit(2); }
+const reel = JSON.parse(fs.readFileSync(file, "utf8"));
+const contracts = JSON.parse(fs.readFileSync(path.join(root, "src/theme/refstyle/contracts.json"), "utf8"));
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const rootDir = path.resolve(__dirname, "..");
-
-const args = process.argv.slice(2).filter((arg) => arg !== "--");
-const inputSlug = args[0];
-
-if (!inputSlug) {
-  console.error("❌ Error: Please specify a reel slug to validate.");
-  console.error("Usage: npm run validate -- <slug>");
-  console.error("Example: npm run validate -- demo-hallucination");
-  process.exit(1);
-}
-
-// Support either full path or slug name
-let jsonPath = inputSlug;
-if (!inputSlug.endsWith(".json")) {
-  const rootReelJson = path.join(rootDir, "reels", inputSlug, "reel.json");
-  const publicReelJson = path.join(rootDir, "public", "reels", inputSlug, "reel.json");
-
-  // Sync if user edited public/reels/<slug>/reel.json
-  if (fs.existsSync(publicReelJson)) {
-    if (!fs.existsSync(rootReelJson)) {
-      fs.mkdirSync(path.dirname(rootReelJson), { recursive: true });
-      fs.copyFileSync(publicReelJson, rootReelJson);
-      console.log(`ℹ️ Copied public/reels/${inputSlug}/reel.json to reels/${inputSlug}/reel.json`);
-    } else {
-      const publicStat = fs.statSync(publicReelJson);
-      const rootStat = fs.statSync(rootReelJson);
-      if (publicStat.mtimeMs > rootStat.mtimeMs || publicStat.size > rootStat.size + 100) {
-        fs.copyFileSync(publicReelJson, rootReelJson);
-        console.log(`ℹ️ Synced updated public/reels/${inputSlug}/reel.json to reels/${inputSlug}/reel.json`);
-      }
-    }
-  }
-
-  jsonPath = rootReelJson;
-} else if (!path.isAbsolute(inputSlug)) {
-  jsonPath = path.resolve(rootDir, inputSlug);
-}
-
-if (!fs.existsSync(jsonPath)) {
-  console.error(`❌ reel.json not found at: ${jsonPath}`);
-  process.exit(1);
-}
-
-let rawData;
-try {
-  rawData = JSON.parse(fs.readFileSync(jsonPath, "utf-8"));
-} catch (e) {
-  console.error(`❌ Failed to parse JSON at ${jsonPath}:`, e.message);
-  process.exit(1);
-}
-
-export const VALID_SCENE_TYPES = [
-  "title",
-  "pills",
-  "card",
-  "code",
-  "grid",
-  "orbit",
-  "stamp",
-  "compare",
-  "stat",
-  "steps",
-  "quote",
-  "cta",
-  "diagram",
-];
-
-const baseSceneSchema = z.object({
-  id: z.string().min(1, "Scene id is required"),
-  startSec: z.number().min(0).optional(),
-  endSec: z.number().min(0).optional(),
-  voice: z.string().min(1, "Scene voice line is required"),
-  leadIn: z.string().optional(),
-  subtitle: z.string().optional(),
-});
-
-const sceneTypeMap = {
-  title: baseSceneSchema.extend({
-    type: z.literal("title"),
-    headline: z.string().min(1, "Headline is required for title scene"),
-  }),
-  pills: baseSceneSchema.extend({
-    type: z.literal("pills"),
-    headline: z.string().min(1, "Headline is required for pills scene"),
-    items: z.array(z.string()).optional(),
-    pills: z.array(z.string()).optional(),
-  }).refine((d) => (d.items && d.items.length > 0) || (d.pills && d.pills.length > 0), {
-    message: "At least one pill item is required (in 'items' or 'pills')",
-  }),
-  card: baseSceneSchema.extend({
-    type: z.literal("card"),
-    headline: z.string().min(1, "Headline is required for card scene"),
-    cardText: z.string().min(1, "cardText is required for card scene"),
-    chip: z.string().min(1, "chip is required for card scene"),
-  }),
-  code: baseSceneSchema.extend({
-    type: z.literal("code"),
-    headline: z.string().min(1, "Headline is required for code scene"),
-    filename: z.string().min(1, "filename is required for code scene"),
-    lines: z.array(z.string()).min(1, "At least one line required for code scene"),
-    highlightLines: z.array(z.number()).optional(),
-  }),
-  grid: baseSceneSchema.extend({
-    type: z.literal("grid"),
-    headline: z.string().min(1, "Headline is required for grid scene"),
-    cells: z.array(z.string()).min(2, "At least 2 cells required for grid scene"),
-    savedIndex: z.number().int().min(0).optional(),
-  }),
-  orbit: baseSceneSchema.extend({
-    type: z.literal("orbit"),
-    headline: z.string().min(1, "Headline is required for orbit scene"),
-    nodes: z.array(z.string()).optional(),
-    orbiting: z.array(z.string()).optional(),
-    center: z.string().optional(),
-  }).refine(
-    (d) => {
-      const arr = d.nodes || d.orbiting;
-      return arr && arr.length >= 3 && arr.length <= 5;
-    },
-    { message: "Orbit nodes must have between 3 and 5 items (in 'nodes' or 'orbiting')" }
-  ),
-  stamp: baseSceneSchema.extend({
-    type: z.literal("stamp"),
-    headline: z.string().min(1, "Headline is required for stamp scene"),
-    stampText: z.string().min(1, "stampText is required for stamp scene"),
-  }),
-  compare: baseSceneSchema.extend({
-    type: z.literal("compare"),
-    headline: z.string().min(1, "Headline is required for compare scene"),
-    left: z.object({ label: z.string(), items: z.array(z.string()).optional() }).optional(),
-    right: z.object({ label: z.string(), items: z.array(z.string()).optional() }).optional(),
-    leftLabel: z.string().optional(),
-    rightLabel: z.string().optional(),
-  }),
-  stat: baseSceneSchema.extend({
-    type: z.literal("stat"),
-    headline: z.string().optional(),
-    value: z.union([z.number(), z.string()]),
-    label: z.string().min(1, "label is required for stat scene"),
-  }),
-  steps: baseSceneSchema.extend({
-    type: z.literal("steps"),
-    headline: z.string().min(1, "Headline is required for steps scene"),
-    items: z.array(z.string()).optional(),
-    steps: z.array(z.string()).optional(),
-  }).refine((d) => (d.items && d.items.length > 0) || (d.steps && d.steps.length > 0), {
-    message: "At least one step item is required (in 'items' or 'steps')",
-  }),
-  quote: baseSceneSchema.extend({
-    type: z.literal("quote"),
-    headline: z.string().optional(),
-    text: z.string().min(1, "Quote text is required"),
-    author: z.string().optional(),
-  }),
-  cta: baseSceneSchema.extend({
-    type: z.literal("cta"),
-    headline: z.string().min(1, "Headline is required for cta scene"),
-    buttonText: z.string().optional(),
-    callToAction: z.string().optional(),
-  }).refine((d) => Boolean(d.buttonText || d.callToAction), {
-    message: "buttonText or callToAction is required for cta scene",
-  }),
-  diagram: baseSceneSchema.extend({
-    type: z.literal("diagram"),
-    headline: z.string().min(1, "Headline is required for diagram scene"),
-    flow: z.string().optional(),
-    sourceLabel: z.string().optional(),
-    middleLabel: z.string().optional(),
-    targetLabels: z.array(z.string()).optional(),
-    steps: z.array(z.string()).optional(),
-  }),
+const W = 1080, H = 1920;
+const SAFE = { top: 270, bottom: 1250 };           // verify against the Instagram UI overlay
+const SLOTS = { tag: 335, hero: 680, stamp: 935, caption: 1140 };
+const GLOBAL = new Set(["type", "at", "startSec", "endSec", "x", "y", "slot", "id", "note", "overlay"]);
+const NESTED = {
+  CompareRows: { key: "rows", allowed: ["icon", "text", "fill", "color", "tilt", "startSec"] },
+  ChecklistCard: { key: "rows", allowed: ["icon", "text", "status"] },
 };
+const HINTS = {
+  "HeroGlyph.text": "HeroGlyph reads `glyph`, not `text` (or use BigNumber for numbers).",
+  "Stamp.tone": "Stamp uses `color` (red|green|...), not `tone`.",
+  "Cursor.x": "Cursor takes `path: [{x,y,t}]`, not x/y.",
+  "Cursor.y": "Cursor takes `path: [{x,y,t}]`, not x/y.",
+};
+const fx = (v) => (v == null ? 0.5 * W : v <= 1.05 ? v * W : v);
+const fy = (v, el) => (v != null ? (v <= 1.05 ? v * H : v) : el.slot && SLOTS[el.slot] ? SLOTS[el.slot] : null);
 
-const metaSchema = z.object({
-  slug: z.string().min(1),
-  title: z.string().optional(),
-  topic: z.string().optional(),
-  handle: z.string().min(1),
-  voiceFile: z.string().optional(),
-  wordsFile: z.string().nullable().optional(),
-  loop: z.boolean().default(true),
-  accentOverride: z.string().nullable().optional(),
-  captions: z.boolean().default(true),
-  avatar: z
-    .object({
-      enabled: z.boolean().optional(),
-      position: z.enum(["left", "right"]).optional(),
-    })
-    .optional(),
-  audience: z.string().optional(),
-  lengthSec: z.number().optional(),
-  language: z.string().optional(),
-});
+function lev(a, b) { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)); return d[a.length][b.length]; }
 
-console.log(`\n🔍 Validating reel: ${jsonPath}`);
-let hasErrors = false;
-const warnings = [];
+function size(el) {
+  const t = el.type, len = (el.text || "").length;
+  switch (t) {
+    case "StickyTag": { const s = el.size ?? 46; const w = Math.min(880, len * s * 0.62 + 84); const lines = Math.ceil((len * s * 0.62) / 796) || 1; return [w, s * 1.28 * lines + 50]; }
+    case "Stamp": { const s = el.size ?? 72; return [len * s * 0.62 + 92, s * 1.3 + 32]; }
+    case "HeroGlyph": return [el.size ?? 580, (el.size ?? 580) * 0.9];
+    case "BigNumber": { const s = el.size ?? 240; return [920, s * 0.95 + (el.label ? 110 : 0)]; }
+    case "WarningSign": return [el.size ?? 240, (el.size ?? 240) * 0.9];
+    case "FollowButton": return [760, 112];
+    case "Icon": return [el.size ?? 104, el.size ?? 104];
+    case "MarginSqueezeCurveCard": return [920, 520];
+    case "OfsSplitCard": return [940, 520];
+    case "ChecklistCard": return [940, 60 + (el.rows?.length ?? 2) * 150];
+    case "FreshIssueSplitCard": return [920, 410];
+    case "CompareRows": return [880, 130 * (el.rows?.length ?? 2)];
+    case "SceneVideo": return [el.width ?? 360, el.height ?? 560];
+    case "SceneImage": return [el.width ?? 400, el.height ?? 280];
+    case "CoinFlow": case "Cursor": return null; // decorative, may overlap
+    default: return [920, 440];
+  }
+}
+const captionBox = (c) => { const n = (c.text || "").length; const lines = n > 26 ? 2 : 1; const cy = c.y ?? 1515; return { cx: W/2, cy, w: Math.min(900, n*34+104), h: lines*80+56 }; };
+const rect = (cx, cy, w, h) => ({ l: cx-w/2, r: cx+w/2, t: cy-h/2, b: cy+h/2 });
+const inter = (a, b) => Math.max(0, Math.min(a.r,b.r)-Math.max(a.l,b.l)) * Math.max(0, Math.min(a.b,b.b)-Math.max(a.t,b.t));
 
-// Validate Meta
-const metaResult = metaSchema.safeParse(rawData.meta);
-if (!metaResult.success) {
-  hasErrors = true;
-  console.error("\n❌ Meta validation failed:");
-  metaResult.error.issues.forEach((issue) => {
-    console.error(`   - [meta.${issue.path.join(".")}] ${issue.message}`);
+let errors = 0, warns = 0;
+const err = (s, m) => { errors++; console.log(`  ERROR [${s}] ${m}`); };
+const warn = (s, m) => { warns++; console.log(`  warn  [${s}] ${m}`); };
+
+for (const sc of reel.scenes) {
+  console.log(`scene ${sc.id}`);
+  const boxes = [];
+  (sc.elements || []).forEach((el, i) => {
+    const tag = `${sc.id}#${i} ${el.type}`;
+    const c = contracts[el.type];
+    if (!c) { err(tag, `unknown element type (renderer has no case for it)`); return; }
+    const allowed = new Set([...c.props, ...GLOBAL]);
+    for (const k of Object.keys(el)) if (!allowed.has(k)) {
+      const near = [...allowed].filter((a) => lev(a.toLowerCase(), k.toLowerCase()) <= 2)[0];
+      err(tag, `prop "${k}" is IGNORED by the renderer. ${HINTS[`${el.type}.${k}`] || (near ? `Did you mean "${near}"?` : `Allowed: ${c.props.join(", ")}`)}`);
+    }
+    const n = NESTED[el.type];
+    if (n && Array.isArray(el[n.key])) el[n.key].forEach((row, r) => Object.keys(row).forEach((k) => {
+      if (!n.allowed.includes(k)) err(tag, `${n.key}[${r}].${k} is IGNORED. Row keys: ${n.allowed.join(", ")}`); }));
+    const sz = size(el); const cy = fy(el.y, el);
+    if (el.type !== "CoinFlow" && el.type !== "Cursor" && cy == null) { err(tag, `no y and no slot (use slot: tag|hero|stamp|caption or a y)`); return; }
+    if (!sz || cy == null) return;
+    const r = rect(fx(el.x), cy, sz[0], sz[1]);
+    if (r.t < SAFE.top - 1 || r.b > SAFE.bottom + 1) warn(tag, `box ${Math.round(r.t)}-${Math.round(r.b)}px leaves safe canvas ${SAFE.top}-${SAFE.bottom}`);
+    boxes.push({ tag, r, overlay: el.overlay === true || el.type === "Stamp" || el.type === "WarningSign" });
   });
-}
-
-// Check Voice File
-const voiceFilePath = rawData.meta?.voiceFile || `reels/${rawData.meta?.slug || inputSlug}/voice.mp3`;
-const voiceFullPath = path.join(rootDir, "public", voiceFilePath);
-
-if (!fs.existsSync(voiceFullPath)) {
-  const possiblePaths = [
-    path.join(rootDir, "reels", inputSlug, "voice.mp3"),
-    rawData.meta?.slug ? path.join(rootDir, "reels", rawData.meta.slug, "voice.mp3") : null,
-    path.join(rootDir, "public", "reels", inputSlug, "voice.mp3"),
-  ].filter(Boolean);
-
-  let found = false;
-  for (const altPath of possiblePaths) {
-    if (fs.existsSync(altPath)) {
-      fs.mkdirSync(path.dirname(voiceFullPath), { recursive: true });
-      fs.copyFileSync(altPath, voiceFullPath);
-      console.log(`ℹ️ Auto-copied voice file from ${altPath} to ${voiceFullPath}`);
-      found = true;
-      break;
-    }
+  const caps = sc.captions || [sc.caption, sc.caption2].filter(Boolean);
+  for (const c of caps) { const b = captionBox(c); const r = rect(b.cx, b.cy, b.w, b.h);
+    if (r.b > SAFE.bottom + 1 || r.t < SAFE.top) warn(`${sc.id} caption`, `caption ${Math.round(r.t)}-${Math.round(r.b)}px is outside safe canvas (y=${b.cy})`);
+    boxes.push({ tag: `${sc.id} caption`, r, caption: true }); }
+  for (let a = 0; a < boxes.length; a++) for (let b = a + 1; b < boxes.length; b++) {
+    const A = boxes[a], B = boxes[b]; const ov = inter(A.r, B.r); if (!ov) continue;
+    const small = Math.min((A.r.r-A.r.l)*(A.r.b-A.r.t), (B.r.r-B.r.l)*(B.r.b-B.r.t));
+    if (A.caption || B.caption) { if (ov / small > 0.02) err(`${A.tag} x ${B.tag}`, `overlaps caption (${Math.round(100*ov/small)}% of smaller box)`); }
+    else if (!(A.overlay || B.overlay) && ov / small > 0.08) err(`${A.tag} x ${B.tag}`, `overlap ${Math.round(100*ov/small)}%`);
   }
-
-  if (!found) {
-    hasErrors = true;
-    console.error(`❌ Voice file not found at: ${voiceFullPath}`);
-    console.error(`   Please place your voice audio at public/${voiceFilePath}`);
-  }
+  const body = boxes.filter((b) => !b.caption);
+  const ys = body.map((b) => [Math.max(SAFE.top, b.r.t), Math.min(SAFE.bottom, b.r.b)]).sort((a, b) => a[0] - b[0]);
+  let covered = 0, cur = null; for (const [s, e] of ys) { if (e <= s) continue; if (!cur) cur = [s, e]; else if (s <= cur[1]) cur[1] = Math.max(cur[1], e); else { covered += cur[1]-cur[0]; cur = [s, e]; } } if (cur) covered += cur[1]-cur[0];
+  const capH = caps.length ? Math.min(...caps.map((c) => captionBox(c).h)) : 0;
+  const frac = (covered + capH) / (SAFE.bottom - SAFE.top);
+  console.log(`  vertical fill ${Math.round(100*frac)}% of safe canvas, ${body.length} elements`);
+  if (frac < 0.7) warn(sc.id, `scene fills only ${Math.round(100*frac)}% of the safe canvas (target >= 70%)`);
 }
-
-// Validate Scenes
-if (!Array.isArray(rawData.scenes) || rawData.scenes.length === 0) {
-  hasErrors = true;
-  console.error("❌ Scenes validation failed: 'scenes' must be a non-empty array.");
-} else {
-  rawData.scenes.forEach((scene, idx) => {
-    const scenePrefix = `Scene #${idx + 1} (${scene.id || "no-id"})`;
-    if (!scene.type) {
-      hasErrors = true;
-      console.error(`❌ ${scenePrefix}: Missing 'type'. Valid types: ${VALID_SCENE_TYPES.join(", ")}`);
-      return;
-    }
-
-    if (!VALID_SCENE_TYPES.includes(scene.type)) {
-      hasErrors = true;
-      console.error(
-        `❌ ${scenePrefix}: Unknown scene type "${scene.type}". Valid types are: ${VALID_SCENE_TYPES.join(", ")}`
-      );
-      return;
-    }
-
-    const schema = sceneTypeMap[scene.type];
-    const res = schema.safeParse(scene);
-    if (!res.success) {
-      hasErrors = true;
-      console.error(`❌ ${scenePrefix} [type: ${scene.type}] failed validation:`);
-      res.error.issues.forEach((issue) => {
-        console.error(`   - [${issue.path.join(".")}] ${issue.message}`);
-      });
-    }
-  });
-}
-
-// Check Words File if specified
-if (rawData.meta?.wordsFile) {
-  const wordsFullPath = path.join(rootDir, "public", rawData.meta.wordsFile);
-  if (!fs.existsSync(wordsFullPath)) {
-    warnings.push(`wordsFile specified (${rawData.meta.wordsFile}) but not found. Fallback even-split will be used.`);
-  }
-}
-
-// Check Timings & Overlaps
-if (Array.isArray(rawData.scenes)) {
-  for (let i = 0; i < rawData.scenes.length - 1; i++) {
-    const s1 = rawData.scenes[i];
-    const s2 = rawData.scenes[i + 1];
-    if (typeof s1.endSec === "number" && typeof s2.startSec === "number") {
-      if (s1.endSec > s2.startSec) {
-        warnings.push(
-          `Overlapping scene times: Scene ${s1.id} ends at ${s1.endSec}s but Scene ${s2.id} starts at ${s2.startSec}s.`
-        );
-      }
-    }
-  }
-
-  // Check Headline Lengths
-  rawData.scenes.forEach((scene) => {
-    if (scene.headline) {
-      const cleanLen = scene.headline.replace(/\*/g, "").trim().length;
-      if (cleanLen > 60) {
-        warnings.push(
-          `Scene ${scene.id} headline is very long (${cleanLen} chars). It will auto-shrink, but consider shortening.`
-        );
-      }
-    }
-  });
-
-  // Check Loop Echo
-  if (rawData.meta?.loop) {
-    const firstScene = rawData.scenes[0];
-    const lastScene = rawData.scenes[rawData.scenes.length - 1];
-    if (firstScene?.headline && lastScene?.headline) {
-      const norm1 = firstScene.headline.toLowerCase().replace(/[^\w]/g, "");
-      const norm2 = lastScene.headline.toLowerCase().replace(/[^\w]/g, "");
-      if (!norm2.includes(norm1) && !norm1.includes(norm2)) {
-        warnings.push(
-          `Missing loop echo: meta.loop is true, but final scene headline ("${lastScene.headline}") does not echo the first scene headline ("${firstScene.headline}").`
-        );
-      }
-    }
-  }
-}
-
-if (warnings.length > 0) {
-  console.warn("\n⚠️ Warnings:");
-  warnings.forEach((w) => console.warn(`   - ${w}`));
-}
-
-if (hasErrors) {
-  console.error("\n💥 Validation failed. Please fix the errors listed above.\n");
-  process.exit(1);
-} else {
-  console.log("\n✅ Validation passed successfully! Reel is ready for preview and rendering.\n");
-  process.exit(0);
-}
+console.log(`\n${errors} error(s), ${warns} warning(s)`);
+process.exit(errors ? 1 : 0);

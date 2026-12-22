@@ -1,0 +1,607 @@
+[
+  {
+    "word": "Kya",
+    "startSec": 0,
+    "endSec": 0.2
+  },
+  {
+    "word": "aapko",
+    "startSec": 0.2,
+    "endSec": 0.54
+  },
+  {
+    "word": "apne",
+    "startSec": 0.54,
+    "endSec": 0.81
+  },
+  {
+    "word": "state",
+    "startSec": 0.81,
+    "endSec": 1.14
+  },
+  {
+    "word": "ke",
+    "startSec": 1.14,
+    "endSec": 1.28
+  },
+  {
+    "word": "naam",
+    "startSec": 1.28,
+    "endSec": 1.55
+  },
+  {
+    "word": "ka",
+    "startSec": 1.55,
+    "endSec": 1.68
+  },
+  {
+    "word": "matlab",
+    "startSec": 1.68,
+    "endSec": 2.09
+  },
+  {
+    "word": "pata?",
+    "startSec": 2.09,
+    "endSec": 2.35
+  },
+  {
+    "word": "Har",
+    "startSec": 2.57,
+    "endSec": 2.8
+  },
+  {
+    "word": "naam",
+    "startSec": 2.8,
+    "endSec": 3.1
+  },
+  {
+    "word": "ke",
+    "startSec": 3.1,
+    "endSec": 3.25
+  },
+  {
+    "word": "peeche",
+    "startSec": 3.25,
+    "endSec": 3.71
+  },
+  {
+    "word": "ek",
+    "startSec": 3.71,
+    "endSec": 3.86
+  },
+  {
+    "word": "dilchasp",
+    "startSec": 3.86,
+    "endSec": 4.47
+  },
+  {
+    "word": "history",
+    "startSec": 4.47,
+    "endSec": 5
+  },
+  {
+    "word": "chhupi",
+    "startSec": 5,
+    "endSec": 5.45
+  },
+  {
+    "word": "hai.",
+    "startSec": 5.45,
+    "endSec": 5.68
+  },
+  {
+    "word": "Rajasthan",
+    "startSec": 5.9,
+    "endSec": 6.6
+  },
+  {
+    "word": "bana",
+    "startSec": 6.6,
+    "endSec": 6.9
+  },
+  {
+    "word": "Raja",
+    "startSec": 6.9,
+    "endSec": 7.21
+  },
+  {
+    "word": "aur",
+    "startSec": 7.21,
+    "endSec": 7.45
+  },
+  {
+    "word": "Sthan",
+    "startSec": 7.45,
+    "endSec": 7.83
+  },
+  {
+    "word": "se,",
+    "startSec": 7.83,
+    "endSec": 7.99
+  },
+  {
+    "word": "yaani",
+    "startSec": 7.99,
+    "endSec": 8.37
+  },
+  {
+    "word": "Kings",
+    "startSec": 8.37,
+    "endSec": 8.76
+  },
+  {
+    "word": "ki",
+    "startSec": 8.76,
+    "endSec": 8.91
+  },
+  {
+    "word": "dharti.",
+    "startSec": 8.91,
+    "endSec": 9.38
+  },
+  {
+    "word": "Punjab",
+    "startSec": 9.6,
+    "endSec": 10.11
+  },
+  {
+    "word": "mein",
+    "startSec": 10.11,
+    "endSec": 10.46
+  },
+  {
+    "word": "Panj",
+    "startSec": 10.46,
+    "endSec": 10.8
+  },
+  {
+    "word": "matlab",
+    "startSec": 10.8,
+    "endSec": 11.31
+  },
+  {
+    "word": "paanch,",
+    "startSec": 11.31,
+    "endSec": 11.82
+  },
+  {
+    "word": "aur",
+    "startSec": 11.82,
+    "endSec": 12.08
+  },
+  {
+    "word": "Aab",
+    "startSec": 12.08,
+    "endSec": 12.34
+  },
+  {
+    "word": "matlab",
+    "startSec": 12.34,
+    "endSec": 12.85
+  },
+  {
+    "word": "paanch",
+    "startSec": 12.85,
+    "endSec": 13.36
+  },
+  {
+    "word": "nadiyan.",
+    "startSec": 13.36,
+    "endSec": 13.96
+  },
+  {
+    "word": "Himachal",
+    "startSec": 14.18,
+    "endSec": 14.82
+  },
+  {
+    "word": "bana",
+    "startSec": 14.82,
+    "endSec": 15.14
+  },
+  {
+    "word": "Him",
+    "startSec": 15.14,
+    "endSec": 15.37
+  },
+  {
+    "word": "aur",
+    "startSec": 15.37,
+    "endSec": 15.61
+  },
+  {
+    "word": "Achal",
+    "startSec": 15.61,
+    "endSec": 16.01
+  },
+  {
+    "word": "se,",
+    "startSec": 16.01,
+    "endSec": 16.17
+  },
+  {
+    "word": "matlab",
+    "startSec": 16.17,
+    "endSec": 16.65
+  },
+  {
+    "word": "barf",
+    "startSec": 16.65,
+    "endSec": 16.97
+  },
+  {
+    "word": "ke",
+    "startSec": 16.97,
+    "endSec": 17.13
+  },
+  {
+    "word": "pahaad.",
+    "startSec": 17.13,
+    "endSec": 17.6
+  },
+  {
+    "word": "Haryana",
+    "startSec": 17.82,
+    "endSec": 18.37
+  },
+  {
+    "word": "bana",
+    "startSec": 18.37,
+    "endSec": 18.69
+  },
+  {
+    "word": "Hari",
+    "startSec": 18.69,
+    "endSec": 19
+  },
+  {
+    "word": "aur",
+    "startSec": 19,
+    "endSec": 19.24
+  },
+  {
+    "word": "Ayana",
+    "startSec": 19.24,
+    "endSec": 19.63
+  },
+  {
+    "word": "se,",
+    "startSec": 19.63,
+    "endSec": 19.79
+  },
+  {
+    "word": "matlab",
+    "startSec": 19.79,
+    "endSec": 20.27
+  },
+  {
+    "word": "Bhagwan",
+    "startSec": 20.27,
+    "endSec": 20.82
+  },
+  {
+    "word": "ka",
+    "startSec": 20.82,
+    "endSec": 20.98
+  },
+  {
+    "word": "ghar.",
+    "startSec": 20.98,
+    "endSec": 21.29
+  },
+  {
+    "word": "Uttar",
+    "startSec": 21.51,
+    "endSec": 21.85
+  },
+  {
+    "word": "Pradesh",
+    "startSec": 21.85,
+    "endSec": 22.32
+  },
+  {
+    "word": "matlab",
+    "startSec": 22.32,
+    "endSec": 22.73
+  },
+  {
+    "word": "Northern",
+    "startSec": 22.73,
+    "endSec": 23.27
+  },
+  {
+    "word": "state,",
+    "startSec": 23.27,
+    "endSec": 23.61
+  },
+  {
+    "word": "aur",
+    "startSec": 23.61,
+    "endSec": 23.81
+  },
+  {
+    "word": "Madhya",
+    "startSec": 23.81,
+    "endSec": 24.21
+  },
+  {
+    "word": "Pradesh",
+    "startSec": 24.21,
+    "endSec": 24.69
+  },
+  {
+    "word": "Central",
+    "startSec": 24.69,
+    "endSec": 25.16
+  },
+  {
+    "word": "state.",
+    "startSec": 25.16,
+    "endSec": 25.5
+  },
+  {
+    "word": "Telangana",
+    "startSec": 25.72,
+    "endSec": 26.43
+  },
+  {
+    "word": "aaya",
+    "startSec": 26.43,
+    "endSec": 26.75
+  },
+  {
+    "word": "Trilinga",
+    "startSec": 26.75,
+    "endSec": 27.39
+  },
+  {
+    "word": "Desham",
+    "startSec": 27.39,
+    "endSec": 27.86
+  },
+  {
+    "word": "se,",
+    "startSec": 27.86,
+    "endSec": 28.02
+  },
+  {
+    "word": "yaani",
+    "startSec": 28.02,
+    "endSec": 28.42
+  },
+  {
+    "word": "teen",
+    "startSec": 28.42,
+    "endSec": 28.74
+  },
+  {
+    "word": "Shivling",
+    "startSec": 28.74,
+    "endSec": 29.37
+  },
+  {
+    "word": "ki",
+    "startSec": 29.37,
+    "endSec": 29.53
+  },
+  {
+    "word": "bhoomi.",
+    "startSec": 29.53,
+    "endSec": 30
+  },
+  {
+    "word": "Aur",
+    "startSec": 30.22,
+    "endSec": 30.45
+  },
+  {
+    "word": "Maharashtra",
+    "startSec": 30.45,
+    "endSec": 31.32
+  },
+  {
+    "word": "bana",
+    "startSec": 31.32,
+    "endSec": 31.63
+  },
+  {
+    "word": "Maha",
+    "startSec": 31.63,
+    "endSec": 31.94
+  },
+  {
+    "word": "aur",
+    "startSec": 31.94,
+    "endSec": 32.18
+  },
+  {
+    "word": "Rashtra",
+    "startSec": 32.18,
+    "endSec": 32.73
+  },
+  {
+    "word": "se,",
+    "startSec": 32.73,
+    "endSec": 32.88
+  },
+  {
+    "word": "yaani",
+    "startSec": 32.88,
+    "endSec": 33.27
+  },
+  {
+    "word": "Great",
+    "startSec": 33.27,
+    "endSec": 33.67
+  },
+  {
+    "word": "Nation.",
+    "startSec": 33.67,
+    "endSec": 34.14
+  },
+  {
+    "word": "Ye",
+    "startSec": 34.36,
+    "endSec": 34.55
+  },
+  {
+    "word": "reel",
+    "startSec": 34.55,
+    "endSec": 34.94
+  },
+  {
+    "word": "doosre",
+    "startSec": 34.94,
+    "endSec": 35.51
+  },
+  {
+    "word": "state",
+    "startSec": 35.51,
+    "endSec": 35.99
+  },
+  {
+    "word": "wale",
+    "startSec": 35.99,
+    "endSec": 36.38
+  },
+  {
+    "word": "dost",
+    "startSec": 36.38,
+    "endSec": 36.76
+  },
+  {
+    "word": "ko",
+    "startSec": 36.76,
+    "endSec": 36.95
+  },
+  {
+    "word": "zaroor",
+    "startSec": 36.95,
+    "endSec": 37.53
+  },
+  {
+    "word": "bhejiye.",
+    "startSec": 37.53,
+    "endSec": 38.2
+  },
+  {
+    "word": "Ye",
+    "startSec": 38.42,
+    "endSec": 38.58
+  },
+  {
+    "word": "sirf",
+    "startSec": 38.58,
+    "endSec": 38.91
+  },
+  {
+    "word": "educational",
+    "startSec": 38.91,
+    "endSec": 39.8
+  },
+  {
+    "word": "aur",
+    "startSec": 39.8,
+    "endSec": 40.04
+  },
+  {
+    "word": "historical",
+    "startSec": 40.04,
+    "endSec": 40.86
+  },
+  {
+    "word": "jaankari",
+    "startSec": 40.86,
+    "endSec": 41.51
+  },
+  {
+    "word": "hai.",
+    "startSec": 41.51,
+    "endSec": 41.75
+  },
+  {
+    "word": "Aapke",
+    "startSec": 41.97,
+    "endSec": 42.32
+  },
+  {
+    "word": "state",
+    "startSec": 42.32,
+    "endSec": 42.67
+  },
+  {
+    "word": "ka",
+    "startSec": 42.67,
+    "endSec": 42.81
+  },
+  {
+    "word": "kya",
+    "startSec": 42.81,
+    "endSec": 43.03
+  },
+  {
+    "word": "matlab",
+    "startSec": 43.03,
+    "endSec": 43.45
+  },
+  {
+    "word": "hai?",
+    "startSec": 43.45,
+    "endSec": 43.66
+  },
+  {
+    "word": "Comment",
+    "startSec": 43.88,
+    "endSec": 44.39
+  },
+  {
+    "word": "kijiye.",
+    "startSec": 44.39,
+    "endSec": 44.83
+  },
+  {
+    "word": "Aise",
+    "startSec": 45.05,
+    "endSec": 45.37
+  },
+  {
+    "word": "smart",
+    "startSec": 45.37,
+    "endSec": 45.77
+  },
+  {
+    "word": "facts",
+    "startSec": 45.77,
+    "endSec": 46.18
+  },
+  {
+    "word": "ke",
+    "startSec": 46.18,
+    "endSec": 46.34
+  },
+  {
+    "word": "liye",
+    "startSec": 46.34,
+    "endSec": 46.66
+  },
+  {
+    "word": "follow",
+    "startSec": 46.66,
+    "endSec": 47.14
+  },
+  {
+    "word": "kijiye",
+    "startSec": 47.14,
+    "endSec": 47.63
+  },
+  {
+    "word": "techwith",
+    "startSec": 47.63,
+    "endSec": 48.27
+  },
+  {
+    "word": "genz!",
+    "startSec": 48.27,
+    "endSec": 48.59
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "genre": "Finance / Currency News Explainer",
+  "tone": "Urgent, Myth-Busting, Practical",
+  "emotionCurve": ["curiosity", "intrigue", "clarity", "global-proof", "relief-AHA", "caution", "action"],
+  "coreMessage": "RBI is trialing 100 crore each of ₹10 and ₹20 polymer notes from April 2027, but existing paper notes remain 100% valid.",
+  "openQuestion": "Kya April 2027 mein aapke purane 10 aur 20 ke note band ho jayenge?",
+  "ahaMoment": { "word": "bilkul", "time": 21.9, "frame": 657, "text": "aapke purane kagaz ke note bilkul band nahi honge." },
+  "entities": ["RBI", "Plastic Polymer Notes", "₹10 Note", "₹20 Note", "60 Countries", "Paper Notes"],
+  "numbers": ["2027", "10", "20", "100 crore", "3x", "60"],
+  "riskyContent": true,
+  "disclaimer": "Educational info only. Based on RBI & media reports.",
+  "fontPair": { "heading": "Outfit", "body": "Manrope" },
+  "palette": { "base": "#F7F5EE", "surface": "#FFFFFF", "ink": "#0F172A", "teal": "#0D9488", "coral": "#E11D48", "amber": "#D97706" }
+}

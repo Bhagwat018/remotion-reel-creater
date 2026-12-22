@@ -1,0 +1,462 @@
+[
+  {
+    "word": "Chhote",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "dukandaaron",
+    "startSec": 0.4,
+    "endSec": 0.8
+  },
+  {
+    "word": "aur",
+    "startSec": 0.8,
+    "endSec": 1
+  },
+  {
+    "word": "MSMEs",
+    "startSec": 1,
+    "endSec": 1.5
+  },
+  {
+    "word": "ko",
+    "startSec": 1.5,
+    "endSec": 1.7
+  },
+  {
+    "word": "loan",
+    "startSec": 1.7,
+    "endSec": 1.9
+  },
+  {
+    "word": "dene",
+    "startSec": 1.9,
+    "endSec": 2.1
+  },
+  {
+    "word": "wali",
+    "startSec": 2.1,
+    "endSec": 2.4
+  },
+  {
+    "word": "company",
+    "startSec": 2.4,
+    "endSec": 2.8
+  },
+  {
+    "word": "1,184",
+    "startSec": 2.8,
+    "endSec": 4.1
+  },
+  {
+    "word": "crore",
+    "startSec": 4.1,
+    "endSec": 4.4
+  },
+  {
+    "word": "rupaye",
+    "startSec": 4.4,
+    "endSec": 4.6
+  },
+  {
+    "word": "ka",
+    "startSec": 4.6,
+    "endSec": 4.8
+  },
+  {
+    "word": "IPO",
+    "startSec": 4.8,
+    "endSec": 5.1
+  },
+  {
+    "word": "laa",
+    "startSec": 5.1,
+    "endSec": 5.2
+  },
+  {
+    "word": "rahi",
+    "startSec": 5.2,
+    "endSec": 5.4
+  },
+  {
+    "word": "hai",
+    "startSec": 5.4,
+    "endSec": 5.52
+  },
+  {
+    "word": "—",
+    "startSec": 5.52,
+    "endSec": 5.6
+  },
+  {
+    "word": "par",
+    "startSec": 5.8,
+    "endSec": 6
+  },
+  {
+    "word": "kya",
+    "startSec": 6,
+    "endSec": 6.2
+  },
+  {
+    "word": "Veritas",
+    "startSec": 6.2,
+    "endSec": 6.6
+  },
+  {
+    "word": "Finance",
+    "startSec": 6.6,
+    "endSec": 7.1
+  },
+  {
+    "word": "mein",
+    "startSec": 7.1,
+    "endSec": 7.2
+  },
+  {
+    "word": "paisa",
+    "startSec": 7.2,
+    "endSec": 7.5
+  },
+  {
+    "word": "banana",
+    "startSec": 7.5,
+    "endSec": 7.9
+  },
+  {
+    "word": "aasaan",
+    "startSec": 7.9,
+    "endSec": 8.3
+  },
+  {
+    "word": "hoga?",
+    "startSec": 8.3,
+    "endSec": 8.6
+  },
+  {
+    "word": "Company",
+    "startSec": 8.6,
+    "endSec": 9
+  },
+  {
+    "word": "ka",
+    "startSec": 9,
+    "endSec": 9.1
+  },
+  {
+    "word": "price",
+    "startSec": 9.1,
+    "endSec": 9.3
+  },
+  {
+    "word": "band",
+    "startSec": 9.3,
+    "endSec": 9.6
+  },
+  {
+    "word": "333",
+    "startSec": 9.6,
+    "endSec": 10.1
+  },
+  {
+    "word": "se",
+    "startSec": 10.1,
+    "endSec": 10.2
+  },
+  {
+    "word": "351",
+    "startSec": 10.2,
+    "endSec": 11
+  },
+  {
+    "word": "rupaye",
+    "startSec": 11,
+    "endSec": 11.2
+  },
+  {
+    "word": "ke",
+    "startSec": 11.2,
+    "endSec": 11.3
+  },
+  {
+    "word": "beech",
+    "startSec": 11.3,
+    "endSec": 11.5
+  },
+  {
+    "word": "rakha",
+    "startSec": 11.5,
+    "endSec": 11.7
+  },
+  {
+    "word": "gaya",
+    "startSec": 11.7,
+    "endSec": 11.8
+  },
+  {
+    "word": "hai!",
+    "startSec": 11.8,
+    "endSec": 12
+  },
+  {
+    "word": "Tier-2",
+    "startSec": 12,
+    "endSec": 12.4
+  },
+  {
+    "word": "aur",
+    "startSec": 12.4,
+    "endSec": 12.6
+  },
+  {
+    "word": "Tier-3",
+    "startSec": 12.6,
+    "endSec": 13
+  },
+  {
+    "word": "cities",
+    "startSec": 13,
+    "endSec": 13.3
+  },
+  {
+    "word": "mein",
+    "startSec": 13.3,
+    "endSec": 13.4
+  },
+  {
+    "word": "credit",
+    "startSec": 13.4,
+    "endSec": 13.7
+  },
+  {
+    "word": "demand",
+    "startSec": 13.7,
+    "endSec": 14
+  },
+  {
+    "word": "badhne",
+    "startSec": 14,
+    "endSec": 14.3
+  },
+  {
+    "word": "se",
+    "startSec": 14.3,
+    "endSec": 14.6
+  },
+  {
+    "word": "aisi",
+    "startSec": 14.6,
+    "endSec": 15
+  },
+  {
+    "word": "NBFCs",
+    "startSec": 15,
+    "endSec": 15.5
+  },
+  {
+    "word": "ka",
+    "startSec": 15.5,
+    "endSec": 15.7
+  },
+  {
+    "word": "loan",
+    "startSec": 15.7,
+    "endSec": 15.9
+  },
+  {
+    "word": "book",
+    "startSec": 15.9,
+    "endSec": 16.1
+  },
+  {
+    "word": "tezi",
+    "startSec": 16.1,
+    "endSec": 16.6
+  },
+  {
+    "word": "se",
+    "startSec": 16.6,
+    "endSec": 16.7
+  },
+  {
+    "word": "badhta",
+    "startSec": 16.7,
+    "endSec": 17
+  },
+  {
+    "word": "hai,",
+    "startSec": 17,
+    "endSec": 17.2
+  },
+  {
+    "word": "par",
+    "startSec": 17.3,
+    "endSec": 17.5
+  },
+  {
+    "word": "asli",
+    "startSec": 17.5,
+    "endSec": 17.8
+  },
+  {
+    "word": "khel",
+    "startSec": 17.8,
+    "endSec": 18.2
+  },
+  {
+    "word": "asset",
+    "startSec": 18.3,
+    "endSec": 18.6
+  },
+  {
+    "word": "quality",
+    "startSec": 18.6,
+    "endSec": 19
+  },
+  {
+    "word": "aur",
+    "startSec": 19,
+    "endSec": 19.3
+  },
+  {
+    "word": "NPA",
+    "startSec": 19.3,
+    "endSec": 19.6
+  },
+  {
+    "word": "numbers",
+    "startSec": 19.6,
+    "endSec": 20
+  },
+  {
+    "word": "par",
+    "startSec": 20,
+    "endSec": 20.2
+  },
+  {
+    "word": "depend",
+    "startSec": 20.2,
+    "endSec": 20.7
+  },
+  {
+    "word": "karta",
+    "startSec": 20.7,
+    "endSec": 21
+  },
+  {
+    "word": "hai!",
+    "startSec": 21,
+    "endSec": 21.2
+  },
+  {
+    "word": "Isliye",
+    "startSec": 21.2,
+    "endSec": 21.6
+  },
+  {
+    "word": "sirf",
+    "startSec": 21.6,
+    "endSec": 21.9
+  },
+  {
+    "word": "hype",
+    "startSec": 21.9,
+    "endSec": 22.1
+  },
+  {
+    "word": "dekh",
+    "startSec": 22.1,
+    "endSec": 22.27
+  },
+  {
+    "word": "kar",
+    "startSec": 22.27,
+    "endSec": 22.4
+  },
+  {
+    "word": "nahi,",
+    "startSec": 22.4,
+    "endSec": 22.7
+  },
+  {
+    "word": "numbers",
+    "startSec": 22.8,
+    "endSec": 23.4
+  },
+  {
+    "word": "dekh",
+    "startSec": 23.4,
+    "endSec": 23.57
+  },
+  {
+    "word": "kar",
+    "startSec": 23.57,
+    "endSec": 23.7
+  },
+  {
+    "word": "apply",
+    "startSec": 23.7,
+    "endSec": 24
+  },
+  {
+    "word": "karna!",
+    "startSec": 24,
+    "endSec": 24.4
+  },
+  {
+    "word": "Apne",
+    "startSec": 24.6,
+    "endSec": 24.9
+  },
+  {
+    "word": "IPO",
+    "startSec": 24.9,
+    "endSec": 25.2
+  },
+  {
+    "word": "dost",
+    "startSec": 25.2,
+    "endSec": 25.4
+  },
+  {
+    "word": "ko",
+    "startSec": 25.4,
+    "endSec": 25.5
+  },
+  {
+    "word": "share",
+    "startSec": 25.5,
+    "endSec": 25.7
+  },
+  {
+    "word": "karo",
+    "startSec": 25.7,
+    "endSec": 25.9
+  },
+  {
+    "word": "aur",
+    "startSec": 25.9,
+    "endSec": 26.1
+  },
+  {
+    "word": "follow",
+    "startSec": 26.1,
+    "endSec": 26.4
+  },
+  {
+    "word": "karo",
+    "startSec": 26.4,
+    "endSec": 26.6
+  },
+  {
+    "word": "techwith",
+    "startSec": 26.6,
+    "endSec": 27
+  },
+  {
+    "word": "genz!",
+    "startSec": 27,
+    "endSec": 27.4
+  }
+]

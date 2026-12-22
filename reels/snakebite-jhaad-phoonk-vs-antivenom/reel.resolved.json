@@ -1,0 +1,929 @@
+{
+  "meta": {
+    "slug": "snakebite-jhaad-phoonk-vs-antivenom",
+    "topic": "Saanp Kaatne Par Jhaad Phoonk Kyun Kaam Nahi Karti? Krait & Antivenom Sach",
+    "title": "Saanp Kaatne Par Jhaad Phoonk Vs Antivenom: Asli Science",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1.25,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "SAANP:\nJHAAD\nPHOONK?",
+    "coverBadge": "58,000 DEATHS / YEAR",
+    "coverAlert": "KRAIT + DRY BITE MYTH",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 40.63,
+    "voiceFile": "reels/snakebite-jhaad-phoonk-vs-antivenom/voice.mp3",
+    "wordsFile": "reels/snakebite-jhaad-phoonk-vs-antivenom/words.json",
+    "voiceover": {
+      "text": "Jhaad phoonk se saanp kaatne par jaan bachti hai? Duniya ki aadhi snakebite maut India mein hoti hain. Har saal kareeb 58 hazaar log jaan gawaate hain. India mein 300 mein sirf 60 saanp zehreele hain. Zehreele saanp bhi kai baar dry bite karte hain. Bina zeher patient khud bachta, jhaad phoonk se nahi. Chhupa khatra krait raat mein bina dard kaatta hai. 2 se 6 ghante mein iska zeher saans rok deta. 40 percent log tantrik ke paas golden hour khote. Asli ilaj sirf antivenom hai jo hospital mein milta. Ye us dost ko bhejo jo jhaad phoonk maanta hai! Ye sirf health jaankari hai, emergency mein turant hospital jaayein. Jhaad phoonk ya antivenom? Comment karke follow kijiye techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-jhaad-phoonk",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Jhaad",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Jhaad Phoonk Se Jaan Bachti Hai?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SAANP KAATNE PAR",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Jhaad",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 2.68
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "JHAAD PHOONK",
+          "leftValue": "MYTH",
+          "leftColor": "red",
+          "rightLabel": "ANTIVENOM",
+          "rightValue": "CURE",
+          "rightColor": "green",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "saanp",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.82,
+          "endSec": 2.68
+        },
+        {
+          "type": "WarningSign",
+          "size": 165,
+          "text": "FACT CHECK",
+          "x": 240,
+          "y": 990,
+          "at": {
+            "word": "jaan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.7,
+          "endSec": 2.68
+        },
+        {
+          "type": "StickyTag",
+          "text": "SACCHAI KYA HAI?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 640,
+          "y": 990,
+          "size": 42,
+          "tilt": 1.4,
+          "at": {
+            "word": "bachti",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.95,
+          "endSec": 2.68
+        },
+        {
+          "type": "Stamp",
+          "text": "BLIND FAITH TRAP",
+          "color": "red",
+          "x": 540,
+          "y": 1165,
+          "size": 54,
+          "tilt": -3,
+          "at": {
+            "word": "hai?",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.32,
+          "endSec": 2.68
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.68
+    },
+    {
+      "id": "india-58000-deaths",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Duniya",
+        "nth": 1
+      },
+      "caption": {
+        "text": "India: Har Saal 58,000 Snakebite Maut",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GLOBAL SNAKEBITE REALITY",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 325,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Duniya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.73,
+          "endSec": 8.6
+        },
+        {
+          "type": "PieBar3D",
+          "data": [
+            {
+              "label": "INDIA",
+              "value": 50,
+              "color": "red"
+            },
+            {
+              "label": "BAKI DUNIYA",
+              "value": 50,
+              "color": "navy"
+            }
+          ],
+          "x": 540,
+          "y": 615,
+          "at": {
+            "word": "aadhi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.26,
+          "endSec": 8.6
+        },
+        {
+          "type": "BigNumber",
+          "value": 58000,
+          "label": "Deaths / Year in India (MDS)",
+          "color": "red",
+          "size": 145,
+          "x": 540,
+          "y": 985,
+          "at": {
+            "word": "58",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.66,
+          "endSec": 8.6
+        },
+        {
+          "type": "Stamp",
+          "text": "WHO & ICMR DATA",
+          "color": "navy",
+          "x": 540,
+          "y": 1175,
+          "size": 52,
+          "tilt": -3,
+          "at": {
+            "word": "gawaate",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.68,
+          "endSec": 8.6
+        }
+      ],
+      "startSec": 2.68,
+      "endSec": 8.6
+    },
+    {
+      "id": "300-vs-60-snakes",
+      "type": "refstyle",
+      "startWord": {
+        "word": "India",
+        "nth": 2
+      },
+      "caption": {
+        "text": "300 Mein Sirf 60 Saanp Zehreele",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SAARE SAANP ZEHREELE NAHI",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "India",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 8.65,
+          "endSec": 11.38
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "ZEHREELE SAANP (INDIA)",
+          "value": 60,
+          "max": 300,
+          "suffix": " / 300",
+          "sublabel": "~80% Non-Venomous Species",
+          "color": "orange",
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "300",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 9.24,
+          "endSec": 11.38
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 180,
+          "y": 1005,
+          "size": 88,
+          "at": {
+            "word": "sirf",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 9.7,
+          "endSec": 11.38
+        },
+        {
+          "type": "StickyTag",
+          "text": "SIRF 60 ZEHREELE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 635,
+          "y": 1005,
+          "size": 42,
+          "tilt": 1.2,
+          "at": {
+            "word": "sirf",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 9.7,
+          "endSec": 11.38
+        },
+        {
+          "type": "Stamp",
+          "text": "ONLY 20% VENOMOUS",
+          "color": "navy",
+          "x": 540,
+          "y": 1165,
+          "size": 52,
+          "tilt": -3,
+          "at": {
+            "word": "hain.",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.95,
+          "endSec": 11.38
+        }
+      ],
+      "startSec": 8.6,
+      "endSec": 11.38
+    },
+    {
+      "id": "dry-bite-myth",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Zehreele",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Dry Bite Mein Zeher Nahi Chhoota",
+        "tone": "orange",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DRY BITE KA MYTH",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 325,
+          "size": 44,
+          "tilt": -1.2,
+          "at": {
+            "word": "Zehreele",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.43,
+          "endSec": 17.61
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.56,
+          "y": 0.28,
+          "rowGap": 0.08,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Dry Bite = Zero Zeher",
+              "fill": "pgreen",
+              "color": "green"
+            },
+            {
+              "icon": "x",
+              "text": "Galat Credit = Jhaad Phoonk",
+              "fill": "ppink",
+              "color": "red"
+            }
+          ],
+          "at": {
+            "word": "dry",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.94,
+          "endSec": 17.61
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 965,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Mantra / Tantrik / Rassi",
+              "status": "USELESS"
+            },
+            {
+              "icon": "check",
+              "text": "Bina Zeher Khud Recovery",
+              "status": "REALITY"
+            }
+          ],
+          "at": {
+            "word": "patient",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.89,
+          "endSec": 17.61
+        },
+        {
+          "type": "Stamp",
+          "text": "ZERO CURE IN MANTRA",
+          "color": "red",
+          "x": 540,
+          "y": 1200,
+          "size": 48,
+          "tilt": -3,
+          "at": {
+            "word": "nahi.",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.14,
+          "endSec": 17.61
+        }
+      ],
+      "startSec": 11.38,
+      "endSec": 17.61
+    },
+    {
+      "id": "krait-silent-bite",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Chhupa",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Krait: Bina Dard Raat Ko Kaatta",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SILENT KILLER: COMMON KRAIT",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Chhupa",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.66,
+          "endSec": 23.82
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "KRAIT KA CHHUPA PATTERN",
+          "pods": [
+            {
+              "value": "NIGHT",
+              "label": "RAAT MEIN",
+              "sub": "Floor Bite",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "0 PAIN",
+              "label": "NO DARD",
+              "sub": "Tiny Mark",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "2-6 HR",
+              "label": "DELAYED",
+              "sub": "Saans Roke",
+              "color": "red",
+              "fill": "ppink"
+            }
+          ],
+          "x": 540,
+          "y": 635,
+          "at": {
+            "word": "krait",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 18.53,
+          "endSec": 23.82
+        },
+        {
+          "type": "WarningSign",
+          "size": 165,
+          "text": "NEUROTOXIC",
+          "x": 245,
+          "y": 1005,
+          "at": {
+            "word": "2",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.94,
+          "endSec": 23.82
+        },
+        {
+          "type": "StickyTag",
+          "text": "PET DARD + EYELID DROOP",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 645,
+          "y": 1005,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "2",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.94,
+          "endSec": 23.82
+        },
+        {
+          "type": "Stamp",
+          "text": "BREATHING PARALYSIS",
+          "color": "red",
+          "x": 540,
+          "y": 1180,
+          "size": 50,
+          "tilt": -3,
+          "at": {
+            "word": "deta.",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.36,
+          "endSec": 23.82
+        }
+      ],
+      "startSec": 17.61,
+      "endSec": 23.82
+    },
+    {
+      "id": "golden-hour-delay",
+      "type": "refstyle",
+      "startWord": {
+        "word": "40",
+        "nth": 1
+      },
+      "caption": {
+        "text": "40% Log Golden Hour Khote Hain",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SABSE BADI GALTI (ICMR)",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.3,
+          "at": {
+            "word": "40",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.87,
+          "endSec": 26.94
+        },
+        {
+          "type": "BigNumber",
+          "value": 40,
+          "suffix": "%",
+          "label": "Victims Pehle Tantrik Jaate",
+          "color": "red",
+          "size": 190,
+          "x": 540,
+          "y": 635,
+          "at": {
+            "word": "percent",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.02,
+          "endSec": 26.94
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "GOLDEN HOUR WINDOW",
+          "value": 60,
+          "max": 60,
+          "suffix": " MIN",
+          "sublabel": "Time Missed = Fatal Delay",
+          "color": "red",
+          "x": 540,
+          "y": 985,
+          "at": {
+            "word": "golden",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 25.68,
+          "endSec": 26.94
+        },
+        {
+          "type": "Stamp",
+          "text": "DON'T DELAY HOSPITAL",
+          "color": "red",
+          "x": 540,
+          "y": 1190,
+          "size": 48,
+          "tilt": -3,
+          "at": {
+            "word": "khote.",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 26.41,
+          "endSec": 26.94
+        }
+      ],
+      "startSec": 23.82,
+      "endSec": 26.94
+    },
+    {
+      "id": "antivenom-only-cure",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Asli",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Asli Ilaj Sirf Hospital Ka Antivenom",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ONLY PROVEN CURE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 340,
+          "size": 44,
+          "tilt": -1.2,
+          "at": {
+            "word": "Asli",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 26.99,
+          "endSec": 29.46
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "BIG 4 COVER",
+          "leftValue": "POLYVALENT",
+          "leftColor": "green",
+          "rightLabel": "WHERE",
+          "rightValue": "HOSPITAL",
+          "rightColor": "navy",
+          "multiplierLabel": "ASV",
+          "x": 540,
+          "y": 650,
+          "at": {
+            "word": "antivenom",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 27.63,
+          "endSec": 29.46
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 180,
+          "y": 990,
+          "size": 88,
+          "at": {
+            "word": "hospital",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.38,
+          "endSec": 29.46
+        },
+        {
+          "type": "StickyTag",
+          "text": "HELPLINE: 15400 (MoHFW)",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 635,
+          "y": 990,
+          "size": 36,
+          "tilt": 1.2,
+          "at": {
+            "word": "mein",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.81,
+          "endSec": 29.46
+        },
+        {
+          "type": "Stamp",
+          "text": "RUSH TO HOSPITAL",
+          "color": "green",
+          "x": 540,
+          "y": 1165,
+          "size": 50,
+          "tilt": -3,
+          "at": {
+            "word": "milta.",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.03,
+          "endSec": 29.46
+        }
+      ],
+      "startSec": 26.94,
+      "endSec": 29.46
+    },
+    {
+      "id": "send-to-friend",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Dost Ko Bhejo Jo Tantrik Maanta",
+        "tone": "orange",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE TO SAVE A LIFE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.51,
+          "endSec": 32.6
+        },
+        {
+          "type": "BigNumber",
+          "value": 60,
+          "suffix": " MIN",
+          "label": "Golden Hour = Hospital Jaayein",
+          "color": "green",
+          "size": 175,
+          "x": 540,
+          "y": 645,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.83,
+          "endSec": 32.6
+        },
+        {
+          "type": "StickyTag",
+          "text": "NO RASSI • NO CUT • NO TANTRIK",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 960,
+          "size": 38,
+          "tilt": 1.3,
+          "at": {
+            "word": "jhaad",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 30.85,
+          "endSec": 32.6
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND TO DOST NOW",
+          "color": "orange",
+          "x": 540,
+          "y": 1140,
+          "size": 52,
+          "tilt": -4,
+          "at": {
+            "word": "maanta",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 31.72,
+          "endSec": 32.6
+        }
+      ],
+      "startSec": 29.46,
+      "endSec": 32.6
+    },
+    {
+      "id": "cta-poll-disclaimer",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Jhaad Phoonk Ya Antivenom? Comment!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • CALL 108 / HOSPITAL",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 36,
+          "tilt": -1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.65,
+          "endSec": 40.63
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 590,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Jhaad Phoonk = Time Waste",
+              "status": "FATAL"
+            },
+            {
+              "icon": "check",
+              "text": "Hospital Antivenom (ASV)",
+              "status": "SAVES LIFE"
+            }
+          ],
+          "at": {
+            "word": "emergency",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.08,
+          "endSec": 40.63
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT: JHAAD PHOONK YA ANTIVENOM?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 905,
+          "size": 36,
+          "tilt": 1.2,
+          "at": {
+            "word": "antivenom?",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 37.29,
+          "endSec": 40.63
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1105,
+          "switchAt": 38.9,
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.83,
+          "endSec": 40.63
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 38.9,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.58,
+              "t": 0.45
+            }
+          ],
+          "at": {
+            "word": "follow",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.83,
+          "endSec": 40.63
+        }
+      ],
+      "startSec": 32.6,
+      "endSec": 40.63
+    }
+  ]
+}

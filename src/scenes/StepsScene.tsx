@@ -1,16 +1,30 @@
 import React from "react";
-import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { pageTurn } from "../lib/sfx";
 import { StepsSceneProps } from "../schema";
 import { SceneLayout } from "../components/SceneLayout";
 import { resolveFontFamily, useTheme } from "../theme/theme";
 import { entranceSpring } from "../lib/motion";
+import { TechLogo, findBrandInText } from "../components/TechLogo";
+import { ListingSplitScene } from "./mondayPlaybook/ListingSplitScene";
+import { SwitchFolioScene } from "./mutualFunds/SwitchFolioScene";
 
 export const StepsScene: React.FC<
-  StepsSceneProps & { steps?: string[]; durationInFrames: number }
-> = ({ leadIn, headline, items, steps, durationInFrames }) => {
+  StepsSceneProps & { steps?: string[]; durationInFrames: number; id?: string; slug?: string }
+> = ({ id, slug, leadIn, headline, items, steps, durationInFrames }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const theme = useTheme();
+
+  // Bespoke scene for Monday Listing 50-50 Rule
+  if (slug === "monday-ipo-listing-day-playbook" && (id === "s2-steps" || id === "s2-split")) {
+    return <ListingSplitScene durationInFrames={durationInFrames} />;
+  }
+
+  // Bespoke scene for 2-Click Switch Folio
+  if (slug === "direct-vs-regular-mutual-funds-truth" && (id === "s5-steps" || id === "s5-switch")) {
+    return <SwitchFolioScene durationInFrames={durationInFrames} />;
+  }
 
   const stepList = items && items.length > 0 ? items : steps || [];
 
@@ -36,14 +50,19 @@ export const StepsScene: React.FC<
           const opacity = interpolate(springVal, [0, 1], [0, 1]);
           const translateY = interpolate(springVal, [0, 1], [16, 0]);
           const stepFont = resolveFontFamily(stepText, theme.typography.ui);
+          const brand = findBrandInText(stepText);
 
           return (
-            <div
+            <React.Fragment key={idx}>
+              {frame === delay && idx > 0 && (
+                <Audio src={pageTurn} volume={0.65} />
+              )}
+              <div
               key={idx}
               style={{
                 display: "flex",
                 alignItems: "center",
-                gap: 24,
+                gap: 20,
                 backgroundColor: theme.colors.card,
                 borderRadius: theme.layout.cardRadius,
                 padding: "24px 32px",
@@ -71,6 +90,18 @@ export const StepsScene: React.FC<
               >
                 {String(idx + 1).padStart(2, "0")}
               </div>
+              {brand && (
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    flexShrink: 0,
+                  }}
+                >
+                  <TechLogo name={brand.key} size={32} />
+                </div>
+              )}
               <div
                 style={{
                   fontFamily: stepFont,
@@ -83,7 +114,8 @@ export const StepsScene: React.FC<
                 {stepText}
               </div>
             </div>
-          );
+          </React.Fragment>
+        );
         })}
       </div>
     </SceneLayout>
