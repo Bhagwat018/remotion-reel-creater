@@ -1,0 +1,602 @@
+[
+  {
+    "word": "Phone",
+    "startSec": 0.1,
+    "endSec": 0.4
+  },
+  {
+    "word": "chori",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "ho",
+    "startSec": 0.7,
+    "endSec": 0.8
+  },
+  {
+    "word": "aur",
+    "startSec": 0.8,
+    "endSec": 1
+  },
+  {
+    "word": "SIM",
+    "startSec": 1,
+    "endSec": 1.2
+  },
+  {
+    "word": "nikle",
+    "startSec": 1.2,
+    "endSec": 1.6
+  },
+  {
+    "word": "toh",
+    "startSec": 1.6,
+    "endSec": 1.8
+  },
+  {
+    "word": "kya",
+    "startSec": 1.8,
+    "endSec": 2
+  },
+  {
+    "word": "hoga?",
+    "startSec": 2,
+    "endSec": 2.3
+  },
+  {
+    "word": "Chor",
+    "startSec": 2.3,
+    "endSec": 2.6
+  },
+  {
+    "word": "ko",
+    "startSec": 2.6,
+    "endSec": 2.7
+  },
+  {
+    "word": "lagta",
+    "startSec": 2.7,
+    "endSec": 3
+  },
+  {
+    "word": "hai",
+    "startSec": 3,
+    "endSec": 3.1
+  },
+  {
+    "word": "ab",
+    "startSec": 3.05,
+    "endSec": 3.1
+  },
+  {
+    "word": "phone",
+    "startSec": 3.1,
+    "endSec": 3.4
+  },
+  {
+    "word": "kabhi",
+    "startSec": 3.4,
+    "endSec": 3.7
+  },
+  {
+    "word": "nahi",
+    "startSec": 3.7,
+    "endSec": 3.8
+  },
+  {
+    "word": "milega.",
+    "startSec": 3.8,
+    "endSec": 4.4
+  },
+  {
+    "word": "Har",
+    "startSec": 4.4,
+    "endSec": 4.7
+  },
+  {
+    "word": "phone",
+    "startSec": 4.7,
+    "endSec": 4.9
+  },
+  {
+    "word": "mein",
+    "startSec": 4.9,
+    "endSec": 5
+  },
+  {
+    "word": "apna",
+    "startSec": 5,
+    "endSec": 5.3
+  },
+  {
+    "word": "15",
+    "startSec": 5.3,
+    "endSec": 5.6
+  },
+  {
+    "word": "digit",
+    "startSec": 5.6,
+    "endSec": 5.9
+  },
+  {
+    "word": "IMEI",
+    "startSec": 5.9,
+    "endSec": 6.4
+  },
+  {
+    "word": "number",
+    "startSec": 6.4,
+    "endSec": 6.6
+  },
+  {
+    "word": "hota",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 6.8,
+    "endSec": 7.1
+  },
+  {
+    "word": "SIM",
+    "startSec": 7.1,
+    "endSec": 7.4
+  },
+  {
+    "word": "nikal",
+    "startSec": 7.4,
+    "endSec": 7.6
+  },
+  {
+    "word": "sakti",
+    "startSec": 7.6,
+    "endSec": 7.8
+  },
+  {
+    "word": "hai,",
+    "startSec": 7.8,
+    "endSec": 7.9
+  },
+  {
+    "word": "par",
+    "startSec": 7.9,
+    "endSec": 8.2
+  },
+  {
+    "word": "IMEI",
+    "startSec": 8.2,
+    "endSec": 8.7
+  },
+  {
+    "word": "kabhi",
+    "startSec": 8.7,
+    "endSec": 9.1
+  },
+  {
+    "word": "nahi",
+    "startSec": 9.1,
+    "endSec": 9.4
+  },
+  {
+    "word": "nikalta.",
+    "startSec": 9.4,
+    "endSec": 10.1
+  },
+  {
+    "word": "Police",
+    "startSec": 10.1,
+    "endSec": 10.5
+  },
+  {
+    "word": "report",
+    "startSec": 10.5,
+    "endSec": 10.7
+  },
+  {
+    "word": "karke",
+    "startSec": 10.7,
+    "endSec": 11
+  },
+  {
+    "word": "Sanchar",
+    "startSec": 11,
+    "endSec": 11.4
+  },
+  {
+    "word": "Saathi",
+    "startSec": 11.4,
+    "endSec": 11.7
+  },
+  {
+    "word": "par",
+    "startSec": 11.7,
+    "endSec": 11.8
+  },
+  {
+    "word": "phone",
+    "startSec": 11.8,
+    "endSec": 12.1
+  },
+  {
+    "word": "block",
+    "startSec": 12.1,
+    "endSec": 12.4
+  },
+  {
+    "word": "karein.",
+    "startSec": 12.4,
+    "endSec": 12.7
+  },
+  {
+    "word": "24",
+    "startSec": 12.7,
+    "endSec": 13.3
+  },
+  {
+    "word": "ghante",
+    "startSec": 13.3,
+    "endSec": 13.6
+  },
+  {
+    "word": "mein",
+    "startSec": 13.6,
+    "endSec": 13.8
+  },
+  {
+    "word": "phone",
+    "startSec": 13.8,
+    "endSec": 14
+  },
+  {
+    "word": "har",
+    "startSec": 14,
+    "endSec": 14.4
+  },
+  {
+    "word": "network",
+    "startSec": 14.4,
+    "endSec": 14.8
+  },
+  {
+    "word": "par",
+    "startSec": 14.8,
+    "endSec": 15
+  },
+  {
+    "word": "blacklist",
+    "startSec": 15,
+    "endSec": 15.6
+  },
+  {
+    "word": "hota",
+    "startSec": 15.6,
+    "endSec": 15.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 15.8,
+    "endSec": 16
+  },
+  {
+    "word": "Nayi",
+    "startSec": 16,
+    "endSec": 16.4
+  },
+  {
+    "word": "SIM",
+    "startSec": 16.4,
+    "endSec": 16.5
+  },
+  {
+    "word": "lagte",
+    "startSec": 16.5,
+    "endSec": 16.8
+  },
+  {
+    "word": "hi",
+    "startSec": 16.8,
+    "endSec": 16.8
+  },
+  {
+    "word": "police",
+    "startSec": 16.8,
+    "endSec": 17.2
+  },
+  {
+    "word": "aur",
+    "startSec": 17.2,
+    "endSec": 17.3
+  },
+  {
+    "word": "aapko",
+    "startSec": 17.3,
+    "endSec": 17.5
+  },
+  {
+    "word": "alert",
+    "startSec": 17.5,
+    "endSec": 17.7
+  },
+  {
+    "word": "milta",
+    "startSec": 17.7,
+    "endSec": 18
+  },
+  {
+    "word": "hai.",
+    "startSec": 18,
+    "endSec": 18.3
+  },
+  {
+    "word": "Ab",
+    "startSec": 18.3,
+    "endSec": 18.6
+  },
+  {
+    "word": "tak",
+    "startSec": 18.6,
+    "endSec": 18.8
+  },
+  {
+    "word": "14",
+    "startSec": 18.8,
+    "endSec": 19.4
+  },
+  {
+    "word": "lakh",
+    "startSec": 19.4,
+    "endSec": 19.8
+  },
+  {
+    "word": "se",
+    "startSec": 19.8,
+    "endSec": 19.9
+  },
+  {
+    "word": "zyada",
+    "startSec": 19.9,
+    "endSec": 20.3
+  },
+  {
+    "word": "phones",
+    "startSec": 20.3,
+    "endSec": 20.7
+  },
+  {
+    "word": "wapas",
+    "startSec": 20.7,
+    "endSec": 21.1
+  },
+  {
+    "word": "mile",
+    "startSec": 21.1,
+    "endSec": 21.3
+  },
+  {
+    "word": "hain.",
+    "startSec": 21.3,
+    "endSec": 21.5
+  },
+  {
+    "word": "Abhi",
+    "startSec": 21.5,
+    "endSec": 21.8
+  },
+  {
+    "word": "star",
+    "startSec": 21.8,
+    "endSec": 22.3
+  },
+  {
+    "word": "hash",
+    "startSec": 22.3,
+    "endSec": 22.6
+  },
+  {
+    "word": "zero",
+    "startSec": 22.6,
+    "endSec": 22.85
+  },
+  {
+    "word": "six",
+    "startSec": 22.85,
+    "endSec": 23.1
+  },
+  {
+    "word": "hash",
+    "startSec": 23.1,
+    "endSec": 23.4
+  },
+  {
+    "word": "dial",
+    "startSec": 23.4,
+    "endSec": 23.6
+  },
+  {
+    "word": "karke",
+    "startSec": 23.6,
+    "endSec": 23.9
+  },
+  {
+    "word": "IMEI",
+    "startSec": 23.9,
+    "endSec": 24.3
+  },
+  {
+    "word": "likhein.",
+    "startSec": 24.3,
+    "endSec": 24.6
+  },
+  {
+    "word": "Ye",
+    "startSec": 24.9,
+    "endSec": 25
+  },
+  {
+    "word": "sirf",
+    "startSec": 25,
+    "endSec": 25.3
+  },
+  {
+    "word": "jankari",
+    "startSec": 25.3,
+    "endSec": 25.8
+  },
+  {
+    "word": "hai,",
+    "startSec": 25.8,
+    "endSec": 25.9
+  },
+  {
+    "word": "koi",
+    "startSec": 25.9,
+    "endSec": 26
+  },
+  {
+    "word": "kanooni",
+    "startSec": 26,
+    "endSec": 26.4
+  },
+  {
+    "word": "salah",
+    "startSec": 26.4,
+    "endSec": 26.6
+  },
+  {
+    "word": "nahi.",
+    "startSec": 26.6,
+    "endSec": 26.9
+  },
+  {
+    "word": "Ye",
+    "startSec": 26.9,
+    "endSec": 27.1
+  },
+  {
+    "word": "reel",
+    "startSec": 27.1,
+    "endSec": 27.4
+  },
+  {
+    "word": "ghar",
+    "startSec": 27.4,
+    "endSec": 27.6
+  },
+  {
+    "word": "walon",
+    "startSec": 27.6,
+    "endSec": 27.8
+  },
+  {
+    "word": "aur",
+    "startSec": 27.8,
+    "endSec": 27.9
+  },
+  {
+    "word": "doston",
+    "startSec": 27.9,
+    "endSec": 28.2
+  },
+  {
+    "word": "ko",
+    "startSec": 28.2,
+    "endSec": 28.4
+  },
+  {
+    "word": "zaroor",
+    "startSec": 28.4,
+    "endSec": 28.6
+  },
+  {
+    "word": "bhejein.",
+    "startSec": 28.6,
+    "endSec": 28.9
+  },
+  {
+    "word": "Kya",
+    "startSec": 29.3,
+    "endSec": 29.4
+  },
+  {
+    "word": "aapka",
+    "startSec": 29.4,
+    "endSec": 29.6
+  },
+  {
+    "word": "phone",
+    "startSec": 29.6,
+    "endSec": 29.8
+  },
+  {
+    "word": "kabhi",
+    "startSec": 29.8,
+    "endSec": 30
+  },
+  {
+    "word": "chori",
+    "startSec": 30,
+    "endSec": 30.2
+  },
+  {
+    "word": "hua",
+    "startSec": 30.2,
+    "endSec": 30.4
+  },
+  {
+    "word": "hai?",
+    "startSec": 30.4,
+    "endSec": 30.6
+  },
+  {
+    "word": "Aisi",
+    "startSec": 30.6,
+    "endSec": 30.9
+  },
+  {
+    "word": "hi",
+    "startSec": 30.9,
+    "endSec": 31
+  },
+  {
+    "word": "tech",
+    "startSec": 31,
+    "endSec": 31.2
+  },
+  {
+    "word": "safety",
+    "startSec": 31.2,
+    "endSec": 31.5
+  },
+  {
+    "word": "ke",
+    "startSec": 31.5,
+    "endSec": 31.6
+  },
+  {
+    "word": "liye",
+    "startSec": 31.6,
+    "endSec": 31.8
+  },
+  {
+    "word": "follow",
+    "startSec": 31.8,
+    "endSec": 32.2
+  },
+  {
+    "word": "karein",
+    "startSec": 32.2,
+    "endSec": 32.4
+  },
+  {
+    "word": "techwith",
+    "startSec": 32.4,
+    "endSec": 33.2
+  },
+  {
+    "word": "genz!",
+    "startSec": 33.2,
+    "endSec": 33.6
+  }
+]

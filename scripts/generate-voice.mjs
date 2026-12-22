@@ -98,7 +98,7 @@ const requestedVoice = (
       : "hi-IN-MadhurNeural")
 ).trim();
 
-const speedMultiplier = parseFloat(reelData.meta?.voiceSpeed || 1.10);
+const speedMultiplier = parseFloat(reelData.meta?.voiceSpeed || 0.95);
 const rateWpm = Math.round(180 * speedMultiplier);
 const openaiVoices = ["alloy", "echo", "fable", "onyx", "nova", "shimmer"];
 const isOpenAIVoice = openaiVoices.includes(requestedVoice.toLowerCase());
@@ -167,6 +167,8 @@ function extractGeminiText(data) {
 }
 
 async function callGeminiInteractions(payload) {
+  const timeoutMs =
+    payload?.model?.includes("tts") || payload?.model?.includes("transcribe") ? 90000 : 25000;
   const res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
     method: "POST",
     headers: {
@@ -174,6 +176,7 @@ async function callGeminiInteractions(payload) {
       "Content-Type": "application/json",
     },
     body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(timeoutMs),
   });
   const json = await res.json();
   if (!res.ok) {
@@ -202,21 +205,33 @@ async function callGeminiWithModelFallback(payloadWithoutModel, models = GEMINI_
 }
 
 async function synthesizeGeminiTts(beats, voiceId, outWav) {
-  const data = await callGeminiInteractions({
-    model: "gemini-3.8-flash-tts",
-    input: [
-      {
-        type: "user_input",
-        content: beats.map((b) => ({
-          type: "text",
-          text: b.text,
-          annotations: [{ type: "speech_metadata", style: b.style }],
-        })),
-      },
-    ],
-    response_format: { type: "audio", mime_type: "audio/wav", sample_rate: 24000 },
-    generation_config: { speech_config: [{ voice: voiceId }] },
-  });
+  let data = null;
+  let lastErr = null;
+  for (const model of ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]) {
+    try {
+      data = await callGeminiInteractions({
+        model,
+        input: [
+          {
+            type: "user_input",
+            content: beats.map((b) => ({
+              type: "text",
+              text: b.text,
+              annotations: [{ type: "speech_metadata", style: b.style }],
+            })),
+          },
+        ],
+        response_format: { type: "audio", mime_type: "audio/wav", sample_rate: 24000 },
+        generation_config: { speech_config: [{ voice: voiceId }] },
+      });
+      break;
+    } catch (err) {
+      lastErr = err;
+      if (!/HTTP (429|500|502|503|504)|aborted due to timeout/i.test(err.message)) throw err;
+      console.warn(`  ⚠️ ${model} unavailable (${err.message.slice(0, 120)}), trying fallback TTS model...`);
+    }
+  }
+  if (!data) throw lastErr || new Error("Gemini TTS synthesis failed");
   const b64 = extractGeminiAudioB64(data);
   if (!b64) throw new Error("Gemini TTS response missing audio payload");
   fs.writeFileSync(outWav, Buffer.from(b64, "base64"));

@@ -1,0 +1,637 @@
+[
+  {
+    "word": "Sona",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "aur",
+    "startSec": 0.4,
+    "endSec": 0.6
+  },
+  {
+    "word": "chandi",
+    "startSec": 0.6,
+    "endSec": 0.9
+  },
+  {
+    "word": "roz",
+    "startSec": 0.9,
+    "endSec": 1.3
+  },
+  {
+    "word": "kyon",
+    "startSec": 1.3,
+    "endSec": 1.7
+  },
+  {
+    "word": "gir",
+    "startSec": 1.7,
+    "endSec": 1.8
+  },
+  {
+    "word": "rahe",
+    "startSec": 1.8,
+    "endSec": 2
+  },
+  {
+    "word": "hain?",
+    "startSec": 2,
+    "endSec": 2.1
+  },
+  {
+    "word": "14",
+    "startSec": 2.6,
+    "endSec": 3
+  },
+  {
+    "word": "December",
+    "startSec": 3,
+    "endSec": 3.4
+  },
+  {
+    "word": "ko",
+    "startSec": 3.4,
+    "endSec": 3.5
+  },
+  {
+    "word": "24",
+    "startSec": 3.5,
+    "endSec": 4
+  },
+  {
+    "word": "carat",
+    "startSec": 4,
+    "endSec": 4.3
+  },
+  {
+    "word": "gold",
+    "startSec": 4.3,
+    "endSec": 4.7
+  },
+  {
+    "word": "kareeb",
+    "startSec": 4.7,
+    "endSec": 5
+  },
+  {
+    "word": "1",
+    "startSec": 5,
+    "endSec": 5.16
+  },
+  {
+    "word": "lakh",
+    "startSec": 5.16,
+    "endSec": 5.47
+  },
+  {
+    "word": "26",
+    "startSec": 5.47,
+    "endSec": 5.63
+  },
+  {
+    "word": "hazaar",
+    "startSec": 5.63,
+    "endSec": 6.1
+  },
+  {
+    "word": "hai!",
+    "startSec": 6.1,
+    "endSec": 6.4
+  },
+  {
+    "word": "Par",
+    "startSec": 6.6,
+    "endSec": 6.8
+  },
+  {
+    "word": "22",
+    "startSec": 6.8,
+    "endSec": 7.2
+  },
+  {
+    "word": "carat",
+    "startSec": 7.2,
+    "endSec": 7.4
+  },
+  {
+    "word": "gold",
+    "startSec": 7.4,
+    "endSec": 7.7
+  },
+  {
+    "word": "1",
+    "startSec": 7.7,
+    "endSec": 7.81
+  },
+  {
+    "word": "lakh",
+    "startSec": 7.81,
+    "endSec": 8.04
+  },
+  {
+    "word": "15",
+    "startSec": 8.04,
+    "endSec": 8.16
+  },
+  {
+    "word": "hazaar",
+    "startSec": 8.16,
+    "endSec": 8.5
+  },
+  {
+    "word": "ke",
+    "startSec": 8.5,
+    "endSec": 8.6
+  },
+  {
+    "word": "paas",
+    "startSec": 8.6,
+    "endSec": 8.8
+  },
+  {
+    "word": "hai!",
+    "startSec": 8.8,
+    "endSec": 9
+  },
+  {
+    "word": "Chandi",
+    "startSec": 9.1,
+    "endSec": 9.6
+  },
+  {
+    "word": "bhi",
+    "startSec": 9.6,
+    "endSec": 9.8
+  },
+  {
+    "word": "girkar",
+    "startSec": 9.8,
+    "endSec": 10.2
+  },
+  {
+    "word": "1",
+    "startSec": 10.2,
+    "endSec": 10.36
+  },
+  {
+    "word": "lakh",
+    "startSec": 10.36,
+    "endSec": 10.67
+  },
+  {
+    "word": "50",
+    "startSec": 10.67,
+    "endSec": 10.83
+  },
+  {
+    "word": "hazaar",
+    "startSec": 10.83,
+    "endSec": 11.3
+  },
+  {
+    "word": "kilo",
+    "startSec": 11.3,
+    "endSec": 11.6
+  },
+  {
+    "word": "aa",
+    "startSec": 11.6,
+    "endSec": 11.65
+  },
+  {
+    "word": "gayi.",
+    "startSec": 11.6,
+    "endSec": 11.8
+  },
+  {
+    "word": "Wajah",
+    "startSec": 11.9,
+    "endSec": 12.4
+  },
+  {
+    "word": "hai",
+    "startSec": 12.4,
+    "endSec": 12.7
+  },
+  {
+    "word": "US",
+    "startSec": 12.7,
+    "endSec": 13.2
+  },
+  {
+    "word": "Fed",
+    "startSec": 13.2,
+    "endSec": 13.4
+  },
+  {
+    "word": "ka",
+    "startSec": 13.4,
+    "endSec": 13.7
+  },
+  {
+    "word": "25",
+    "startSec": 13.7,
+    "endSec": 14.6
+  },
+  {
+    "word": "basis",
+    "startSec": 14.6,
+    "endSec": 14.9
+  },
+  {
+    "word": "point",
+    "startSec": 14.9,
+    "endSec": 15.2
+  },
+  {
+    "word": "rate",
+    "startSec": 15.2,
+    "endSec": 15.4
+  },
+  {
+    "word": "hike!",
+    "startSec": 15.4,
+    "endSec": 15.7
+  },
+  {
+    "word": "Strong",
+    "startSec": 16.2,
+    "endSec": 16.6
+  },
+  {
+    "word": "dollar",
+    "startSec": 16.6,
+    "endSec": 16.9
+  },
+  {
+    "word": "se",
+    "startSec": 16.9,
+    "endSec": 17
+  },
+  {
+    "word": "bina",
+    "startSec": 17,
+    "endSec": 17.3
+  },
+  {
+    "word": "byaaj",
+    "startSec": 17.3,
+    "endSec": 17.6
+  },
+  {
+    "word": "wale",
+    "startSec": 17.6,
+    "endSec": 17.8
+  },
+  {
+    "word": "gold",
+    "startSec": 17.8,
+    "endSec": 18
+  },
+  {
+    "word": "par",
+    "startSec": 18,
+    "endSec": 18.1
+  },
+  {
+    "word": "dabav",
+    "startSec": 18.1,
+    "endSec": 18.6
+  },
+  {
+    "word": "badha.",
+    "startSec": 18.6,
+    "endSec": 19
+  },
+  {
+    "word": "Showroom",
+    "startSec": 19.1,
+    "endSec": 19.6
+  },
+  {
+    "word": "bill",
+    "startSec": 19.6,
+    "endSec": 19.8
+  },
+  {
+    "word": "mein",
+    "startSec": 19.8,
+    "endSec": 19.9
+  },
+  {
+    "word": "upar",
+    "startSec": 19.9,
+    "endSec": 20.2
+  },
+  {
+    "word": "se",
+    "startSec": 20.2,
+    "endSec": 20.4
+  },
+  {
+    "word": "15",
+    "startSec": 20.4,
+    "endSec": 20.53
+  },
+  {
+    "word": "percent",
+    "startSec": 20.53,
+    "endSec": 21
+  },
+  {
+    "word": "tak",
+    "startSec": 21,
+    "endSec": 21.2
+  },
+  {
+    "word": "making",
+    "startSec": 21.2,
+    "endSec": 21.4
+  },
+  {
+    "word": "lagti",
+    "startSec": 21.4,
+    "endSec": 21.7
+  },
+  {
+    "word": "hai!",
+    "startSec": 21.7,
+    "endSec": 22
+  },
+  {
+    "word": "Saath",
+    "startSec": 22.1,
+    "endSec": 22.3
+  },
+  {
+    "word": "hi",
+    "startSec": 22.3,
+    "endSec": 22.4
+  },
+  {
+    "word": "poore",
+    "startSec": 22.4,
+    "endSec": 22.8
+  },
+  {
+    "word": "bill",
+    "startSec": 22.8,
+    "endSec": 23
+  },
+  {
+    "word": "par",
+    "startSec": 23,
+    "endSec": 23.3
+  },
+  {
+    "word": "3",
+    "startSec": 23.3,
+    "endSec": 23.46
+  },
+  {
+    "word": "percent",
+    "startSec": 23.46,
+    "endSec": 24
+  },
+  {
+    "word": "GST",
+    "startSec": 24,
+    "endSec": 24.4
+  },
+  {
+    "word": "bhi",
+    "startSec": 24.4,
+    "endSec": 24.5
+  },
+  {
+    "word": "judta",
+    "startSec": 24.5,
+    "endSec": 24.8
+  },
+  {
+    "word": "hai!",
+    "startSec": 24.8,
+    "endSec": 24.9
+  },
+  {
+    "word": "Isliye",
+    "startSec": 24.9,
+    "endSec": 25.3
+  },
+  {
+    "word": "lene",
+    "startSec": 25.3,
+    "endSec": 25.7
+  },
+  {
+    "word": "se",
+    "startSec": 25.7,
+    "endSec": 25.8
+  },
+  {
+    "word": "pehle",
+    "startSec": 25.8,
+    "endSec": 26.2
+  },
+  {
+    "word": "HUID",
+    "startSec": 26.2,
+    "endSec": 26.8
+  },
+  {
+    "word": "hallmark",
+    "startSec": 26.8,
+    "endSec": 27.3
+  },
+  {
+    "word": "zaroor",
+    "startSec": 27.3,
+    "endSec": 27.8
+  },
+  {
+    "word": "check",
+    "startSec": 27.8,
+    "endSec": 28
+  },
+  {
+    "word": "karein.",
+    "startSec": 28,
+    "endSec": 28.3
+  },
+  {
+    "word": "Ye",
+    "startSec": 28.4,
+    "endSec": 28.7
+  },
+  {
+    "word": "sirf",
+    "startSec": 28.7,
+    "endSec": 28.9
+  },
+  {
+    "word": "jankari",
+    "startSec": 28.9,
+    "endSec": 29.5
+  },
+  {
+    "word": "hai,",
+    "startSec": 29.5,
+    "endSec": 29.6
+  },
+  {
+    "word": "koi",
+    "startSec": 29.6,
+    "endSec": 29.8
+  },
+  {
+    "word": "kharidne",
+    "startSec": 29.8,
+    "endSec": 30.2
+  },
+  {
+    "word": "ki",
+    "startSec": 30.2,
+    "endSec": 30.3
+  },
+  {
+    "word": "salah",
+    "startSec": 30.3,
+    "endSec": 30.6
+  },
+  {
+    "word": "nahi.",
+    "startSec": 30.6,
+    "endSec": 31
+  },
+  {
+    "word": "Ye",
+    "startSec": 31,
+    "endSec": 31.3
+  },
+  {
+    "word": "us",
+    "startSec": 31.3,
+    "endSec": 31.5
+  },
+  {
+    "word": "dost",
+    "startSec": 31.5,
+    "endSec": 31.8
+  },
+  {
+    "word": "ko",
+    "startSec": 31.8,
+    "endSec": 31.9
+  },
+  {
+    "word": "bhejein",
+    "startSec": 31.9,
+    "endSec": 32.2
+  },
+  {
+    "word": "jo",
+    "startSec": 32.2,
+    "endSec": 32.3
+  },
+  {
+    "word": "sona",
+    "startSec": 32.3,
+    "endSec": 32.7
+  },
+  {
+    "word": "lene",
+    "startSec": 32.7,
+    "endSec": 32.8
+  },
+  {
+    "word": "wala",
+    "startSec": 32.8,
+    "endSec": 33.1
+  },
+  {
+    "word": "hai!",
+    "startSec": 33.1,
+    "endSec": 33.3
+  },
+  {
+    "word": "Aapke",
+    "startSec": 33.3,
+    "endSec": 33.7
+  },
+  {
+    "word": "shehar",
+    "startSec": 33.7,
+    "endSec": 33.9
+  },
+  {
+    "word": "mein",
+    "startSec": 33.9,
+    "endSec": 34
+  },
+  {
+    "word": "gold",
+    "startSec": 34,
+    "endSec": 34.2
+  },
+  {
+    "word": "rate",
+    "startSec": 34.2,
+    "endSec": 34.4
+  },
+  {
+    "word": "kya",
+    "startSec": 34.4,
+    "endSec": 34.5
+  },
+  {
+    "word": "hai?",
+    "startSec": 34.5,
+    "endSec": 34.7
+  },
+  {
+    "word": "Sona",
+    "startSec": 34.7,
+    "endSec": 35.1
+  },
+  {
+    "word": "chandi",
+    "startSec": 35.1,
+    "endSec": 35.4
+  },
+  {
+    "word": "ka",
+    "startSec": 35.4,
+    "endSec": 35.5
+  },
+  {
+    "word": "sach",
+    "startSec": 35.5,
+    "endSec": 35.7
+  },
+  {
+    "word": "janne",
+    "startSec": 35.7,
+    "endSec": 36
+  },
+  {
+    "word": "follow",
+    "startSec": 36,
+    "endSec": 36.4
+  },
+  {
+    "word": "karein",
+    "startSec": 36.4,
+    "endSec": 36.7
+  },
+  {
+    "word": "techwith",
+    "startSec": 36.7,
+    "endSec": 37.1
+  },
+  {
+    "word": "genz!",
+    "startSec": 37.1,
+    "endSec": 37.5
+  }
+]

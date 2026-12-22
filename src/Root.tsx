@@ -19,6 +19,14 @@ import { RbiPolymerNotesReel } from "./custom/rbi-polymer-notes/RbiPolymerNotesR
 import { EightMainboardIposReel } from "./custom/8-mainboard-ipos-dec/EightMainboardIposReel";
 import { MehtaHitechIpoReel } from "./custom/mehta-hitech-ipo/MehtaHitechIpoReel";
 import { ThreeIpoClosingReel } from "./custom/3-ipo-closing-8-dec/ThreeIpoClosingReel";
+import { PreMarketChecklist915Reel } from "./custom/pre-market-checklist-915/PreMarketChecklist915Reel";
+import { ThreeBigIposReel } from "./custom/three-big-ipos-dec-2026/ThreeBigIposReel";
+import { FedGoldDecisionReel } from "./custom/fed-gold-decision-2026/FedGoldDecisionReel";
+import { Dec7IpoRealityReel } from "./custom/dec-7-ipo-reality/Dec7IpoRealityReel";
+import { RbiScamRefund2027Reel } from "./custom/rbi-scam-refund-2027/RbiScamRefund2027Reel";
+import { FibeIpoReel } from "./custom/fibe-ipo/FibeIpoReel";
+import { RbiPlasticNotes2027Reel } from "./custom/rbi-plastic-notes-2027/RbiPlasticNotes2027Reel";
+import { SwpVsSipSalaryReel } from "./custom/swp-vs-sip-salary/SwpVsSipSalaryReel";
 import { theme } from "./theme/theme";
 import { computeReelDurationInFrames, resolveSceneTimings } from "./lib/timing";
 
@@ -240,6 +248,70 @@ export const RemotionRoot: React.FC = () => {
         id="ThreeIpoClosing"
         component={ThreeIpoClosingReel}
         durationInFrames={1662}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PreMarketChecklist915"
+        component={PreMarketChecklist915Reel}
+        durationInFrames={1316}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ThreeBigIposDec2026"
+        component={ThreeBigIposReel}
+        durationInFrames={1338}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FedGoldDecision2026"
+        component={FedGoldDecisionReel}
+        durationInFrames={1239}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Dec7IpoRealityReel"
+        component={Dec7IpoRealityReel}
+        durationInFrames={1327}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RbiScamRefund2027"
+        component={RbiScamRefund2027Reel}
+        durationInFrames={1290}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FibeIpoReel"
+        component={FibeIpoReel}
+        durationInFrames={1365}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RbiPlasticNotes2027"
+        component={RbiPlasticNotes2027Reel}
+        durationInFrames={1233}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SwpVsSipSalaryReel"
+        component={SwpVsSipSalaryReel}
+        durationInFrames={1466}
         fps={30}
         width={1080}
         height={1920}

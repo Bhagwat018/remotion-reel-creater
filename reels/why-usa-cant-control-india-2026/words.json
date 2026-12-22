@@ -1,0 +1,592 @@
+[
+  {
+    "word": "America",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "sabko",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "dabata",
+    "startSec": 0.7,
+    "endSec": 1
+  },
+  {
+    "word": "hai,",
+    "startSec": 1,
+    "endSec": 1.2
+  },
+  {
+    "word": "par",
+    "startSec": 1.2,
+    "endSec": 1.4
+  },
+  {
+    "word": "India",
+    "startSec": 1.4,
+    "endSec": 1.8
+  },
+  {
+    "word": "par",
+    "startSec": 1.8,
+    "endSec": 2
+  },
+  {
+    "word": "kyun",
+    "startSec": 2,
+    "endSec": 2.2
+  },
+  {
+    "word": "atka?",
+    "startSec": 2.2,
+    "endSec": 2.6
+  },
+  {
+    "word": "Pichhle",
+    "startSec": 2.7,
+    "endSec": 3
+  },
+  {
+    "word": "saal",
+    "startSec": 3,
+    "endSec": 3.2
+  },
+  {
+    "word": "US",
+    "startSec": 3.2,
+    "endSec": 3.5
+  },
+  {
+    "word": "ne",
+    "startSec": 3.5,
+    "endSec": 3.7
+  },
+  {
+    "word": "India",
+    "startSec": 3.7,
+    "endSec": 4
+  },
+  {
+    "word": "par",
+    "startSec": 4,
+    "endSec": 4.2
+  },
+  {
+    "word": "50",
+    "startSec": 4.2,
+    "endSec": 4.38
+  },
+  {
+    "word": "percent",
+    "startSec": 4.38,
+    "endSec": 5
+  },
+  {
+    "word": "tariff",
+    "startSec": 5,
+    "endSec": 5.3
+  },
+  {
+    "word": "lagaya.",
+    "startSec": 5.3,
+    "endSec": 5.7
+  },
+  {
+    "word": "Wajah",
+    "startSec": 5.8,
+    "endSec": 6.1
+  },
+  {
+    "word": "thi",
+    "startSec": 6.1,
+    "endSec": 6.4
+  },
+  {
+    "word": "Russia",
+    "startSec": 6.4,
+    "endSec": 6.8
+  },
+  {
+    "word": "se",
+    "startSec": 6.8,
+    "endSec": 7
+  },
+  {
+    "word": "sasta",
+    "startSec": 7,
+    "endSec": 7.4
+  },
+  {
+    "word": "crude",
+    "startSec": 7.4,
+    "endSec": 7.6
+  },
+  {
+    "word": "oil",
+    "startSec": 7.6,
+    "endSec": 7.7
+  },
+  {
+    "word": "kharidna.",
+    "startSec": 7.7,
+    "endSec": 8.1
+  },
+  {
+    "word": "Phir",
+    "startSec": 8.5,
+    "endSec": 8.7
+  },
+  {
+    "word": "bhi",
+    "startSec": 8.7,
+    "endSec": 8.8
+  },
+  {
+    "word": "India",
+    "startSec": 8.8,
+    "endSec": 9
+  },
+  {
+    "word": "ne",
+    "startSec": 9,
+    "endSec": 9.1
+  },
+  {
+    "word": "50",
+    "startSec": 9.1,
+    "endSec": 9.32
+  },
+  {
+    "word": "percent",
+    "startSec": 9.32,
+    "endSec": 10.1
+  },
+  {
+    "word": "oil",
+    "startSec": 10.1,
+    "endSec": 10.3
+  },
+  {
+    "word": "Russia",
+    "startSec": 10.3,
+    "endSec": 10.6
+  },
+  {
+    "word": "se",
+    "startSec": 10.6,
+    "endSec": 10.7
+  },
+  {
+    "word": "liya.",
+    "startSec": 10.7,
+    "endSec": 11
+  },
+  {
+    "word": "Kyunki",
+    "startSec": 11.2,
+    "endSec": 11.5
+  },
+  {
+    "word": "India",
+    "startSec": 11.5,
+    "endSec": 11.8
+  },
+  {
+    "word": "aaj",
+    "startSec": 11.8,
+    "endSec": 12.1
+  },
+  {
+    "word": "4",
+    "startSec": 12.1,
+    "endSec": 12.3
+  },
+  {
+    "word": "trillion",
+    "startSec": 12.9,
+    "endSec": 13.2
+  },
+  {
+    "word": "dollar",
+    "startSec": 13.2,
+    "endSec": 13.25
+  },
+  {
+    "word": "ki",
+    "startSec": 13.2,
+    "endSec": 13.3
+  },
+  {
+    "word": "economy",
+    "startSec": 13.3,
+    "endSec": 13.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 13.8,
+    "endSec": 14
+  },
+  {
+    "word": "RBI",
+    "startSec": 14.1,
+    "endSec": 14.5
+  },
+  {
+    "word": "ke",
+    "startSec": 14.5,
+    "endSec": 14.6
+  },
+  {
+    "word": "paas",
+    "startSec": 14.6,
+    "endSec": 14.9
+  },
+  {
+    "word": "700",
+    "startSec": 14.9,
+    "endSec": 15.1
+  },
+  {
+    "word": "billion",
+    "startSec": 15.5,
+    "endSec": 15.8
+  },
+  {
+    "word": "dollar",
+    "startSec": 15.8,
+    "endSec": 15.85
+  },
+  {
+    "word": "forex",
+    "startSec": 15.8,
+    "endSec": 16.3
+  },
+  {
+    "word": "reserve",
+    "startSec": 16.3,
+    "endSec": 16.6
+  },
+  {
+    "word": "hai.",
+    "startSec": 16.6,
+    "endSec": 16.8
+  },
+  {
+    "word": "UAE",
+    "startSec": 17,
+    "endSec": 17.4
+  },
+  {
+    "word": "trade",
+    "startSec": 17.4,
+    "endSec": 17.6
+  },
+  {
+    "word": "bhi",
+    "startSec": 17.6,
+    "endSec": 17.8
+  },
+  {
+    "word": "101",
+    "startSec": 17.8,
+    "endSec": 18.07
+  },
+  {
+    "word": "billion",
+    "startSec": 18.6,
+    "endSec": 18.9
+  },
+  {
+    "word": "dollar",
+    "startSec": 18.9,
+    "endSec": 18.95
+  },
+  {
+    "word": "paar",
+    "startSec": 18.9,
+    "endSec": 19.3
+  },
+  {
+    "word": "nikal",
+    "startSec": 19.3,
+    "endSec": 19.5
+  },
+  {
+    "word": "gaya.",
+    "startSec": 19.5,
+    "endSec": 19.8
+  },
+  {
+    "word": "December",
+    "startSec": 20,
+    "endSec": 20.4
+  },
+  {
+    "word": "2026",
+    "startSec": 20.4,
+    "endSec": 21
+  },
+  {
+    "word": "mein",
+    "startSec": 21,
+    "endSec": 21.2
+  },
+  {
+    "word": "India",
+    "startSec": 21.2,
+    "endSec": 21.7
+  },
+  {
+    "word": "EU",
+    "startSec": 21.7,
+    "endSec": 22.1
+  },
+  {
+    "word": "trade",
+    "startSec": 22.1,
+    "endSec": 22.3
+  },
+  {
+    "word": "deal",
+    "startSec": 22.3,
+    "endSec": 22.5
+  },
+  {
+    "word": "sign",
+    "startSec": 22.5,
+    "endSec": 22.7
+  },
+  {
+    "word": "hui.",
+    "startSec": 22.7,
+    "endSec": 23
+  },
+  {
+    "word": "Isliye",
+    "startSec": 23,
+    "endSec": 23.4
+  },
+  {
+    "word": "US",
+    "startSec": 23.4,
+    "endSec": 23.6
+  },
+  {
+    "word": "ko",
+    "startSec": 23.6,
+    "endSec": 23.8
+  },
+  {
+    "word": "17",
+    "startSec": 23.8,
+    "endSec": 23.98
+  },
+  {
+    "word": "percent",
+    "startSec": 23.98,
+    "endSec": 24.6
+  },
+  {
+    "word": "deal",
+    "startSec": 24.6,
+    "endSec": 24.7
+  },
+  {
+    "word": "par",
+    "startSec": 24.7,
+    "endSec": 24.8
+  },
+  {
+    "word": "aana",
+    "startSec": 24.8,
+    "endSec": 25
+  },
+  {
+    "word": "pada.",
+    "startSec": 25,
+    "endSec": 25.3
+  },
+  {
+    "word": "Ab",
+    "startSec": 25.5,
+    "endSec": 25.7
+  },
+  {
+    "word": "India",
+    "startSec": 25.7,
+    "endSec": 26.1
+  },
+  {
+    "word": "apni",
+    "startSec": 26.1,
+    "endSec": 26.5
+  },
+  {
+    "word": "sharton",
+    "startSec": 26.5,
+    "endSec": 26.8
+  },
+  {
+    "word": "par",
+    "startSec": 26.8,
+    "endSec": 27
+  },
+  {
+    "word": "global",
+    "startSec": 27,
+    "endSec": 27.3
+  },
+  {
+    "word": "trade",
+    "startSec": 27.3,
+    "endSec": 27.5
+  },
+  {
+    "word": "karta",
+    "startSec": 27.5,
+    "endSec": 27.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 27.8,
+    "endSec": 28
+  },
+  {
+    "word": "Yeh",
+    "startSec": 28,
+    "endSec": 28.2
+  },
+  {
+    "word": "sirf",
+    "startSec": 28.2,
+    "endSec": 28.4
+  },
+  {
+    "word": "educational",
+    "startSec": 28.4,
+    "endSec": 28.8
+  },
+  {
+    "word": "analysis",
+    "startSec": 28.8,
+    "endSec": 29.3
+  },
+  {
+    "word": "hai,",
+    "startSec": 29.3,
+    "endSec": 29.5
+  },
+  {
+    "word": "investment",
+    "startSec": 29.6,
+    "endSec": 30.1
+  },
+  {
+    "word": "advice",
+    "startSec": 30.1,
+    "endSec": 30.4
+  },
+  {
+    "word": "nahi.",
+    "startSec": 30.4,
+    "endSec": 30.7
+  },
+  {
+    "word": "Yeh",
+    "startSec": 30.8,
+    "endSec": 31
+  },
+  {
+    "word": "us",
+    "startSec": 31,
+    "endSec": 31.1
+  },
+  {
+    "word": "dost",
+    "startSec": 31.1,
+    "endSec": 31.3
+  },
+  {
+    "word": "ko",
+    "startSec": 31.3,
+    "endSec": 31.4
+  },
+  {
+    "word": "bhejo",
+    "startSec": 31.4,
+    "endSec": 31.7
+  },
+  {
+    "word": "jo",
+    "startSec": 31.7,
+    "endSec": 31.9
+  },
+  {
+    "word": "India",
+    "startSec": 31.9,
+    "endSec": 32.2
+  },
+  {
+    "word": "ko",
+    "startSec": 32.2,
+    "endSec": 32.3
+  },
+  {
+    "word": "kam",
+    "startSec": 32.3,
+    "endSec": 32.6
+  },
+  {
+    "word": "samajhta",
+    "startSec": 32.6,
+    "endSec": 33
+  },
+  {
+    "word": "hai.",
+    "startSec": 33,
+    "endSec": 33.1
+  },
+  {
+    "word": "India",
+    "startSec": 33.1,
+    "endSec": 33.4
+  },
+  {
+    "word": "jhukega",
+    "startSec": 33.4,
+    "endSec": 33.9
+  },
+  {
+    "word": "ya",
+    "startSec": 33.9,
+    "endSec": 34.1
+  },
+  {
+    "word": "tikega?",
+    "startSec": 34.1,
+    "endSec": 34.7
+  },
+  {
+    "word": "Follow",
+    "startSec": 34.7,
+    "endSec": 35
+  },
+  {
+    "word": "karo",
+    "startSec": 35,
+    "endSec": 35.2
+  },
+  {
+    "word": "techwith",
+    "startSec": 35.2,
+    "endSec": 35.8
+  },
+  {
+    "word": "genz!",
+    "startSec": 35.8,
+    "endSec": 35.85
+  }
+]

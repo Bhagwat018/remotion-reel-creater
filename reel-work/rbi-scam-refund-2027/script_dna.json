@@ -1,0 +1,214 @@
+{
+  "slug": "rbi-scam-refund-2027",
+  "genre": "FinTech & Consumer Protection Explainer",
+  "tone": "Urgent, Myth-Busting, Practical, Neutral",
+  "emotionCurve": "shock_curiosity -> macro_scale -> policy_date -> fault_scenario_1 -> twist_85pct -> limits_catch -> urgent_action -> midpoint_bank_100pct -> third_party_100pct -> aha_umbrella -> share_friend -> disclaimer_sources -> poll_cta_loop",
+  "coreMessage": "Under RBI Amendment Directions (24 Jun 2026) effective 1 January 2027, small-value cyber fraud victims (up to ₹50,000 gross loss) can claim 85% of net loss or ₹25,000 once in a lifetime even on own-fault scams if reported within 5 days to bank and 1930, while bank and 5-day-reported third-party faults carry 100% zero-liability refunds.",
+  "openQuestion": "OTP khud bataya, phir bhi scam ke paise wapas?",
+  "ahaMoment": {
+    "timestampSec": 31.3,
+    "frame": 939,
+    "word": "Matlab",
+    "reason": "Connects all 3 scenarios into the core takeaway: small-scam protection even when customer makes a mistake."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Financial regulation & cyber fraud compensation rules requiring exact primary sources and educational non-advice framing."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Roman Hinglish",
+    "headingFont": "Montserrat (700, 800)",
+    "bodyFont": "DM Sans (500, 600, 700)"
+  },
+  "entities": [
+    {
+      "name": "RBI",
+      "visualIdentity": "Cerulean bank dome + hexagonal rupee shield crest"
+    },
+    {
+      "name": "OTP / Scam Link",
+      "visualIdentity": "Smartphone OTP alert card + broken malicious URL preview"
+    },
+    {
+      "name": "1930 Cyber Helpline",
+      "visualIdentity": "Signal-vermilion SOS emergency dialpad with radiating wave arcs"
+    },
+    {
+      "name": "Bank",
+      "visualIdentity": "Classical pillar vault tile with system-alert vs 100% guarantee tower"
+    },
+    {
+      "name": "Payment App / Network",
+      "visualIdentity": "Twin ecosystem nodes (UPI App + Telecom Tower) linked by animated packet arrow"
+    },
+    {
+      "name": "Tech With GenZ",
+      "visualIdentity": "Cerulean high-contrast action banner + animated pointer tap"
+    }
+  ],
+  "numbers": [
+    {
+      "value": "22,845 crore",
+      "meaning": "Annual cyber financial fraud loss reported in India (MHA/I4C 2024)"
+    },
+    {
+      "value": "1 January 2027",
+      "meaning": "Effective date of RBI revised fraudulent EBT compensation directions"
+    },
+    {
+      "value": "85%",
+      "meaning": "Max percentage of net loss refunded on customer fault"
+    },
+    {
+      "value": "₹25,000",
+      "meaning": "Hard payout cap (whichever is lower vs 85%)"
+    },
+    {
+      "value": "₹50,000",
+      "meaning": "Maximum gross loss eligible for small-value relief"
+    },
+    {
+      "value": "5 din",
+      "meaning": "Mandatory reporting window for bank + 1930 / third-party breach"
+    },
+    {
+      "value": "1930",
+      "meaning": "National cybercrime helpline number"
+    },
+    {
+      "value": "1 baar",
+      "meaning": "Once-in-a-lifetime frequency cap for small-value relief"
+    },
+    {
+      "value": "100%",
+      "meaning": "Full zero-liability refund on bank fault or 5-day reported third-party fault"
+    }
+  ],
+  "actionsAndStates": [
+    "bataya (shared OTP)",
+    "gaye (lost)",
+    "layega (rollout)",
+    "wapas (refund)",
+    "batana hoga (report)",
+    "call karo (dial 1930)",
+    "bachat (protection)",
+    "bhejo (share)",
+    "follow (CTA tap)"
+  ],
+  "relationships": [
+    "Customer Fault -> 85%/25k Cap (conditional)",
+    "Bank Fault -> 100% Even Late (unconditional)",
+    "Third Party -> 100% within 5d (deadline)",
+    "All 3 -> Small-Scam Shield (synthesis)"
+  ],
+  "beats": [
+    {
+      "shot": 1,
+      "startFrame": 0,
+      "endFrame": 84,
+      "idea": "Mute-ready hook contradiction on frame 0"
+    },
+    {
+      "shot": 2,
+      "startFrame": 84,
+      "endFrame": 183,
+      "idea": "Establish massive ₹22,845 Cr annual cyber scam scale"
+    },
+    {
+      "shot": 3,
+      "startFrame": 183,
+      "endFrame": 282,
+      "idea": "Anchor 1 Jan 2027 RBI rollout date"
+    },
+    {
+      "shot": 4,
+      "startFrame": 282,
+      "endFrame": 363,
+      "idea": "Visualize Scenario #1 customer faults: OTP & fake link"
+    },
+    {
+      "shot": 5,
+      "startFrame": 363,
+      "endFrame": 438,
+      "idea": "Reveal 85% refund mechanism"
+    },
+    {
+      "shot": 6,
+      "startFrame": 438,
+      "endFrame": 504,
+      "idea": "Show hard ₹25,000 payout ceiling"
+    },
+    {
+      "shot": 7,
+      "startFrame": 504,
+      "endFrame": 570,
+      "idea": "Highlight ₹50,000 gross loss boundary"
+    },
+    {
+      "shot": 8,
+      "startFrame": 570,
+      "endFrame": 621,
+      "idea": "Show strict 5-calendar-day bank reporting rule"
+    },
+    {
+      "shot": 9,
+      "startFrame": 621,
+      "endFrame": 687,
+      "idea": "Spotlight mandatory 1930 helpline call"
+    },
+    {
+      "shot": 10,
+      "startFrame": 687,
+      "endFrame": 735,
+      "idea": "Emphasize once-in-a-lifetime constraint"
+    },
+    {
+      "shot": 11,
+      "startFrame": 735,
+      "endFrame": 816,
+      "idea": "MIDPOINT INTERRUPT: Bank fault = 100% refund even late"
+    },
+    {
+      "shot": 12,
+      "startFrame": 816,
+      "endFrame": 882,
+      "idea": "Explain Scenario #3 third-party fault (app/network)"
+    },
+    {
+      "shot": 13,
+      "startFrame": 882,
+      "endFrame": 939,
+      "idea": "Show 5-day reporting -> 100% refund"
+    },
+    {
+      "shot": 14,
+      "startFrame": 939,
+      "endFrame": 1035,
+      "idea": "AHA PAYOFF (~75%): Protection even on small-scam fault"
+    },
+    {
+      "shot": 15,
+      "startFrame": 1035,
+      "endFrame": 1113,
+      "idea": "Viral share trigger for link-clicking friends"
+    },
+    {
+      "shot": 16,
+      "startFrame": 1113,
+      "endFrame": 1179,
+      "idea": "Dedicated educational disclaimer & primary sources"
+    },
+    {
+      "shot": 17,
+      "startFrame": 1179,
+      "endFrame": 1224,
+      "idea": "Debate prompt: is ₹25K limit enough?"
+    },
+    {
+      "shot": 18,
+      "startFrame": 1224,
+      "endFrame": 1290,
+      "idea": "Follow Tech With GenZ tap + loop to Hook + final disclaimer"
+    }
+  ]
+}

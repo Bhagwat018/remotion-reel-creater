@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "slug": "dandruff-hair-oil-science",
+    "topic": "Dandruff Mein Tel Lagana Kyon Nuksaan Karta Hai? Malassezia & Oleic Acid Science",
+    "title": "Dandruff Mein Tel Lagane Ka Asli Science",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "DANDRUFF\nAUR TEL\nKA SACH",
+    "coverBadge": "SCALP SCIENCE",
+    "coverAlert": "50% ADULTS AFFECTED",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 39.42,
+    "voiceFile": "reels/dandruff-hair-oil-science/voice.mp3",
+    "wordsFile": "reels/dandruff-hair-oil-science/words.json"
+  },
+  "voiceover": {
+    "text": "Dandruff mein tel lagana usse aur badha sakta hai! Duniya ke pachaas percent adults ko dandruff hota hai. Log dry skin samajhkar sir par tel lagate hain. Hamare scalp par Malassezia naam ka fungus rehta hai. Iska favourite khana scalp aur hair ka oil hai. Ye fungus oil khaakar oleic acid chhodta hai. Normal skin atthais din mein aaram se badalti hai. Par acid jalan se skin saat din mein jhadti hai. Yehi kachche cells tel mein milkar dandruff bante hain. Dermatologists kehte hain oil sirf hair ends par lagayein. Ye us dost ko bhejiye jo roz champi karta hai! Ye sirf educational jankari hai, medical salah nahi. Kya aap bhi tel lagate hain? Follow kijiye techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-tel-dandruff",
+      "type": "refstyle",
+      "startWord": { "word": "Dandruff", "nth": 1 },
+      "caption": {
+        "text": "Dandruff Mein Tel = Aur Badhta Hai!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "HAIR OIL MYTH",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.4,
+          "at": { "word": "Dandruff", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "SOCHTE HAIN",
+          "leftValue": "CURE",
+          "leftColor": "green",
+          "rightLabel": "ASLI RESULT",
+          "rightValue": "WORSE",
+          "rightColor": "red",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 640,
+          "at": { "word": "tel", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "TEL SE DANDRUFF BADHTA HAI",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 950,
+          "size": 40,
+          "tilt": 1.3,
+          "at": { "word": "aur", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "FACT CHECK",
+          "color": "red",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": { "word": "badha", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "fifty-percent-dry-myth",
+      "type": "refstyle",
+      "startWord": { "word": "Duniya", "nth": 1 },
+      "caption": {
+        "text": "50% Adults Affected, Dry Skin Samajhte",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GLOBAL DATA • NIH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 335,
+          "size": 40,
+          "tilt": -1.2,
+          "at": { "word": "Duniya", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 50,
+          "suffix": "%",
+          "label": "Adults Ko Dandruff Hota Hai",
+          "color": "navy",
+          "size": 175,
+          "x": 540,
+          "y": 565,
+          "at": { "word": "pachaas", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 945,
+          "rows": [
+            { "icon": "x", "text": "Dry Skin Samajhna", "status": "MYTH" },
+            { "icon": "x", "text": "Sir Par Tel Lagana", "status": "MISTAKE" }
+          ],
+          "at": { "word": "dry", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "DRY MYTH!",
+          "color": "red",
+          "x": 775,
+          "y": 1170,
+          "tilt": -4,
+          "at": { "word": "lagate", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "malassezia-fungus-food",
+      "type": "refstyle",
+      "startWord": { "word": "Hamare", "nth": 1 },
+      "caption": {
+        "text": "Malassezia Fungus Hair Oil Khaata Hai",
+        "tone": "orange",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SCALP PAR REHTA FUNGUS",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.2,
+          "at": { "word": "Hamare", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "MALASSEZIA DIET",
+          "pods": [
+            { "value": "01", "label": "FUNGUS", "sub": "Natural Yeast", "color": "orange", "fill": "pyellow" },
+            { "value": "02", "label": "SEBUM", "sub": "Scalp Oil", "color": "navy", "fill": "pblue" },
+            { "value": "03", "label": "HAIR OIL", "sub": "Extra Food", "color": "red", "fill": "ppink" }
+          ],
+          "x": 540,
+          "y": 625,
+          "at": { "word": "Malassezia", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "FAVOURITE KHANA = SCALP + HAIR OIL",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 945,
+          "size": 38,
+          "tilt": 1.3,
+          "at": { "word": "favourite", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "5-STAR FEAST",
+          "color": "orange",
+          "x": 540,
+          "y": 1125,
+          "tilt": -4,
+          "at": { "word": "oil", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "oleic-acid-reaction",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 1 },
+      "caption": {
+        "text": "Oil Khaakar Oleic Acid Chhodta Hai",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CHEMICAL REACTION • NIH",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 335,
+          "size": 40,
+          "tilt": -1.2,
+          "at": { "word": "Ye", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 590,
+          "rows": [
+            { "icon": "check", "text": "Fungus Oil Khaata Hai", "status": "FOOD" },
+            { "icon": "x", "text": "Oleic Acid Chhodta Hai", "status": "IRRITANT" }
+          ],
+          "at": { "word": "oil", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "OLEIC ACID = SKIN IRRITANT",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 890,
+          "size": 40,
+          "tilt": 1.2,
+          "at": { "word": "oleic", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "text": "ACID ALERT",
+          "size": 190,
+          "x": 540,
+          "y": 1105,
+          "at": { "word": "acid", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "skin-turnover-28-vs-7",
+      "type": "refstyle",
+      "startWord": { "word": "Normal", "nth": 1 },
+      "caption": {
+        "text": "Normal: 28 Din | Acid Se: 7 Din!",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SKIN TURNOVER SPEED",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 340,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Normal", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "PriceCard",
+          "label": "CYCLE",
+          "oldValue": 28,
+          "newValue": 7,
+          "currency": "",
+          "unit": " DIN",
+          "decimals": 0,
+          "countDur": 1.4,
+          "x": 540,
+          "y": 605,
+          "at": { "word": "atthais", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.54,
+          "y": 0.505,
+          "rowGap": 0.08,
+          "rows": [
+            { "icon": "check", "text": "Normal: 28 Din (Invisible)", "fill": "pgreen", "color": "green" },
+            { "icon": "x", "text": "Acid Se: 7 Din (Fast Shed)", "fill": "ppink", "color": "red" }
+          ],
+          "at": { "word": "saat", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "4X FASTER!",
+          "color": "red",
+          "x": 775,
+          "y": 1170,
+          "tilt": -4,
+          "at": { "word": "jhadti", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "flakes-clump-and-ends-rule",
+      "type": "refstyle",
+      "startWord": { "word": "Yehi", "nth": 1 },
+      "caption": {
+        "text": "Oil Scalp Nahi, Hair Ends Par Lagayein",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "FLAKES KAISE BANTE HAIN?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 335,
+          "size": 40,
+          "tilt": -1.2,
+          "at": { "word": "Yehi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 595,
+          "rows": [
+            { "icon": "x", "text": "Kachche Cells + Oil", "status": "FLAKES" },
+            { "icon": "check", "text": "Sirf Hair Ends Par Oil", "status": "AAD RULE" }
+          ],
+          "at": { "word": "cells", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SCALP PAR HEAVY OIL BAND KAREIN",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 910,
+          "size": 38,
+          "tilt": 1.3,
+          "at": { "word": "Dermatologists", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "HAIR ENDS ONLY",
+          "color": "green",
+          "x": 540,
+          "y": 1105,
+          "tilt": -4,
+          "at": { "word": "ends", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "send-champi-dost",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 1 },
+      "caption": {
+        "text": "Dost Ko Bhejo Jo Roz Champi Kare!",
+        "tone": "orange",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH CHAMPI DOST!",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.3,
+          "at": { "word": "Ye", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 4,
+          "suffix": "x",
+          "label": "Tez Skin Shedding (28 → 7 Din)",
+          "color": "red",
+          "size": 190,
+          "x": 540,
+          "y": 635,
+          "at": { "word": "dost", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "JO ROZ TEL KI CHAMPI KARTA HAI",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 950,
+          "size": 38,
+          "tilt": 1.4,
+          "at": { "word": "champi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "orange",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": { "word": "karta", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "disclaimer-poll-cta",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 1 },
+      "caption": {
+        "text": "Kya Aap Tel Lagate Hain? Comment!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • SOURCE: AAD & NIH",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 36,
+          "tilt": -1,
+          "at": { "word": "Ye", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 590,
+          "rows": [
+            { "icon": "x", "text": "Scalp Par Tel Lagana", "status": "FEEDS FUNGUS" },
+            { "icon": "check", "text": "Oil Only On Hair Ends", "status": "AAD TIP" }
+          ],
+          "at": { "word": "educational", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "KYA AAP BHI TEL LAGATE HAIN?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 905,
+          "size": 38,
+          "tilt": 1.2,
+          "at": { "word": "aap", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1105,
+          "switchAt": 37.9,
+          "at": { "word": "Follow", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 37.9,
+          "path": [
+            { "x": 0.78, "y": 0.65, "t": 0 },
+            { "x": 0.56, "y": 0.58, "t": 0.5 }
+          ],
+          "at": { "word": "Follow", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

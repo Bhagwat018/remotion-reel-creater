@@ -1,0 +1,811 @@
+{
+  "meta": {
+    "slug": "hiccups-science-reflex",
+    "topic": "How Hiccups Work? Diaphragm Spasm, 35ms Glottis Snap & Science Remedies",
+    "title": "Hichki Kisi Ki Yaad Se Nahi! 35ms Reflex Science Explained",
+    "language": "Hinglish",
+    "voice": "rohan",
+    "voiceSpeed": 1.12,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "HICHKI:\nYAAD YA\nSCIENCE?",
+    "coverBadge": "BIOLOGY FACT CHECK",
+    "coverAlert": "35ms GLOTTIS SNAP",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 43.67,
+    "voiceFile": "reels/hiccups-science-reflex/voice.mp3",
+    "wordsFile": "reels/hiccups-science-reflex/words.json"
+  },
+  "voiceover": {
+    "text": "Hichki kisi ki yaad aane se nahi aati! Iska asli reason pet aur gale ka ek circuit hai. Chest ke neeche ek dome muscle hoti hai, diaphragm. Tez khana, spicy food ya soda isey irritate karta hai. Diaphragm achanak neeche khinchta hai aur hawa andar aati hai. Sirf 35 millisecond mein gale ka glottis bandh hota hai. Hawa takraati hai aur hichki ki awaaz banti hai. Saans rokne se CO2 badhta hai aur brain reset hota hai. Paani peene se vagus nerve shaant hoti hai. Par 48 ghante se zyada chale toh doctor ko dikhayein. Ye us dost ko bhejiye jo hichki par bahana banata hai! Ye sirf science education hai, medical salah nahi. Aap hichki kaise rokte hain? Follow kijiye techwith gen z!"
+  },
+  "scenes": [
+    {
+      "id": "hook-hiccup-myth",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Hichki",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Hichki Yaad Se Nahi, Science Se!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MYTH BUSTED",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Hichki",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "MYTH",
+          "leftValue": "YAAD?",
+          "leftColor": "red",
+          "rightLabel": "FACT",
+          "rightValue": "SCIENCE",
+          "rightColor": "green",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 665,
+          "at": {
+            "word": "kisi",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Icon",
+          "kind": "x",
+          "x": 200,
+          "y": 1005,
+          "size": 88,
+          "at": {
+            "word": "yaad",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "YAAD AANE SE NAHI AATI",
+          "fill": "ppink",
+          "color": "red",
+          "x": 610,
+          "y": 1005,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "nahi",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "circuit-pet-gala",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Iska",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Pet Aur Gale Ka Nerve Circuit",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ASLI REASON: NERVE CIRCUIT",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.1,
+          "at": {
+            "word": "Iska",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "HICCUP REFLEX ARC",
+          "pods": [
+            {
+              "value": "01",
+              "label": "PET",
+              "sub": "Trigger",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "02",
+              "label": "NERVE",
+              "sub": "Signal",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "03",
+              "label": "GALA",
+              "sub": "Glottis",
+              "color": "red",
+              "fill": "ppink"
+            }
+          ],
+          "x": 540,
+          "y": 635,
+          "at": {
+            "word": "pet",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "VAGUS + PHRENIC NERVE LOOP",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 950,
+          "size": 38,
+          "tilt": 1.3,
+          "at": {
+            "word": "gale",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "AUTO CIRCUIT",
+          "color": "navy",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": {
+            "word": "circuit",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diaphragm-triggers",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Chest",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Diaphragm Muscle Aur 3 Common Triggers",
+        "tone": "orange",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CHEST KE NEECHE: DIAPHRAGM",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 330,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Chest",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 595,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Dome Breathing Muscle",
+              "status": "DIAPHRAGM"
+            },
+            {
+              "icon": "x",
+              "text": "Tez Khana, Spicy Ya Soda",
+              "status": "TRIGGERS"
+            }
+          ],
+          "at": {
+            "word": "muscle",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "WarningSign",
+          "text": "IRRITATED!",
+          "x": 540,
+          "y": 925,
+          "size": 140,
+          "at": {
+            "word": "spicy",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SODA + TEZ KHANA = SPASM",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 1135,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "irritate",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diaphragm-spasm-air",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Diaphragm",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Diaphragm Neeche Khinchta, Hawa Andar!",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STEP 1: SUDDEN SPASM",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 335,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Diaphragm",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Arrow",
+          "dir": "down",
+          "color": "red",
+          "x": 220,
+          "y": 530,
+          "size": 120,
+          "overlay": true,
+          "at": {
+            "word": "neeche",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "NEECHE KHINCHTA HAI",
+          "fill": "ppink",
+          "color": "red",
+          "x": 620,
+          "y": 530,
+          "size": 40,
+          "tilt": 1.2,
+          "at": {
+            "word": "khinchta",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChartCard",
+          "w": 780,
+          "h": 270,
+          "x": 540,
+          "y": 890,
+          "badge": "SUDDEN AIR RUSH",
+          "at": {
+            "word": "hawa",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "LineChart",
+          "points": [
+            [0, 0.85],
+            [0.3, 0.80],
+            [0.55, 0.22],
+            [0.8, 0.16],
+            [1, 0.12]
+          ],
+          "color": "navy",
+          "x": 540,
+          "y": 905,
+          "w": 640,
+          "h": 170,
+          "drawDur": 0.9,
+          "overlay": true,
+          "at": {
+            "word": "andar",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "AIR RUSH IN",
+          "color": "navy",
+          "x": 540,
+          "y": 1175,
+          "tilt": -4,
+          "at": {
+            "word": "andar",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "glottis-35ms-snap",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Sirf",
+        "nth": 1
+      },
+      "caption": {
+        "text": "35ms Mein Glottis Bandh = Hichki Awaaz!",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STEP 2: VOCAL CORD SNAP",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": {
+            "word": "Sirf",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "BigNumber",
+          "value": 35,
+          "suffix": "ms",
+          "label": "Mein Gale Ka Glottis Bandh",
+          "color": "red",
+          "size": 185,
+          "x": 540,
+          "y": 595,
+          "countDur": 0.7,
+          "at": {
+            "word": "35",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.54,
+          "y": 0.455,
+          "rowGap": 0.08,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Glottis Jhatke Se Bandh",
+              "fill": "ppink",
+              "color": "red"
+            },
+            {
+              "icon": "check",
+              "text": "Hawa Takraati = HIC Sound",
+              "fill": "pyellow",
+              "color": "ink"
+            }
+          ],
+          "at": {
+            "word": "glottis",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "HIC! SOUND",
+          "color": "red",
+          "x": 540,
+          "y": 1165,
+          "tilt": -4,
+          "at": {
+            "word": "awaaz",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "remedies-co2-water",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Saans",
+        "nth": 1
+      },
+      "caption": {
+        "text": "CO2 Boost + Paani = Nerve Reset!",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "REMEDIES KA SCIENCE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 325,
+          "size": 44,
+          "tilt": -1.2,
+          "at": {
+            "word": "Saans",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "SAANS ROKNA: BLOOD CO2",
+          "value": 82,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "sublabel": "Brain Breathing Reset",
+          "color": "navy",
+          "x": 540,
+          "y": 625,
+          "at": {
+            "word": "CO2",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.54,
+          "y": 0.52,
+          "rowGap": 0.08,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Saans Rokna = CO2 Reset",
+              "fill": "pblue",
+              "color": "navy"
+            },
+            {
+              "icon": "check",
+              "text": "Paani Peena = Vagus Calm",
+              "fill": "pgreen",
+              "color": "green"
+            }
+          ],
+          "at": {
+            "word": "Paani",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "REFLEX RESET",
+          "color": "green",
+          "x": 540,
+          "y": 1175,
+          "tilt": -3.5,
+          "at": {
+            "word": "shaant",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "48-hour-doctor-rule",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Par",
+        "nth": 1
+      },
+      "caption": {
+        "text": "48 Ghante Se Zyada = Doctor Check!",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MEDICAL RED FLAG",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "Par",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "BigNumber",
+          "value": 48,
+          "suffix": " HRS",
+          "label": "Persistent Hiccups Threshold",
+          "color": "red",
+          "size": 180,
+          "x": 540,
+          "y": 635,
+          "countDur": 0.7,
+          "at": {
+            "word": "48",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "DOCTOR KO DIKHAYEIN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 950,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "doctor",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "48H+ ALERT",
+          "color": "red",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": {
+            "word": "dikhayein",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "send-to-friend",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Dost Ko Bhejo Jo Bahana Banata Hai!",
+        "tone": "orange",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH THAT DOST!",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.2,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "BAHANA",
+          "leftValue": "YAAD",
+          "leftColor": "orange",
+          "rightLabel": "ASLI FACT",
+          "rightValue": "35ms",
+          "rightColor": "navy",
+          "multiplierLabel": "VS",
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "HICHKI = DIAPHRAGM REFLEX",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 965,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "bahana",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "orange",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "banata",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta-poll-disclaimer",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Aap Hichki Kaise Rokte Hain? Comment!",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • MEDICAL SALAH NAHI",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 36,
+          "tilt": -1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 590,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Saans Rokna (CO2 Reset)",
+              "status": "TRICK 1"
+            },
+            {
+              "icon": "check",
+              "text": "Paani Peena (Vagus Calm)",
+              "status": "TRICK 2"
+            }
+          ],
+          "at": {
+            "word": "science",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT YOUR TRICK BELOW!",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 900,
+          "size": 42,
+          "tilt": 1.3,
+          "at": {
+            "word": "kaise",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1100,
+          "switchAt": 42.9,
+          "at": {
+            "word": "Follow",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 42.9,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.573,
+              "t": 0.5
+            }
+          ],
+          "at": {
+            "word": "Follow",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  ]
+}

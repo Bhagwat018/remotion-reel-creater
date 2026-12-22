@@ -233,3 +233,11 @@ publish this reel on the Youtube .... wiht the help of the out local [publisher]
 schedule this reel at the
 
 see this reel and make a this type of the voiceover make sure gone viral me
+now we have 13 reel ok now time to schedule it
+aaj ke din 14 Dec ko 2 reel  
+13 ko 4 reel
+14 ko 4 reel
+15 ko 4 reel
+
+Schedule kr dooo on the best timing make sure do reel not same time slot
+publish this reel on the Youtube .... wiht the help of the out local [publisher](directory;file:///Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/publisher) tool

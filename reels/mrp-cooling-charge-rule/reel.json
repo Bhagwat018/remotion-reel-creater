@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "slug": "mrp-cooling-charge-rule",
+    "topic": "Cold Drink Cooling Charge Above MRP Legal Rule",
+    "title": "Cold Drink Par Cooling Charge Legal Hai Kya?",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "COOLING\nCHARGE\nILLEGAL?",
+    "coverBadge": "CONSUMER HAQ",
+    "coverAlert": "₹25,000 FINE",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 43.02,
+    "voiceFile": "reels/mrp-cooling-charge-rule/voice.mp3",
+    "wordsFile": "reels/mrp-cooling-charge-rule/words.json"
+  },
+  "voiceover": {
+    "text": "Cold drink par cooling charge dena legal hai kya? Garmi mein dukandar MRP se 10 rupaye extra maangte hain. MRP matlab Maximum Retail Price, isse ek rupaya zyada nahi. Fridge ki bijli aur munafa MRP mein pehle se shamil hai. Dukan par cooling charge lena kanoon ke khilaf hai. Legal Metrology mein pehli galti par 25 hazar fine hai. Par baithkar service dene wale hotel par ye alag hai. Aam dukan par extra maange toh UPI ya bill rakhein. 1915 par call karein ya NCH app par complaint daalein. Ye us dost ko bhejein jo cooling charge de deta hai. Ye sirf educational jaankari hai, legal salah nahi. Kya aapse kabhi extra liya gaya? Aise haq jaanne follow karein techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-cooling",
+      "type": "refstyle",
+      "startWord": { "word": "Cold", "nth": 1 },
+      "caption": {
+        "text": "Cooling Charge Dena Legal Hai Kya?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "COLD DRINK CHECK",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "Cold", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "COOLING?",
+          "color": "red",
+          "x": 540,
+          "y": 605,
+          "size": 210,
+          "at": { "word": "cooling", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "LEGAL HAI KYA?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 890,
+          "size": 44,
+          "tilt": 1.5,
+          "at": { "word": "legal", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "MRP TRAP",
+          "color": "navy",
+          "x": 540,
+          "y": 1100,
+          "tilt": -5,
+          "at": { "word": "kya?", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "extra-10-matter",
+      "type": "refstyle",
+      "startWord": { "word": "Garmi", "nth": 1 },
+      "caption": {
+        "text": "Garmi Mein MRP Se ₹10 Extra",
+        "tone": "red",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GARMI KA BILL",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Garmi", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 10,
+          "prefix": "+₹",
+          "label": "EXTRA CHARGE",
+          "color": "red",
+          "size": 220,
+          "x": 540,
+          "y": 635,
+          "at": { "word": "10", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "MRP SE UPAR",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 935,
+          "size": 44,
+          "tilt": 1.5,
+          "at": { "word": "MRP", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "OVERCHARGE!",
+          "color": "red",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": { "word": "extra", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "mrp-meaning",
+      "type": "refstyle",
+      "startWord": { "word": "MRP", "nth": 2 },
+      "caption": {
+        "text": "MRP Se ₹1 Bhi Zyada Nahi",
+        "tone": "navy",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MAXIMUM RETAIL PRICE",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "MRP", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "M.R.P.",
+          "color": "navy",
+          "x": 540,
+          "y": 605,
+          "size": 250,
+          "at": { "word": "MRP", "nth": 2, "offset": 0.25 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "₹1 BHI ZYADA NAHI",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 895,
+          "size": 44,
+          "tilt": 1.4,
+          "at": { "word": "ek", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "HARD LIMIT",
+          "color": "navy",
+          "x": 540,
+          "y": 1105,
+          "tilt": -4,
+          "at": { "word": "zyada", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "already-included",
+      "type": "refstyle",
+      "startWord": { "word": "Fridge", "nth": 1 },
+      "caption": {
+        "text": "Bijli & Munafa MRP Mein Shamil",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "MRP MEIN SHAMIL",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "Fridge", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 625,
+          "rows": [
+            { "icon": "check", "text": "Fridge Ki Bijli", "status": "SHAMIL" },
+            { "icon": "check", "text": "Dukan Ka Munafa", "status": "SHAMIL" }
+          ],
+          "at": { "word": "bijli", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "DOBARA CHARGE MANA",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 935,
+          "size": 42,
+          "tilt": 1.5,
+          "at": { "word": "MRP", "nth": 3, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "ALL INCLUSIVE",
+          "color": "green",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": { "word": "shamil", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "illegal-fine",
+      "type": "refstyle",
+      "startWord": { "word": "Dukan", "nth": 1 },
+      "caption": {
+        "text": "Cooling Charge Par ₹25,000 Fine",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "LEGAL METROLOGY ACT",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "Dukan", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "text": "ILLEGAL",
+          "size": 190,
+          "x": 540,
+          "y": 565,
+          "at": { "word": "cooling", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 25000,
+          "prefix": "₹",
+          "label": "PEHLI GALTI FINE",
+          "color": "red",
+          "size": 180,
+          "x": 540,
+          "y": 890,
+          "at": { "word": "Legal", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "KANOON KHILAF",
+          "color": "red",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": { "word": "fine", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "hotel-exception",
+      "type": "refstyle",
+      "startWord": { "word": "baithkar", "nth": 1 },
+      "caption": {
+        "text": "Baithkar Service Wale Hotel Alag",
+        "tone": "orange",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EK BADA EXCEPTION",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "baithkar", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 625,
+          "rows": [
+            { "icon": "x", "text": "Retail Dukan Extra", "status": "ILLEGAL" },
+            { "icon": "check", "text": "Hotel Table Service", "status": "ALAG" }
+          ],
+          "at": { "word": "service", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SERVICE KE SAATH ALAG RULE",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 935,
+          "size": 40,
+          "tilt": 1.5,
+          "at": { "word": "hotel", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "NOTE RULE",
+          "color": "orange",
+          "x": 540,
+          "y": 1130,
+          "tilt": -4,
+          "at": { "word": "alag", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "proof-helpline",
+      "type": "refstyle",
+      "startWord": { "word": "Aam", "nth": 1 },
+      "caption": {
+        "text": "Proof Rakhein, 1915 Par Call Karein",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "PROOF AUR COMPLAINT",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "Aam", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 605,
+          "rows": [
+            { "icon": "check", "text": "UPI Ya Bill Proof", "status": "RAKHEIN" },
+            { "icon": "check", "text": "NCH App Complaint", "status": "DAALEIN" }
+          ],
+          "at": { "word": "UPI", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "1915",
+          "color": "navy",
+          "x": 540,
+          "y": 910,
+          "size": 195,
+          "at": { "word": "1915", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "HELPLINE 1915",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "tilt": -4,
+          "at": { "word": "complaint", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "share-friend",
+      "type": "refstyle",
+      "startWord": { "word": "dost", "nth": 1 },
+      "caption": {
+        "text": "Cooling Charge Dene Wale Dost Ko Bhejo",
+        "tone": "green",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "DOST KO BACHAO",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 355,
+          "size": 42,
+          "tilt": -1.5,
+          "at": { "word": "dost", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "SHARE",
+          "color": "green",
+          "x": 540,
+          "y": 605,
+          "size": 215,
+          "at": { "word": "bhejein", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "JO EXTRA DE DETA HAI",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 895,
+          "size": 42,
+          "tilt": 1.4,
+          "at": { "word": "cooling", "nth": 3, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "SEND NOW",
+          "color": "green",
+          "x": 540,
+          "y": 1105,
+          "tilt": -5,
+          "at": { "word": "deta", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": { "word": "sirf", "nth": 1 },
+      "caption": {
+        "text": "Kya Aapse Kabhi Extra Liya Gaya?",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • NOT ADVICE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 355,
+          "size": 40,
+          "tilt": -1,
+          "at": { "word": "sirf", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 615,
+          "rows": [
+            { "icon": "check", "text": "Extra Liya Gaya?", "status": "POLL" },
+            { "icon": "check", "text": "Comment Mein Likhein", "status": "HAAN/NA" }
+          ],
+          "at": { "word": "educational", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT BELOW",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 910,
+          "size": 42,
+          "tilt": 1.5,
+          "at": { "word": "extra", "nth": 3, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1110,
+          "switchAt": 41.7,
+          "at": { "word": "follow", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 41.7,
+          "path": [
+            { "x": 0.78, "y": 0.65, "t": 0 },
+            { "x": 0.56, "y": 0.58, "t": 0.9 }
+          ],
+          "at": { "word": "follow", "nth": 1, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

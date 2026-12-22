@@ -1,0 +1,632 @@
+[
+  {
+    "word": "PAN",
+    "startSec": 0,
+    "endSec": 0.21
+  },
+  {
+    "word": "card",
+    "startSec": 0.21,
+    "endSec": 0.49
+  },
+  {
+    "word": "ke",
+    "startSec": 0.49,
+    "endSec": 0.63
+  },
+  {
+    "word": "300",
+    "startSec": 0.63,
+    "endSec": 0.85
+  },
+  {
+    "word": "rupaye",
+    "startSec": 0.85,
+    "endSec": 1.27
+  },
+  {
+    "word": "kyun",
+    "startSec": 1.27,
+    "endSec": 1.55
+  },
+  {
+    "word": "de",
+    "startSec": 1.55,
+    "endSec": 1.69
+  },
+  {
+    "word": "rahe",
+    "startSec": 1.69,
+    "endSec": 1.97
+  },
+  {
+    "word": "hain?",
+    "startSec": 1.97,
+    "endSec": 2.25
+  },
+  {
+    "word": "Naya",
+    "startSec": 2.25,
+    "endSec": 2.54
+  },
+  {
+    "word": "PAN",
+    "startSec": 2.54,
+    "endSec": 2.75
+  },
+  {
+    "word": "ghar",
+    "startSec": 2.75,
+    "endSec": 3.03
+  },
+  {
+    "word": "baithe",
+    "startSec": 3.03,
+    "endSec": 3.45
+  },
+  {
+    "word": "bilkul",
+    "startSec": 3.45,
+    "endSec": 3.88
+  },
+  {
+    "word": "free",
+    "startSec": 3.88,
+    "endSec": 4.16
+  },
+  {
+    "word": "mein",
+    "startSec": 4.16,
+    "endSec": 4.44
+  },
+  {
+    "word": "banta",
+    "startSec": 4.44,
+    "endSec": 4.79
+  },
+  {
+    "word": "hai.",
+    "startSec": 4.79,
+    "endSec": 5
+  },
+  {
+    "word": "Income",
+    "startSec": 5,
+    "endSec": 5.43
+  },
+  {
+    "word": "Tax",
+    "startSec": 5.43,
+    "endSec": 5.64
+  },
+  {
+    "word": "portal",
+    "startSec": 5.64,
+    "endSec": 6.06
+  },
+  {
+    "word": "par",
+    "startSec": 6.06,
+    "endSec": 6.27
+  },
+  {
+    "word": "Instant",
+    "startSec": 6.27,
+    "endSec": 6.76
+  },
+  {
+    "word": "e-PAN",
+    "startSec": 6.76,
+    "endSec": 7.05
+  },
+  {
+    "word": "par",
+    "startSec": 7.05,
+    "endSec": 7.26
+  },
+  {
+    "word": "click",
+    "startSec": 7.26,
+    "endSec": 7.61
+  },
+  {
+    "word": "karein.",
+    "startSec": 7.61,
+    "endSec": 8.03
+  },
+  {
+    "word": "Aadhaar",
+    "startSec": 8.03,
+    "endSec": 8.53
+  },
+  {
+    "word": "number",
+    "startSec": 8.53,
+    "endSec": 8.95
+  },
+  {
+    "word": "aur",
+    "startSec": 8.95,
+    "endSec": 9.16
+  },
+  {
+    "word": "OTP",
+    "startSec": 9.16,
+    "endSec": 9.37
+  },
+  {
+    "word": "daalkar",
+    "startSec": 9.37,
+    "endSec": 9.86
+  },
+  {
+    "word": "digital",
+    "startSec": 9.86,
+    "endSec": 10.36
+  },
+  {
+    "word": "PAN",
+    "startSec": 10.36,
+    "endSec": 10.57
+  },
+  {
+    "word": "milta",
+    "startSec": 10.57,
+    "endSec": 10.92
+  },
+  {
+    "word": "hai.",
+    "startSec": 10.92,
+    "endSec": 11.13
+  },
+  {
+    "word": "Ye",
+    "startSec": 11.13,
+    "endSec": 11.27
+  },
+  {
+    "word": "sirf",
+    "startSec": 11.27,
+    "endSec": 11.56
+  },
+  {
+    "word": "unke",
+    "startSec": 11.56,
+    "endSec": 11.84
+  },
+  {
+    "word": "liye",
+    "startSec": 11.84,
+    "endSec": 12.12
+  },
+  {
+    "word": "hai",
+    "startSec": 12.12,
+    "endSec": 12.33
+  },
+  {
+    "word": "jinka",
+    "startSec": 12.33,
+    "endSec": 12.68
+  },
+  {
+    "word": "PAN",
+    "startSec": 12.68,
+    "endSec": 12.89
+  },
+  {
+    "word": "pehle",
+    "startSec": 12.89,
+    "endSec": 13.25
+  },
+  {
+    "word": "nahi.",
+    "startSec": 13.25,
+    "endSec": 13.53
+  },
+  {
+    "word": "Physical",
+    "startSec": 13.53,
+    "endSec": 14.09
+  },
+  {
+    "word": "card",
+    "startSec": 14.09,
+    "endSec": 14.37
+  },
+  {
+    "word": "mangwana",
+    "startSec": 14.37,
+    "endSec": 14.94
+  },
+  {
+    "word": "ho",
+    "startSec": 14.94,
+    "endSec": 15.08
+  },
+  {
+    "word": "toh",
+    "startSec": 15.08,
+    "endSec": 15.29
+  },
+  {
+    "word": "online",
+    "startSec": 15.29,
+    "endSec": 15.71
+  },
+  {
+    "word": "fees",
+    "startSec": 15.71,
+    "endSec": 16
+  },
+  {
+    "word": "50",
+    "startSec": 16,
+    "endSec": 16.14
+  },
+  {
+    "word": "rupaye.",
+    "startSec": 16.14,
+    "endSec": 16.56
+  },
+  {
+    "word": "Aadhaar",
+    "startSec": 16.56,
+    "endSec": 17.05
+  },
+  {
+    "word": "document",
+    "startSec": 17.05,
+    "endSec": 17.62
+  },
+  {
+    "word": "update",
+    "startSec": 17.62,
+    "endSec": 18.04
+  },
+  {
+    "word": "June",
+    "startSec": 18.04,
+    "endSec": 18.32
+  },
+  {
+    "word": "2027",
+    "startSec": 18.32,
+    "endSec": 18.6
+  },
+  {
+    "word": "tak",
+    "startSec": 18.6,
+    "endSec": 18.81
+  },
+  {
+    "word": "bilkul",
+    "startSec": 18.81,
+    "endSec": 19.24
+  },
+  {
+    "word": "free",
+    "startSec": 19.24,
+    "endSec": 19.52
+  },
+  {
+    "word": "hai.",
+    "startSec": 19.52,
+    "endSec": 19.73
+  },
+  {
+    "word": "Centre",
+    "startSec": 19.73,
+    "endSec": 20.15
+  },
+  {
+    "word": "par",
+    "startSec": 20.15,
+    "endSec": 20.36
+  },
+  {
+    "word": "jaane",
+    "startSec": 20.36,
+    "endSec": 20.72
+  },
+  {
+    "word": "par",
+    "startSec": 20.72,
+    "endSec": 20.93
+  },
+  {
+    "word": "75",
+    "startSec": 20.93,
+    "endSec": 21.07
+  },
+  {
+    "word": "rupaye",
+    "startSec": 21.07,
+    "endSec": 21.49
+  },
+  {
+    "word": "lag",
+    "startSec": 21.49,
+    "endSec": 21.7
+  },
+  {
+    "word": "sakte",
+    "startSec": 21.7,
+    "endSec": 22.05
+  },
+  {
+    "word": "hain.",
+    "startSec": 22.05,
+    "endSec": 22.34
+  },
+  {
+    "word": "Koi",
+    "startSec": 22.34,
+    "endSec": 22.55
+  },
+  {
+    "word": "centre",
+    "startSec": 22.55,
+    "endSec": 22.97
+  },
+  {
+    "word": "zyada",
+    "startSec": 22.97,
+    "endSec": 23.32
+  },
+  {
+    "word": "paise",
+    "startSec": 23.32,
+    "endSec": 23.68
+  },
+  {
+    "word": "maange",
+    "startSec": 23.68,
+    "endSec": 24.1
+  },
+  {
+    "word": "toh",
+    "startSec": 24.1,
+    "endSec": 24.31
+  },
+  {
+    "word": "1947",
+    "startSec": 24.31,
+    "endSec": 24.59
+  },
+  {
+    "word": "par",
+    "startSec": 24.59,
+    "endSec": 24.8
+  },
+  {
+    "word": "batayein.",
+    "startSec": 24.8,
+    "endSec": 25.37
+  },
+  {
+    "word": "Sarkari",
+    "startSec": 25.37,
+    "endSec": 25.86
+  },
+  {
+    "word": "kaam",
+    "startSec": 25.86,
+    "endSec": 26.14
+  },
+  {
+    "word": "ki",
+    "startSec": 26.14,
+    "endSec": 26.28
+  },
+  {
+    "word": "sahi",
+    "startSec": 26.28,
+    "endSec": 26.56
+  },
+  {
+    "word": "fees",
+    "startSec": 26.56,
+    "endSec": 26.85
+  },
+  {
+    "word": "jaanein,",
+    "startSec": 26.85,
+    "endSec": 27.34
+  },
+  {
+    "word": "agent",
+    "startSec": 27.34,
+    "endSec": 27.69
+  },
+  {
+    "word": "ko",
+    "startSec": 27.69,
+    "endSec": 27.83
+  },
+  {
+    "word": "300",
+    "startSec": 27.83,
+    "endSec": 28.04
+  },
+  {
+    "word": "nahi.",
+    "startSec": 28.04,
+    "endSec": 28.33
+  },
+  {
+    "word": "Ye",
+    "startSec": 28.33,
+    "endSec": 28.47
+  },
+  {
+    "word": "us",
+    "startSec": 28.47,
+    "endSec": 28.61
+  },
+  {
+    "word": "dost",
+    "startSec": 28.61,
+    "endSec": 28.89
+  },
+  {
+    "word": "ko",
+    "startSec": 28.89,
+    "endSec": 29.03
+  },
+  {
+    "word": "bhejein",
+    "startSec": 29.03,
+    "endSec": 29.52
+  },
+  {
+    "word": "jo",
+    "startSec": 29.52,
+    "endSec": 29.66
+  },
+  {
+    "word": "agent",
+    "startSec": 29.66,
+    "endSec": 30.02
+  },
+  {
+    "word": "ke",
+    "startSec": 30.02,
+    "endSec": 30.16
+  },
+  {
+    "word": "paas",
+    "startSec": 30.16,
+    "endSec": 30.44
+  },
+  {
+    "word": "jaata",
+    "startSec": 30.44,
+    "endSec": 30.79
+  },
+  {
+    "word": "hai.",
+    "startSec": 30.79,
+    "endSec": 31
+  },
+  {
+    "word": "Ye",
+    "startSec": 31,
+    "endSec": 31.14
+  },
+  {
+    "word": "sirf",
+    "startSec": 31.14,
+    "endSec": 31.43
+  },
+  {
+    "word": "educational",
+    "startSec": 31.43,
+    "endSec": 32.2
+  },
+  {
+    "word": "jaankari",
+    "startSec": 32.2,
+    "endSec": 32.77
+  },
+  {
+    "word": "hai,",
+    "startSec": 32.77,
+    "endSec": 32.98
+  },
+  {
+    "word": "koi",
+    "startSec": 32.98,
+    "endSec": 33.19
+  },
+  {
+    "word": "financial",
+    "startSec": 33.19,
+    "endSec": 33.82
+  },
+  {
+    "word": "salah",
+    "startSec": 33.82,
+    "endSec": 34.17
+  },
+  {
+    "word": "nahi.",
+    "startSec": 34.17,
+    "endSec": 34.46
+  },
+  {
+    "word": "Aapse",
+    "startSec": 34.46,
+    "endSec": 34.81
+  },
+  {
+    "word": "kabhi",
+    "startSec": 34.81,
+    "endSec": 35.16
+  },
+  {
+    "word": "extra",
+    "startSec": 35.16,
+    "endSec": 35.51
+  },
+  {
+    "word": "fees",
+    "startSec": 35.51,
+    "endSec": 35.8
+  },
+  {
+    "word": "maangi",
+    "startSec": 35.8,
+    "endSec": 36.22
+  },
+  {
+    "word": "gayi?",
+    "startSec": 36.22,
+    "endSec": 36.5
+  },
+  {
+    "word": "Aise",
+    "startSec": 36.5,
+    "endSec": 36.78
+  },
+  {
+    "word": "smart",
+    "startSec": 36.78,
+    "endSec": 37.13
+  },
+  {
+    "word": "rules",
+    "startSec": 37.13,
+    "endSec": 37.49
+  },
+  {
+    "word": "ke",
+    "startSec": 37.49,
+    "endSec": 37.63
+  },
+  {
+    "word": "liye",
+    "startSec": 37.63,
+    "endSec": 37.91
+  },
+  {
+    "word": "follow",
+    "startSec": 37.91,
+    "endSec": 38.33
+  },
+  {
+    "word": "karein",
+    "startSec": 38.33,
+    "endSec": 38.75
+  },
+  {
+    "word": "techwith",
+    "startSec": 38.75,
+    "endSec": 39.32
+  },
+  {
+    "word": "genz!",
+    "startSec": 39.32,
+    "endSec": 39.6
+  }
+]

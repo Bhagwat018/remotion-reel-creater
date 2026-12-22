@@ -1,0 +1,83 @@
+{
+  "slug": "fed-gold-decision-2026",
+  "genre": "Macro Finance & Commodity Explainer",
+  "tone": "Urgent, Analytical, Fact-First, Educational",
+  "emotionCurve": "urgent_curiosity -> institutional_scale -> inflation_tension -> consensus_lock -> warsh_twist -> shock_proof -> mechanism_clarity -> 2027_aha_reveal -> scenario_payoff -> share_and_debate",
+  "coreMessage": "Although a 0.25% Fed rate hike to 4.00%-4.25% is 95% priced in due to 3.8% US inflation, tonight's real gold (XAU/USD) catalyst is Chair Kevin Warsh's 1:00 AM IST tone and the 2027 rate plan.",
+  "openQuestion": "Aaj raat 12:30 baje gold kyun hil sakta hai?",
+  "ahaMoment": {
+    "timestampSec": 26.8,
+    "frame": 804,
+    "word": "2027",
+    "reason": "The 0.25% hike is already 95% priced in; the real shock comes from the Fed's 2027 rate projection (Dot Plot) and Chair Kevin Warsh's tone at 1:00 AM IST."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Macroeconomic, interest rate, and bullion price volatility discussion; strictly educational with explicit no-advice disclaimer and primary/Reuters/Bloomberg sources."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Roman Hinglish",
+    "headingFont": "Montserrat (700, 800)",
+    "bodyFont": "Poppins (500, 600, 700)"
+  },
+  "entities": [
+    { "name": "Gold (XAU/USD)", "visualIdentity": "Burnished bullion bar & dual-ring coin emblem (#C97A00 / #FEF5DF)" },
+    { "name": "US Federal Reserve", "visualIdentity": "Deep cobalt Federal Reserve column crest (#163A70 / #E6EFFA)" },
+    { "name": "US Inflation (CPI)", "visualIdentity": "Signal ruby thermometer & pressure gauge (#C81E3A / #FDE8EC)" },
+    { "name": "CME FedWatch / Market", "visualIdentity": "95% precision arc meter & consensus crowd nodes" },
+    { "name": "Kevin Warsh (Fed Chair)", "visualIdentity": "Official podium mic badge + 1:00 AM IST clock seal" },
+    { "name": "US Dollar (USD)", "visualIdentity": "Green/Cobalt weighted coin block on rate-balance fulcrum" },
+    { "name": "2027 Rate Plan (Dot Plot)", "visualIdentity": "High-contrast 2027 scatter matrix & horizon radar" },
+    { "name": "Tech With GenZ", "visualIdentity": "Cobalt-bullion follow terminal + animated pointer cursor" }
+  ],
+  "numbers": [
+    { "value": "12:30", "meaning": "IST release time tonight for FOMC rate decision (2:00 PM ET)" },
+    { "value": "3,800", "meaning": "Key psychological dollar ceiling gold is trading below ($3,755-$3,777 spot)" },
+    { "value": "3.8%", "meaning": "Annual US inflation rate keeping pressure on the Fed (vs 2% target)" },
+    { "value": "0.25%", "meaning": "Expected 25 bps rate hike from 3.75%-4.00% to 4.00%-4.25%" },
+    { "value": "95%", "meaning": "Market probability pricing in the 25 bps hike (CME FedWatch / Reuters)" },
+    { "value": "1:00", "meaning": "AM IST start of Fed Chair Kevin Warsh's press conference (2:30 PM ET)" },
+    { "value": "1%", "meaning": "Drop in gold price after Oct 28-29 meeting despite a rate pause" },
+    { "value": "2027", "meaning": "Forward rate plan year in updated Summary of Economic Projections" }
+  ],
+  "actionsAndStates": [
+    "hil sakta hai (midnight shock volatility)",
+    "batayega (official announcement)",
+    "neeche hai (capped below $3,800)",
+    "atki hai (sticky inflation)",
+    "badhna tay (priced-in hike)",
+    "rukne par gira (Oct pause paradox)",
+    "mazboot hota hai (USD lift)",
+    "dabav padta hai (non-yielding squeeze)",
+    "jhatka aayega (2027 plan reveal)",
+    "sakht vs naram (hawkish vs dovish split)",
+    "bhejo (forward to friend)",
+    "follow (CTA tap)"
+  ],
+  "relationships": [
+    "12:30 AM Decision -> Gold Volatility (cause->effect)",
+    "3.8% Inflation -> +0.25% Expected Hike -> 95% Priced In (chain)",
+    "Oct Pause -> -1% Gold Drop via Tone (paradox)",
+    "Higher Rates -> Stronger Dollar -> Pressure on 0%-Yield Gold (seesaw)",
+    "2027 Plan: Sakht (Downside Pressure) vs Naram (Relief Rally) (A vs B split)"
+  ],
+  "beats": [
+    { "shot": 1, "startFrame": 0, "endFrame": 85, "idea": "Hook: Tonight 12:30 AM IST Gold Volatility" },
+    { "shot": 2, "startFrame": 85, "endFrame": 148, "idea": "Why: US Fed Rate Decision Tonight" },
+    { "shot": 3, "startFrame": 148, "endFrame": 228, "idea": "Spot Gold Below $3,800 Ceiling" },
+    { "shot": 4, "startFrame": 228, "endFrame": 306, "idea": "Beat 1a: US Inflation Stuck at 3.8%" },
+    { "shot": 5, "startFrame": 306, "endFrame": 396, "idea": "Beat 1b: +0.25% Rate Hike Expected" },
+    { "shot": 6, "startFrame": 396, "endFrame": 468, "idea": "Beat 1c: 95% Market Already Prepared" },
+    { "shot": 7, "startFrame": 468, "endFrame": 514, "idea": "Beat 2a: Pivot to Real Catalyst" },
+    { "shot": 8, "startFrame": 514, "endFrame": 565, "idea": "Beat 2b: 1:00 AM Kevin Warsh Remarks" },
+    { "shot": 9, "startFrame": 565, "endFrame": 648, "idea": "Midpoint Interrupt: Oct Rate Pause Still Saw -1% Gold" },
+    { "shot": 10, "startFrame": 648, "endFrame": 732, "idea": "Beat 3a: Higher Rates Strengthen Dollar" },
+    { "shot": 11, "startFrame": 732, "endFrame": 804, "idea": "Beat 3b: Zero-Interest Gold Feels Squeeze" },
+    { "shot": 12, "startFrame": 804, "endFrame": 888, "idea": "AHA Reveal: Shock Comes From 2027 Plan" },
+    { "shot": 13, "startFrame": 888, "endFrame": 973, "idea": "Payoff: Sakht (Pressure) vs Naram (Tezi)" },
+    { "shot": 14, "startFrame": 973, "endFrame": 1044, "idea": "Share: Send to Gold-Watching Friend" },
+    { "shot": 15, "startFrame": 1044, "endFrame": 1105, "idea": "Compliance: Educational Only, No Advice" },
+    { "shot": 16, "startFrame": 1105, "endFrame": 1158, "idea": "Open Poll: Warsh Sakht or Naram?" },
+    { "shot": 17, "startFrame": 1158, "endFrame": 1239, "idea": "CTA: Follow Tech With GenZ + Loop + Disclaimer" }
+  ]
+}

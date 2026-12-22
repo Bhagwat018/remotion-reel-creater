@@ -1,0 +1,4731 @@
+{
+  "slug": "dec-7-ipo-reality",
+  "fps": 30,
+  "mp3DurationSec": 43.428,
+  "tailSec": 0.8,
+  "totalDurationSec": 44.228,
+  "totalFrames": 1327,
+  "wordCount": 126,
+  "wordsPerSecond": 2.9,
+  "medianRms": 0.18685,
+  "avgWordDurationSec": 0.316,
+  "pauses": [
+    {
+      "start": 9.367,
+      "end": 9.649,
+      "length": 0.282
+    },
+    {
+      "start": 15.76,
+      "end": 16.071,
+      "length": 0.311
+    },
+    {
+      "start": 22.851,
+      "end": 23.034,
+      "length": 0.183
+    },
+    {
+      "start": 34.549,
+      "end": 34.781,
+      "length": 0.231
+    },
+    {
+      "start": 37.514,
+      "end": 37.746,
+      "length": 0.232
+    },
+    {
+      "start": 41.511,
+      "end": 41.778,
+      "length": 0.267
+    },
+    {
+      "start": 42.449,
+      "end": 42.692,
+      "length": 0.243
+    }
+  ],
+  "sentences": [
+    {
+      "sentenceId": 0,
+      "text": "218 guna bhara IPO bina kamai kyun khula?",
+      "start": 0,
+      "end": 2.8,
+      "duration": 2.8,
+      "wordCount": 8,
+      "wps": 2.86
+    },
+    {
+      "sentenceId": 1,
+      "text": "December ke pehle hafte 7 IPOs aaye.",
+      "start": 3.2,
+      "end": 5.9,
+      "duration": 2.7,
+      "wordCount": 7,
+      "wps": 2.59
+    },
+    {
+      "sentenceId": 2,
+      "text": "Par har nateeja alag raha.",
+      "start": 6,
+      "end": 7.5,
+      "duration": 1.5,
+      "wordCount": 5,
+      "wps": 3.33
+    },
+    {
+      "sentenceId": 3,
+      "text": "Matangi Rubber 218 guna bhara.",
+      "start": 7.5,
+      "end": 9.5,
+      "duration": 2,
+      "wordCount": 5,
+      "wps": 2.5
+    },
+    {
+      "sentenceId": 4,
+      "text": "Phir bhi bina badhat khula.",
+      "start": 9.6,
+      "end": 11.2,
+      "duration": 1.6,
+      "wordCount": 5,
+      "wps": 3.13
+    },
+    {
+      "sentenceId": 5,
+      "text": "Foodlink sirf aadha percent badha.",
+      "start": 11.2,
+      "end": 13.1,
+      "duration": 1.9,
+      "wordCount": 5,
+      "wps": 2.63
+    },
+    {
+      "sentenceId": 6,
+      "text": "Aaj 9 December ko Monomark Engineering khula.",
+      "start": 13.5,
+      "end": 15.9,
+      "duration": 2.4,
+      "wordCount": 7,
+      "wps": 2.92
+    },
+    {
+      "sentenceId": 7,
+      "text": "Saare share naye the, isliye 24 percent badha.",
+      "start": 16.2,
+      "end": 18.4,
+      "duration": 2.2,
+      "wordCount": 8,
+      "wps": 3.64
+    },
+    {
+      "sentenceId": 8,
+      "text": "Par Swara Baby ka 800 crore size ghata.",
+      "start": 18.6,
+      "end": 20.8,
+      "duration": 2.2,
+      "wordCount": 8,
+      "wps": 3.64
+    },
+    {
+      "sentenceId": 9,
+      "text": "Kam bheed se lagbhag wahin khula.",
+      "start": 21.2,
+      "end": 22.9,
+      "duration": 1.7,
+      "wordCount": 6,
+      "wps": 3.53
+    },
+    {
+      "sentenceId": 10,
+      "text": "Chhote IPOs mein AJ Packaging 11 percent badha.",
+      "start": 23.3,
+      "end": 25.9,
+      "duration": 2.6,
+      "wordCount": 8,
+      "wps": 3.08
+    },
+    {
+      "sentenceId": 11,
+      "text": "Integris Medtech ka allotment aaj hai.",
+      "start": 26,
+      "end": 27.8,
+      "duration": 1.8,
+      "wordCount": 6,
+      "wps": 3.33
+    },
+    {
+      "sentenceId": 12,
+      "text": "Aur Vishwas Refoils kal khulega.",
+      "start": 27.8,
+      "end": 29.5,
+      "duration": 1.7,
+      "wordCount": 5,
+      "wps": 2.94
+    },
+    {
+      "sentenceId": 13,
+      "text": "Matlab bheed dekhkar kamai nahi hoti.",
+      "start": 29.5,
+      "end": 31.7,
+      "duration": 2.2,
+      "wordCount": 6,
+      "wps": 2.73
+    },
+    {
+      "sentenceId": 14,
+      "text": "Matangi pehle se mehnga tha, isliye badhat ruki.",
+      "start": 31.9,
+      "end": 34.3,
+      "duration": 2.4,
+      "wordCount": 8,
+      "wps": 3.33
+    },
+    {
+      "sentenceId": 15,
+      "text": "Ye us dost ko bhejo jo IPO dekhta hai.",
+      "start": 34.9,
+      "end": 37.6,
+      "duration": 2.7,
+      "wordCount": 9,
+      "wps": 3.33
+    },
+    {
+      "sentenceId": 16,
+      "text": "Ye sirf jankari hai, koi salah nahi.",
+      "start": 37.7,
+      "end": 39.4,
+      "duration": 1.7,
+      "wordCount": 7,
+      "wps": 4.12
+    },
+    {
+      "sentenceId": 17,
+      "text": "Aap kisko sabse aage maante ho?",
+      "start": 39.4,
+      "end": 40.9,
+      "duration": 1.5,
+      "wordCount": 6,
+      "wps": 4
+    },
+    {
+      "sentenceId": 18,
+      "text": "Comment karo aur follow karo techwith genz!",
+      "start": 41,
+      "end": 43.4,
+      "duration": 2.4,
+      "wordCount": 7,
+      "wps": 2.92
+    }
+  ],
+  "energyCurve": [
+    {
+      "timeSec": 0,
+      "rmsDb": -32.03,
+      "rms": 0.02504
+    },
+    {
+      "timeSec": 0.1,
+      "rmsDb": -11.93,
+      "rms": 0.25333
+    },
+    {
+      "timeSec": 0.2,
+      "rmsDb": -13.15,
+      "rms": 0.22
+    },
+    {
+      "timeSec": 0.3,
+      "rmsDb": -12.57,
+      "rms": 0.23525
+    },
+    {
+      "timeSec": 0.4,
+      "rmsDb": -13.97,
+      "rms": 0.20017
+    },
+    {
+      "timeSec": 0.5,
+      "rmsDb": -20.05,
+      "rms": 0.09946
+    },
+    {
+      "timeSec": 0.6,
+      "rmsDb": -14.4,
+      "rms": 0.1906
+    },
+    {
+      "timeSec": 0.7,
+      "rmsDb": -14.83,
+      "rms": 0.18126
+    },
+    {
+      "timeSec": 0.8,
+      "rmsDb": -11.15,
+      "rms": 0.27703
+    },
+    {
+      "timeSec": 0.9,
+      "rmsDb": -11.89,
+      "rms": 0.2543
+    },
+    {
+      "timeSec": 1,
+      "rmsDb": -16.42,
+      "rms": 0.15109
+    },
+    {
+      "timeSec": 1.1,
+      "rmsDb": -11.4,
+      "rms": 0.26902
+    },
+    {
+      "timeSec": 1.2,
+      "rmsDb": -11.11,
+      "rms": 0.27837
+    },
+    {
+      "timeSec": 1.3,
+      "rmsDb": -11.02,
+      "rms": 0.28125
+    },
+    {
+      "timeSec": 1.4,
+      "rmsDb": -21.22,
+      "rms": 0.0869
+    },
+    {
+      "timeSec": 1.5,
+      "rmsDb": -9.84,
+      "rms": 0.32221
+    },
+    {
+      "timeSec": 1.6,
+      "rmsDb": -16.92,
+      "rms": 0.14261
+    },
+    {
+      "timeSec": 1.7,
+      "rmsDb": -10.56,
+      "rms": 0.29653
+    },
+    {
+      "timeSec": 1.8,
+      "rmsDb": -13.95,
+      "rms": 0.20075
+    },
+    {
+      "timeSec": 1.9,
+      "rmsDb": -13.9,
+      "rms": 0.20183
+    },
+    {
+      "timeSec": 2,
+      "rmsDb": -13.66,
+      "rms": 0.2075
+    },
+    {
+      "timeSec": 2.1,
+      "rmsDb": -11.21,
+      "rms": 0.27521
+    },
+    {
+      "timeSec": 2.2,
+      "rmsDb": -11.94,
+      "rms": 0.25307
+    },
+    {
+      "timeSec": 2.3,
+      "rmsDb": -14.9,
+      "rms": 0.17995
+    },
+    {
+      "timeSec": 2.4,
+      "rmsDb": -12.32,
+      "rms": 0.24206
+    },
+    {
+      "timeSec": 2.5,
+      "rmsDb": -11.64,
+      "rms": 0.26174
+    },
+    {
+      "timeSec": 2.6,
+      "rmsDb": -13.1,
+      "rms": 0.22132
+    },
+    {
+      "timeSec": 2.7,
+      "rmsDb": -18.05,
+      "rms": 0.1252
+    },
+    {
+      "timeSec": 2.8,
+      "rmsDb": -57.72,
+      "rms": 0.0013
+    },
+    {
+      "timeSec": 2.9,
+      "rmsDb": -40.87,
+      "rms": 0.00905
+    },
+    {
+      "timeSec": 3,
+      "rmsDb": -30.23,
+      "rms": 0.0308
+    },
+    {
+      "timeSec": 3.1,
+      "rmsDb": -34.01,
+      "rms": 0.01993
+    },
+    {
+      "timeSec": 3.2,
+      "rmsDb": -16.39,
+      "rms": 0.15158
+    },
+    {
+      "timeSec": 3.3,
+      "rmsDb": -9.81,
+      "rms": 0.32328
+    },
+    {
+      "timeSec": 3.4,
+      "rmsDb": -13.45,
+      "rms": 0.21257
+    },
+    {
+      "timeSec": 3.5,
+      "rmsDb": -12.77,
+      "rms": 0.22977
+    },
+    {
+      "timeSec": 3.6,
+      "rmsDb": -13.16,
+      "rms": 0.21976
+    },
+    {
+      "timeSec": 3.7,
+      "rmsDb": -18.23,
+      "rms": 0.12263
+    },
+    {
+      "timeSec": 3.8,
+      "rmsDb": -12.83,
+      "rms": 0.22838
+    },
+    {
+      "timeSec": 3.9,
+      "rmsDb": -13.6,
+      "rms": 0.20885
+    },
+    {
+      "timeSec": 4,
+      "rmsDb": -11.67,
+      "rms": 0.26096
+    },
+    {
+      "timeSec": 4.1,
+      "rmsDb": -14.72,
+      "rms": 0.18365
+    },
+    {
+      "timeSec": 4.2,
+      "rmsDb": -17.74,
+      "rms": 0.12971
+    },
+    {
+      "timeSec": 4.3,
+      "rmsDb": -18.64,
+      "rms": 0.11694
+    },
+    {
+      "timeSec": 4.4,
+      "rmsDb": -11.19,
+      "rms": 0.27581
+    },
+    {
+      "timeSec": 4.5,
+      "rmsDb": -11.75,
+      "rms": 0.25855
+    },
+    {
+      "timeSec": 4.6,
+      "rmsDb": -13.38,
+      "rms": 0.21419
+    },
+    {
+      "timeSec": 4.7,
+      "rmsDb": -16.1,
+      "rms": 0.1567
+    },
+    {
+      "timeSec": 4.8,
+      "rmsDb": -14.75,
+      "rms": 0.18309
+    },
+    {
+      "timeSec": 4.9,
+      "rmsDb": -13.16,
+      "rms": 0.21973
+    },
+    {
+      "timeSec": 5,
+      "rmsDb": -18.07,
+      "rms": 0.12484
+    },
+    {
+      "timeSec": 5.1,
+      "rmsDb": -12.27,
+      "rms": 0.24338
+    },
+    {
+      "timeSec": 5.2,
+      "rmsDb": -15.5,
+      "rms": 0.16798
+    },
+    {
+      "timeSec": 5.3,
+      "rmsDb": -11.53,
+      "rms": 0.26507
+    },
+    {
+      "timeSec": 5.4,
+      "rmsDb": -10.48,
+      "rms": 0.2993
+    },
+    {
+      "timeSec": 5.5,
+      "rmsDb": -13.61,
+      "rms": 0.20879
+    },
+    {
+      "timeSec": 5.6,
+      "rmsDb": -12.23,
+      "rms": 0.24461
+    },
+    {
+      "timeSec": 5.7,
+      "rmsDb": -21.15,
+      "rms": 0.08761
+    },
+    {
+      "timeSec": 5.8,
+      "rmsDb": -41.4,
+      "rms": 0.00851
+    },
+    {
+      "timeSec": 5.9,
+      "rmsDb": -37.75,
+      "rms": 0.01296
+    },
+    {
+      "timeSec": 6,
+      "rmsDb": -14.12,
+      "rms": 0.1968
+    },
+    {
+      "timeSec": 6.1,
+      "rmsDb": -17.34,
+      "rms": 0.13589
+    },
+    {
+      "timeSec": 6.2,
+      "rmsDb": -30.83,
+      "rms": 0.02874
+    },
+    {
+      "timeSec": 6.3,
+      "rmsDb": -14.28,
+      "rms": 0.19319
+    },
+    {
+      "timeSec": 6.4,
+      "rmsDb": -12.55,
+      "rms": 0.2357
+    },
+    {
+      "timeSec": 6.5,
+      "rmsDb": -14.21,
+      "rms": 0.19485
+    },
+    {
+      "timeSec": 6.6,
+      "rmsDb": -14.57,
+      "rms": 0.18685
+    },
+    {
+      "timeSec": 6.7,
+      "rmsDb": -15.11,
+      "rms": 0.17554
+    },
+    {
+      "timeSec": 6.8,
+      "rmsDb": -13.09,
+      "rms": 0.22152
+    },
+    {
+      "timeSec": 6.9,
+      "rmsDb": -19.47,
+      "rms": 0.10624
+    },
+    {
+      "timeSec": 7,
+      "rmsDb": -12.14,
+      "rms": 0.24707
+    },
+    {
+      "timeSec": 7.1,
+      "rmsDb": -13.66,
+      "rms": 0.20754
+    },
+    {
+      "timeSec": 7.2,
+      "rmsDb": -18.51,
+      "rms": 0.11877
+    },
+    {
+      "timeSec": 7.3,
+      "rmsDb": -17.41,
+      "rms": 0.13474
+    },
+    {
+      "timeSec": 7.4,
+      "rmsDb": -27.71,
+      "rms": 0.04117
+    },
+    {
+      "timeSec": 7.5,
+      "rmsDb": -40.2,
+      "rms": 0.00978
+    },
+    {
+      "timeSec": 7.6,
+      "rmsDb": -10.68,
+      "rms": 0.29257
+    },
+    {
+      "timeSec": 7.7,
+      "rmsDb": -18.22,
+      "rms": 0.12268
+    },
+    {
+      "timeSec": 7.8,
+      "rmsDb": -15.6,
+      "rms": 0.16598
+    },
+    {
+      "timeSec": 7.9,
+      "rmsDb": -11.8,
+      "rms": 0.2571
+    },
+    {
+      "timeSec": 8,
+      "rmsDb": -12.63,
+      "rms": 0.23372
+    },
+    {
+      "timeSec": 8.1,
+      "rmsDb": -15.25,
+      "rms": 0.17278
+    },
+    {
+      "timeSec": 8.2,
+      "rmsDb": -13.18,
+      "rms": 0.21937
+    },
+    {
+      "timeSec": 8.3,
+      "rmsDb": -12.48,
+      "rms": 0.23758
+    },
+    {
+      "timeSec": 8.4,
+      "rmsDb": -13.32,
+      "rms": 0.21574
+    },
+    {
+      "timeSec": 8.5,
+      "rmsDb": -13.77,
+      "rms": 0.20483
+    },
+    {
+      "timeSec": 8.6,
+      "rmsDb": -15.26,
+      "rms": 0.17253
+    },
+    {
+      "timeSec": 8.7,
+      "rmsDb": -17.69,
+      "rms": 0.13049
+    },
+    {
+      "timeSec": 8.8,
+      "rmsDb": -12.63,
+      "rms": 0.23374
+    },
+    {
+      "timeSec": 8.9,
+      "rmsDb": -15.25,
+      "rms": 0.17269
+    },
+    {
+      "timeSec": 9,
+      "rmsDb": -12.08,
+      "rms": 0.24888
+    },
+    {
+      "timeSec": 9.1,
+      "rmsDb": -14.58,
+      "rms": 0.1866
+    },
+    {
+      "timeSec": 9.2,
+      "rmsDb": -17.29,
+      "rms": 0.13668
+    },
+    {
+      "timeSec": 9.3,
+      "rmsDb": -21.48,
+      "rms": 0.0843
+    },
+    {
+      "timeSec": 9.4,
+      "rmsDb": -51.03,
+      "rms": 0.00281
+    },
+    {
+      "timeSec": 9.5,
+      "rmsDb": -53.93,
+      "rms": 0.00201
+    },
+    {
+      "timeSec": 9.6,
+      "rmsDb": -23.22,
+      "rms": 0.06902
+    },
+    {
+      "timeSec": 9.7,
+      "rmsDb": -11.92,
+      "rms": 0.25359
+    },
+    {
+      "timeSec": 9.8,
+      "rmsDb": -11.39,
+      "rms": 0.26945
+    },
+    {
+      "timeSec": 9.9,
+      "rmsDb": -14.3,
+      "rms": 0.19281
+    },
+    {
+      "timeSec": 10,
+      "rmsDb": -21.95,
+      "rms": 0.0799
+    },
+    {
+      "timeSec": 10.1,
+      "rmsDb": -11.17,
+      "rms": 0.27636
+    },
+    {
+      "timeSec": 10.2,
+      "rmsDb": -14.9,
+      "rms": 0.17993
+    },
+    {
+      "timeSec": 10.3,
+      "rmsDb": -12.32,
+      "rms": 0.24207
+    },
+    {
+      "timeSec": 10.4,
+      "rmsDb": -23.17,
+      "rms": 0.0694
+    },
+    {
+      "timeSec": 10.5,
+      "rmsDb": -11.07,
+      "rms": 0.2795
+    },
+    {
+      "timeSec": 10.6,
+      "rmsDb": -13.74,
+      "rms": 0.20571
+    },
+    {
+      "timeSec": 10.7,
+      "rmsDb": -20.42,
+      "rms": 0.09524
+    },
+    {
+      "timeSec": 10.8,
+      "rmsDb": -15.79,
+      "rms": 0.16242
+    },
+    {
+      "timeSec": 10.9,
+      "rmsDb": -13.95,
+      "rms": 0.20067
+    },
+    {
+      "timeSec": 11,
+      "rmsDb": -33.82,
+      "rms": 0.02037
+    },
+    {
+      "timeSec": 11.1,
+      "rmsDb": -45.82,
+      "rms": 0.00512
+    },
+    {
+      "timeSec": 11.2,
+      "rmsDb": -20.94,
+      "rms": 0.08975
+    },
+    {
+      "timeSec": 11.3,
+      "rmsDb": -10.12,
+      "rms": 0.31201
+    },
+    {
+      "timeSec": 11.4,
+      "rmsDb": -12.21,
+      "rms": 0.24526
+    },
+    {
+      "timeSec": 11.5,
+      "rmsDb": -10.84,
+      "rms": 0.28693
+    },
+    {
+      "timeSec": 11.6,
+      "rmsDb": -13.8,
+      "rms": 0.20422
+    },
+    {
+      "timeSec": 11.7,
+      "rmsDb": -16.2,
+      "rms": 0.15483
+    },
+    {
+      "timeSec": 11.8,
+      "rmsDb": -12.87,
+      "rms": 0.22712
+    },
+    {
+      "timeSec": 11.9,
+      "rmsDb": -12.4,
+      "rms": 0.2399
+    },
+    {
+      "timeSec": 12,
+      "rmsDb": -40.01,
+      "rms": 0.00999
+    },
+    {
+      "timeSec": 12.1,
+      "rmsDb": -17.07,
+      "rms": 0.14015
+    },
+    {
+      "timeSec": 12.2,
+      "rmsDb": -13.19,
+      "rms": 0.21892
+    },
+    {
+      "timeSec": 12.3,
+      "rmsDb": -15.72,
+      "rms": 0.16363
+    },
+    {
+      "timeSec": 12.4,
+      "rmsDb": -12.6,
+      "rms": 0.23456
+    },
+    {
+      "timeSec": 12.5,
+      "rmsDb": -14.85,
+      "rms": 0.18091
+    },
+    {
+      "timeSec": 12.6,
+      "rmsDb": -12.41,
+      "rms": 0.2397
+    },
+    {
+      "timeSec": 12.7,
+      "rmsDb": -15.6,
+      "rms": 0.1659
+    },
+    {
+      "timeSec": 12.8,
+      "rmsDb": -13.99,
+      "rms": 0.19987
+    },
+    {
+      "timeSec": 12.9,
+      "rmsDb": -17.69,
+      "rms": 0.13047
+    },
+    {
+      "timeSec": 13,
+      "rmsDb": -46.04,
+      "rms": 0.00499
+    },
+    {
+      "timeSec": 13.1,
+      "rmsDb": -38.22,
+      "rms": 0.01227
+    },
+    {
+      "timeSec": 13.2,
+      "rmsDb": -30.28,
+      "rms": 0.03061
+    },
+    {
+      "timeSec": 13.3,
+      "rmsDb": -33.38,
+      "rms": 0.02143
+    },
+    {
+      "timeSec": 13.4,
+      "rmsDb": -26.99,
+      "rms": 0.04472
+    },
+    {
+      "timeSec": 13.5,
+      "rmsDb": -13.07,
+      "rms": 0.22218
+    },
+    {
+      "timeSec": 13.6,
+      "rmsDb": -14.47,
+      "rms": 0.18897
+    },
+    {
+      "timeSec": 13.7,
+      "rmsDb": -18.36,
+      "rms": 0.12079
+    },
+    {
+      "timeSec": 13.8,
+      "rmsDb": -13.31,
+      "rms": 0.21612
+    },
+    {
+      "timeSec": 13.9,
+      "rmsDb": -12.02,
+      "rms": 0.25063
+    },
+    {
+      "timeSec": 14,
+      "rmsDb": -15.27,
+      "rms": 0.17238
+    },
+    {
+      "timeSec": 14.1,
+      "rmsDb": -12.19,
+      "rms": 0.24573
+    },
+    {
+      "timeSec": 14.2,
+      "rmsDb": -14.87,
+      "rms": 0.18055
+    },
+    {
+      "timeSec": 14.3,
+      "rmsDb": -12.58,
+      "rms": 0.23489
+    },
+    {
+      "timeSec": 14.4,
+      "rmsDb": -10.57,
+      "rms": 0.29607
+    },
+    {
+      "timeSec": 14.5,
+      "rmsDb": -18.92,
+      "rms": 0.11319
+    },
+    {
+      "timeSec": 14.6,
+      "rmsDb": -13.09,
+      "rms": 0.22161
+    },
+    {
+      "timeSec": 14.7,
+      "rmsDb": -11.18,
+      "rms": 0.27591
+    },
+    {
+      "timeSec": 14.8,
+      "rmsDb": -13.45,
+      "rms": 0.21249
+    },
+    {
+      "timeSec": 14.9,
+      "rmsDb": -12.66,
+      "rms": 0.23294
+    },
+    {
+      "timeSec": 15,
+      "rmsDb": -16.6,
+      "rms": 0.14794
+    },
+    {
+      "timeSec": 15.1,
+      "rmsDb": -14.95,
+      "rms": 0.17878
+    },
+    {
+      "timeSec": 15.2,
+      "rmsDb": -15.05,
+      "rms": 0.17686
+    },
+    {
+      "timeSec": 15.3,
+      "rmsDb": -11.2,
+      "rms": 0.27557
+    },
+    {
+      "timeSec": 15.4,
+      "rmsDb": -14.42,
+      "rms": 0.19
+    },
+    {
+      "timeSec": 15.5,
+      "rmsDb": -19.8,
+      "rms": 0.10234
+    },
+    {
+      "timeSec": 15.6,
+      "rmsDb": -13.52,
+      "rms": 0.21098
+    },
+    {
+      "timeSec": 15.7,
+      "rmsDb": -22.06,
+      "rms": 0.07887
+    },
+    {
+      "timeSec": 15.8,
+      "rmsDb": -57.79,
+      "rms": 0.00129
+    },
+    {
+      "timeSec": 15.9,
+      "rmsDb": -63.07,
+      "rms": 0.0007
+    },
+    {
+      "timeSec": 16,
+      "rmsDb": -51.91,
+      "rms": 0.00254
+    },
+    {
+      "timeSec": 16.1,
+      "rmsDb": -18.96,
+      "rms": 0.11266
+    },
+    {
+      "timeSec": 16.2,
+      "rmsDb": -12.13,
+      "rms": 0.24734
+    },
+    {
+      "timeSec": 16.3,
+      "rmsDb": -16.07,
+      "rms": 0.15722
+    },
+    {
+      "timeSec": 16.4,
+      "rmsDb": -13.95,
+      "rms": 0.20078
+    },
+    {
+      "timeSec": 16.5,
+      "rmsDb": -12.8,
+      "rms": 0.22906
+    },
+    {
+      "timeSec": 16.6,
+      "rmsDb": -14.21,
+      "rms": 0.19472
+    },
+    {
+      "timeSec": 16.7,
+      "rmsDb": -10.2,
+      "rms": 0.30907
+    },
+    {
+      "timeSec": 16.8,
+      "rmsDb": -14.86,
+      "rms": 0.1808
+    },
+    {
+      "timeSec": 16.9,
+      "rmsDb": -13.63,
+      "rms": 0.2081
+    },
+    {
+      "timeSec": 17,
+      "rmsDb": -16.41,
+      "rms": 0.15125
+    },
+    {
+      "timeSec": 17.1,
+      "rmsDb": -12.06,
+      "rms": 0.24955
+    },
+    {
+      "timeSec": 17.2,
+      "rmsDb": -14.82,
+      "rms": 0.18155
+    },
+    {
+      "timeSec": 17.3,
+      "rmsDb": -11.39,
+      "rms": 0.26937
+    },
+    {
+      "timeSec": 17.4,
+      "rmsDb": -21.3,
+      "rms": 0.08609
+    },
+    {
+      "timeSec": 17.5,
+      "rmsDb": -11.41,
+      "rms": 0.26872
+    },
+    {
+      "timeSec": 17.6,
+      "rmsDb": -12.57,
+      "rms": 0.23512
+    },
+    {
+      "timeSec": 17.7,
+      "rmsDb": -15.37,
+      "rms": 0.17044
+    },
+    {
+      "timeSec": 17.8,
+      "rmsDb": -14.52,
+      "rms": 0.18798
+    },
+    {
+      "timeSec": 17.9,
+      "rmsDb": -14.56,
+      "rms": 0.18704
+    },
+    {
+      "timeSec": 18,
+      "rmsDb": -16.24,
+      "rms": 0.15425
+    },
+    {
+      "timeSec": 18.1,
+      "rmsDb": -16.45,
+      "rms": 0.1504
+    },
+    {
+      "timeSec": 18.2,
+      "rmsDb": -27.54,
+      "rms": 0.04197
+    },
+    {
+      "timeSec": 18.3,
+      "rmsDb": -40.32,
+      "rms": 0.00964
+    },
+    {
+      "timeSec": 18.4,
+      "rmsDb": -28.34,
+      "rms": 0.0383
+    },
+    {
+      "timeSec": 18.5,
+      "rmsDb": -28.18,
+      "rms": 0.03897
+    },
+    {
+      "timeSec": 18.6,
+      "rmsDb": -12.36,
+      "rms": 0.24102
+    },
+    {
+      "timeSec": 18.7,
+      "rmsDb": -17.09,
+      "rms": 0.13974
+    },
+    {
+      "timeSec": 18.8,
+      "rmsDb": -18.63,
+      "rms": 0.11712
+    },
+    {
+      "timeSec": 18.9,
+      "rmsDb": -12.59,
+      "rms": 0.23475
+    },
+    {
+      "timeSec": 19,
+      "rmsDb": -12.32,
+      "rms": 0.24201
+    },
+    {
+      "timeSec": 19.1,
+      "rmsDb": -12.3,
+      "rms": 0.24263
+    },
+    {
+      "timeSec": 19.2,
+      "rmsDb": -14.84,
+      "rms": 0.1812
+    },
+    {
+      "timeSec": 19.3,
+      "rmsDb": -16.62,
+      "rms": 0.14752
+    },
+    {
+      "timeSec": 19.4,
+      "rmsDb": -10.98,
+      "rms": 0.2826
+    },
+    {
+      "timeSec": 19.5,
+      "rmsDb": -15.12,
+      "rms": 0.1754
+    },
+    {
+      "timeSec": 19.6,
+      "rmsDb": -13.62,
+      "rms": 0.20835
+    },
+    {
+      "timeSec": 19.7,
+      "rmsDb": -17.31,
+      "rms": 0.13631
+    },
+    {
+      "timeSec": 19.8,
+      "rmsDb": -13.7,
+      "rms": 0.20645
+    },
+    {
+      "timeSec": 19.9,
+      "rmsDb": -15.58,
+      "rms": 0.16632
+    },
+    {
+      "timeSec": 20,
+      "rmsDb": -10.92,
+      "rms": 0.28447
+    },
+    {
+      "timeSec": 20.1,
+      "rmsDb": -14.54,
+      "rms": 0.18752
+    },
+    {
+      "timeSec": 20.2,
+      "rmsDb": -14.58,
+      "rms": 0.18657
+    },
+    {
+      "timeSec": 20.3,
+      "rmsDb": -13.3,
+      "rms": 0.21624
+    },
+    {
+      "timeSec": 20.4,
+      "rmsDb": -19.15,
+      "rms": 0.11029
+    },
+    {
+      "timeSec": 20.5,
+      "rmsDb": -14.76,
+      "rms": 0.18283
+    },
+    {
+      "timeSec": 20.6,
+      "rmsDb": -15.92,
+      "rms": 0.15999
+    },
+    {
+      "timeSec": 20.7,
+      "rmsDb": -38.64,
+      "rms": 0.0117
+    },
+    {
+      "timeSec": 20.8,
+      "rmsDb": -40.01,
+      "rms": 0.00998
+    },
+    {
+      "timeSec": 20.9,
+      "rmsDb": -33.2,
+      "rms": 0.02189
+    },
+    {
+      "timeSec": 21,
+      "rmsDb": -41.4,
+      "rms": 0.00851
+    },
+    {
+      "timeSec": 21.1,
+      "rmsDb": -62,
+      "rms": 0.00079
+    },
+    {
+      "timeSec": 21.2,
+      "rmsDb": -12.28,
+      "rms": 0.24313
+    },
+    {
+      "timeSec": 21.3,
+      "rmsDb": -15.13,
+      "rms": 0.17512
+    },
+    {
+      "timeSec": 21.4,
+      "rmsDb": -12,
+      "rms": 0.25116
+    },
+    {
+      "timeSec": 21.5,
+      "rmsDb": -11.82,
+      "rms": 0.25652
+    },
+    {
+      "timeSec": 21.6,
+      "rmsDb": -16.99,
+      "rms": 0.1414
+    },
+    {
+      "timeSec": 21.7,
+      "rmsDb": -11.07,
+      "rms": 0.2795
+    },
+    {
+      "timeSec": 21.8,
+      "rmsDb": -12.4,
+      "rms": 0.24
+    },
+    {
+      "timeSec": 21.9,
+      "rmsDb": -14.21,
+      "rms": 0.19468
+    },
+    {
+      "timeSec": 22,
+      "rmsDb": -20.81,
+      "rms": 0.09114
+    },
+    {
+      "timeSec": 22.1,
+      "rmsDb": -12.24,
+      "rms": 0.24448
+    },
+    {
+      "timeSec": 22.2,
+      "rmsDb": -25.21,
+      "rms": 0.0549
+    },
+    {
+      "timeSec": 22.3,
+      "rmsDb": -13.53,
+      "rms": 0.21053
+    },
+    {
+      "timeSec": 22.4,
+      "rmsDb": -14.62,
+      "rms": 0.1857
+    },
+    {
+      "timeSec": 22.5,
+      "rmsDb": -13.05,
+      "rms": 0.22247
+    },
+    {
+      "timeSec": 22.6,
+      "rmsDb": -22.81,
+      "rms": 0.0724
+    },
+    {
+      "timeSec": 22.7,
+      "rmsDb": -16.43,
+      "rms": 0.15085
+    },
+    {
+      "timeSec": 22.8,
+      "rmsDb": -33.58,
+      "rms": 0.02093
+    },
+    {
+      "timeSec": 22.9,
+      "rmsDb": -51.63,
+      "rms": 0.00262
+    },
+    {
+      "timeSec": 23,
+      "rmsDb": -36.52,
+      "rms": 0.01493
+    },
+    {
+      "timeSec": 23.1,
+      "rmsDb": -26.98,
+      "rms": 0.04479
+    },
+    {
+      "timeSec": 23.2,
+      "rmsDb": -33.47,
+      "rms": 0.0212
+    },
+    {
+      "timeSec": 23.3,
+      "rmsDb": -16.43,
+      "rms": 0.15078
+    },
+    {
+      "timeSec": 23.4,
+      "rmsDb": -16.68,
+      "rms": 0.14652
+    },
+    {
+      "timeSec": 23.5,
+      "rmsDb": -20.29,
+      "rms": 0.09675
+    },
+    {
+      "timeSec": 23.6,
+      "rmsDb": -16.53,
+      "rms": 0.14904
+    },
+    {
+      "timeSec": 23.7,
+      "rmsDb": -14.98,
+      "rms": 0.17815
+    },
+    {
+      "timeSec": 23.8,
+      "rmsDb": -18.99,
+      "rms": 0.11234
+    },
+    {
+      "timeSec": 23.9,
+      "rmsDb": -9.19,
+      "rms": 0.34728
+    },
+    {
+      "timeSec": 24,
+      "rmsDb": -15.95,
+      "rms": 0.15938
+    },
+    {
+      "timeSec": 24.1,
+      "rmsDb": -13.95,
+      "rms": 0.20072
+    },
+    {
+      "timeSec": 24.2,
+      "rmsDb": -15.8,
+      "rms": 0.16227
+    },
+    {
+      "timeSec": 24.3,
+      "rmsDb": -11.77,
+      "rms": 0.25801
+    },
+    {
+      "timeSec": 24.4,
+      "rmsDb": -10.11,
+      "rms": 0.31226
+    },
+    {
+      "timeSec": 24.5,
+      "rmsDb": -16.6,
+      "rms": 0.14785
+    },
+    {
+      "timeSec": 24.6,
+      "rmsDb": -17.18,
+      "rms": 0.13839
+    },
+    {
+      "timeSec": 24.7,
+      "rmsDb": -13.34,
+      "rms": 0.21534
+    },
+    {
+      "timeSec": 24.8,
+      "rmsDb": -14.82,
+      "rms": 0.18161
+    },
+    {
+      "timeSec": 24.9,
+      "rmsDb": -16.75,
+      "rms": 0.14531
+    },
+    {
+      "timeSec": 25,
+      "rmsDb": -13.57,
+      "rms": 0.20974
+    },
+    {
+      "timeSec": 25.1,
+      "rmsDb": -12.83,
+      "rms": 0.22817
+    },
+    {
+      "timeSec": 25.2,
+      "rmsDb": -14.36,
+      "rms": 0.19153
+    },
+    {
+      "timeSec": 25.3,
+      "rmsDb": -15.17,
+      "rms": 0.17445
+    },
+    {
+      "timeSec": 25.4,
+      "rmsDb": -14.6,
+      "rms": 0.18613
+    },
+    {
+      "timeSec": 25.5,
+      "rmsDb": -14.73,
+      "rms": 0.18346
+    },
+    {
+      "timeSec": 25.6,
+      "rmsDb": -19.52,
+      "rms": 0.10562
+    },
+    {
+      "timeSec": 25.7,
+      "rmsDb": -19.35,
+      "rms": 0.10779
+    },
+    {
+      "timeSec": 25.8,
+      "rmsDb": -36.27,
+      "rms": 0.01536
+    },
+    {
+      "timeSec": 25.9,
+      "rmsDb": -47.34,
+      "rms": 0.00429
+    },
+    {
+      "timeSec": 26,
+      "rmsDb": -12.85,
+      "rms": 0.2279
+    },
+    {
+      "timeSec": 26.1,
+      "rmsDb": -16.33,
+      "rms": 0.15255
+    },
+    {
+      "timeSec": 26.2,
+      "rmsDb": -12.91,
+      "rms": 0.22612
+    },
+    {
+      "timeSec": 26.3,
+      "rmsDb": -17.77,
+      "rms": 0.12934
+    },
+    {
+      "timeSec": 26.4,
+      "rmsDb": -11.63,
+      "rms": 0.26224
+    },
+    {
+      "timeSec": 26.5,
+      "rmsDb": -15.6,
+      "rms": 0.16596
+    },
+    {
+      "timeSec": 26.6,
+      "rmsDb": -12.72,
+      "rms": 0.23108
+    },
+    {
+      "timeSec": 26.7,
+      "rmsDb": -21.35,
+      "rms": 0.08558
+    },
+    {
+      "timeSec": 26.8,
+      "rmsDb": -15.45,
+      "rms": 0.16892
+    },
+    {
+      "timeSec": 26.9,
+      "rmsDb": -21.08,
+      "rms": 0.08829
+    },
+    {
+      "timeSec": 27,
+      "rmsDb": -11.08,
+      "rms": 0.27933
+    },
+    {
+      "timeSec": 27.1,
+      "rmsDb": -12.65,
+      "rms": 0.23306
+    },
+    {
+      "timeSec": 27.2,
+      "rmsDb": -19.58,
+      "rms": 0.10494
+    },
+    {
+      "timeSec": 27.3,
+      "rmsDb": -13.82,
+      "rms": 0.20364
+    },
+    {
+      "timeSec": 27.4,
+      "rmsDb": -16.59,
+      "rms": 0.14816
+    },
+    {
+      "timeSec": 27.5,
+      "rmsDb": -16.87,
+      "rms": 0.14333
+    },
+    {
+      "timeSec": 27.6,
+      "rmsDb": -13.4,
+      "rms": 0.2139
+    },
+    {
+      "timeSec": 27.7,
+      "rmsDb": -21.08,
+      "rms": 0.08828
+    },
+    {
+      "timeSec": 27.8,
+      "rmsDb": -12.11,
+      "rms": 0.24794
+    },
+    {
+      "timeSec": 27.9,
+      "rmsDb": -19.71,
+      "rms": 0.10343
+    },
+    {
+      "timeSec": 28,
+      "rmsDb": -12.95,
+      "rms": 0.22513
+    },
+    {
+      "timeSec": 28.1,
+      "rmsDb": -17.98,
+      "rms": 0.12624
+    },
+    {
+      "timeSec": 28.2,
+      "rmsDb": -12.9,
+      "rms": 0.22651
+    },
+    {
+      "timeSec": 28.3,
+      "rmsDb": -20.04,
+      "rms": 0.09959
+    },
+    {
+      "timeSec": 28.4,
+      "rmsDb": -12.64,
+      "rms": 0.23344
+    },
+    {
+      "timeSec": 28.5,
+      "rmsDb": -21.9,
+      "rms": 0.08036
+    },
+    {
+      "timeSec": 28.6,
+      "rmsDb": -11.85,
+      "rms": 0.25562
+    },
+    {
+      "timeSec": 28.7,
+      "rmsDb": -15.25,
+      "rms": 0.17283
+    },
+    {
+      "timeSec": 28.8,
+      "rmsDb": -16.66,
+      "rms": 0.14686
+    },
+    {
+      "timeSec": 28.9,
+      "rmsDb": -13.16,
+      "rms": 0.21984
+    },
+    {
+      "timeSec": 29,
+      "rmsDb": -16.53,
+      "rms": 0.14915
+    },
+    {
+      "timeSec": 29.1,
+      "rmsDb": -16.9,
+      "rms": 0.14291
+    },
+    {
+      "timeSec": 29.2,
+      "rmsDb": -17.19,
+      "rms": 0.13825
+    },
+    {
+      "timeSec": 29.3,
+      "rmsDb": -24.18,
+      "rms": 0.06179
+    },
+    {
+      "timeSec": 29.4,
+      "rmsDb": -51.03,
+      "rms": 0.00281
+    },
+    {
+      "timeSec": 29.5,
+      "rmsDb": -11.49,
+      "rms": 0.26651
+    },
+    {
+      "timeSec": 29.6,
+      "rmsDb": -19.13,
+      "rms": 0.11056
+    },
+    {
+      "timeSec": 29.7,
+      "rmsDb": -11.58,
+      "rms": 0.26367
+    },
+    {
+      "timeSec": 29.8,
+      "rmsDb": -29.57,
+      "rms": 0.03322
+    },
+    {
+      "timeSec": 29.9,
+      "rmsDb": -35.82,
+      "rms": 0.01618
+    },
+    {
+      "timeSec": 30,
+      "rmsDb": -38.19,
+      "rms": 0.01231
+    },
+    {
+      "timeSec": 30.1,
+      "rmsDb": -19.13,
+      "rms": 0.11053
+    },
+    {
+      "timeSec": 30.2,
+      "rmsDb": -11.43,
+      "rms": 0.26819
+    },
+    {
+      "timeSec": 30.3,
+      "rmsDb": -11.47,
+      "rms": 0.26691
+    },
+    {
+      "timeSec": 30.4,
+      "rmsDb": -14.04,
+      "rms": 0.19859
+    },
+    {
+      "timeSec": 30.5,
+      "rmsDb": -11.42,
+      "rms": 0.26839
+    },
+    {
+      "timeSec": 30.6,
+      "rmsDb": -14.53,
+      "rms": 0.18764
+    },
+    {
+      "timeSec": 30.7,
+      "rmsDb": -18.24,
+      "rms": 0.12246
+    },
+    {
+      "timeSec": 30.8,
+      "rmsDb": -14.91,
+      "rms": 0.1797
+    },
+    {
+      "timeSec": 30.9,
+      "rmsDb": -12.67,
+      "rms": 0.23258
+    },
+    {
+      "timeSec": 31,
+      "rmsDb": -14.64,
+      "rms": 0.18542
+    },
+    {
+      "timeSec": 31.1,
+      "rmsDb": -12.49,
+      "rms": 0.23738
+    },
+    {
+      "timeSec": 31.2,
+      "rmsDb": -15.67,
+      "rms": 0.16471
+    },
+    {
+      "timeSec": 31.3,
+      "rmsDb": -11.68,
+      "rms": 0.26074
+    },
+    {
+      "timeSec": 31.4,
+      "rmsDb": -15.42,
+      "rms": 0.16945
+    },
+    {
+      "timeSec": 31.5,
+      "rmsDb": -15.89,
+      "rms": 0.16047
+    },
+    {
+      "timeSec": 31.6,
+      "rmsDb": -47.41,
+      "rms": 0.00426
+    },
+    {
+      "timeSec": 31.7,
+      "rmsDb": -34.1,
+      "rms": 0.01973
+    },
+    {
+      "timeSec": 31.8,
+      "rmsDb": -36.97,
+      "rms": 0.01417
+    },
+    {
+      "timeSec": 31.9,
+      "rmsDb": -16.55,
+      "rms": 0.14873
+    },
+    {
+      "timeSec": 32,
+      "rmsDb": -14.25,
+      "rms": 0.19395
+    },
+    {
+      "timeSec": 32.1,
+      "rmsDb": -14.97,
+      "rms": 0.17846
+    },
+    {
+      "timeSec": 32.2,
+      "rmsDb": -14.3,
+      "rms": 0.19271
+    },
+    {
+      "timeSec": 32.3,
+      "rmsDb": -14.61,
+      "rms": 0.18609
+    },
+    {
+      "timeSec": 32.4,
+      "rmsDb": -15,
+      "rms": 0.17781
+    },
+    {
+      "timeSec": 32.5,
+      "rmsDb": -11.85,
+      "rms": 0.25565
+    },
+    {
+      "timeSec": 32.6,
+      "rmsDb": -13.99,
+      "rms": 0.19976
+    },
+    {
+      "timeSec": 32.7,
+      "rmsDb": -12.32,
+      "rms": 0.2422
+    },
+    {
+      "timeSec": 32.8,
+      "rmsDb": -14.65,
+      "rms": 0.1851
+    },
+    {
+      "timeSec": 32.9,
+      "rmsDb": -14.9,
+      "rms": 0.17989
+    },
+    {
+      "timeSec": 33,
+      "rmsDb": -13.45,
+      "rms": 0.2125
+    },
+    {
+      "timeSec": 33.1,
+      "rmsDb": -15.55,
+      "rms": 0.16692
+    },
+    {
+      "timeSec": 33.2,
+      "rmsDb": -16.79,
+      "rms": 0.14472
+    },
+    {
+      "timeSec": 33.3,
+      "rmsDb": -15.59,
+      "rms": 0.1662
+    },
+    {
+      "timeSec": 33.4,
+      "rmsDb": -12.3,
+      "rms": 0.24272
+    },
+    {
+      "timeSec": 33.5,
+      "rmsDb": -10.84,
+      "rms": 0.28693
+    },
+    {
+      "timeSec": 33.6,
+      "rmsDb": -12.86,
+      "rms": 0.22754
+    },
+    {
+      "timeSec": 33.7,
+      "rmsDb": -13.44,
+      "rms": 0.21289
+    },
+    {
+      "timeSec": 33.8,
+      "rmsDb": -14.73,
+      "rms": 0.1835
+    },
+    {
+      "timeSec": 33.9,
+      "rmsDb": -16.42,
+      "rms": 0.15107
+    },
+    {
+      "timeSec": 34,
+      "rmsDb": -17.85,
+      "rms": 0.12805
+    },
+    {
+      "timeSec": 34.1,
+      "rmsDb": -22.54,
+      "rms": 0.07465
+    },
+    {
+      "timeSec": 34.2,
+      "rmsDb": -21.74,
+      "rms": 0.08187
+    },
+    {
+      "timeSec": 34.3,
+      "rmsDb": -51.92,
+      "rms": 0.00254
+    },
+    {
+      "timeSec": 34.4,
+      "rmsDb": -55.99,
+      "rms": 0.00159
+    },
+    {
+      "timeSec": 34.5,
+      "rmsDb": -40.71,
+      "rms": 0.00921
+    },
+    {
+      "timeSec": 34.6,
+      "rmsDb": -57.43,
+      "rms": 0.00134
+    },
+    {
+      "timeSec": 34.7,
+      "rmsDb": -38.78,
+      "rms": 0.01151
+    },
+    {
+      "timeSec": 34.8,
+      "rmsDb": -15.21,
+      "rms": 0.17361
+    },
+    {
+      "timeSec": 34.9,
+      "rmsDb": -14.37,
+      "rms": 0.19112
+    },
+    {
+      "timeSec": 35,
+      "rmsDb": -8.88,
+      "rms": 0.35976
+    },
+    {
+      "timeSec": 35.1,
+      "rmsDb": -18.99,
+      "rms": 0.11235
+    },
+    {
+      "timeSec": 35.2,
+      "rmsDb": -63.2,
+      "rms": 0.00069
+    },
+    {
+      "timeSec": 35.3,
+      "rmsDb": -11.88,
+      "rms": 0.25477
+    },
+    {
+      "timeSec": 35.4,
+      "rmsDb": -12.15,
+      "rms": 0.24701
+    },
+    {
+      "timeSec": 35.5,
+      "rmsDb": -15.25,
+      "rms": 0.17286
+    },
+    {
+      "timeSec": 35.6,
+      "rmsDb": -15.08,
+      "rms": 0.17611
+    },
+    {
+      "timeSec": 35.7,
+      "rmsDb": -8.74,
+      "rms": 0.36553
+    },
+    {
+      "timeSec": 35.8,
+      "rmsDb": -17.78,
+      "rms": 0.12909
+    },
+    {
+      "timeSec": 35.9,
+      "rmsDb": -23.82,
+      "rms": 0.06438
+    },
+    {
+      "timeSec": 36,
+      "rmsDb": -10.59,
+      "rms": 0.2954
+    },
+    {
+      "timeSec": 36.1,
+      "rmsDb": -12.65,
+      "rms": 0.23298
+    },
+    {
+      "timeSec": 36.2,
+      "rmsDb": -12.47,
+      "rms": 0.238
+    },
+    {
+      "timeSec": 36.3,
+      "rmsDb": -10.67,
+      "rms": 0.29287
+    },
+    {
+      "timeSec": 36.4,
+      "rmsDb": -14.17,
+      "rms": 0.19566
+    },
+    {
+      "timeSec": 36.5,
+      "rmsDb": -10.97,
+      "rms": 0.28267
+    },
+    {
+      "timeSec": 36.6,
+      "rmsDb": -59.53,
+      "rms": 0.00106
+    },
+    {
+      "timeSec": 36.7,
+      "rmsDb": -13.02,
+      "rms": 0.22334
+    },
+    {
+      "timeSec": 36.8,
+      "rmsDb": -15.13,
+      "rms": 0.17522
+    },
+    {
+      "timeSec": 36.9,
+      "rmsDb": -19.04,
+      "rms": 0.11171
+    },
+    {
+      "timeSec": 37,
+      "rmsDb": -9.67,
+      "rms": 0.32839
+    },
+    {
+      "timeSec": 37.1,
+      "rmsDb": -12.96,
+      "rms": 0.22497
+    },
+    {
+      "timeSec": 37.2,
+      "rmsDb": -19.96,
+      "rms": 0.10048
+    },
+    {
+      "timeSec": 37.3,
+      "rmsDb": -16.87,
+      "rms": 0.14341
+    },
+    {
+      "timeSec": 37.4,
+      "rmsDb": -21.74,
+      "rms": 0.08183
+    },
+    {
+      "timeSec": 37.5,
+      "rmsDb": -43.66,
+      "rms": 0.00656
+    },
+    {
+      "timeSec": 37.6,
+      "rmsDb": -61.31,
+      "rms": 0.00086
+    },
+    {
+      "timeSec": 37.7,
+      "rmsDb": -19.02,
+      "rms": 0.11195
+    },
+    {
+      "timeSec": 37.8,
+      "rmsDb": -9.33,
+      "rms": 0.3415
+    },
+    {
+      "timeSec": 37.9,
+      "rmsDb": -13.33,
+      "rms": 0.21557
+    },
+    {
+      "timeSec": 38,
+      "rmsDb": -14.56,
+      "rms": 0.18707
+    },
+    {
+      "timeSec": 38.1,
+      "rmsDb": -14.54,
+      "rms": 0.18743
+    },
+    {
+      "timeSec": 38.2,
+      "rmsDb": -14.9,
+      "rms": 0.17979
+    },
+    {
+      "timeSec": 38.3,
+      "rmsDb": -10.99,
+      "rms": 0.28225
+    },
+    {
+      "timeSec": 38.4,
+      "rmsDb": -14.75,
+      "rms": 0.18294
+    },
+    {
+      "timeSec": 38.5,
+      "rmsDb": -14.06,
+      "rms": 0.19825
+    },
+    {
+      "timeSec": 38.6,
+      "rmsDb": -17.27,
+      "rms": 0.13698
+    },
+    {
+      "timeSec": 38.7,
+      "rmsDb": -13.93,
+      "rms": 0.20103
+    },
+    {
+      "timeSec": 38.8,
+      "rmsDb": -13.88,
+      "rms": 0.20226
+    },
+    {
+      "timeSec": 38.9,
+      "rmsDb": -13.69,
+      "rms": 0.2068
+    },
+    {
+      "timeSec": 39,
+      "rmsDb": -13.95,
+      "rms": 0.20072
+    },
+    {
+      "timeSec": 39.1,
+      "rmsDb": -14.21,
+      "rms": 0.19476
+    },
+    {
+      "timeSec": 39.2,
+      "rmsDb": -15.46,
+      "rms": 0.16857
+    },
+    {
+      "timeSec": 39.3,
+      "rmsDb": -57.87,
+      "rms": 0.00128
+    },
+    {
+      "timeSec": 39.4,
+      "rmsDb": -14.19,
+      "rms": 0.19518
+    },
+    {
+      "timeSec": 39.5,
+      "rmsDb": -12.79,
+      "rms": 0.22934
+    },
+    {
+      "timeSec": 39.6,
+      "rmsDb": -24.04,
+      "rms": 0.06278
+    },
+    {
+      "timeSec": 39.7,
+      "rmsDb": -13.52,
+      "rms": 0.21078
+    },
+    {
+      "timeSec": 39.8,
+      "rmsDb": -15.57,
+      "rms": 0.16644
+    },
+    {
+      "timeSec": 39.9,
+      "rmsDb": -10.87,
+      "rms": 0.28599
+    },
+    {
+      "timeSec": 40,
+      "rmsDb": -13.22,
+      "rms": 0.21825
+    },
+    {
+      "timeSec": 40.1,
+      "rmsDb": -13.86,
+      "rms": 0.2027
+    },
+    {
+      "timeSec": 40.2,
+      "rmsDb": -9.88,
+      "rms": 0.32068
+    },
+    {
+      "timeSec": 40.3,
+      "rmsDb": -13.1,
+      "rms": 0.22128
+    },
+    {
+      "timeSec": 40.4,
+      "rmsDb": -13.93,
+      "rms": 0.20116
+    },
+    {
+      "timeSec": 40.5,
+      "rmsDb": -15.71,
+      "rms": 0.16383
+    },
+    {
+      "timeSec": 40.6,
+      "rmsDb": -12.3,
+      "rms": 0.24262
+    },
+    {
+      "timeSec": 40.7,
+      "rmsDb": -29.43,
+      "rms": 0.03375
+    },
+    {
+      "timeSec": 40.8,
+      "rmsDb": -37.96,
+      "rms": 0.01265
+    },
+    {
+      "timeSec": 40.9,
+      "rmsDb": -48.43,
+      "rms": 0.00379
+    },
+    {
+      "timeSec": 41,
+      "rmsDb": -12.93,
+      "rms": 0.22581
+    },
+    {
+      "timeSec": 41.1,
+      "rmsDb": -15.53,
+      "rms": 0.1673
+    },
+    {
+      "timeSec": 41.2,
+      "rmsDb": -16.34,
+      "rms": 0.15244
+    },
+    {
+      "timeSec": 41.3,
+      "rmsDb": -11.65,
+      "rms": 0.26147
+    },
+    {
+      "timeSec": 41.4,
+      "rmsDb": -15.55,
+      "rms": 0.16696
+    },
+    {
+      "timeSec": 41.5,
+      "rmsDb": -40.08,
+      "rms": 0.00991
+    },
+    {
+      "timeSec": 41.6,
+      "rmsDb": -51.43,
+      "rms": 0.00268
+    },
+    {
+      "timeSec": 41.7,
+      "rmsDb": -16.72,
+      "rms": 0.14592
+    },
+    {
+      "timeSec": 41.8,
+      "rmsDb": -14.76,
+      "rms": 0.18278
+    },
+    {
+      "timeSec": 41.9,
+      "rmsDb": -26.6,
+      "rms": 0.04676
+    },
+    {
+      "timeSec": 42,
+      "rmsDb": -12.14,
+      "rms": 0.24731
+    },
+    {
+      "timeSec": 42.1,
+      "rmsDb": -11.67,
+      "rms": 0.26088
+    },
+    {
+      "timeSec": 42.2,
+      "rmsDb": -15.7,
+      "rms": 0.16409
+    },
+    {
+      "timeSec": 42.3,
+      "rmsDb": -11.14,
+      "rms": 0.27745
+    },
+    {
+      "timeSec": 42.4,
+      "rmsDb": -20.78,
+      "rms": 0.09136
+    },
+    {
+      "timeSec": 42.5,
+      "rmsDb": -69.42,
+      "rms": 0.00034
+    },
+    {
+      "timeSec": 42.6,
+      "rmsDb": -25.28,
+      "rms": 0.05442
+    },
+    {
+      "timeSec": 42.7,
+      "rmsDb": -13.81,
+      "rms": 0.20402
+    },
+    {
+      "timeSec": 42.8,
+      "rmsDb": -29.62,
+      "rms": 0.03302
+    },
+    {
+      "timeSec": 42.9,
+      "rmsDb": -10.09,
+      "rms": 0.313
+    },
+    {
+      "timeSec": 43,
+      "rmsDb": -18.83,
+      "rms": 0.11446
+    },
+    {
+      "timeSec": 43.1,
+      "rmsDb": -12.73,
+      "rms": 0.23099
+    },
+    {
+      "timeSec": 43.2,
+      "rmsDb": -15.96,
+      "rms": 0.15919
+    },
+    {
+      "timeSec": 43.3,
+      "rmsDb": -20.79,
+      "rms": 0.09135
+    },
+    {
+      "timeSec": 43.4,
+      "rmsDb": -39.2,
+      "rms": 0.01097
+    }
+  ],
+  "top10LoudPeaks": [
+    {
+      "word": "dost",
+      "timeSec": 35.6,
+      "frame": 1068,
+      "rms": 0.36553,
+      "peakDb": -8.74
+    },
+    {
+      "word": "IPOs",
+      "timeSec": 23.7,
+      "frame": 711,
+      "rms": 0.34728,
+      "peakDb": -9.19
+    },
+    {
+      "word": "Ye",
+      "timeSec": 37.7,
+      "frame": 1131,
+      "rms": 0.3415,
+      "peakDb": -9.33
+    },
+    {
+      "word": "December",
+      "timeSec": 3.2,
+      "frame": 96,
+      "rms": 0.32328,
+      "peakDb": -9.81
+    },
+    {
+      "word": "IPO",
+      "timeSec": 1.3,
+      "frame": 39,
+      "rms": 0.32221,
+      "peakDb": -9.84
+    },
+    {
+      "word": "sabse",
+      "timeSec": 40,
+      "frame": 1200,
+      "rms": 0.32068,
+      "peakDb": -9.88
+    },
+    {
+      "word": "techwith",
+      "timeSec": 42.6,
+      "frame": 1278,
+      "rms": 0.313,
+      "peakDb": -10.09
+    },
+    {
+      "word": "Foodlink",
+      "timeSec": 11.2,
+      "frame": 336,
+      "rms": 0.31201,
+      "peakDb": -10.12
+    },
+    {
+      "word": "share",
+      "timeSec": 16.6,
+      "frame": 498,
+      "rms": 0.30907,
+      "peakDb": -10.2
+    },
+    {
+      "word": "IPOs",
+      "timeSec": 5.1,
+      "frame": 153,
+      "rms": 0.2993,
+      "peakDb": -10.48
+    }
+  ],
+  "ahaPeak": {
+    "word": "isliye",
+    "timeSec": 33.3,
+    "frame": 999,
+    "rms": 0.28693,
+    "peakDb": -10.84,
+    "overallLast40MaxWord": {
+      "idx": 99,
+      "word": "dost",
+      "start": 35.6,
+      "end": 35.9,
+      "startFrame": 1068,
+      "endFrame": 1077,
+      "duration": 0.3,
+      "rms": 0.36553,
+      "peakDb": -8.74,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    }
+  },
+  "cutPoints": [
+    {
+      "timeSec": 0,
+      "frame": 0,
+      "reason": "Hook start (Frame 0)"
+    },
+    {
+      "timeSec": 3.2,
+      "frame": 96,
+      "reason": "Sentence boundary S2 (\"December ke pehle...\")"
+    },
+    {
+      "timeSec": 6,
+      "frame": 180,
+      "reason": "Sentence boundary S3 (\"Par har nateeja...\")"
+    },
+    {
+      "timeSec": 9.6,
+      "frame": 288,
+      "reason": "Sentence boundary S5 (\"Phir bhi bina...\")"
+    },
+    {
+      "timeSec": 11.2,
+      "frame": 336,
+      "reason": "Sentence boundary S6 (\"Foodlink sirf aadha...\")"
+    },
+    {
+      "timeSec": 13.5,
+      "frame": 405,
+      "reason": "Sentence boundary S7 (\"Aaj 9 December...\")"
+    },
+    {
+      "timeSec": 16.071,
+      "frame": 482,
+      "reason": "Post-pause breath (0.311s)"
+    },
+    {
+      "timeSec": 18.6,
+      "frame": 558,
+      "reason": "Sentence boundary S9 (\"Par Swara Baby...\")"
+    },
+    {
+      "timeSec": 21.2,
+      "frame": 636,
+      "reason": "Sentence boundary S10 (\"Kam bheed se...\")"
+    },
+    {
+      "timeSec": 23.034,
+      "frame": 691,
+      "reason": "Post-pause breath (0.183s)"
+    },
+    {
+      "timeSec": 26,
+      "frame": 780,
+      "reason": "Sentence boundary S12 (\"Integris Medtech ka...\")"
+    },
+    {
+      "timeSec": 27.8,
+      "frame": 834,
+      "reason": "Sentence boundary S13 (\"Aur Vishwas Refoils...\")"
+    },
+    {
+      "timeSec": 29.5,
+      "frame": 885,
+      "reason": "Sentence boundary S14 (\"Matlab bheed dekhkar...\")"
+    },
+    {
+      "timeSec": 31.9,
+      "frame": 957,
+      "reason": "Sentence boundary S15 (\"Matangi pehle se...\")"
+    },
+    {
+      "timeSec": 34.781,
+      "frame": 1043,
+      "reason": "Post-pause breath (0.231s)"
+    },
+    {
+      "timeSec": 37.7,
+      "frame": 1131,
+      "reason": "Sentence boundary S17 (\"Ye sirf jankari...\")"
+    },
+    {
+      "timeSec": 39.4,
+      "frame": 1182,
+      "reason": "Sentence boundary S18 (\"Aap kisko sabse...\")"
+    },
+    {
+      "timeSec": 41,
+      "frame": 1230,
+      "reason": "Sentence boundary S19 (\"Comment karo aur...\")"
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "218",
+      "start": 0,
+      "end": 0.9,
+      "startFrame": 0,
+      "endFrame": 27,
+      "duration": 0.9,
+      "rms": 0.27703,
+      "peakDb": -11.15,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 1,
+      "word": "guna",
+      "start": 0.9,
+      "end": 1.1,
+      "startFrame": 27,
+      "endFrame": 33,
+      "duration": 0.2,
+      "rms": 0.26902,
+      "peakDb": -11.4,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 2,
+      "word": "bhara",
+      "start": 1.1,
+      "end": 1.3,
+      "startFrame": 33,
+      "endFrame": 39,
+      "duration": 0.2,
+      "rms": 0.28125,
+      "peakDb": -11.02,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 3,
+      "word": "IPO",
+      "start": 1.3,
+      "end": 1.7,
+      "startFrame": 39,
+      "endFrame": 51,
+      "duration": 0.4,
+      "rms": 0.32221,
+      "peakDb": -9.84,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 4,
+      "word": "bina",
+      "start": 1.7,
+      "end": 2,
+      "startFrame": 51,
+      "endFrame": 60,
+      "duration": 0.3,
+      "rms": 0.29653,
+      "peakDb": -10.56,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 5,
+      "word": "kamai",
+      "start": 2,
+      "end": 2.3,
+      "startFrame": 60,
+      "endFrame": 69,
+      "duration": 0.3,
+      "rms": 0.27521,
+      "peakDb": -11.21,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 6,
+      "word": "kyun",
+      "start": 2.3,
+      "end": 2.5,
+      "startFrame": 69,
+      "endFrame": 75,
+      "duration": 0.2,
+      "rms": 0.26174,
+      "peakDb": -11.64,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 7,
+      "word": "khula?",
+      "start": 2.5,
+      "end": 2.8,
+      "startFrame": 75,
+      "endFrame": 84,
+      "duration": 0.3,
+      "rms": 0.26174,
+      "peakDb": -11.64,
+      "pauseBefore": 0,
+      "pauseAfter": 0.4,
+      "isEmphasis": true,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 8,
+      "word": "December",
+      "start": 3.2,
+      "end": 3.7,
+      "startFrame": 96,
+      "endFrame": 111,
+      "duration": 0.5,
+      "rms": 0.32328,
+      "peakDb": -9.81,
+      "pauseBefore": 0.4,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 1,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 9,
+      "word": "ke",
+      "start": 3.7,
+      "end": 3.8,
+      "startFrame": 111,
+      "endFrame": 114,
+      "duration": 0.1,
+      "rms": 0.22838,
+      "peakDb": -12.83,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 10,
+      "word": "pehle",
+      "start": 3.8,
+      "end": 4.1,
+      "startFrame": 114,
+      "endFrame": 123,
+      "duration": 0.3,
+      "rms": 0.26096,
+      "peakDb": -11.67,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 11,
+      "word": "hafte",
+      "start": 4.1,
+      "end": 4.5,
+      "startFrame": 123,
+      "endFrame": 135,
+      "duration": 0.4,
+      "rms": 0.27581,
+      "peakDb": -11.19,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 12,
+      "word": "7",
+      "start": 4.5,
+      "end": 5.1,
+      "startFrame": 135,
+      "endFrame": 153,
+      "duration": 0.6,
+      "rms": 0.25855,
+      "peakDb": -11.75,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 13,
+      "word": "IPOs",
+      "start": 5.1,
+      "end": 5.6,
+      "startFrame": 153,
+      "endFrame": 168,
+      "duration": 0.5,
+      "rms": 0.2993,
+      "peakDb": -10.48,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 14,
+      "word": "aaye.",
+      "start": 5.6,
+      "end": 5.9,
+      "startFrame": 168,
+      "endFrame": 177,
+      "duration": 0.3,
+      "rms": 0.24461,
+      "peakDb": -12.23,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": true,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 15,
+      "word": "Par",
+      "start": 6,
+      "end": 6.2,
+      "startFrame": 180,
+      "endFrame": 186,
+      "duration": 0.2,
+      "rms": 0.1968,
+      "peakDb": -14.12,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 2,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 16,
+      "word": "har",
+      "start": 6.2,
+      "end": 6.5,
+      "startFrame": 186,
+      "endFrame": 195,
+      "duration": 0.3,
+      "rms": 0.2357,
+      "peakDb": -12.55,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 17,
+      "word": "nateeja",
+      "start": 6.5,
+      "end": 6.9,
+      "startFrame": 195,
+      "endFrame": 207,
+      "duration": 0.4,
+      "rms": 0.22152,
+      "peakDb": -13.09,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 18,
+      "word": "alag",
+      "start": 6.9,
+      "end": 7.2,
+      "startFrame": 207,
+      "endFrame": 216,
+      "duration": 0.3,
+      "rms": 0.24707,
+      "peakDb": -12.14,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 19,
+      "word": "raha.",
+      "start": 7.2,
+      "end": 7.5,
+      "startFrame": 216,
+      "endFrame": 225,
+      "duration": 0.3,
+      "rms": 0.13474,
+      "peakDb": -17.41,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 20,
+      "word": "Matangi",
+      "start": 7.5,
+      "end": 8,
+      "startFrame": 225,
+      "endFrame": 240,
+      "duration": 0.5,
+      "rms": 0.29257,
+      "peakDb": -10.68,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 3,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 21,
+      "word": "Rubber",
+      "start": 8,
+      "end": 8.3,
+      "startFrame": 240,
+      "endFrame": 249,
+      "duration": 0.3,
+      "rms": 0.23758,
+      "peakDb": -12.48,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 22,
+      "word": "218",
+      "start": 8.3,
+      "end": 9,
+      "startFrame": 249,
+      "endFrame": 270,
+      "duration": 0.7,
+      "rms": 0.24888,
+      "peakDb": -12.08,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 23,
+      "word": "guna",
+      "start": 9,
+      "end": 9.1,
+      "startFrame": 270,
+      "endFrame": 273,
+      "duration": 0.1,
+      "rms": 0.24888,
+      "peakDb": -12.08,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 24,
+      "word": "bhara.",
+      "start": 9.1,
+      "end": 9.5,
+      "startFrame": 273,
+      "endFrame": 285,
+      "duration": 0.4,
+      "rms": 0.1866,
+      "peakDb": -14.58,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": false,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 25,
+      "word": "Phir",
+      "start": 9.6,
+      "end": 9.8,
+      "startFrame": 288,
+      "endFrame": 294,
+      "duration": 0.2,
+      "rms": 0.26945,
+      "peakDb": -11.39,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 4,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 26,
+      "word": "bhi",
+      "start": 9.8,
+      "end": 10,
+      "startFrame": 294,
+      "endFrame": 300,
+      "duration": 0.2,
+      "rms": 0.26945,
+      "peakDb": -11.39,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 27,
+      "word": "bina",
+      "start": 10,
+      "end": 10.4,
+      "startFrame": 300,
+      "endFrame": 312,
+      "duration": 0.4,
+      "rms": 0.27636,
+      "peakDb": -11.17,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 28,
+      "word": "badhat",
+      "start": 10.4,
+      "end": 10.8,
+      "startFrame": 312,
+      "endFrame": 324,
+      "duration": 0.4,
+      "rms": 0.2795,
+      "peakDb": -11.07,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 29,
+      "word": "khula.",
+      "start": 10.8,
+      "end": 11.2,
+      "startFrame": 324,
+      "endFrame": 336,
+      "duration": 0.4,
+      "rms": 0.20067,
+      "peakDb": -13.95,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 30,
+      "word": "Foodlink",
+      "start": 11.2,
+      "end": 11.8,
+      "startFrame": 336,
+      "endFrame": 354,
+      "duration": 0.6,
+      "rms": 0.31201,
+      "peakDb": -10.12,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 5,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 31,
+      "word": "sirf",
+      "start": 11.8,
+      "end": 12.1,
+      "startFrame": 354,
+      "endFrame": 363,
+      "duration": 0.3,
+      "rms": 0.2399,
+      "peakDb": -12.4,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": true,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 32,
+      "word": "aadha",
+      "start": 12.2,
+      "end": 12.5,
+      "startFrame": 366,
+      "endFrame": 375,
+      "duration": 0.3,
+      "rms": 0.23456,
+      "peakDb": -12.6,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 33,
+      "word": "percent",
+      "start": 12.5,
+      "end": 12.8,
+      "startFrame": 375,
+      "endFrame": 384,
+      "duration": 0.3,
+      "rms": 0.2397,
+      "peakDb": -12.41,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 34,
+      "word": "badha.",
+      "start": 12.8,
+      "end": 13.1,
+      "startFrame": 384,
+      "endFrame": 393,
+      "duration": 0.3,
+      "rms": 0.19987,
+      "peakDb": -13.99,
+      "pauseBefore": 0,
+      "pauseAfter": 0.4,
+      "isEmphasis": false,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 35,
+      "word": "Aaj",
+      "start": 13.5,
+      "end": 13.8,
+      "startFrame": 405,
+      "endFrame": 414,
+      "duration": 0.3,
+      "rms": 0.22218,
+      "peakDb": -13.07,
+      "pauseBefore": 0.4,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 6,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 36,
+      "word": "9",
+      "start": 13.8,
+      "end": 14,
+      "startFrame": 414,
+      "endFrame": 420,
+      "duration": 0.2,
+      "rms": 0.25063,
+      "peakDb": -12.02,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 37,
+      "word": "December",
+      "start": 14,
+      "end": 14.4,
+      "startFrame": 420,
+      "endFrame": 432,
+      "duration": 0.4,
+      "rms": 0.29607,
+      "peakDb": -10.57,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 38,
+      "word": "ko",
+      "start": 14.4,
+      "end": 14.5,
+      "startFrame": 432,
+      "endFrame": 435,
+      "duration": 0.1,
+      "rms": 0.29607,
+      "peakDb": -10.57,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 39,
+      "word": "Monomark",
+      "start": 14.5,
+      "end": 15.1,
+      "startFrame": 435,
+      "endFrame": 453,
+      "duration": 0.6,
+      "rms": 0.27591,
+      "peakDb": -11.18,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 40,
+      "word": "Engineering",
+      "start": 15.1,
+      "end": 15.6,
+      "startFrame": 453,
+      "endFrame": 468,
+      "duration": 0.5,
+      "rms": 0.27557,
+      "peakDb": -11.2,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 41,
+      "word": "khula.",
+      "start": 15.6,
+      "end": 15.9,
+      "startFrame": 468,
+      "endFrame": 477,
+      "duration": 0.3,
+      "rms": 0.21098,
+      "peakDb": -13.52,
+      "pauseBefore": 0,
+      "pauseAfter": 0.3,
+      "isEmphasis": false,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 42,
+      "word": "Saare",
+      "start": 16.2,
+      "end": 16.6,
+      "startFrame": 486,
+      "endFrame": 498,
+      "duration": 0.4,
+      "rms": 0.24734,
+      "peakDb": -12.13,
+      "pauseBefore": 0.3,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 7,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 43,
+      "word": "share",
+      "start": 16.6,
+      "end": 16.8,
+      "startFrame": 498,
+      "endFrame": 504,
+      "duration": 0.2,
+      "rms": 0.30907,
+      "peakDb": -10.2,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 44,
+      "word": "naye",
+      "start": 16.8,
+      "end": 17,
+      "startFrame": 504,
+      "endFrame": 510,
+      "duration": 0.2,
+      "rms": 0.2081,
+      "peakDb": -13.63,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 45,
+      "word": "the,",
+      "start": 17,
+      "end": 17.2,
+      "startFrame": 510,
+      "endFrame": 516,
+      "duration": 0.2,
+      "rms": 0.24955,
+      "peakDb": -12.06,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 46,
+      "word": "isliye",
+      "start": 17.2,
+      "end": 17.4,
+      "startFrame": 516,
+      "endFrame": 522,
+      "duration": 0.2,
+      "rms": 0.26937,
+      "peakDb": -11.39,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 47,
+      "word": "24",
+      "start": 17.4,
+      "end": 17.8,
+      "startFrame": 522,
+      "endFrame": 534,
+      "duration": 0.4,
+      "rms": 0.26872,
+      "peakDb": -11.41,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 48,
+      "word": "percent",
+      "start": 17.8,
+      "end": 18.1,
+      "startFrame": 534,
+      "endFrame": 543,
+      "duration": 0.3,
+      "rms": 0.18798,
+      "peakDb": -14.52,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 49,
+      "word": "badha.",
+      "start": 18.1,
+      "end": 18.4,
+      "startFrame": 543,
+      "endFrame": 552,
+      "duration": 0.3,
+      "rms": 0.1504,
+      "peakDb": -16.45,
+      "pauseBefore": 0,
+      "pauseAfter": 0.2,
+      "isEmphasis": false,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 50,
+      "word": "Par",
+      "start": 18.6,
+      "end": 18.8,
+      "startFrame": 558,
+      "endFrame": 564,
+      "duration": 0.2,
+      "rms": 0.24102,
+      "peakDb": -12.36,
+      "pauseBefore": 0.2,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 8,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 51,
+      "word": "Swara",
+      "start": 18.8,
+      "end": 19.1,
+      "startFrame": 564,
+      "endFrame": 573,
+      "duration": 0.3,
+      "rms": 0.24263,
+      "peakDb": -12.3,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 52,
+      "word": "Baby",
+      "start": 19.1,
+      "end": 19.4,
+      "startFrame": 573,
+      "endFrame": 582,
+      "duration": 0.3,
+      "rms": 0.2826,
+      "peakDb": -10.98,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 53,
+      "word": "ka",
+      "start": 19.4,
+      "end": 19.6,
+      "startFrame": 582,
+      "endFrame": 588,
+      "duration": 0.2,
+      "rms": 0.2826,
+      "peakDb": -10.98,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 54,
+      "word": "800",
+      "start": 19.6,
+      "end": 19.9,
+      "startFrame": 588,
+      "endFrame": 597,
+      "duration": 0.3,
+      "rms": 0.20835,
+      "peakDb": -13.62,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 55,
+      "word": "crore",
+      "start": 19.9,
+      "end": 20.2,
+      "startFrame": 597,
+      "endFrame": 606,
+      "duration": 0.3,
+      "rms": 0.28447,
+      "peakDb": -10.92,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 56,
+      "word": "size",
+      "start": 20.2,
+      "end": 20.4,
+      "startFrame": 606,
+      "endFrame": 612,
+      "duration": 0.2,
+      "rms": 0.21624,
+      "peakDb": -13.3,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 57,
+      "word": "ghata.",
+      "start": 20.4,
+      "end": 20.8,
+      "startFrame": 612,
+      "endFrame": 624,
+      "duration": 0.4,
+      "rms": 0.18283,
+      "peakDb": -14.76,
+      "pauseBefore": 0,
+      "pauseAfter": 0.4,
+      "isEmphasis": false,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 58,
+      "word": "Kam",
+      "start": 21.2,
+      "end": 21.4,
+      "startFrame": 636,
+      "endFrame": 642,
+      "duration": 0.2,
+      "rms": 0.25116,
+      "peakDb": -12,
+      "pauseBefore": 0.4,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 9,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 59,
+      "word": "bheed",
+      "start": 21.4,
+      "end": 21.7,
+      "startFrame": 642,
+      "endFrame": 651,
+      "duration": 0.3,
+      "rms": 0.2795,
+      "peakDb": -11.07,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 60,
+      "word": "se",
+      "start": 21.7,
+      "end": 21.8,
+      "startFrame": 651,
+      "endFrame": 654,
+      "duration": 0.1,
+      "rms": 0.2795,
+      "peakDb": -11.07,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 61,
+      "word": "lagbhag",
+      "start": 21.8,
+      "end": 22.3,
+      "startFrame": 654,
+      "endFrame": 669,
+      "duration": 0.5,
+      "rms": 0.24448,
+      "peakDb": -12.24,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 62,
+      "word": "wahin",
+      "start": 22.3,
+      "end": 22.6,
+      "startFrame": 669,
+      "endFrame": 678,
+      "duration": 0.3,
+      "rms": 0.22247,
+      "peakDb": -13.05,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 63,
+      "word": "khula.",
+      "start": 22.6,
+      "end": 22.9,
+      "startFrame": 678,
+      "endFrame": 687,
+      "duration": 0.3,
+      "rms": 0.15085,
+      "peakDb": -16.43,
+      "pauseBefore": 0,
+      "pauseAfter": 0.4,
+      "isEmphasis": false,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 64,
+      "word": "Chhote",
+      "start": 23.3,
+      "end": 23.7,
+      "startFrame": 699,
+      "endFrame": 711,
+      "duration": 0.4,
+      "rms": 0.17815,
+      "peakDb": -14.98,
+      "pauseBefore": 0.4,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 10,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 65,
+      "word": "IPOs",
+      "start": 23.7,
+      "end": 24.1,
+      "startFrame": 711,
+      "endFrame": 723,
+      "duration": 0.4,
+      "rms": 0.34728,
+      "peakDb": -9.19,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 66,
+      "word": "mein",
+      "start": 24.1,
+      "end": 24.2,
+      "startFrame": 723,
+      "endFrame": 726,
+      "duration": 0.1,
+      "rms": 0.20072,
+      "peakDb": -13.95,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 67,
+      "word": "AJ",
+      "start": 24.2,
+      "end": 24.5,
+      "startFrame": 726,
+      "endFrame": 735,
+      "duration": 0.3,
+      "rms": 0.31226,
+      "peakDb": -10.11,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 68,
+      "word": "Packaging",
+      "start": 24.5,
+      "end": 25,
+      "startFrame": 735,
+      "endFrame": 750,
+      "duration": 0.5,
+      "rms": 0.21534,
+      "peakDb": -13.34,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 69,
+      "word": "11",
+      "start": 25,
+      "end": 25.3,
+      "startFrame": 750,
+      "endFrame": 759,
+      "duration": 0.3,
+      "rms": 0.22817,
+      "peakDb": -12.83,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 70,
+      "word": "percent",
+      "start": 25.3,
+      "end": 25.6,
+      "startFrame": 759,
+      "endFrame": 768,
+      "duration": 0.3,
+      "rms": 0.18613,
+      "peakDb": -14.6,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 71,
+      "word": "badha.",
+      "start": 25.6,
+      "end": 25.9,
+      "startFrame": 768,
+      "endFrame": 777,
+      "duration": 0.3,
+      "rms": 0.10779,
+      "peakDb": -19.35,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": false,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 72,
+      "word": "Integris",
+      "start": 26,
+      "end": 26.6,
+      "startFrame": 780,
+      "endFrame": 798,
+      "duration": 0.6,
+      "rms": 0.26224,
+      "peakDb": -11.63,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 11,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 73,
+      "word": "Medtech",
+      "start": 26.6,
+      "end": 26.91,
+      "startFrame": 798,
+      "endFrame": 807,
+      "duration": 0.31,
+      "rms": 0.23108,
+      "peakDb": -12.72,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 74,
+      "word": "ka",
+      "start": 26.91,
+      "end": 27,
+      "startFrame": 807,
+      "endFrame": 810,
+      "duration": 0.09,
+      "rms": 0.27933,
+      "peakDb": -11.08,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 75,
+      "word": "allotment",
+      "start": 27,
+      "end": 27.5,
+      "startFrame": 810,
+      "endFrame": 825,
+      "duration": 0.5,
+      "rms": 0.27933,
+      "peakDb": -11.08,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 76,
+      "word": "aaj",
+      "start": 27.5,
+      "end": 27.6,
+      "startFrame": 825,
+      "endFrame": 828,
+      "duration": 0.1,
+      "rms": 0.2139,
+      "peakDb": -13.4,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 77,
+      "word": "hai.",
+      "start": 27.6,
+      "end": 27.8,
+      "startFrame": 828,
+      "endFrame": 834,
+      "duration": 0.2,
+      "rms": 0.24794,
+      "peakDb": -12.11,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 78,
+      "word": "Aur",
+      "start": 27.8,
+      "end": 27.9,
+      "startFrame": 834,
+      "endFrame": 837,
+      "duration": 0.1,
+      "rms": 0.24794,
+      "peakDb": -12.11,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 12,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 79,
+      "word": "Vishwas",
+      "start": 27.9,
+      "end": 28.4,
+      "startFrame": 837,
+      "endFrame": 852,
+      "duration": 0.5,
+      "rms": 0.23344,
+      "peakDb": -12.64,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 80,
+      "word": "Refoils",
+      "start": 28.4,
+      "end": 28.9,
+      "startFrame": 852,
+      "endFrame": 867,
+      "duration": 0.5,
+      "rms": 0.25562,
+      "peakDb": -11.85,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 81,
+      "word": "kal",
+      "start": 28.9,
+      "end": 29.1,
+      "startFrame": 867,
+      "endFrame": 873,
+      "duration": 0.2,
+      "rms": 0.21984,
+      "peakDb": -13.16,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 82,
+      "word": "khulega.",
+      "start": 29.1,
+      "end": 29.5,
+      "startFrame": 873,
+      "endFrame": 885,
+      "duration": 0.4,
+      "rms": 0.26651,
+      "peakDb": -11.49,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 83,
+      "word": "Matlab",
+      "start": 29.5,
+      "end": 30.1,
+      "startFrame": 885,
+      "endFrame": 903,
+      "duration": 0.6,
+      "rms": 0.26651,
+      "peakDb": -11.49,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": true,
+      "sentenceId": 13,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 84,
+      "word": "bheed",
+      "start": 30.2,
+      "end": 30.5,
+      "startFrame": 906,
+      "endFrame": 915,
+      "duration": 0.3,
+      "rms": 0.26839,
+      "peakDb": -11.42,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 85,
+      "word": "dekhkar",
+      "start": 30.5,
+      "end": 30.8,
+      "startFrame": 915,
+      "endFrame": 924,
+      "duration": 0.3,
+      "rms": 0.26839,
+      "peakDb": -11.42,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 86,
+      "word": "kamai",
+      "start": 30.8,
+      "end": 31.1,
+      "startFrame": 924,
+      "endFrame": 933,
+      "duration": 0.3,
+      "rms": 0.23738,
+      "peakDb": -12.49,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 87,
+      "word": "nahi",
+      "start": 31.1,
+      "end": 31.3,
+      "startFrame": 933,
+      "endFrame": 939,
+      "duration": 0.2,
+      "rms": 0.26074,
+      "peakDb": -11.68,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 88,
+      "word": "hoti.",
+      "start": 31.3,
+      "end": 31.7,
+      "startFrame": 939,
+      "endFrame": 951,
+      "duration": 0.4,
+      "rms": 0.26074,
+      "peakDb": -11.68,
+      "pauseBefore": 0,
+      "pauseAfter": 0.2,
+      "isEmphasis": true,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 89,
+      "word": "Matangi",
+      "start": 31.9,
+      "end": 32.4,
+      "startFrame": 957,
+      "endFrame": 972,
+      "duration": 0.5,
+      "rms": 0.19395,
+      "peakDb": -14.25,
+      "pauseBefore": 0.2,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 14,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 90,
+      "word": "pehle",
+      "start": 32.4,
+      "end": 32.7,
+      "startFrame": 972,
+      "endFrame": 981,
+      "duration": 0.3,
+      "rms": 0.25565,
+      "peakDb": -11.85,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 91,
+      "word": "se",
+      "start": 32.7,
+      "end": 32.8,
+      "startFrame": 981,
+      "endFrame": 984,
+      "duration": 0.1,
+      "rms": 0.2422,
+      "peakDb": -12.32,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 92,
+      "word": "mehnga",
+      "start": 32.8,
+      "end": 33.1,
+      "startFrame": 984,
+      "endFrame": 993,
+      "duration": 0.3,
+      "rms": 0.2125,
+      "peakDb": -13.45,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 93,
+      "word": "tha,",
+      "start": 33.1,
+      "end": 33.3,
+      "startFrame": 993,
+      "endFrame": 999,
+      "duration": 0.2,
+      "rms": 0.16692,
+      "peakDb": -15.55,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 94,
+      "word": "isliye",
+      "start": 33.3,
+      "end": 33.8,
+      "startFrame": 999,
+      "endFrame": 1014,
+      "duration": 0.5,
+      "rms": 0.28693,
+      "peakDb": -10.84,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 95,
+      "word": "badhat",
+      "start": 33.8,
+      "end": 34.1,
+      "startFrame": 1014,
+      "endFrame": 1023,
+      "duration": 0.3,
+      "rms": 0.1835,
+      "peakDb": -14.73,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 96,
+      "word": "ruki.",
+      "start": 34.1,
+      "end": 34.3,
+      "startFrame": 1023,
+      "endFrame": 1029,
+      "duration": 0.2,
+      "rms": 0.08187,
+      "peakDb": -21.74,
+      "pauseBefore": 0,
+      "pauseAfter": 0.6,
+      "isEmphasis": false,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 97,
+      "word": "Ye",
+      "start": 34.9,
+      "end": 35.3,
+      "startFrame": 1047,
+      "endFrame": 1059,
+      "duration": 0.4,
+      "rms": 0.35976,
+      "peakDb": -8.88,
+      "pauseBefore": 0.6,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 98,
+      "word": "us",
+      "start": 35.3,
+      "end": 35.6,
+      "startFrame": 1059,
+      "endFrame": 1068,
+      "duration": 0.3,
+      "rms": 0.25477,
+      "peakDb": -11.88,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 99,
+      "word": "dost",
+      "start": 35.6,
+      "end": 35.9,
+      "startFrame": 1068,
+      "endFrame": 1077,
+      "duration": 0.3,
+      "rms": 0.36553,
+      "peakDb": -8.74,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 100,
+      "word": "ko",
+      "start": 35.9,
+      "end": 36.1,
+      "startFrame": 1077,
+      "endFrame": 1083,
+      "duration": 0.2,
+      "rms": 0.2954,
+      "peakDb": -10.59,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 101,
+      "word": "bhejo",
+      "start": 36.1,
+      "end": 36.5,
+      "startFrame": 1083,
+      "endFrame": 1095,
+      "duration": 0.4,
+      "rms": 0.29287,
+      "peakDb": -10.67,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 102,
+      "word": "jo",
+      "start": 36.5,
+      "end": 36.7,
+      "startFrame": 1095,
+      "endFrame": 1101,
+      "duration": 0.2,
+      "rms": 0.28267,
+      "peakDb": -10.97,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 103,
+      "word": "IPO",
+      "start": 36.7,
+      "end": 37.1,
+      "startFrame": 1101,
+      "endFrame": 1113,
+      "duration": 0.4,
+      "rms": 0.32839,
+      "peakDb": -9.67,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 104,
+      "word": "dekhta",
+      "start": 37.1,
+      "end": 37.4,
+      "startFrame": 1113,
+      "endFrame": 1122,
+      "duration": 0.3,
+      "rms": 0.22497,
+      "peakDb": -12.96,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 105,
+      "word": "hai.",
+      "start": 37.4,
+      "end": 37.6,
+      "startFrame": 1122,
+      "endFrame": 1128,
+      "duration": 0.2,
+      "rms": 0.08183,
+      "peakDb": -21.74,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": false,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 106,
+      "word": "Ye",
+      "start": 37.7,
+      "end": 37.9,
+      "startFrame": 1131,
+      "endFrame": 1137,
+      "duration": 0.2,
+      "rms": 0.3415,
+      "peakDb": -9.33,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 16,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 107,
+      "word": "sirf",
+      "start": 37.9,
+      "end": 38.1,
+      "startFrame": 1137,
+      "endFrame": 1143,
+      "duration": 0.2,
+      "rms": 0.21557,
+      "peakDb": -13.33,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 108,
+      "word": "jankari",
+      "start": 38.1,
+      "end": 38.6,
+      "startFrame": 1143,
+      "endFrame": 1158,
+      "duration": 0.5,
+      "rms": 0.28225,
+      "peakDb": -10.99,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 109,
+      "word": "hai,",
+      "start": 38.6,
+      "end": 38.7,
+      "startFrame": 1158,
+      "endFrame": 1161,
+      "duration": 0.1,
+      "rms": 0.20103,
+      "peakDb": -13.93,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 110,
+      "word": "koi",
+      "start": 38.7,
+      "end": 38.9,
+      "startFrame": 1161,
+      "endFrame": 1167,
+      "duration": 0.2,
+      "rms": 0.2068,
+      "peakDb": -13.69,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 111,
+      "word": "salah",
+      "start": 38.9,
+      "end": 39.2,
+      "startFrame": 1167,
+      "endFrame": 1176,
+      "duration": 0.3,
+      "rms": 0.2068,
+      "peakDb": -13.69,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 112,
+      "word": "nahi.",
+      "start": 39.2,
+      "end": 39.4,
+      "startFrame": 1176,
+      "endFrame": 1182,
+      "duration": 0.2,
+      "rms": 0.19518,
+      "peakDb": -14.19,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 113,
+      "word": "Aap",
+      "start": 39.4,
+      "end": 39.7,
+      "startFrame": 1182,
+      "endFrame": 1191,
+      "duration": 0.3,
+      "rms": 0.22934,
+      "peakDb": -12.79,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 17,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 114,
+      "word": "kisko",
+      "start": 39.7,
+      "end": 40,
+      "startFrame": 1191,
+      "endFrame": 1200,
+      "duration": 0.3,
+      "rms": 0.28599,
+      "peakDb": -10.87,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 115,
+      "word": "sabse",
+      "start": 40,
+      "end": 40.3,
+      "startFrame": 1200,
+      "endFrame": 1209,
+      "duration": 0.3,
+      "rms": 0.32068,
+      "peakDb": -9.88,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 116,
+      "word": "aage",
+      "start": 40.3,
+      "end": 40.4,
+      "startFrame": 1209,
+      "endFrame": 1212,
+      "duration": 0.1,
+      "rms": 0.22128,
+      "peakDb": -13.1,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 117,
+      "word": "maante",
+      "start": 40.4,
+      "end": 40.7,
+      "startFrame": 1212,
+      "endFrame": 1221,
+      "duration": 0.3,
+      "rms": 0.24262,
+      "peakDb": -12.3,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 118,
+      "word": "ho?",
+      "start": 40.7,
+      "end": 40.9,
+      "startFrame": 1221,
+      "endFrame": 1227,
+      "duration": 0.2,
+      "rms": 0.03375,
+      "peakDb": -29.43,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "isEmphasis": false,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    },
+    {
+      "idx": 119,
+      "word": "Comment",
+      "start": 41,
+      "end": 41.3,
+      "startFrame": 1230,
+      "endFrame": 1239,
+      "duration": 0.3,
+      "rms": 0.26147,
+      "peakDb": -11.65,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 18,
+      "isSentenceStart": true,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 120,
+      "word": "karo",
+      "start": 41.3,
+      "end": 41.7,
+      "startFrame": 1239,
+      "endFrame": 1251,
+      "duration": 0.4,
+      "rms": 0.26147,
+      "peakDb": -11.65,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 18,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 121,
+      "word": "aur",
+      "start": 41.7,
+      "end": 41.9,
+      "startFrame": 1251,
+      "endFrame": 1257,
+      "duration": 0.2,
+      "rms": 0.18278,
+      "peakDb": -14.76,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": false,
+      "sentenceId": 18,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 122,
+      "word": "follow",
+      "start": 41.9,
+      "end": 42.2,
+      "startFrame": 1257,
+      "endFrame": 1266,
+      "duration": 0.3,
+      "rms": 0.26088,
+      "peakDb": -11.67,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 18,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 123,
+      "word": "karo",
+      "start": 42.2,
+      "end": 42.6,
+      "startFrame": 1266,
+      "endFrame": 1278,
+      "duration": 0.4,
+      "rms": 0.27745,
+      "peakDb": -11.14,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 18,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 124,
+      "word": "techwith",
+      "start": 42.6,
+      "end": 43.1,
+      "startFrame": 1278,
+      "endFrame": 1293,
+      "duration": 0.5,
+      "rms": 0.313,
+      "peakDb": -10.09,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "isEmphasis": true,
+      "sentenceId": 18,
+      "isSentenceStart": false,
+      "isSentenceEnd": false
+    },
+    {
+      "idx": 125,
+      "word": "genz!",
+      "start": 43.1,
+      "end": 43.4,
+      "startFrame": 1293,
+      "endFrame": 1302,
+      "duration": 0.3,
+      "rms": 0.23099,
+      "peakDb": -12.73,
+      "pauseBefore": 0,
+      "pauseAfter": 0.028,
+      "isEmphasis": false,
+      "sentenceId": 18,
+      "isSentenceStart": false,
+      "isSentenceEnd": true
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+[
+  {
+    "word": "OTP",
+    "startSec": 0,
+    "endSec": 0.4
+  },
+  {
+    "word": "khud",
+    "startSec": 0.4,
+    "endSec": 0.7
+  },
+  {
+    "word": "bataya,",
+    "startSec": 0.7,
+    "endSec": 1.4
+  },
+  {
+    "word": "phir",
+    "startSec": 1.4,
+    "endSec": 1.7
+  },
+  {
+    "word": "bhi",
+    "startSec": 1.7,
+    "endSec": 1.8
+  },
+  {
+    "word": "scam",
+    "startSec": 1.8,
+    "endSec": 2.2
+  },
+  {
+    "word": "paisa",
+    "startSec": 2.3,
+    "endSec": 2.8
+  },
+  {
+    "word": "wapas",
+    "startSec": 2.8,
+    "endSec": 3.2
+  },
+  {
+    "word": "milega?",
+    "startSec": 3.2,
+    "endSec": 3.6
+  },
+  {
+    "word": "India",
+    "startSec": 4.2,
+    "endSec": 4.6
+  },
+  {
+    "word": "mein",
+    "startSec": 4.6,
+    "endSec": 4.8
+  },
+  {
+    "word": "saalana",
+    "startSec": 4.8,
+    "endSec": 5.3
+  },
+  {
+    "word": "22,000",
+    "startSec": 5.4,
+    "endSec": 6.7
+  },
+  {
+    "word": "crore",
+    "startSec": 6.7,
+    "endSec": 6.9
+  },
+  {
+    "word": "ka",
+    "startSec": 6.9,
+    "endSec": 7
+  },
+  {
+    "word": "cyber",
+    "startSec": 7,
+    "endSec": 7.3
+  },
+  {
+    "word": "scam",
+    "startSec": 7.3,
+    "endSec": 7.5
+  },
+  {
+    "word": "hota",
+    "startSec": 7.5,
+    "endSec": 7.8
+  },
+  {
+    "word": "hai.",
+    "startSec": 7.8,
+    "endSec": 7.9
+  },
+  {
+    "word": "1",
+    "startSec": 7.9,
+    "endSec": 8.2
+  },
+  {
+    "word": "January",
+    "startSec": 8.2,
+    "endSec": 8.6
+  },
+  {
+    "word": "2027",
+    "startSec": 8.6,
+    "endSec": 9.4
+  },
+  {
+    "word": "se",
+    "startSec": 9.4,
+    "endSec": 9.6
+  },
+  {
+    "word": "RBI",
+    "startSec": 9.9,
+    "endSec": 10.5
+  },
+  {
+    "word": "naya",
+    "startSec": 10.5,
+    "endSec": 10.8
+  },
+  {
+    "word": "rule",
+    "startSec": 10.8,
+    "endSec": 11
+  },
+  {
+    "word": "la",
+    "startSec": 11,
+    "endSec": 11.2
+  },
+  {
+    "word": "raha",
+    "startSec": 11.2,
+    "endSec": 11.3
+  },
+  {
+    "word": "hai.",
+    "startSec": 11.3,
+    "endSec": 11.5
+  },
+  {
+    "word": "Galti",
+    "startSec": 11.5,
+    "endSec": 12
+  },
+  {
+    "word": "tumhari",
+    "startSec": 12,
+    "endSec": 12.5
+  },
+  {
+    "word": "ho,",
+    "startSec": 12.5,
+    "endSec": 12.9
+  },
+  {
+    "word": "jaise",
+    "startSec": 12.9,
+    "endSec": 13.2
+  },
+  {
+    "word": "fake",
+    "startSec": 13.2,
+    "endSec": 13.6
+  },
+  {
+    "word": "link",
+    "startSec": 13.6,
+    "endSec": 13.8
+  },
+  {
+    "word": "ya",
+    "startSec": 13.8,
+    "endSec": 13.9
+  },
+  {
+    "word": "OTP",
+    "startSec": 13.9,
+    "endSec": 14.3
+  },
+  {
+    "word": "share.",
+    "startSec": 14.3,
+    "endSec": 14.6
+  },
+  {
+    "word": "Tab",
+    "startSec": 15,
+    "endSec": 15.3
+  },
+  {
+    "word": "bhi",
+    "startSec": 15.3,
+    "endSec": 15.8
+  },
+  {
+    "word": "net",
+    "startSec": 15.8,
+    "endSec": 16.1
+  },
+  {
+    "word": "nuksan",
+    "startSec": 16.1,
+    "endSec": 16.6
+  },
+  {
+    "word": "ka",
+    "startSec": 16.6,
+    "endSec": 16.8
+  },
+  {
+    "word": "85",
+    "startSec": 16.8,
+    "endSec": 17.4
+  },
+  {
+    "word": "percent",
+    "startSec": 17.4,
+    "endSec": 18
+  },
+  {
+    "word": "wapas",
+    "startSec": 18,
+    "endSec": 18.3
+  },
+  {
+    "word": "mil",
+    "startSec": 18.3,
+    "endSec": 18.4
+  },
+  {
+    "word": "sakta",
+    "startSec": 18.4,
+    "endSec": 18.7
+  },
+  {
+    "word": "hai.",
+    "startSec": 18.7,
+    "endSec": 18.9
+  },
+  {
+    "word": "Refund",
+    "startSec": 18.9,
+    "endSec": 19.3
+  },
+  {
+    "word": "limit",
+    "startSec": 19.3,
+    "endSec": 19.7
+  },
+  {
+    "word": "25,000",
+    "startSec": 19.8,
+    "endSec": 20.41
+  },
+  {
+    "word": "rupaye",
+    "startSec": 20.41,
+    "endSec": 20.9
+  },
+  {
+    "word": "aur",
+    "startSec": 20.9,
+    "endSec": 21.1
+  },
+  {
+    "word": "life",
+    "startSec": 21.1,
+    "endSec": 21.4
+  },
+  {
+    "word": "mein",
+    "startSec": 21.4,
+    "endSec": 21.6
+  },
+  {
+    "word": "ek",
+    "startSec": 21.6,
+    "endSec": 22
+  },
+  {
+    "word": "baar.",
+    "startSec": 22,
+    "endSec": 22.4
+  },
+  {
+    "word": "Yeh",
+    "startSec": 22.7,
+    "endSec": 23
+  },
+  {
+    "word": "50,000",
+    "startSec": 23,
+    "endSec": 23.8
+  },
+  {
+    "word": "tak",
+    "startSec": 23.8,
+    "endSec": 23.9
+  },
+  {
+    "word": "ke",
+    "startSec": 23.9,
+    "endSec": 24.1
+  },
+  {
+    "word": "chhote",
+    "startSec": 24.1,
+    "endSec": 24.5
+  },
+  {
+    "word": "scam",
+    "startSec": 24.5,
+    "endSec": 24.7
+  },
+  {
+    "word": "par",
+    "startSec": 24.7,
+    "endSec": 24.8
+  },
+  {
+    "word": "laagu",
+    "startSec": 24.8,
+    "endSec": 25.1
+  },
+  {
+    "word": "hoga.",
+    "startSec": 25.1,
+    "endSec": 25.5
+  },
+  {
+    "word": "Galti",
+    "startSec": 25.6,
+    "endSec": 26.1
+  },
+  {
+    "word": "bank",
+    "startSec": 26.1,
+    "endSec": 26.5
+  },
+  {
+    "word": "ya",
+    "startSec": 26.5,
+    "endSec": 26.7
+  },
+  {
+    "word": "third",
+    "startSec": 26.7,
+    "endSec": 26.9
+  },
+  {
+    "word": "party",
+    "startSec": 26.9,
+    "endSec": 27.2
+  },
+  {
+    "word": "ki",
+    "startSec": 27.2,
+    "endSec": 27.3
+  },
+  {
+    "word": "ho",
+    "startSec": 27.3,
+    "endSec": 27.6
+  },
+  {
+    "word": "toh",
+    "startSec": 27.6,
+    "endSec": 27.8
+  },
+  {
+    "word": "zero",
+    "startSec": 27.8,
+    "endSec": 28.2
+  },
+  {
+    "word": "liability.",
+    "startSec": 28.2,
+    "endSec": 28.9
+  },
+  {
+    "word": "Bas",
+    "startSec": 29,
+    "endSec": 29.3
+  },
+  {
+    "word": "5",
+    "startSec": 29.3,
+    "endSec": 29.6
+  },
+  {
+    "word": "din",
+    "startSec": 29.6,
+    "endSec": 29.8
+  },
+  {
+    "word": "mein",
+    "startSec": 29.8,
+    "endSec": 29.9
+  },
+  {
+    "word": "bank",
+    "startSec": 29.9,
+    "endSec": 30.1
+  },
+  {
+    "word": "ko",
+    "startSec": 30.1,
+    "endSec": 30.2
+  },
+  {
+    "word": "batao.",
+    "startSec": 30.2,
+    "endSec": 30.6
+  },
+  {
+    "word": "Saath",
+    "startSec": 30.6,
+    "endSec": 31
+  },
+  {
+    "word": "hi",
+    "startSec": 31,
+    "endSec": 31.2
+  },
+  {
+    "word": "1930",
+    "startSec": 31.3,
+    "endSec": 32.2
+  },
+  {
+    "word": "par",
+    "startSec": 32.2,
+    "endSec": 32.3
+  },
+  {
+    "word": "turant",
+    "startSec": 32.3,
+    "endSec": 32.6
+  },
+  {
+    "word": "report",
+    "startSec": 32.6,
+    "endSec": 32.9
+  },
+  {
+    "word": "karo.",
+    "startSec": 32.9,
+    "endSec": 33.2
+  },
+  {
+    "word": "Yeh",
+    "startSec": 33.4,
+    "endSec": 33.6
+  },
+  {
+    "word": "sirf",
+    "startSec": 33.6,
+    "endSec": 33.9
+  },
+  {
+    "word": "education",
+    "startSec": 33.9,
+    "endSec": 34.4
+  },
+  {
+    "word": "hai,",
+    "startSec": 34.4,
+    "endSec": 34.5
+  },
+  {
+    "word": "koi",
+    "startSec": 34.5,
+    "endSec": 34.7
+  },
+  {
+    "word": "kanooni",
+    "startSec": 34.7,
+    "endSec": 35.1
+  },
+  {
+    "word": "salah",
+    "startSec": 35.1,
+    "endSec": 35.3
+  },
+  {
+    "word": "nahi.",
+    "startSec": 35.3,
+    "endSec": 35.6
+  },
+  {
+    "word": "Yeh",
+    "startSec": 35.8,
+    "endSec": 36.1
+  },
+  {
+    "word": "unhe",
+    "startSec": 36.1,
+    "endSec": 36.4
+  },
+  {
+    "word": "bhejo",
+    "startSec": 36.4,
+    "endSec": 36.8
+  },
+  {
+    "word": "jo",
+    "startSec": 36.8,
+    "endSec": 37
+  },
+  {
+    "word": "har",
+    "startSec": 37,
+    "endSec": 37.3
+  },
+  {
+    "word": "link",
+    "startSec": 37.3,
+    "endSec": 37.6
+  },
+  {
+    "word": "click",
+    "startSec": 37.6,
+    "endSec": 37.8
+  },
+  {
+    "word": "karte",
+    "startSec": 37.8,
+    "endSec": 38.1
+  },
+  {
+    "word": "hain.",
+    "startSec": 38.1,
+    "endSec": 38.3
+  },
+  {
+    "word": "1930",
+    "startSec": 38.5,
+    "endSec": 39.2
+  },
+  {
+    "word": "save",
+    "startSec": 39.2,
+    "endSec": 39.4
+  },
+  {
+    "word": "kiya?",
+    "startSec": 39.4,
+    "endSec": 39.7
+  },
+  {
+    "word": "Agle",
+    "startSec": 39.9,
+    "endSec": 40.2
+  },
+  {
+    "word": "rule",
+    "startSec": 40.2,
+    "endSec": 40.4
+  },
+  {
+    "word": "ke",
+    "startSec": 40.4,
+    "endSec": 40.5
+  },
+  {
+    "word": "liye",
+    "startSec": 40.5,
+    "endSec": 40.6
+  },
+  {
+    "word": "follow",
+    "startSec": 40.6,
+    "endSec": 40.9
+  },
+  {
+    "word": "karo",
+    "startSec": 40.9,
+    "endSec": 41.2
+  },
+  {
+    "word": "techwith",
+    "startSec": 41.2,
+    "endSec": 41.6
+  },
+  {
+    "word": "genz!",
+    "startSec": 41.6,
+    "endSec": 41.9
+  }
+]

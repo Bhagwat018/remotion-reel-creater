@@ -1,0 +1,5158 @@
+{
+  "slug": "rbi-scam-refund-2027",
+  "totalDuration": 42.074,
+  "totalWords": 130,
+  "wordsPerSecond": 3.09,
+  "medianRms": 0.1996,
+  "avgWordDuration": 0.295,
+  "pauses": [
+    {
+      "start": 5.625,
+      "end": 5.841,
+      "length": 0.217
+    },
+    {
+      "start": 9.164,
+      "end": 9.426,
+      "length": 0.262
+    },
+    {
+      "start": 9.698,
+      "end": 9.909,
+      "length": 0.211
+    },
+    {
+      "start": 14.292,
+      "end": 14.552,
+      "length": 0.26
+    },
+    {
+      "start": 20.474,
+      "end": 20.746,
+      "length": 0.272
+    },
+    {
+      "start": 24.042,
+      "end": 24.346,
+      "length": 0.304
+    },
+    {
+      "start": 33.985,
+      "end": 34.209,
+      "length": 0.224
+    }
+  ],
+  "sentences": [
+    {
+      "sentenceId": 0,
+      "text": "OTP khud bataya, phir bhi scam ke paise wapas?",
+      "start": 0,
+      "end": 2.5,
+      "wordCount": 9,
+      "wps": 3.6
+    },
+    {
+      "sentenceId": 1,
+      "text": "Ek saal mein 22,845 crore scam mein gaye.",
+      "start": 2.8,
+      "end": 5.7,
+      "wordCount": 8,
+      "wps": 2.76
+    },
+    {
+      "sentenceId": 2,
+      "text": "Isliye 1 January 2027 se RBI naya rule layega.",
+      "start": 6.1,
+      "end": 9.3,
+      "wordCount": 9,
+      "wps": 2.81
+    },
+    {
+      "sentenceId": 3,
+      "text": "Pehla, aapki galti, jaise OTP ya galat link.",
+      "start": 9.4,
+      "end": 12,
+      "wordCount": 8,
+      "wps": 3.08
+    },
+    {
+      "sentenceId": 4,
+      "text": "Phir bhi 85 percent wapas mil sakta hai.",
+      "start": 12.1,
+      "end": 14.5,
+      "wordCount": 8,
+      "wps": 3.33
+    },
+    {
+      "sentenceId": 5,
+      "text": "Par limit sirf 25,000 rupaye hai.",
+      "start": 14.6,
+      "end": 16.6,
+      "wordCount": 6,
+      "wps": 3
+    },
+    {
+      "sentenceId": 6,
+      "text": "Ye 50,000 tak ke nuksan par milega.",
+      "start": 16.8,
+      "end": 19,
+      "wordCount": 7,
+      "wps": 3.18
+    },
+    {
+      "sentenceId": 7,
+      "text": "5 din mein bank ko batana hoga.",
+      "start": 19,
+      "end": 20.6,
+      "wordCount": 7,
+      "wps": 4.37
+    },
+    {
+      "sentenceId": 8,
+      "text": "1930 helpline par turant call karo.",
+      "start": 20.7,
+      "end": 22.8,
+      "wordCount": 6,
+      "wps": 2.86
+    },
+    {
+      "sentenceId": 9,
+      "text": "Aur zindagi mein ek baar.",
+      "start": 22.9,
+      "end": 24.1,
+      "wordCount": 5,
+      "wps": 4.17
+    },
+    {
+      "sentenceId": 10,
+      "text": "Doosra, bank galti par der se bhi poora refund.",
+      "start": 24.5,
+      "end": 27.1,
+      "wordCount": 9,
+      "wps": 3.46
+    },
+    {
+      "sentenceId": 11,
+      "text": "Teesra, payment app ya network ki galti.",
+      "start": 27.2,
+      "end": 29.4,
+      "wordCount": 7,
+      "wps": 3.18
+    },
+    {
+      "sentenceId": 12,
+      "text": "5 din mein batane par poora wapas.",
+      "start": 29.4,
+      "end": 31.2,
+      "wordCount": 7,
+      "wps": 3.89
+    },
+    {
+      "sentenceId": 13,
+      "text": "Matlab chhote scam mein galti par bhi bachat.",
+      "start": 31.3,
+      "end": 34,
+      "wordCount": 8,
+      "wps": 2.96
+    },
+    {
+      "sentenceId": 14,
+      "text": "Ye us dost ko bhejo jo har link kholta hai.",
+      "start": 34.5,
+      "end": 37.1,
+      "wordCount": 10,
+      "wps": 3.85
+    },
+    {
+      "sentenceId": 15,
+      "text": "Ye sirf jankari hai, koi salah nahi.",
+      "start": 37.1,
+      "end": 38.8,
+      "wordCount": 7,
+      "wps": 4.12
+    },
+    {
+      "sentenceId": 16,
+      "text": "Aapko ye rule sahi laga?",
+      "start": 39.3,
+      "end": 40.6,
+      "wordCount": 5,
+      "wps": 3.85
+    },
+    {
+      "sentenceId": 17,
+      "text": "Follow karo techwith genz!",
+      "start": 40.7,
+      "end": 42,
+      "wordCount": 4,
+      "wps": 3.08
+    }
+  ],
+  "top10Peaks": [
+    {
+      "idx": 4,
+      "word": "bhi",
+      "start": 1.4,
+      "startFrame": 42,
+      "rms": 0.3342,
+      "peakDb": -1.78
+    },
+    {
+      "idx": 122,
+      "word": "ye",
+      "start": 39.6,
+      "startFrame": 1188,
+      "rms": 0.3103,
+      "peakDb": -1.25
+    },
+    {
+      "idx": 115,
+      "word": "sirf",
+      "start": 37.4,
+      "startFrame": 1122,
+      "rms": 0.2799,
+      "peakDb": -1.25
+    },
+    {
+      "idx": 107,
+      "word": "ko",
+      "start": 35.2,
+      "startFrame": 1056,
+      "rms": 0.2771,
+      "peakDb": -1.27
+    },
+    {
+      "idx": 13,
+      "word": "crore",
+      "start": 4.8,
+      "startFrame": 144,
+      "rms": 0.2732,
+      "peakDb": -1.25
+    },
+    {
+      "idx": 127,
+      "word": "karo",
+      "start": 41,
+      "startFrame": 1230,
+      "rms": 0.2712,
+      "peakDb": -1.35
+    },
+    {
+      "idx": 34,
+      "word": "Phir",
+      "start": 12.1,
+      "startFrame": 363,
+      "rms": 0.2672,
+      "peakDb": -1.19
+    },
+    {
+      "idx": 93,
+      "word": "par",
+      "start": 30.3,
+      "startFrame": 909,
+      "rms": 0.2651,
+      "peakDb": -2.24
+    },
+    {
+      "idx": 85,
+      "word": "ya",
+      "start": 28.4,
+      "startFrame": 852,
+      "rms": 0.2647,
+      "peakDb": -1.28
+    },
+    {
+      "idx": 104,
+      "word": "Ye",
+      "start": 34.5,
+      "startFrame": 1035,
+      "rms": 0.2609,
+      "peakDb": -2.25
+    }
+  ],
+  "ahaPeak": {
+    "idx": 115,
+    "word": "sirf",
+    "start": 37.4,
+    "end": 37.5,
+    "startFrame": 1122,
+    "endFrame": 1125,
+    "duration": 0.1,
+    "rms": 0.2799,
+    "peakDb": -1.25,
+    "pauseBefore": 0,
+    "pauseAfter": 0,
+    "sentenceId": 15,
+    "isSentenceStart": false,
+    "isSentenceEnd": false,
+    "isEmphasis": true
+  },
+  "cutPoints": [
+    {
+      "time": 0,
+      "frame": 0,
+      "wordIdx": 0,
+      "word": "OTP",
+      "reason": "hook_start"
+    },
+    {
+      "time": 2.8,
+      "frame": 84,
+      "wordIdx": 9,
+      "word": "Ek",
+      "reason": "sentence_start_pause_0.3s"
+    },
+    {
+      "time": 6.1,
+      "frame": 183,
+      "wordIdx": 17,
+      "word": "Isliye",
+      "reason": "sentence_start_pause_0.4s"
+    },
+    {
+      "time": 9.4,
+      "frame": 282,
+      "wordIdx": 26,
+      "word": "Pehla,",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 12.1,
+      "frame": 363,
+      "wordIdx": 34,
+      "word": "Phir",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 14.6,
+      "frame": 438,
+      "wordIdx": 42,
+      "word": "Par",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 16.8,
+      "frame": 504,
+      "wordIdx": 48,
+      "word": "Ye",
+      "reason": "sentence_start_pause_0.2s"
+    },
+    {
+      "time": 19,
+      "frame": 570,
+      "wordIdx": 55,
+      "word": "5",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 20.7,
+      "frame": 621,
+      "wordIdx": 62,
+      "word": "1930",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 22.9,
+      "frame": 687,
+      "wordIdx": 68,
+      "word": "Aur",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 24.5,
+      "frame": 735,
+      "wordIdx": 73,
+      "word": "Doosra,",
+      "reason": "sentence_start_pause_0.4s"
+    },
+    {
+      "time": 27.2,
+      "frame": 816,
+      "wordIdx": 82,
+      "word": "Teesra,",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 29.4,
+      "frame": 882,
+      "wordIdx": 89,
+      "word": "5",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 31.3,
+      "frame": 939,
+      "wordIdx": 96,
+      "word": "Matlab",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 34.5,
+      "frame": 1035,
+      "wordIdx": 104,
+      "word": "Ye",
+      "reason": "sentence_start_pause_0.5s"
+    },
+    {
+      "time": 37.1,
+      "frame": 1113,
+      "wordIdx": 114,
+      "word": "Ye",
+      "reason": "sentence_start"
+    },
+    {
+      "time": 39.3,
+      "frame": 1179,
+      "wordIdx": 121,
+      "word": "Aapko",
+      "reason": "sentence_start_pause_0.5s"
+    },
+    {
+      "time": 40.7,
+      "frame": 1221,
+      "wordIdx": 126,
+      "word": "Follow",
+      "reason": "sentence_start_cta"
+    }
+  ],
+  "energyCurve": [
+    {
+      "t": 0,
+      "rms": 0.2225,
+      "rmsDb": -13.05,
+      "peakDb": -5.25
+    },
+    {
+      "t": 0.1,
+      "rms": 0.1457,
+      "rmsDb": -16.73,
+      "peakDb": -5.38
+    },
+    {
+      "t": 0.2,
+      "rms": 0.2276,
+      "rmsDb": -12.86,
+      "peakDb": -5.38
+    },
+    {
+      "t": 0.3,
+      "rms": 0.26,
+      "rmsDb": -11.7,
+      "peakDb": -3.35
+    },
+    {
+      "t": 0.4,
+      "rms": 0.0788,
+      "rmsDb": -22.07,
+      "peakDb": -6.71
+    },
+    {
+      "t": 0.5,
+      "rms": 0.2658,
+      "rmsDb": -11.51,
+      "peakDb": -1.32
+    },
+    {
+      "t": 0.6,
+      "rms": 0.1554,
+      "rmsDb": -16.17,
+      "peakDb": -1.35
+    },
+    {
+      "t": 0.7,
+      "rms": 0.219,
+      "rmsDb": -13.19,
+      "peakDb": -2.1
+    },
+    {
+      "t": 0.8,
+      "rms": 0.1773,
+      "rmsDb": -15.03,
+      "peakDb": -3.29
+    },
+    {
+      "t": 0.9,
+      "rms": 0.1994,
+      "rmsDb": -14.01,
+      "peakDb": -1.29
+    },
+    {
+      "t": 1,
+      "rms": 0.0152,
+      "rmsDb": -36.35,
+      "peakDb": -19.36
+    },
+    {
+      "t": 1.1,
+      "rms": 0.0052,
+      "rmsDb": -45.72,
+      "peakDb": -30.33
+    },
+    {
+      "t": 1.2,
+      "rms": 0.2239,
+      "rmsDb": -13,
+      "peakDb": -1.3
+    },
+    {
+      "t": 1.3,
+      "rms": 0.1649,
+      "rmsDb": -15.65,
+      "peakDb": -3.64
+    },
+    {
+      "t": 1.4,
+      "rms": 0.3342,
+      "rmsDb": -9.52,
+      "peakDb": -1.78
+    },
+    {
+      "t": 1.5,
+      "rms": 0.1071,
+      "rmsDb": -19.4,
+      "peakDb": -3.66
+    },
+    {
+      "t": 1.6,
+      "rms": 0.2481,
+      "rmsDb": -12.11,
+      "peakDb": -2.43
+    },
+    {
+      "t": 1.7,
+      "rms": 0.1812,
+      "rmsDb": -14.84,
+      "peakDb": -4.15
+    },
+    {
+      "t": 1.8,
+      "rms": 0.2089,
+      "rmsDb": -13.6,
+      "peakDb": -1.34
+    },
+    {
+      "t": 1.9,
+      "rms": 0.2143,
+      "rmsDb": -13.38,
+      "peakDb": -1.46
+    },
+    {
+      "t": 2,
+      "rms": 0.167,
+      "rmsDb": -15.54,
+      "peakDb": -2.59
+    },
+    {
+      "t": 2.1,
+      "rms": 0.2354,
+      "rmsDb": -12.56,
+      "peakDb": -1.95
+    },
+    {
+      "t": 2.2,
+      "rms": 0.2215,
+      "rmsDb": -13.09,
+      "peakDb": -1.37
+    },
+    {
+      "t": 2.3,
+      "rms": 0.1243,
+      "rmsDb": -18.11,
+      "peakDb": -6.55
+    },
+    {
+      "t": 2.4,
+      "rms": 0.0054,
+      "rmsDb": -45.43,
+      "peakDb": -27.44
+    },
+    {
+      "t": 2.5,
+      "rms": 0.018,
+      "rmsDb": -34.88,
+      "peakDb": -20.07
+    },
+    {
+      "t": 2.6,
+      "rms": 0.0392,
+      "rmsDb": -28.12,
+      "peakDb": -17.44
+    },
+    {
+      "t": 2.7,
+      "rms": 0.0151,
+      "rmsDb": -36.41,
+      "peakDb": -19.57
+    },
+    {
+      "t": 2.8,
+      "rms": 0.2406,
+      "rmsDb": -12.37,
+      "peakDb": -1.25
+    },
+    {
+      "t": 2.9,
+      "rms": 0.2317,
+      "rmsDb": -12.7,
+      "peakDb": -5.4
+    },
+    {
+      "t": 3,
+      "rms": 0.0893,
+      "rmsDb": -20.98,
+      "peakDb": -8.25
+    },
+    {
+      "t": 3.1,
+      "rms": 0.1834,
+      "rmsDb": -14.73,
+      "peakDb": -1.23
+    },
+    {
+      "t": 3.2,
+      "rms": 0.2013,
+      "rmsDb": -13.92,
+      "peakDb": -2.17
+    },
+    {
+      "t": 3.3,
+      "rms": 0.184,
+      "rmsDb": -14.71,
+      "peakDb": -5.34
+    },
+    {
+      "t": 3.4,
+      "rms": 0.2477,
+      "rmsDb": -12.12,
+      "peakDb": -3.39
+    },
+    {
+      "t": 3.5,
+      "rms": 0.0938,
+      "rmsDb": -20.55,
+      "peakDb": -10.94
+    },
+    {
+      "t": 3.6,
+      "rms": 0.1895,
+      "rmsDb": -14.45,
+      "peakDb": -1.28
+    },
+    {
+      "t": 3.7,
+      "rms": 0.1761,
+      "rmsDb": -15.08,
+      "peakDb": -4.4
+    },
+    {
+      "t": 3.8,
+      "rms": 0.1861,
+      "rmsDb": -14.6,
+      "peakDb": -1.68
+    },
+    {
+      "t": 3.9,
+      "rms": 0.2614,
+      "rmsDb": -11.65,
+      "peakDb": -1.34
+    },
+    {
+      "t": 4,
+      "rms": 0.2014,
+      "rmsDb": -13.92,
+      "peakDb": -1.32
+    },
+    {
+      "t": 4.1,
+      "rms": 0.1666,
+      "rmsDb": -15.57,
+      "peakDb": -1.24
+    },
+    {
+      "t": 4.2,
+      "rms": 0.1514,
+      "rmsDb": -16.4,
+      "peakDb": -2.87
+    },
+    {
+      "t": 4.3,
+      "rms": 0.1452,
+      "rmsDb": -16.76,
+      "peakDb": -1.38
+    },
+    {
+      "t": 4.4,
+      "rms": 0.1704,
+      "rmsDb": -15.37,
+      "peakDb": -1.3
+    },
+    {
+      "t": 4.5,
+      "rms": 0.2101,
+      "rmsDb": -13.55,
+      "peakDb": -1.22
+    },
+    {
+      "t": 4.6,
+      "rms": 0.2691,
+      "rmsDb": -11.4,
+      "peakDb": -1.42
+    },
+    {
+      "t": 4.7,
+      "rms": 0.0708,
+      "rmsDb": -23,
+      "peakDb": -9.27
+    },
+    {
+      "t": 4.8,
+      "rms": 0.2902,
+      "rmsDb": -10.75,
+      "peakDb": -1.28
+    },
+    {
+      "t": 4.9,
+      "rms": 0.255,
+      "rmsDb": -11.87,
+      "peakDb": -1.25
+    },
+    {
+      "t": 5,
+      "rms": 0.0959,
+      "rmsDb": -20.37,
+      "peakDb": -6.22
+    },
+    {
+      "t": 5.1,
+      "rms": 0.1977,
+      "rmsDb": -14.08,
+      "peakDb": -1.38
+    },
+    {
+      "t": 5.2,
+      "rms": 0.1521,
+      "rmsDb": -16.36,
+      "peakDb": -3.95
+    },
+    {
+      "t": 5.3,
+      "rms": 0.2498,
+      "rmsDb": -12.05,
+      "peakDb": -1.23
+    },
+    {
+      "t": 5.4,
+      "rms": 0.1649,
+      "rmsDb": -15.66,
+      "peakDb": -1.79
+    },
+    {
+      "t": 5.5,
+      "rms": 0.1965,
+      "rmsDb": -14.13,
+      "peakDb": -1.41
+    },
+    {
+      "t": 5.6,
+      "rms": 0.014,
+      "rmsDb": -37.06,
+      "peakDb": -22.24
+    },
+    {
+      "t": 5.7,
+      "rms": 0.0014,
+      "rmsDb": -57.02,
+      "peakDb": -45.11
+    },
+    {
+      "t": 5.8,
+      "rms": 0.0205,
+      "rmsDb": -33.75,
+      "peakDb": -18.21
+    },
+    {
+      "t": 5.9,
+      "rms": 0.0672,
+      "rmsDb": -23.45,
+      "peakDb": -12.9
+    },
+    {
+      "t": 6,
+      "rms": 0.037,
+      "rmsDb": -28.63,
+      "peakDb": -15.87
+    },
+    {
+      "t": 6.1,
+      "rms": 0.2384,
+      "rmsDb": -12.45,
+      "peakDb": -1.23
+    },
+    {
+      "t": 6.2,
+      "rms": 0.1373,
+      "rmsDb": -17.25,
+      "peakDb": -5.44
+    },
+    {
+      "t": 6.3,
+      "rms": 0.2132,
+      "rmsDb": -13.43,
+      "peakDb": -3.23
+    },
+    {
+      "t": 6.4,
+      "rms": 0.3697,
+      "rmsDb": -8.64,
+      "peakDb": -1.28
+    },
+    {
+      "t": 6.5,
+      "rms": 0.0259,
+      "rmsDb": -31.72,
+      "peakDb": -14.81
+    },
+    {
+      "t": 6.6,
+      "rms": 0.3054,
+      "rmsDb": -10.3,
+      "peakDb": -1.31
+    },
+    {
+      "t": 6.7,
+      "rms": 0.1371,
+      "rmsDb": -17.26,
+      "peakDb": -6.75
+    },
+    {
+      "t": 6.8,
+      "rms": 0.2167,
+      "rmsDb": -13.28,
+      "peakDb": -1.34
+    },
+    {
+      "t": 6.9,
+      "rms": 0.1938,
+      "rmsDb": -14.25,
+      "peakDb": -3.71
+    },
+    {
+      "t": 7,
+      "rms": 0.2923,
+      "rmsDb": -10.68,
+      "peakDb": -1.35
+    },
+    {
+      "t": 7.1,
+      "rms": 0.2285,
+      "rmsDb": -12.82,
+      "peakDb": -1.27
+    },
+    {
+      "t": 7.2,
+      "rms": 0.2113,
+      "rmsDb": -13.5,
+      "peakDb": -3.37
+    },
+    {
+      "t": 7.3,
+      "rms": 0.2125,
+      "rmsDb": -13.45,
+      "peakDb": -1.33
+    },
+    {
+      "t": 7.4,
+      "rms": 0.1113,
+      "rmsDb": -19.07,
+      "peakDb": -4.74
+    },
+    {
+      "t": 7.5,
+      "rms": 0.086,
+      "rmsDb": -21.31,
+      "peakDb": -5.09
+    },
+    {
+      "t": 7.6,
+      "rms": 0.2054,
+      "rmsDb": -13.75,
+      "peakDb": -1.4
+    },
+    {
+      "t": 7.7,
+      "rms": 0.1305,
+      "rmsDb": -17.69,
+      "peakDb": -7.89
+    },
+    {
+      "t": 7.8,
+      "rms": 0.2176,
+      "rmsDb": -13.25,
+      "peakDb": -1.43
+    },
+    {
+      "t": 7.9,
+      "rms": 0.1432,
+      "rmsDb": -16.88,
+      "peakDb": -3.58
+    },
+    {
+      "t": 8,
+      "rms": 0.1616,
+      "rmsDb": -15.83,
+      "peakDb": -1.21
+    },
+    {
+      "t": 8.1,
+      "rms": 0.134,
+      "rmsDb": -17.46,
+      "peakDb": -3.66
+    },
+    {
+      "t": 8.2,
+      "rms": 0.212,
+      "rmsDb": -13.47,
+      "peakDb": -1.38
+    },
+    {
+      "t": 8.3,
+      "rms": 0.2719,
+      "rmsDb": -11.31,
+      "peakDb": -1.41
+    },
+    {
+      "t": 8.4,
+      "rms": 0.1855,
+      "rmsDb": -14.63,
+      "peakDb": -4.92
+    },
+    {
+      "t": 8.5,
+      "rms": 0.2316,
+      "rmsDb": -12.71,
+      "peakDb": -1.39
+    },
+    {
+      "t": 8.6,
+      "rms": 0.2074,
+      "rmsDb": -13.66,
+      "peakDb": -1.35
+    },
+    {
+      "t": 8.7,
+      "rms": 0.1842,
+      "rmsDb": -14.7,
+      "peakDb": -3.67
+    },
+    {
+      "t": 8.8,
+      "rms": 0.189,
+      "rmsDb": -14.47,
+      "peakDb": -4.4
+    },
+    {
+      "t": 8.9,
+      "rms": 0.2078,
+      "rmsDb": -13.65,
+      "peakDb": -1.32
+    },
+    {
+      "t": 9,
+      "rms": 0.1231,
+      "rmsDb": -18.19,
+      "peakDb": -3.45
+    },
+    {
+      "t": 9.1,
+      "rms": 0.0775,
+      "rmsDb": -22.21,
+      "peakDb": -5.78
+    },
+    {
+      "t": 9.2,
+      "rms": 0.0016,
+      "rmsDb": -55.88,
+      "peakDb": -44.64
+    },
+    {
+      "t": 9.3,
+      "rms": 0.0011,
+      "rmsDb": -59.34,
+      "peakDb": -48.44
+    },
+    {
+      "t": 9.4,
+      "rms": 0.2023,
+      "rmsDb": -13.88,
+      "peakDb": -1.19
+    },
+    {
+      "t": 9.5,
+      "rms": 0.2401,
+      "rmsDb": -12.39,
+      "peakDb": -2.04
+    },
+    {
+      "t": 9.6,
+      "rms": 0.1871,
+      "rmsDb": -14.56,
+      "peakDb": -1.53
+    },
+    {
+      "t": 9.7,
+      "rms": 0.0019,
+      "rmsDb": -54.26,
+      "peakDb": -38.01
+    },
+    {
+      "t": 9.8,
+      "rms": 0.0009,
+      "rmsDb": -61.37,
+      "peakDb": -50.31
+    },
+    {
+      "t": 9.9,
+      "rms": 0.2041,
+      "rmsDb": -13.8,
+      "peakDb": -1.24
+    },
+    {
+      "t": 10,
+      "rms": 0.0264,
+      "rmsDb": -31.58,
+      "peakDb": -12.56
+    },
+    {
+      "t": 10.1,
+      "rms": 0.2071,
+      "rmsDb": -13.67,
+      "peakDb": -1.35
+    },
+    {
+      "t": 10.2,
+      "rms": 0.1565,
+      "rmsDb": -16.11,
+      "peakDb": -3.17
+    },
+    {
+      "t": 10.3,
+      "rms": 0.0953,
+      "rmsDb": -20.42,
+      "peakDb": -6.49
+    },
+    {
+      "t": 10.4,
+      "rms": 0.1378,
+      "rmsDb": -17.22,
+      "peakDb": -4.51
+    },
+    {
+      "t": 10.5,
+      "rms": 0.0041,
+      "rmsDb": -47.8,
+      "peakDb": -35.47
+    },
+    {
+      "t": 10.6,
+      "rms": 0.0311,
+      "rmsDb": -30.15,
+      "peakDb": -10.94
+    },
+    {
+      "t": 10.7,
+      "rms": 0.2124,
+      "rmsDb": -13.46,
+      "peakDb": -1.21
+    },
+    {
+      "t": 10.8,
+      "rms": 0.1121,
+      "rmsDb": -19.01,
+      "peakDb": -5.12
+    },
+    {
+      "t": 10.9,
+      "rms": 0.2464,
+      "rmsDb": -12.17,
+      "peakDb": -1.29
+    },
+    {
+      "t": 11,
+      "rms": 0.1998,
+      "rmsDb": -13.99,
+      "peakDb": -1.68
+    },
+    {
+      "t": 11.1,
+      "rms": 0.2018,
+      "rmsDb": -13.9,
+      "peakDb": -1.6
+    },
+    {
+      "t": 11.2,
+      "rms": 0.2569,
+      "rmsDb": -11.81,
+      "peakDb": -1.28
+    },
+    {
+      "t": 11.3,
+      "rms": 0.2705,
+      "rmsDb": -11.36,
+      "peakDb": -1.21
+    },
+    {
+      "t": 11.4,
+      "rms": 0.12,
+      "rmsDb": -18.42,
+      "peakDb": -2.35
+    },
+    {
+      "t": 11.5,
+      "rms": 0.178,
+      "rmsDb": -14.99,
+      "peakDb": -1.46
+    },
+    {
+      "t": 11.6,
+      "rms": 0.1499,
+      "rmsDb": -16.49,
+      "peakDb": -3.02
+    },
+    {
+      "t": 11.7,
+      "rms": 0.1359,
+      "rmsDb": -17.34,
+      "peakDb": -1.92
+    },
+    {
+      "t": 11.8,
+      "rms": 0.0716,
+      "rmsDb": -22.91,
+      "peakDb": -5.25
+    },
+    {
+      "t": 11.9,
+      "rms": 0.0608,
+      "rmsDb": -24.32,
+      "peakDb": -6.37
+    },
+    {
+      "t": 12,
+      "rms": 0.0012,
+      "rmsDb": -58.64,
+      "peakDb": -44.46
+    },
+    {
+      "t": 12.1,
+      "rms": 0.257,
+      "rmsDb": -11.8,
+      "peakDb": -1.19
+    },
+    {
+      "t": 12.2,
+      "rms": 0.368,
+      "rmsDb": -8.68,
+      "peakDb": -1.27
+    },
+    {
+      "t": 12.3,
+      "rms": 0.1128,
+      "rmsDb": -18.95,
+      "peakDb": -8.31
+    },
+    {
+      "t": 12.4,
+      "rms": 0.2578,
+      "rmsDb": -11.78,
+      "peakDb": -5.43
+    },
+    {
+      "t": 12.5,
+      "rms": 0.2208,
+      "rmsDb": -13.12,
+      "peakDb": -5.77
+    },
+    {
+      "t": 12.6,
+      "rms": 0.2246,
+      "rmsDb": -12.97,
+      "peakDb": -1.57
+    },
+    {
+      "t": 12.7,
+      "rms": 0.0911,
+      "rmsDb": -20.81,
+      "peakDb": -4.89
+    },
+    {
+      "t": 12.8,
+      "rms": 0.153,
+      "rmsDb": -16.31,
+      "peakDb": -1.42
+    },
+    {
+      "t": 12.9,
+      "rms": 0.1589,
+      "rmsDb": -15.98,
+      "peakDb": -4.67
+    },
+    {
+      "t": 13,
+      "rms": 0.084,
+      "rmsDb": -21.52,
+      "peakDb": -11.26
+    },
+    {
+      "t": 13.1,
+      "rms": 0.1954,
+      "rmsDb": -14.18,
+      "peakDb": -5.96
+    },
+    {
+      "t": 13.2,
+      "rms": 0.1921,
+      "rmsDb": -14.33,
+      "peakDb": -1.28
+    },
+    {
+      "t": 13.3,
+      "rms": 0.165,
+      "rmsDb": -15.65,
+      "peakDb": -2.93
+    },
+    {
+      "t": 13.4,
+      "rms": 0.2713,
+      "rmsDb": -11.33,
+      "peakDb": -2.38
+    },
+    {
+      "t": 13.5,
+      "rms": 0.1693,
+      "rmsDb": -15.43,
+      "peakDb": -6.66
+    },
+    {
+      "t": 13.6,
+      "rms": 0.2017,
+      "rmsDb": -13.91,
+      "peakDb": -1.28
+    },
+    {
+      "t": 13.7,
+      "rms": 0.1427,
+      "rmsDb": -16.91,
+      "peakDb": -4.96
+    },
+    {
+      "t": 13.8,
+      "rms": 0.1331,
+      "rmsDb": -17.52,
+      "peakDb": -4.89
+    },
+    {
+      "t": 13.9,
+      "rms": 0.2114,
+      "rmsDb": -13.5,
+      "peakDb": -3.24
+    },
+    {
+      "t": 14,
+      "rms": 0.1667,
+      "rmsDb": -15.56,
+      "peakDb": -1.33
+    },
+    {
+      "t": 14.1,
+      "rms": 0.1583,
+      "rmsDb": -16.01,
+      "peakDb": -1.31
+    },
+    {
+      "t": 14.2,
+      "rms": 0.1286,
+      "rmsDb": -17.82,
+      "peakDb": -3.18
+    },
+    {
+      "t": 14.3,
+      "rms": 0.0012,
+      "rmsDb": -58.47,
+      "peakDb": -43.58
+    },
+    {
+      "t": 14.4,
+      "rms": 0.0007,
+      "rmsDb": -62.7,
+      "peakDb": -51.82
+    },
+    {
+      "t": 14.5,
+      "rms": 0.0139,
+      "rmsDb": -37.12,
+      "peakDb": -23.04
+    },
+    {
+      "t": 14.6,
+      "rms": 0.1729,
+      "rmsDb": -15.24,
+      "peakDb": -1.31
+    },
+    {
+      "t": 14.7,
+      "rms": 0.1244,
+      "rmsDb": -18.11,
+      "peakDb": -4.78
+    },
+    {
+      "t": 14.8,
+      "rms": 0.2024,
+      "rmsDb": -13.88,
+      "peakDb": -1.36
+    },
+    {
+      "t": 14.9,
+      "rms": 0.2839,
+      "rmsDb": -10.94,
+      "peakDb": -3.26
+    },
+    {
+      "t": 15,
+      "rms": 0.0875,
+      "rmsDb": -21.16,
+      "peakDb": -5
+    },
+    {
+      "t": 15.1,
+      "rms": 0.0089,
+      "rmsDb": -41.06,
+      "peakDb": -28.19
+    },
+    {
+      "t": 15.2,
+      "rms": 0.1181,
+      "rmsDb": -18.56,
+      "peakDb": -5.92
+    },
+    {
+      "t": 15.3,
+      "rms": 0.2077,
+      "rmsDb": -13.65,
+      "peakDb": -1.3
+    },
+    {
+      "t": 15.4,
+      "rms": 0.008,
+      "rmsDb": -41.95,
+      "peakDb": -25.29
+    },
+    {
+      "t": 15.5,
+      "rms": 0.1927,
+      "rmsDb": -14.3,
+      "peakDb": -1.45
+    },
+    {
+      "t": 15.6,
+      "rms": 0.0688,
+      "rmsDb": -23.25,
+      "peakDb": -9.36
+    },
+    {
+      "t": 15.7,
+      "rms": 0.1248,
+      "rmsDb": -18.07,
+      "peakDb": -2.11
+    },
+    {
+      "t": 15.8,
+      "rms": 0.3397,
+      "rmsDb": -9.38,
+      "peakDb": -2.52
+    },
+    {
+      "t": 15.9,
+      "rms": 0.1697,
+      "rmsDb": -15.41,
+      "peakDb": -5.09
+    },
+    {
+      "t": 16,
+      "rms": 0.2244,
+      "rmsDb": -12.98,
+      "peakDb": -1.26
+    },
+    {
+      "t": 16.1,
+      "rms": 0.2023,
+      "rmsDb": -13.88,
+      "peakDb": -1.19
+    },
+    {
+      "t": 16.2,
+      "rms": 0.1218,
+      "rmsDb": -18.29,
+      "peakDb": -6.01
+    },
+    {
+      "t": 16.3,
+      "rms": 0.2328,
+      "rmsDb": -12.66,
+      "peakDb": -1.22
+    },
+    {
+      "t": 16.4,
+      "rms": 0.1553,
+      "rmsDb": -16.18,
+      "peakDb": -5.61
+    },
+    {
+      "t": 16.5,
+      "rms": 0.0024,
+      "rmsDb": -52.37,
+      "peakDb": -39.38
+    },
+    {
+      "t": 16.6,
+      "rms": 0.0189,
+      "rmsDb": -34.48,
+      "peakDb": -20.11
+    },
+    {
+      "t": 16.7,
+      "rms": 0.0265,
+      "rmsDb": -31.55,
+      "peakDb": -17.12
+    },
+    {
+      "t": 16.8,
+      "rms": 0.1442,
+      "rmsDb": -16.82,
+      "peakDb": -3.89
+    },
+    {
+      "t": 16.9,
+      "rms": 0.3769,
+      "rmsDb": -8.47,
+      "peakDb": -1.29
+    },
+    {
+      "t": 17,
+      "rms": 0.0007,
+      "rmsDb": -63.49,
+      "peakDb": -49.8
+    },
+    {
+      "t": 17.1,
+      "rms": 0.142,
+      "rmsDb": -16.96,
+      "peakDb": -1.28
+    },
+    {
+      "t": 17.2,
+      "rms": 0.0938,
+      "rmsDb": -20.56,
+      "peakDb": -5.25
+    },
+    {
+      "t": 17.3,
+      "rms": 0.224,
+      "rmsDb": -12.99,
+      "peakDb": -1.39
+    },
+    {
+      "t": 17.4,
+      "rms": 0.188,
+      "rmsDb": -14.52,
+      "peakDb": -3.5
+    },
+    {
+      "t": 17.5,
+      "rms": 0.1278,
+      "rmsDb": -17.87,
+      "peakDb": -7.05
+    },
+    {
+      "t": 17.6,
+      "rms": 0.2247,
+      "rmsDb": -12.97,
+      "peakDb": -3.21
+    },
+    {
+      "t": 17.7,
+      "rms": 0.222,
+      "rmsDb": -13.07,
+      "peakDb": -1.33
+    },
+    {
+      "t": 17.8,
+      "rms": 0.1542,
+      "rmsDb": -16.24,
+      "peakDb": -1.49
+    },
+    {
+      "t": 17.9,
+      "rms": 0.1427,
+      "rmsDb": -16.91,
+      "peakDb": -1.4
+    },
+    {
+      "t": 18,
+      "rms": 0.026,
+      "rmsDb": -31.7,
+      "peakDb": -7.91
+    },
+    {
+      "t": 18.1,
+      "rms": 0.223,
+      "rmsDb": -13.03,
+      "peakDb": -1.26
+    },
+    {
+      "t": 18.2,
+      "rms": 0.1794,
+      "rmsDb": -14.92,
+      "peakDb": -4.14
+    },
+    {
+      "t": 18.3,
+      "rms": 0.1772,
+      "rmsDb": -15.03,
+      "peakDb": -1.37
+    },
+    {
+      "t": 18.4,
+      "rms": 0.141,
+      "rmsDb": -17.01,
+      "peakDb": -2.27
+    },
+    {
+      "t": 18.5,
+      "rms": 0.1269,
+      "rmsDb": -17.93,
+      "peakDb": -1.32
+    },
+    {
+      "t": 18.6,
+      "rms": 0.1324,
+      "rmsDb": -17.56,
+      "peakDb": -7.24
+    },
+    {
+      "t": 18.7,
+      "rms": 0.1071,
+      "rmsDb": -19.4,
+      "peakDb": -6.05
+    },
+    {
+      "t": 18.8,
+      "rms": 0.0884,
+      "rmsDb": -21.07,
+      "peakDb": -7.74
+    },
+    {
+      "t": 18.9,
+      "rms": 0.0181,
+      "rmsDb": -34.84,
+      "peakDb": -17.66
+    },
+    {
+      "t": 19,
+      "rms": 0.1645,
+      "rmsDb": -15.68,
+      "peakDb": -1.24
+    },
+    {
+      "t": 19.1,
+      "rms": 0.1903,
+      "rmsDb": -14.41,
+      "peakDb": -2.25
+    },
+    {
+      "t": 19.2,
+      "rms": 0.1752,
+      "rmsDb": -15.13,
+      "peakDb": -4.64
+    },
+    {
+      "t": 19.3,
+      "rms": 0.1297,
+      "rmsDb": -17.74,
+      "peakDb": -5.35
+    },
+    {
+      "t": 19.4,
+      "rms": 0.2592,
+      "rmsDb": -11.73,
+      "peakDb": -1.39
+    },
+    {
+      "t": 19.5,
+      "rms": 0.192,
+      "rmsDb": -14.33,
+      "peakDb": -5.6
+    },
+    {
+      "t": 19.6,
+      "rms": 0.2582,
+      "rmsDb": -11.76,
+      "peakDb": -1.47
+    },
+    {
+      "t": 19.7,
+      "rms": 0.1988,
+      "rmsDb": -14.03,
+      "peakDb": -1.27
+    },
+    {
+      "t": 19.8,
+      "rms": 0.0989,
+      "rmsDb": -20.09,
+      "peakDb": -7.8
+    },
+    {
+      "t": 19.9,
+      "rms": 0.1747,
+      "rmsDb": -15.15,
+      "peakDb": -1.26
+    },
+    {
+      "t": 20,
+      "rms": 0.1814,
+      "rmsDb": -14.83,
+      "peakDb": -1.29
+    },
+    {
+      "t": 20.1,
+      "rms": 0.1824,
+      "rmsDb": -14.78,
+      "peakDb": -2.53
+    },
+    {
+      "t": 20.2,
+      "rms": 0.2101,
+      "rmsDb": -13.55,
+      "peakDb": -3.63
+    },
+    {
+      "t": 20.3,
+      "rms": 0.168,
+      "rmsDb": -15.5,
+      "peakDb": -2.19
+    },
+    {
+      "t": 20.4,
+      "rms": 0.1808,
+      "rmsDb": -14.85,
+      "peakDb": -1.26
+    },
+    {
+      "t": 20.5,
+      "rms": 0.0042,
+      "rmsDb": -47.48,
+      "peakDb": -35.96
+    },
+    {
+      "t": 20.6,
+      "rms": 0.0017,
+      "rmsDb": -55.61,
+      "peakDb": -41.55
+    },
+    {
+      "t": 20.7,
+      "rms": 0.2428,
+      "rmsDb": -12.3,
+      "peakDb": -1.28
+    },
+    {
+      "t": 20.8,
+      "rms": 0.2637,
+      "rmsDb": -11.58,
+      "peakDb": -2.17
+    },
+    {
+      "t": 20.9,
+      "rms": 0.2938,
+      "rmsDb": -10.64,
+      "peakDb": -1.99
+    },
+    {
+      "t": 21,
+      "rms": 0.1709,
+      "rmsDb": -15.34,
+      "peakDb": -3.45
+    },
+    {
+      "t": 21.1,
+      "rms": 0.2187,
+      "rmsDb": -13.2,
+      "peakDb": -3.6
+    },
+    {
+      "t": 21.2,
+      "rms": 0.2439,
+      "rmsDb": -12.26,
+      "peakDb": -4.65
+    },
+    {
+      "t": 21.3,
+      "rms": 0.1117,
+      "rmsDb": -19.04,
+      "peakDb": -6.26
+    },
+    {
+      "t": 21.4,
+      "rms": 0.2711,
+      "rmsDb": -11.34,
+      "peakDb": -1.33
+    },
+    {
+      "t": 21.5,
+      "rms": 0.1483,
+      "rmsDb": -16.58,
+      "peakDb": -2.25
+    },
+    {
+      "t": 21.6,
+      "rms": 0.207,
+      "rmsDb": -13.68,
+      "peakDb": -1.69
+    },
+    {
+      "t": 21.7,
+      "rms": 0.1313,
+      "rmsDb": -17.64,
+      "peakDb": -7.43
+    },
+    {
+      "t": 21.8,
+      "rms": 0.2501,
+      "rmsDb": -12.04,
+      "peakDb": -1.28
+    },
+    {
+      "t": 21.9,
+      "rms": 0.0097,
+      "rmsDb": -40.28,
+      "peakDb": -17.91
+    },
+    {
+      "t": 22,
+      "rms": 0.3111,
+      "rmsDb": -10.14,
+      "peakDb": -1.27
+    },
+    {
+      "t": 22.1,
+      "rms": 0.2328,
+      "rmsDb": -12.66,
+      "peakDb": -1.37
+    },
+    {
+      "t": 22.2,
+      "rms": 0.1055,
+      "rmsDb": -19.53,
+      "peakDb": -4.04
+    },
+    {
+      "t": 22.3,
+      "rms": 0.2342,
+      "rmsDb": -12.61,
+      "peakDb": -1.28
+    },
+    {
+      "t": 22.4,
+      "rms": 0.1205,
+      "rmsDb": -18.38,
+      "peakDb": -6.91
+    },
+    {
+      "t": 22.5,
+      "rms": 0.2566,
+      "rmsDb": -11.81,
+      "peakDb": -1.25
+    },
+    {
+      "t": 22.6,
+      "rms": 0.1124,
+      "rmsDb": -18.98,
+      "peakDb": -2.72
+    },
+    {
+      "t": 22.7,
+      "rms": 0.0007,
+      "rmsDb": -62.6,
+      "peakDb": -51.62
+    },
+    {
+      "t": 22.8,
+      "rms": 0.0085,
+      "rmsDb": -41.41,
+      "peakDb": -17.68
+    },
+    {
+      "t": 22.9,
+      "rms": 0.149,
+      "rmsDb": -16.54,
+      "peakDb": -1.3
+    },
+    {
+      "t": 23,
+      "rms": 0.1528,
+      "rmsDb": -16.32,
+      "peakDb": -4.52
+    },
+    {
+      "t": 23.1,
+      "rms": 0.2238,
+      "rmsDb": -13,
+      "peakDb": -1.36
+    },
+    {
+      "t": 23.2,
+      "rms": 0.2934,
+      "rmsDb": -10.65,
+      "peakDb": -1.68
+    },
+    {
+      "t": 23.3,
+      "rms": 0.1856,
+      "rmsDb": -14.63,
+      "peakDb": -3.68
+    },
+    {
+      "t": 23.4,
+      "rms": 0.2805,
+      "rmsDb": -11.04,
+      "peakDb": -2.36
+    },
+    {
+      "t": 23.5,
+      "rms": 0.2177,
+      "rmsDb": -13.24,
+      "peakDb": -1.31
+    },
+    {
+      "t": 23.6,
+      "rms": 0.1876,
+      "rmsDb": -14.54,
+      "peakDb": -1.29
+    },
+    {
+      "t": 23.7,
+      "rms": 0.2458,
+      "rmsDb": -12.19,
+      "peakDb": -1.3
+    },
+    {
+      "t": 23.8,
+      "rms": 0.1225,
+      "rmsDb": -18.24,
+      "peakDb": -5.82
+    },
+    {
+      "t": 23.9,
+      "rms": 0.15,
+      "rmsDb": -16.48,
+      "peakDb": -1.39
+    },
+    {
+      "t": 24,
+      "rms": 0.0143,
+      "rmsDb": -36.89,
+      "peakDb": -19.4
+    },
+    {
+      "t": 24.1,
+      "rms": 0.0004,
+      "rmsDb": -67.86,
+      "peakDb": -58.27
+    },
+    {
+      "t": 24.2,
+      "rms": 0.0009,
+      "rmsDb": -60.62,
+      "peakDb": -49.4
+    },
+    {
+      "t": 24.3,
+      "rms": 0.0018,
+      "rmsDb": -54.78,
+      "peakDb": -31.13
+    },
+    {
+      "t": 24.4,
+      "rms": 0.1694,
+      "rmsDb": -15.42,
+      "peakDb": -1.29
+    },
+    {
+      "t": 24.5,
+      "rms": 0.2844,
+      "rmsDb": -10.92,
+      "peakDb": -1.28
+    },
+    {
+      "t": 24.6,
+      "rms": 0.2594,
+      "rmsDb": -11.72,
+      "peakDb": -1.26
+    },
+    {
+      "t": 24.7,
+      "rms": 0.1498,
+      "rmsDb": -16.49,
+      "peakDb": -1.36
+    },
+    {
+      "t": 24.8,
+      "rms": 0.2198,
+      "rmsDb": -13.16,
+      "peakDb": -1.27
+    },
+    {
+      "t": 24.9,
+      "rms": 0.0676,
+      "rmsDb": -23.4,
+      "peakDb": -5.3
+    },
+    {
+      "t": 25,
+      "rms": 0.0027,
+      "rmsDb": -51.47,
+      "peakDb": -40.04
+    },
+    {
+      "t": 25.1,
+      "rms": 0.1153,
+      "rmsDb": -18.76,
+      "peakDb": -9.92
+    },
+    {
+      "t": 25.2,
+      "rms": 0.2211,
+      "rmsDb": -13.11,
+      "peakDb": -1.18
+    },
+    {
+      "t": 25.3,
+      "rms": 0.1318,
+      "rmsDb": -17.6,
+      "peakDb": -2.65
+    },
+    {
+      "t": 25.4,
+      "rms": 0.1635,
+      "rmsDb": -15.73,
+      "peakDb": -8.09
+    },
+    {
+      "t": 25.5,
+      "rms": 0.266,
+      "rmsDb": -11.5,
+      "peakDb": -1.26
+    },
+    {
+      "t": 25.6,
+      "rms": 0.1396,
+      "rmsDb": -17.1,
+      "peakDb": -6.06
+    },
+    {
+      "t": 25.7,
+      "rms": 0.1641,
+      "rmsDb": -15.7,
+      "peakDb": -5.18
+    },
+    {
+      "t": 25.8,
+      "rms": 0.3053,
+      "rmsDb": -10.31,
+      "peakDb": -1.29
+    },
+    {
+      "t": 25.9,
+      "rms": 0.0898,
+      "rmsDb": -20.93,
+      "peakDb": -5.45
+    },
+    {
+      "t": 26,
+      "rms": 0.2449,
+      "rmsDb": -12.22,
+      "peakDb": -1.33
+    },
+    {
+      "t": 26.1,
+      "rms": 0.3393,
+      "rmsDb": -9.39,
+      "peakDb": -1.35
+    },
+    {
+      "t": 26.2,
+      "rms": 0.0896,
+      "rmsDb": -20.95,
+      "peakDb": -9.66
+    },
+    {
+      "t": 26.3,
+      "rms": 0.2461,
+      "rmsDb": -12.18,
+      "peakDb": -2.9
+    },
+    {
+      "t": 26.4,
+      "rms": 0.2493,
+      "rmsDb": -12.07,
+      "peakDb": -3.41
+    },
+    {
+      "t": 26.5,
+      "rms": 0.1778,
+      "rmsDb": -15,
+      "peakDb": -2
+    },
+    {
+      "t": 26.6,
+      "rms": 0.302,
+      "rmsDb": -10.4,
+      "peakDb": -1.28
+    },
+    {
+      "t": 26.7,
+      "rms": 0.2017,
+      "rmsDb": -13.9,
+      "peakDb": -1.76
+    },
+    {
+      "t": 26.8,
+      "rms": 0.1446,
+      "rmsDb": -16.8,
+      "peakDb": -1.92
+    },
+    {
+      "t": 26.9,
+      "rms": 0.1409,
+      "rmsDb": -17.02,
+      "peakDb": -1.3
+    },
+    {
+      "t": 27,
+      "rms": 0.0566,
+      "rmsDb": -24.95,
+      "peakDb": -11
+    },
+    {
+      "t": 27.1,
+      "rms": 0.0008,
+      "rmsDb": -61.65,
+      "peakDb": -49.4
+    },
+    {
+      "t": 27.2,
+      "rms": 0.2317,
+      "rmsDb": -12.7,
+      "peakDb": -1.39
+    },
+    {
+      "t": 27.3,
+      "rms": 0.1168,
+      "rmsDb": -18.65,
+      "peakDb": -5.62
+    },
+    {
+      "t": 27.4,
+      "rms": 0.1974,
+      "rmsDb": -14.09,
+      "peakDb": -1.17
+    },
+    {
+      "t": 27.5,
+      "rms": 0.05,
+      "rmsDb": -26.02,
+      "peakDb": -13.6
+    },
+    {
+      "t": 27.6,
+      "rms": 0.0088,
+      "rmsDb": -41.06,
+      "peakDb": -28.65
+    },
+    {
+      "t": 27.7,
+      "rms": 0.0061,
+      "rmsDb": -44.31,
+      "peakDb": -29.58
+    },
+    {
+      "t": 27.8,
+      "rms": 0.2046,
+      "rmsDb": -13.78,
+      "peakDb": -1.28
+    },
+    {
+      "t": 27.9,
+      "rms": 0.243,
+      "rmsDb": -12.29,
+      "peakDb": -3.34
+    },
+    {
+      "t": 28,
+      "rms": 0.2601,
+      "rmsDb": -11.7,
+      "peakDb": -3.98
+    },
+    {
+      "t": 28.1,
+      "rms": 0.1187,
+      "rmsDb": -18.51,
+      "peakDb": -8.47
+    },
+    {
+      "t": 28.2,
+      "rms": 0.2288,
+      "rmsDb": -12.81,
+      "peakDb": -1.27
+    },
+    {
+      "t": 28.3,
+      "rms": 0.126,
+      "rmsDb": -17.99,
+      "peakDb": -3.24
+    },
+    {
+      "t": 28.4,
+      "rms": 0.2647,
+      "rmsDb": -11.55,
+      "peakDb": -1.28
+    },
+    {
+      "t": 28.5,
+      "rms": 0.2015,
+      "rmsDb": -13.92,
+      "peakDb": -5.13
+    },
+    {
+      "t": 28.6,
+      "rms": 0.2283,
+      "rmsDb": -12.83,
+      "peakDb": -1.33
+    },
+    {
+      "t": 28.7,
+      "rms": 0.168,
+      "rmsDb": -15.5,
+      "peakDb": -3.65
+    },
+    {
+      "t": 28.8,
+      "rms": 0.2219,
+      "rmsDb": -13.08,
+      "peakDb": -1.23
+    },
+    {
+      "t": 28.9,
+      "rms": 0.1948,
+      "rmsDb": -14.21,
+      "peakDb": -1.97
+    },
+    {
+      "t": 29,
+      "rms": 0.1959,
+      "rmsDb": -14.16,
+      "peakDb": -1.31
+    },
+    {
+      "t": 29.1,
+      "rms": 0.1134,
+      "rmsDb": -18.91,
+      "peakDb": -5.48
+    },
+    {
+      "t": 29.2,
+      "rms": 0.1365,
+      "rmsDb": -17.3,
+      "peakDb": -2.06
+    },
+    {
+      "t": 29.3,
+      "rms": 0.01,
+      "rmsDb": -40.04,
+      "peakDb": -25.67
+    },
+    {
+      "t": 29.4,
+      "rms": 0.1839,
+      "rmsDb": -14.71,
+      "peakDb": -1.23
+    },
+    {
+      "t": 29.5,
+      "rms": 0.1995,
+      "rmsDb": -14,
+      "peakDb": -3.83
+    },
+    {
+      "t": 29.6,
+      "rms": 0.2348,
+      "rmsDb": -12.59,
+      "peakDb": -4.94
+    },
+    {
+      "t": 29.7,
+      "rms": 0.2225,
+      "rmsDb": -13.05,
+      "peakDb": -1.33
+    },
+    {
+      "t": 29.8,
+      "rms": 0.2292,
+      "rmsDb": -12.79,
+      "peakDb": -2.82
+    },
+    {
+      "t": 29.9,
+      "rms": 0.2074,
+      "rmsDb": -13.66,
+      "peakDb": -1.26
+    },
+    {
+      "t": 30,
+      "rms": 0.1598,
+      "rmsDb": -15.93,
+      "peakDb": -1.34
+    },
+    {
+      "t": 30.1,
+      "rms": 0.1916,
+      "rmsDb": -14.35,
+      "peakDb": -1.18
+    },
+    {
+      "t": 30.2,
+      "rms": 0.1999,
+      "rmsDb": -13.99,
+      "peakDb": -3.99
+    },
+    {
+      "t": 30.3,
+      "rms": 0.2651,
+      "rmsDb": -11.53,
+      "peakDb": -2.24
+    },
+    {
+      "t": 30.4,
+      "rms": 0.0007,
+      "rmsDb": -63.14,
+      "peakDb": -49.56
+    },
+    {
+      "t": 30.5,
+      "rms": 0.2101,
+      "rmsDb": -13.55,
+      "peakDb": -3.6
+    },
+    {
+      "t": 30.6,
+      "rms": 0.3602,
+      "rmsDb": -8.87,
+      "peakDb": -1.25
+    },
+    {
+      "t": 30.7,
+      "rms": 0.2579,
+      "rmsDb": -11.77,
+      "peakDb": -1.41
+    },
+    {
+      "t": 30.8,
+      "rms": 0.1663,
+      "rmsDb": -15.58,
+      "peakDb": -2.71
+    },
+    {
+      "t": 30.9,
+      "rms": 0.08,
+      "rmsDb": -21.94,
+      "peakDb": -3.36
+    },
+    {
+      "t": 31,
+      "rms": 0.1466,
+      "rmsDb": -16.67,
+      "peakDb": -4.85
+    },
+    {
+      "t": 31.1,
+      "rms": 0.0791,
+      "rmsDb": -22.04,
+      "peakDb": -7.01
+    },
+    {
+      "t": 31.2,
+      "rms": 0.0009,
+      "rmsDb": -61.16,
+      "peakDb": -43
+    },
+    {
+      "t": 31.3,
+      "rms": 0.3012,
+      "rmsDb": -10.42,
+      "peakDb": -1.25
+    },
+    {
+      "t": 31.4,
+      "rms": 0.1472,
+      "rmsDb": -16.64,
+      "peakDb": -2.99
+    },
+    {
+      "t": 31.5,
+      "rms": 0.2652,
+      "rmsDb": -11.53,
+      "peakDb": -1.26
+    },
+    {
+      "t": 31.6,
+      "rms": 0.0445,
+      "rmsDb": -27.04,
+      "peakDb": -16.56
+    },
+    {
+      "t": 31.7,
+      "rms": 0.1766,
+      "rmsDb": -15.06,
+      "peakDb": -2.67
+    },
+    {
+      "t": 31.8,
+      "rms": 0.338,
+      "rmsDb": -9.42,
+      "peakDb": -1.26
+    },
+    {
+      "t": 31.9,
+      "rms": 0.2673,
+      "rmsDb": -11.46,
+      "peakDb": -2.32
+    },
+    {
+      "t": 32,
+      "rms": 0.2527,
+      "rmsDb": -11.95,
+      "peakDb": -1.37
+    },
+    {
+      "t": 32.1,
+      "rms": 0.1637,
+      "rmsDb": -15.72,
+      "peakDb": -7.31
+    },
+    {
+      "t": 32.2,
+      "rms": 0.0471,
+      "rmsDb": -26.55,
+      "peakDb": -6.92
+    },
+    {
+      "t": 32.3,
+      "rms": 0.2216,
+      "rmsDb": -13.09,
+      "peakDb": -1.28
+    },
+    {
+      "t": 32.4,
+      "rms": 0.1475,
+      "rmsDb": -16.62,
+      "peakDb": -4.52
+    },
+    {
+      "t": 32.5,
+      "rms": 0.1336,
+      "rmsDb": -17.48,
+      "peakDb": -7.77
+    },
+    {
+      "t": 32.6,
+      "rms": 0.2721,
+      "rmsDb": -11.31,
+      "peakDb": -1.22
+    },
+    {
+      "t": 32.7,
+      "rms": 0.246,
+      "rmsDb": -12.18,
+      "peakDb": -2.73
+    },
+    {
+      "t": 32.8,
+      "rms": 0.1176,
+      "rmsDb": -18.59,
+      "peakDb": -2.78
+    },
+    {
+      "t": 32.9,
+      "rms": 0.2964,
+      "rmsDb": -10.56,
+      "peakDb": -1.26
+    },
+    {
+      "t": 33,
+      "rms": 0.2309,
+      "rmsDb": -12.73,
+      "peakDb": -1.43
+    },
+    {
+      "t": 33.1,
+      "rms": 0.2573,
+      "rmsDb": -11.79,
+      "peakDb": -2.55
+    },
+    {
+      "t": 33.2,
+      "rms": 0.1216,
+      "rmsDb": -18.3,
+      "peakDb": -6.68
+    },
+    {
+      "t": 33.3,
+      "rms": 0.2515,
+      "rmsDb": -11.99,
+      "peakDb": -1.28
+    },
+    {
+      "t": 33.4,
+      "rms": 0.2293,
+      "rmsDb": -12.79,
+      "peakDb": -2.59
+    },
+    {
+      "t": 33.5,
+      "rms": 0.1811,
+      "rmsDb": -14.84,
+      "peakDb": -2.65
+    },
+    {
+      "t": 33.6,
+      "rms": 0.2326,
+      "rmsDb": -12.67,
+      "peakDb": -1.3
+    },
+    {
+      "t": 33.7,
+      "rms": 0.2252,
+      "rmsDb": -12.95,
+      "peakDb": -1.35
+    },
+    {
+      "t": 33.8,
+      "rms": 0.2014,
+      "rmsDb": -13.92,
+      "peakDb": -1.22
+    },
+    {
+      "t": 33.9,
+      "rms": 0.0335,
+      "rmsDb": -29.49,
+      "peakDb": -9.68
+    },
+    {
+      "t": 34,
+      "rms": 0.0033,
+      "rmsDb": -49.62,
+      "peakDb": -37.74
+    },
+    {
+      "t": 34.1,
+      "rms": 0.0016,
+      "rmsDb": -56.13,
+      "peakDb": -41.03
+    },
+    {
+      "t": 34.2,
+      "rms": 0.0659,
+      "rmsDb": -23.62,
+      "peakDb": -11.41
+    },
+    {
+      "t": 34.3,
+      "rms": 0.2795,
+      "rmsDb": -11.07,
+      "peakDb": -1.24
+    },
+    {
+      "t": 34.4,
+      "rms": 0.0945,
+      "rmsDb": -20.49,
+      "peakDb": -4.57
+    },
+    {
+      "t": 34.5,
+      "rms": 0.1994,
+      "rmsDb": -14,
+      "peakDb": -3.56
+    },
+    {
+      "t": 34.6,
+      "rms": 0.3104,
+      "rmsDb": -10.16,
+      "peakDb": -2.25
+    },
+    {
+      "t": 34.7,
+      "rms": 0.284,
+      "rmsDb": -10.93,
+      "peakDb": -1.8
+    },
+    {
+      "t": 34.8,
+      "rms": 0.1602,
+      "rmsDb": -15.91,
+      "peakDb": -6.22
+    },
+    {
+      "t": 34.9,
+      "rms": 0.2844,
+      "rmsDb": -10.92,
+      "peakDb": -1.31
+    },
+    {
+      "t": 35,
+      "rms": 0.3342,
+      "rmsDb": -9.52,
+      "peakDb": -3.08
+    },
+    {
+      "t": 35.1,
+      "rms": 0.0275,
+      "rmsDb": -31.22,
+      "peakDb": -13.9
+    },
+    {
+      "t": 35.2,
+      "rms": 0.2771,
+      "rmsDb": -11.15,
+      "peakDb": -1.27
+    },
+    {
+      "t": 35.3,
+      "rms": 0.2053,
+      "rmsDb": -13.75,
+      "peakDb": -4.01
+    },
+    {
+      "t": 35.4,
+      "rms": 0.2209,
+      "rmsDb": -13.11,
+      "peakDb": -1.33
+    },
+    {
+      "t": 35.5,
+      "rms": 0.3211,
+      "rmsDb": -9.87,
+      "peakDb": -1.28
+    },
+    {
+      "t": 35.6,
+      "rms": 0.0912,
+      "rmsDb": -20.8,
+      "peakDb": -7.45
+    },
+    {
+      "t": 35.7,
+      "rms": 0.0131,
+      "rmsDb": -37.65,
+      "peakDb": -25.23
+    },
+    {
+      "t": 35.8,
+      "rms": 0.0149,
+      "rmsDb": -36.56,
+      "peakDb": -19.62
+    },
+    {
+      "t": 35.9,
+      "rms": 0.333,
+      "rmsDb": -9.55,
+      "peakDb": -1.27
+    },
+    {
+      "t": 36,
+      "rms": 0.1248,
+      "rmsDb": -18.08,
+      "peakDb": -7.58
+    },
+    {
+      "t": 36.1,
+      "rms": 0.1426,
+      "rmsDb": -16.92,
+      "peakDb": -1.41
+    },
+    {
+      "t": 36.2,
+      "rms": 0.251,
+      "rmsDb": -12.01,
+      "peakDb": -1.88
+    },
+    {
+      "t": 36.3,
+      "rms": 0.1903,
+      "rmsDb": -14.41,
+      "peakDb": -3.31
+    },
+    {
+      "t": 36.4,
+      "rms": 0.1747,
+      "rmsDb": -15.15,
+      "peakDb": -5.03
+    },
+    {
+      "t": 36.5,
+      "rms": 0.1054,
+      "rmsDb": -19.55,
+      "peakDb": -4.83
+    },
+    {
+      "t": 36.6,
+      "rms": 0.2575,
+      "rmsDb": -11.78,
+      "peakDb": -1.35
+    },
+    {
+      "t": 36.7,
+      "rms": 0.13,
+      "rmsDb": -17.72,
+      "peakDb": -1.36
+    },
+    {
+      "t": 36.8,
+      "rms": 0.2135,
+      "rmsDb": -13.41,
+      "peakDb": -1.37
+    },
+    {
+      "t": 36.9,
+      "rms": 0.0329,
+      "rmsDb": -29.65,
+      "peakDb": -12.11
+    },
+    {
+      "t": 37,
+      "rms": 0.0048,
+      "rmsDb": -46.3,
+      "peakDb": -32.43
+    },
+    {
+      "t": 37.1,
+      "rms": 0.1843,
+      "rmsDb": -14.69,
+      "peakDb": -4.58
+    },
+    {
+      "t": 37.2,
+      "rms": 0.3733,
+      "rmsDb": -8.56,
+      "peakDb": -1.2
+    },
+    {
+      "t": 37.3,
+      "rms": 0.105,
+      "rmsDb": -19.58,
+      "peakDb": -8.88
+    },
+    {
+      "t": 37.4,
+      "rms": 0.2799,
+      "rmsDb": -11.06,
+      "peakDb": -1.25
+    },
+    {
+      "t": 37.5,
+      "rms": 0.1814,
+      "rmsDb": -14.83,
+      "peakDb": -1.32
+    },
+    {
+      "t": 37.6,
+      "rms": 0.2006,
+      "rmsDb": -13.95,
+      "peakDb": -1.12
+    },
+    {
+      "t": 37.7,
+      "rms": 0.1461,
+      "rmsDb": -16.71,
+      "peakDb": -1.44
+    },
+    {
+      "t": 37.8,
+      "rms": 0.2487,
+      "rmsDb": -12.09,
+      "peakDb": -1.4
+    },
+    {
+      "t": 37.9,
+      "rms": 0.2578,
+      "rmsDb": -11.77,
+      "peakDb": -2.65
+    },
+    {
+      "t": 38,
+      "rms": 0.1882,
+      "rmsDb": -14.51,
+      "peakDb": -2.73
+    },
+    {
+      "t": 38.1,
+      "rms": 0.0163,
+      "rmsDb": -35.78,
+      "peakDb": -21.94
+    },
+    {
+      "t": 38.2,
+      "rms": 0.268,
+      "rmsDb": -11.44,
+      "peakDb": -1.25
+    },
+    {
+      "t": 38.3,
+      "rms": 0.1184,
+      "rmsDb": -18.53,
+      "peakDb": -6.14
+    },
+    {
+      "t": 38.4,
+      "rms": 0.2058,
+      "rmsDb": -13.73,
+      "peakDb": -1.27
+    },
+    {
+      "t": 38.5,
+      "rms": 0.2369,
+      "rmsDb": -12.51,
+      "peakDb": -1.39
+    },
+    {
+      "t": 38.6,
+      "rms": 0.1864,
+      "rmsDb": -14.59,
+      "peakDb": -3.77
+    },
+    {
+      "t": 38.7,
+      "rms": 0.1569,
+      "rmsDb": -16.09,
+      "peakDb": -4.44
+    },
+    {
+      "t": 38.8,
+      "rms": 0.012,
+      "rmsDb": -38.43,
+      "peakDb": -25.43
+    },
+    {
+      "t": 38.9,
+      "rms": 0.0224,
+      "rmsDb": -33.01,
+      "peakDb": -22.12
+    },
+    {
+      "t": 39,
+      "rms": 0.0142,
+      "rmsDb": -36.98,
+      "peakDb": -24.91
+    },
+    {
+      "t": 39.1,
+      "rms": 0.0053,
+      "rmsDb": -45.55,
+      "peakDb": -33.53
+    },
+    {
+      "t": 39.2,
+      "rms": 0.0017,
+      "rmsDb": -55.57,
+      "peakDb": -37.78
+    },
+    {
+      "t": 39.3,
+      "rms": 0.1803,
+      "rmsDb": -14.88,
+      "peakDb": -1.28
+    },
+    {
+      "t": 39.4,
+      "rms": 0.1321,
+      "rmsDb": -17.59,
+      "peakDb": -2.77
+    },
+    {
+      "t": 39.5,
+      "rms": 0.2141,
+      "rmsDb": -13.39,
+      "peakDb": -1.28
+    },
+    {
+      "t": 39.6,
+      "rms": 0.3273,
+      "rmsDb": -9.7,
+      "peakDb": -1.55
+    },
+    {
+      "t": 39.7,
+      "rms": 0.2922,
+      "rmsDb": -10.69,
+      "peakDb": -1.25
+    },
+    {
+      "t": 39.8,
+      "rms": 0.2413,
+      "rmsDb": -12.35,
+      "peakDb": -4.55
+    },
+    {
+      "t": 39.9,
+      "rms": 0.2412,
+      "rmsDb": -12.35,
+      "peakDb": -5.2
+    },
+    {
+      "t": 40,
+      "rms": 0.1307,
+      "rmsDb": -17.67,
+      "peakDb": -8.59
+    },
+    {
+      "t": 40.1,
+      "rms": 0.1627,
+      "rmsDb": -15.77,
+      "peakDb": -1.25
+    },
+    {
+      "t": 40.2,
+      "rms": 0.2683,
+      "rmsDb": -11.43,
+      "peakDb": -1.47
+    },
+    {
+      "t": 40.3,
+      "rms": 0.2187,
+      "rmsDb": -13.2,
+      "peakDb": -3.52
+    },
+    {
+      "t": 40.4,
+      "rms": 0.1188,
+      "rmsDb": -18.51,
+      "peakDb": -10.58
+    },
+    {
+      "t": 40.5,
+      "rms": 0.0059,
+      "rmsDb": -44.53,
+      "peakDb": -26.99
+    },
+    {
+      "t": 40.6,
+      "rms": 0.0087,
+      "rmsDb": -41.19,
+      "peakDb": -24.89
+    },
+    {
+      "t": 40.7,
+      "rms": 0.1365,
+      "rmsDb": -17.3,
+      "peakDb": -1.24
+    },
+    {
+      "t": 40.8,
+      "rms": 0.2336,
+      "rmsDb": -12.63,
+      "peakDb": -3.02
+    },
+    {
+      "t": 40.9,
+      "rms": 0.2634,
+      "rmsDb": -11.59,
+      "peakDb": -2.83
+    },
+    {
+      "t": 41,
+      "rms": 0.2515,
+      "rmsDb": -11.99,
+      "peakDb": -1.62
+    },
+    {
+      "t": 41.1,
+      "rms": 0.2896,
+      "rmsDb": -10.76,
+      "peakDb": -1.35
+    },
+    {
+      "t": 41.2,
+      "rms": 0.1187,
+      "rmsDb": -18.51,
+      "peakDb": -1.27
+    },
+    {
+      "t": 41.3,
+      "rms": 0.1786,
+      "rmsDb": -14.96,
+      "peakDb": -1.36
+    },
+    {
+      "t": 41.4,
+      "rms": 0.0725,
+      "rmsDb": -22.8,
+      "peakDb": -8.75
+    },
+    {
+      "t": 41.5,
+      "rms": 0.2565,
+      "rmsDb": -11.82,
+      "peakDb": -1.35
+    },
+    {
+      "t": 41.6,
+      "rms": 0.2163,
+      "rmsDb": -13.3,
+      "peakDb": -1.2
+    },
+    {
+      "t": 41.7,
+      "rms": 0.1836,
+      "rmsDb": -14.72,
+      "peakDb": -3.92
+    },
+    {
+      "t": 41.8,
+      "rms": 0.1209,
+      "rmsDb": -18.35,
+      "peakDb": -6.64
+    },
+    {
+      "t": 41.9,
+      "rms": 0.0886,
+      "rmsDb": -21.05,
+      "peakDb": -6.89
+    },
+    {
+      "t": 42,
+      "rms": 0.003,
+      "rmsDb": -50.5,
+      "peakDb": -38.36
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "word": "OTP",
+      "start": 0,
+      "end": 0.4,
+      "startFrame": 0,
+      "endFrame": 12,
+      "duration": 0.4,
+      "rms": 0.218,
+      "peakDb": -3.35,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 1,
+      "word": "khud",
+      "start": 0.4,
+      "end": 0.6,
+      "startFrame": 12,
+      "endFrame": 18,
+      "duration": 0.2,
+      "rms": 0.1961,
+      "peakDb": -1.32,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 2,
+      "word": "bataya,",
+      "start": 0.6,
+      "end": 1.1,
+      "startFrame": 18,
+      "endFrame": 33,
+      "duration": 0.5,
+      "rms": 0.1694,
+      "peakDb": -1.29,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 3,
+      "word": "phir",
+      "start": 1.2,
+      "end": 1.4,
+      "startFrame": 36,
+      "endFrame": 42,
+      "duration": 0.2,
+      "rms": 0.1966,
+      "peakDb": -1.3,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 4,
+      "word": "bhi",
+      "start": 1.4,
+      "end": 1.5,
+      "startFrame": 42,
+      "endFrame": 45,
+      "duration": 0.1,
+      "rms": 0.3342,
+      "peakDb": -1.78,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 5,
+      "word": "scam",
+      "start": 1.5,
+      "end": 1.8,
+      "startFrame": 45,
+      "endFrame": 54,
+      "duration": 0.3,
+      "rms": 0.1879,
+      "peakDb": -2.43,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 6,
+      "word": "ke",
+      "start": 1.8,
+      "end": 1.9,
+      "startFrame": 54,
+      "endFrame": 57,
+      "duration": 0.1,
+      "rms": 0.2089,
+      "peakDb": -1.34,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 7,
+      "word": "paise",
+      "start": 1.9,
+      "end": 2.1,
+      "startFrame": 57,
+      "endFrame": 63,
+      "duration": 0.2,
+      "rms": 0.1921,
+      "peakDb": -1.46,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 8,
+      "word": "wapas?",
+      "start": 2.1,
+      "end": 2.5,
+      "startFrame": 63,
+      "endFrame": 75,
+      "duration": 0.4,
+      "rms": 0.1732,
+      "peakDb": -1.37,
+      "pauseBefore": 0,
+      "pauseAfter": 0.3,
+      "sentenceId": 0,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 9,
+      "word": "Ek",
+      "start": 2.8,
+      "end": 3.1,
+      "startFrame": 84,
+      "endFrame": 93,
+      "duration": 0.3,
+      "rms": 0.1996,
+      "peakDb": -1.25,
+      "pauseBefore": 0.3,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 10,
+      "word": "saal",
+      "start": 3.1,
+      "end": 3.3,
+      "startFrame": 93,
+      "endFrame": 99,
+      "duration": 0.2,
+      "rms": 0.1926,
+      "peakDb": -1.23,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 11,
+      "word": "mein",
+      "start": 3.3,
+      "end": 3.5,
+      "startFrame": 99,
+      "endFrame": 105,
+      "duration": 0.2,
+      "rms": 0.2182,
+      "peakDb": -3.39,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 12,
+      "word": "22,845",
+      "start": 3.5,
+      "end": 4.8,
+      "startFrame": 105,
+      "endFrame": 144,
+      "duration": 1.3,
+      "rms": 0.1843,
+      "peakDb": -1.22,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 13,
+      "word": "crore",
+      "start": 4.8,
+      "end": 5,
+      "startFrame": 144,
+      "endFrame": 150,
+      "duration": 0.2,
+      "rms": 0.2732,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 14,
+      "word": "scam",
+      "start": 5,
+      "end": 5.3,
+      "startFrame": 150,
+      "endFrame": 159,
+      "duration": 0.3,
+      "rms": 0.1543,
+      "peakDb": -1.38,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 15,
+      "word": "mein",
+      "start": 5.3,
+      "end": 5.4,
+      "startFrame": 159,
+      "endFrame": 162,
+      "duration": 0.1,
+      "rms": 0.2498,
+      "peakDb": -1.23,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 16,
+      "word": "gaye.",
+      "start": 5.4,
+      "end": 5.7,
+      "startFrame": 162,
+      "endFrame": 171,
+      "duration": 0.3,
+      "rms": 0.1483,
+      "peakDb": -1.41,
+      "pauseBefore": 0,
+      "pauseAfter": 0.4,
+      "sentenceId": 1,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 17,
+      "word": "Isliye",
+      "start": 6.1,
+      "end": 6.6,
+      "startFrame": 183,
+      "endFrame": 198,
+      "duration": 0.5,
+      "rms": 0.2274,
+      "peakDb": -1.23,
+      "pauseBefore": 0.4,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 18,
+      "word": "1",
+      "start": 6.6,
+      "end": 6.8,
+      "startFrame": 198,
+      "endFrame": 204,
+      "duration": 0.2,
+      "rms": 0.2367,
+      "peakDb": -1.31,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 19,
+      "word": "January",
+      "start": 6.8,
+      "end": 7.1,
+      "startFrame": 204,
+      "endFrame": 213,
+      "duration": 0.3,
+      "rms": 0.238,
+      "peakDb": -1.34,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 20,
+      "word": "2027",
+      "start": 7.1,
+      "end": 7.8,
+      "startFrame": 213,
+      "endFrame": 234,
+      "duration": 0.7,
+      "rms": 0.1777,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 21,
+      "word": "se",
+      "start": 7.8,
+      "end": 8,
+      "startFrame": 234,
+      "endFrame": 240,
+      "duration": 0.2,
+      "rms": 0.1842,
+      "peakDb": -1.43,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 22,
+      "word": "RBI",
+      "start": 8,
+      "end": 8.5,
+      "startFrame": 240,
+      "endFrame": 255,
+      "duration": 0.5,
+      "rms": 0.1987,
+      "peakDb": -1.21,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 23,
+      "word": "naya",
+      "start": 8.5,
+      "end": 8.7,
+      "startFrame": 255,
+      "endFrame": 261,
+      "duration": 0.2,
+      "rms": 0.2198,
+      "peakDb": -1.35,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 24,
+      "word": "rule",
+      "start": 8.7,
+      "end": 8.9,
+      "startFrame": 261,
+      "endFrame": 267,
+      "duration": 0.2,
+      "rms": 0.1866,
+      "peakDb": -3.67,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 25,
+      "word": "layega.",
+      "start": 8.9,
+      "end": 9.3,
+      "startFrame": 267,
+      "endFrame": 279,
+      "duration": 0.4,
+      "rms": 0.1268,
+      "peakDb": -1.32,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 2,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 26,
+      "word": "Pehla,",
+      "start": 9.4,
+      "end": 9.7,
+      "startFrame": 282,
+      "endFrame": 291,
+      "duration": 0.3,
+      "rms": 0.211,
+      "peakDb": -1.19,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.2,
+      "sentenceId": 3,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 27,
+      "word": "aapki",
+      "start": 9.9,
+      "end": 10.2,
+      "startFrame": 297,
+      "endFrame": 306,
+      "duration": 0.3,
+      "rms": 0.1686,
+      "peakDb": -1.24,
+      "pauseBefore": 0.2,
+      "pauseAfter": 0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 28,
+      "word": "galti,",
+      "start": 10.2,
+      "end": 10.6,
+      "startFrame": 306,
+      "endFrame": 318,
+      "duration": 0.4,
+      "rms": 0.1146,
+      "peakDb": -3.17,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 29,
+      "word": "jaise",
+      "start": 10.7,
+      "end": 10.9,
+      "startFrame": 321,
+      "endFrame": 327,
+      "duration": 0.2,
+      "rms": 0.1697,
+      "peakDb": -1.21,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 30,
+      "word": "OTP",
+      "start": 10.9,
+      "end": 11.3,
+      "startFrame": 327,
+      "endFrame": 339,
+      "duration": 0.4,
+      "rms": 0.2277,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 31,
+      "word": "ya",
+      "start": 11.3,
+      "end": 11.5,
+      "startFrame": 339,
+      "endFrame": 345,
+      "duration": 0.2,
+      "rms": 0.2093,
+      "peakDb": -1.21,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 32,
+      "word": "galat",
+      "start": 11.5,
+      "end": 11.7,
+      "startFrame": 345,
+      "endFrame": 351,
+      "duration": 0.2,
+      "rms": 0.1645,
+      "peakDb": -1.46,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 33,
+      "word": "link.",
+      "start": 11.7,
+      "end": 12,
+      "startFrame": 351,
+      "endFrame": 360,
+      "duration": 0.3,
+      "rms": 0.0954,
+      "peakDb": -1.92,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 3,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 34,
+      "word": "Phir",
+      "start": 12.1,
+      "end": 12.4,
+      "startFrame": 363,
+      "endFrame": 372,
+      "duration": 0.3,
+      "rms": 0.2672,
+      "peakDb": -1.19,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 35,
+      "word": "bhi",
+      "start": 12.4,
+      "end": 12.6,
+      "startFrame": 372,
+      "endFrame": 378,
+      "duration": 0.2,
+      "rms": 0.24,
+      "peakDb": -5.43,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 36,
+      "word": "85",
+      "start": 12.6,
+      "end": 12.82,
+      "startFrame": 378,
+      "endFrame": 385,
+      "duration": 0.22,
+      "rms": 0.1634,
+      "peakDb": -1.57,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 37,
+      "word": "percent",
+      "start": 12.82,
+      "end": 13.6,
+      "startFrame": 385,
+      "endFrame": 408,
+      "duration": 0.78,
+      "rms": 0.1827,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 38,
+      "word": "wapas",
+      "start": 13.6,
+      "end": 13.9,
+      "startFrame": 408,
+      "endFrame": 417,
+      "duration": 0.3,
+      "rms": 0.1621,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 39,
+      "word": "mil",
+      "start": 13.9,
+      "end": 14,
+      "startFrame": 417,
+      "endFrame": 420,
+      "duration": 0.1,
+      "rms": 0.2111,
+      "peakDb": -3.24,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 40,
+      "word": "sakta",
+      "start": 14,
+      "end": 14.2,
+      "startFrame": 420,
+      "endFrame": 426,
+      "duration": 0.2,
+      "rms": 0.1626,
+      "peakDb": -1.31,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 41,
+      "word": "hai.",
+      "start": 14.2,
+      "end": 14.5,
+      "startFrame": 426,
+      "endFrame": 435,
+      "duration": 0.3,
+      "rms": 0.0742,
+      "peakDb": -3.18,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 4,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 42,
+      "word": "Par",
+      "start": 14.6,
+      "end": 14.8,
+      "startFrame": 438,
+      "endFrame": 444,
+      "duration": 0.2,
+      "rms": 0.1506,
+      "peakDb": -1.31,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 5,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 43,
+      "word": "limit",
+      "start": 14.8,
+      "end": 15.2,
+      "startFrame": 444,
+      "endFrame": 456,
+      "duration": 0.4,
+      "rms": 0.1798,
+      "peakDb": -1.36,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 44,
+      "word": "sirf",
+      "start": 15.2,
+      "end": 15.5,
+      "startFrame": 456,
+      "endFrame": 465,
+      "duration": 0.3,
+      "rms": 0.138,
+      "peakDb": -1.3,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 45,
+      "word": "25,000",
+      "start": 15.5,
+      "end": 15.91,
+      "startFrame": 465,
+      "endFrame": 477,
+      "duration": 0.41,
+      "rms": 0.2073,
+      "peakDb": -1.45,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 46,
+      "word": "rupaye",
+      "start": 15.91,
+      "end": 16.4,
+      "startFrame": 477,
+      "endFrame": 492,
+      "duration": 0.49,
+      "rms": 0.1947,
+      "peakDb": -1.19,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 47,
+      "word": "hai.",
+      "start": 16.4,
+      "end": 16.6,
+      "startFrame": 492,
+      "endFrame": 498,
+      "duration": 0.2,
+      "rms": 0.1098,
+      "peakDb": -5.61,
+      "pauseBefore": 0,
+      "pauseAfter": 0.2,
+      "sentenceId": 5,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 48,
+      "word": "Ye",
+      "start": 16.8,
+      "end": 17.1,
+      "startFrame": 504,
+      "endFrame": 513,
+      "duration": 0.3,
+      "rms": 0.233,
+      "peakDb": -1.29,
+      "pauseBefore": 0.2,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 49,
+      "word": "50,000",
+      "start": 17.1,
+      "end": 17.9,
+      "startFrame": 513,
+      "endFrame": 537,
+      "duration": 0.8,
+      "rms": 0.1783,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 50,
+      "word": "tak",
+      "start": 17.9,
+      "end": 18.1,
+      "startFrame": 537,
+      "endFrame": 543,
+      "duration": 0.2,
+      "rms": 0.1026,
+      "peakDb": -1.4,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 51,
+      "word": "ke",
+      "start": 18.1,
+      "end": 18.2,
+      "startFrame": 543,
+      "endFrame": 546,
+      "duration": 0.1,
+      "rms": 0.2231,
+      "peakDb": -1.26,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 52,
+      "word": "nuksan",
+      "start": 18.2,
+      "end": 18.5,
+      "startFrame": 546,
+      "endFrame": 555,
+      "duration": 0.3,
+      "rms": 0.1668,
+      "peakDb": -1.37,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 53,
+      "word": "par",
+      "start": 18.5,
+      "end": 18.6,
+      "startFrame": 555,
+      "endFrame": 558,
+      "duration": 0.1,
+      "rms": 0.1269,
+      "peakDb": -1.32,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 54,
+      "word": "milega.",
+      "start": 18.6,
+      "end": 19,
+      "startFrame": 558,
+      "endFrame": 570,
+      "duration": 0.4,
+      "rms": 0.0964,
+      "peakDb": -6.05,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 6,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 55,
+      "word": "5",
+      "start": 19,
+      "end": 19.4,
+      "startFrame": 570,
+      "endFrame": 582,
+      "duration": 0.4,
+      "rms": 0.1664,
+      "peakDb": -1.24,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 7,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 56,
+      "word": "din",
+      "start": 19.4,
+      "end": 19.6,
+      "startFrame": 582,
+      "endFrame": 588,
+      "duration": 0.2,
+      "rms": 0.2281,
+      "peakDb": -1.39,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 57,
+      "word": "mein",
+      "start": 19.6,
+      "end": 19.7,
+      "startFrame": 588,
+      "endFrame": 591,
+      "duration": 0.1,
+      "rms": 0.2582,
+      "peakDb": -1.47,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 58,
+      "word": "bank",
+      "start": 19.7,
+      "end": 19.9,
+      "startFrame": 591,
+      "endFrame": 597,
+      "duration": 0.2,
+      "rms": 0.157,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 59,
+      "word": "ko",
+      "start": 19.9,
+      "end": 20,
+      "startFrame": 597,
+      "endFrame": 600,
+      "duration": 0.1,
+      "rms": 0.1747,
+      "peakDb": -1.26,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 60,
+      "word": "batana",
+      "start": 20,
+      "end": 20.3,
+      "startFrame": 600,
+      "endFrame": 609,
+      "duration": 0.3,
+      "rms": 0.1918,
+      "peakDb": -1.29,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 61,
+      "word": "hoga.",
+      "start": 20.3,
+      "end": 20.6,
+      "startFrame": 609,
+      "endFrame": 618,
+      "duration": 0.3,
+      "rms": 0.1425,
+      "peakDb": -1.26,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 7,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 62,
+      "word": "1930",
+      "start": 20.7,
+      "end": 21.4,
+      "startFrame": 621,
+      "endFrame": 642,
+      "duration": 0.7,
+      "rms": 0.228,
+      "peakDb": -1.28,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 8,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 63,
+      "word": "helpline",
+      "start": 21.4,
+      "end": 21.8,
+      "startFrame": 642,
+      "endFrame": 654,
+      "duration": 0.4,
+      "rms": 0.1972,
+      "peakDb": -1.33,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 64,
+      "word": "par",
+      "start": 21.8,
+      "end": 22,
+      "startFrame": 654,
+      "endFrame": 660,
+      "duration": 0.2,
+      "rms": 0.177,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 65,
+      "word": "turant",
+      "start": 22,
+      "end": 22.3,
+      "startFrame": 660,
+      "endFrame": 669,
+      "duration": 0.3,
+      "rms": 0.2325,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 66,
+      "word": "call",
+      "start": 22.3,
+      "end": 22.4,
+      "startFrame": 669,
+      "endFrame": 672,
+      "duration": 0.1,
+      "rms": 0.2342,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 67,
+      "word": "karo.",
+      "start": 22.4,
+      "end": 22.8,
+      "startFrame": 672,
+      "endFrame": 684,
+      "duration": 0.4,
+      "rms": 0.1525,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 8,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 68,
+      "word": "Aur",
+      "start": 22.9,
+      "end": 23.1,
+      "startFrame": 687,
+      "endFrame": 693,
+      "duration": 0.2,
+      "rms": 0.1509,
+      "peakDb": -1.3,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 9,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 69,
+      "word": "zindagi",
+      "start": 23.1,
+      "end": 23.5,
+      "startFrame": 693,
+      "endFrame": 705,
+      "duration": 0.4,
+      "rms": 0.2496,
+      "peakDb": -1.36,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 70,
+      "word": "mein",
+      "start": 23.5,
+      "end": 23.6,
+      "startFrame": 705,
+      "endFrame": 708,
+      "duration": 0.1,
+      "rms": 0.2177,
+      "peakDb": -1.31,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 71,
+      "word": "ek",
+      "start": 23.6,
+      "end": 23.8,
+      "startFrame": 708,
+      "endFrame": 714,
+      "duration": 0.2,
+      "rms": 0.2186,
+      "peakDb": -1.29,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 72,
+      "word": "baar.",
+      "start": 23.8,
+      "end": 24.1,
+      "startFrame": 714,
+      "endFrame": 723,
+      "duration": 0.3,
+      "rms": 0.1121,
+      "peakDb": -1.39,
+      "pauseBefore": 0,
+      "pauseAfter": 0.4,
+      "sentenceId": 9,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 73,
+      "word": "Doosra,",
+      "start": 24.5,
+      "end": 25.1,
+      "startFrame": 735,
+      "endFrame": 753,
+      "duration": 0.6,
+      "rms": 0.193,
+      "peakDb": -1.26,
+      "pauseBefore": 0.4,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 74,
+      "word": "bank",
+      "start": 25.1,
+      "end": 25.5,
+      "startFrame": 753,
+      "endFrame": 765,
+      "duration": 0.4,
+      "rms": 0.163,
+      "peakDb": -1.18,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 75,
+      "word": "galti",
+      "start": 25.5,
+      "end": 25.8,
+      "startFrame": 765,
+      "endFrame": 774,
+      "duration": 0.3,
+      "rms": 0.1976,
+      "peakDb": -1.26,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 76,
+      "word": "par",
+      "start": 25.8,
+      "end": 26,
+      "startFrame": 774,
+      "endFrame": 780,
+      "duration": 0.2,
+      "rms": 0.225,
+      "peakDb": -1.29,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 77,
+      "word": "der",
+      "start": 26,
+      "end": 26.3,
+      "startFrame": 780,
+      "endFrame": 789,
+      "duration": 0.3,
+      "rms": 0.2471,
+      "peakDb": -1.33,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 78,
+      "word": "se",
+      "start": 26.3,
+      "end": 26.4,
+      "startFrame": 789,
+      "endFrame": 792,
+      "duration": 0.1,
+      "rms": 0.2461,
+      "peakDb": -2.9,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 79,
+      "word": "bhi",
+      "start": 26.4,
+      "end": 26.5,
+      "startFrame": 792,
+      "endFrame": 795,
+      "duration": 0.1,
+      "rms": 0.2493,
+      "peakDb": -3.41,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 80,
+      "word": "poora",
+      "start": 26.5,
+      "end": 26.8,
+      "startFrame": 795,
+      "endFrame": 804,
+      "duration": 0.3,
+      "rms": 0.2335,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 81,
+      "word": "refund.",
+      "start": 26.8,
+      "end": 27.1,
+      "startFrame": 804,
+      "endFrame": 813,
+      "duration": 0.3,
+      "rms": 0.121,
+      "peakDb": -1.3,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 10,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 82,
+      "word": "Teesra,",
+      "start": 27.2,
+      "end": 27.7,
+      "startFrame": 816,
+      "endFrame": 831,
+      "duration": 0.5,
+      "rms": 0.1476,
+      "peakDb": -1.17,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.1,
+      "sentenceId": 11,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 83,
+      "word": "payment",
+      "start": 27.8,
+      "end": 28.2,
+      "startFrame": 834,
+      "endFrame": 846,
+      "duration": 0.4,
+      "rms": 0.2137,
+      "peakDb": -1.28,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 84,
+      "word": "app",
+      "start": 28.2,
+      "end": 28.4,
+      "startFrame": 846,
+      "endFrame": 852,
+      "duration": 0.2,
+      "rms": 0.1847,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 85,
+      "word": "ya",
+      "start": 28.4,
+      "end": 28.5,
+      "startFrame": 852,
+      "endFrame": 855,
+      "duration": 0.1,
+      "rms": 0.2647,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 86,
+      "word": "network",
+      "start": 28.5,
+      "end": 28.9,
+      "startFrame": 855,
+      "endFrame": 867,
+      "duration": 0.4,
+      "rms": 0.2063,
+      "peakDb": -1.23,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 87,
+      "word": "ki",
+      "start": 28.9,
+      "end": 29,
+      "startFrame": 867,
+      "endFrame": 870,
+      "duration": 0.1,
+      "rms": 0.1948,
+      "peakDb": -1.97,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 88,
+      "word": "galti.",
+      "start": 29,
+      "end": 29.4,
+      "startFrame": 870,
+      "endFrame": 882,
+      "duration": 0.4,
+      "rms": 0.1323,
+      "peakDb": -1.31,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 11,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 89,
+      "word": "5",
+      "start": 29.4,
+      "end": 29.7,
+      "startFrame": 882,
+      "endFrame": 891,
+      "duration": 0.3,
+      "rms": 0.2072,
+      "peakDb": -1.23,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 12,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 90,
+      "word": "din",
+      "start": 29.7,
+      "end": 29.8,
+      "startFrame": 891,
+      "endFrame": 894,
+      "duration": 0.1,
+      "rms": 0.2225,
+      "peakDb": -1.33,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 91,
+      "word": "mein",
+      "start": 29.8,
+      "end": 29.9,
+      "startFrame": 894,
+      "endFrame": 897,
+      "duration": 0.1,
+      "rms": 0.2292,
+      "peakDb": -2.82,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 92,
+      "word": "batane",
+      "start": 29.9,
+      "end": 30.3,
+      "startFrame": 897,
+      "endFrame": 909,
+      "duration": 0.4,
+      "rms": 0.1905,
+      "peakDb": -1.18,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 93,
+      "word": "par",
+      "start": 30.3,
+      "end": 30.4,
+      "startFrame": 909,
+      "endFrame": 912,
+      "duration": 0.1,
+      "rms": 0.2651,
+      "peakDb": -2.24,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 94,
+      "word": "poora",
+      "start": 30.4,
+      "end": 30.8,
+      "startFrame": 912,
+      "endFrame": 924,
+      "duration": 0.4,
+      "rms": 0.2451,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 95,
+      "word": "wapas.",
+      "start": 30.8,
+      "end": 31.2,
+      "startFrame": 924,
+      "endFrame": 936,
+      "duration": 0.4,
+      "rms": 0.1243,
+      "peakDb": -2.71,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 12,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 96,
+      "word": "Matlab",
+      "start": 31.3,
+      "end": 31.7,
+      "startFrame": 939,
+      "endFrame": 951,
+      "duration": 0.4,
+      "rms": 0.2149,
+      "peakDb": -1.25,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 97,
+      "word": "chhote",
+      "start": 31.7,
+      "end": 32.2,
+      "startFrame": 951,
+      "endFrame": 966,
+      "duration": 0.5,
+      "rms": 0.248,
+      "peakDb": -1.26,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 98,
+      "word": "scam",
+      "start": 32.2,
+      "end": 32.6,
+      "startFrame": 966,
+      "endFrame": 978,
+      "duration": 0.4,
+      "rms": 0.1508,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 99,
+      "word": "mein",
+      "start": 32.6,
+      "end": 32.8,
+      "startFrame": 978,
+      "endFrame": 984,
+      "duration": 0.2,
+      "rms": 0.2594,
+      "peakDb": -1.22,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 100,
+      "word": "galti",
+      "start": 32.8,
+      "end": 33.3,
+      "startFrame": 984,
+      "endFrame": 999,
+      "duration": 0.5,
+      "rms": 0.2172,
+      "peakDb": -1.26,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 101,
+      "word": "par",
+      "start": 33.3,
+      "end": 33.5,
+      "startFrame": 999,
+      "endFrame": 1005,
+      "duration": 0.2,
+      "rms": 0.2406,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 102,
+      "word": "bhi",
+      "start": 33.5,
+      "end": 33.7,
+      "startFrame": 1005,
+      "endFrame": 1011,
+      "duration": 0.2,
+      "rms": 0.2084,
+      "peakDb": -1.3,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 103,
+      "word": "bachat.",
+      "start": 33.7,
+      "end": 34,
+      "startFrame": 1011,
+      "endFrame": 1020,
+      "duration": 0.3,
+      "rms": 0.1755,
+      "peakDb": -1.22,
+      "pauseBefore": 0,
+      "pauseAfter": 0.5,
+      "sentenceId": 13,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 104,
+      "word": "Ye",
+      "start": 34.5,
+      "end": 34.7,
+      "startFrame": 1035,
+      "endFrame": 1041,
+      "duration": 0.2,
+      "rms": 0.2609,
+      "peakDb": -2.25,
+      "pauseBefore": 0.5,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 105,
+      "word": "us",
+      "start": 34.7,
+      "end": 34.9,
+      "startFrame": 1041,
+      "endFrame": 1047,
+      "duration": 0.2,
+      "rms": 0.2306,
+      "peakDb": -1.8,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 106,
+      "word": "dost",
+      "start": 34.9,
+      "end": 35.2,
+      "startFrame": 1047,
+      "endFrame": 1056,
+      "duration": 0.3,
+      "rms": 0.2539,
+      "peakDb": -1.31,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 107,
+      "word": "ko",
+      "start": 35.2,
+      "end": 35.3,
+      "startFrame": 1056,
+      "endFrame": 1059,
+      "duration": 0.1,
+      "rms": 0.2771,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 108,
+      "word": "bhejo",
+      "start": 35.3,
+      "end": 35.8,
+      "startFrame": 1059,
+      "endFrame": 1074,
+      "duration": 0.5,
+      "rms": 0.2013,
+      "peakDb": -1.28,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 109,
+      "word": "jo",
+      "start": 35.9,
+      "end": 36.1,
+      "startFrame": 1077,
+      "endFrame": 1083,
+      "duration": 0.2,
+      "rms": 0.2515,
+      "peakDb": -1.27,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 110,
+      "word": "har",
+      "start": 36.1,
+      "end": 36.3,
+      "startFrame": 1083,
+      "endFrame": 1089,
+      "duration": 0.2,
+      "rms": 0.2041,
+      "peakDb": -1.41,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 111,
+      "word": "link",
+      "start": 36.3,
+      "end": 36.6,
+      "startFrame": 1089,
+      "endFrame": 1098,
+      "duration": 0.3,
+      "rms": 0.1611,
+      "peakDb": -3.31,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 112,
+      "word": "kholta",
+      "start": 36.6,
+      "end": 36.9,
+      "startFrame": 1098,
+      "endFrame": 1107,
+      "duration": 0.3,
+      "rms": 0.2072,
+      "peakDb": -1.35,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 113,
+      "word": "hai.",
+      "start": 36.9,
+      "end": 37.1,
+      "startFrame": 1107,
+      "endFrame": 1113,
+      "duration": 0.2,
+      "rms": 0.0235,
+      "peakDb": -12.11,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 14,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 114,
+      "word": "Ye",
+      "start": 37.1,
+      "end": 37.4,
+      "startFrame": 1113,
+      "endFrame": 1122,
+      "duration": 0.3,
+      "rms": 0.2479,
+      "peakDb": -1.2,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 15,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 115,
+      "word": "sirf",
+      "start": 37.4,
+      "end": 37.5,
+      "startFrame": 1122,
+      "endFrame": 1125,
+      "duration": 0.1,
+      "rms": 0.2799,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 116,
+      "word": "jankari",
+      "start": 37.5,
+      "end": 38,
+      "startFrame": 1125,
+      "endFrame": 1140,
+      "duration": 0.5,
+      "rms": 0.2111,
+      "peakDb": -1.12,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 117,
+      "word": "hai,",
+      "start": 38,
+      "end": 38.2,
+      "startFrame": 1140,
+      "endFrame": 1146,
+      "duration": 0.2,
+      "rms": 0.1336,
+      "peakDb": -2.73,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 118,
+      "word": "koi",
+      "start": 38.2,
+      "end": 38.4,
+      "startFrame": 1146,
+      "endFrame": 1152,
+      "duration": 0.2,
+      "rms": 0.2072,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 119,
+      "word": "salah",
+      "start": 38.4,
+      "end": 38.6,
+      "startFrame": 1152,
+      "endFrame": 1158,
+      "duration": 0.2,
+      "rms": 0.2219,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 120,
+      "word": "nahi.",
+      "start": 38.6,
+      "end": 38.8,
+      "startFrame": 1158,
+      "endFrame": 1164,
+      "duration": 0.2,
+      "rms": 0.1723,
+      "peakDb": -3.77,
+      "pauseBefore": 0,
+      "pauseAfter": 0.5,
+      "sentenceId": 15,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 121,
+      "word": "Aapko",
+      "start": 39.3,
+      "end": 39.6,
+      "startFrame": 1179,
+      "endFrame": 1188,
+      "duration": 0.3,
+      "rms": 0.1787,
+      "peakDb": -1.28,
+      "pauseBefore": 0.5,
+      "pauseAfter": 0,
+      "sentenceId": 16,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 122,
+      "word": "ye",
+      "start": 39.6,
+      "end": 39.8,
+      "startFrame": 1188,
+      "endFrame": 1194,
+      "duration": 0.2,
+      "rms": 0.3103,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 123,
+      "word": "rule",
+      "start": 39.8,
+      "end": 40.1,
+      "startFrame": 1194,
+      "endFrame": 1203,
+      "duration": 0.3,
+      "rms": 0.211,
+      "peakDb": -4.55,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 124,
+      "word": "sahi",
+      "start": 40.1,
+      "end": 40.3,
+      "startFrame": 1203,
+      "endFrame": 1209,
+      "duration": 0.2,
+      "rms": 0.2219,
+      "peakDb": -1.25,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 125,
+      "word": "laga?",
+      "start": 40.3,
+      "end": 40.6,
+      "startFrame": 1209,
+      "endFrame": 1218,
+      "duration": 0.3,
+      "rms": 0.1437,
+      "peakDb": -3.52,
+      "pauseBefore": 0,
+      "pauseAfter": 0.1,
+      "sentenceId": 16,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    },
+    {
+      "idx": 126,
+      "word": "Follow",
+      "start": 40.7,
+      "end": 41,
+      "startFrame": 1221,
+      "endFrame": 1230,
+      "duration": 0.3,
+      "rms": 0.218,
+      "peakDb": -1.24,
+      "pauseBefore": 0.1,
+      "pauseAfter": 0,
+      "sentenceId": 17,
+      "isSentenceStart": true,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 127,
+      "word": "karo",
+      "start": 41,
+      "end": 41.2,
+      "startFrame": 1230,
+      "endFrame": 1236,
+      "duration": 0.2,
+      "rms": 0.2712,
+      "peakDb": -1.35,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": true
+    },
+    {
+      "idx": 128,
+      "word": "techwith",
+      "start": 41.2,
+      "end": 41.6,
+      "startFrame": 1236,
+      "endFrame": 1248,
+      "duration": 0.4,
+      "rms": 0.1711,
+      "peakDb": -1.27,
+      "pauseBefore": 0,
+      "pauseAfter": 0,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": false,
+      "isEmphasis": false
+    },
+    {
+      "idx": 129,
+      "word": "genz!",
+      "start": 41.6,
+      "end": 42,
+      "startFrame": 1248,
+      "endFrame": 1260,
+      "duration": 0.4,
+      "rms": 0.1605,
+      "peakDb": -1.2,
+      "pauseBefore": 0,
+      "pauseAfter": 0.074,
+      "sentenceId": 17,
+      "isSentenceStart": false,
+      "isSentenceEnd": true,
+      "isEmphasis": false
+    }
+  ]
+}

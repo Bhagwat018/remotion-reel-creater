@@ -41,9 +41,11 @@ import { CookingOilBrandsCard } from "./CookingOilBrandsCard";
 import { RevenueVsProfitTrapCard } from "./RevenueVsProfitTrapCard";
 import { CrudeGmpRiskCard } from "./CrudeGmpRiskCard";
 import { SceneImage } from "./SceneImage";
+import { SceneVideo } from "./SceneVideo";
 import { BigNumber } from "./BigNumber";
 import { OfsSplitCard } from "./OfsSplitCard";
 import { ChecklistCard } from "./ChecklistCard";
+import { StateOriginCard } from "./StateOriginCard";
 import { REF_SLOTS } from "./tokens";
 
 export interface RefElementData {
@@ -671,6 +673,25 @@ function renderRefElement(
       return (
         <ChecklistCard key={idx} rows={el.rows || []} x={el.x} y={el.y} startSec={s} endSec={e} />
       );
+    case "StateOriginCard":
+      return (
+        <StateOriginCard
+          key={idx}
+          stateName={el.stateName || ""}
+          originTag={el.originTag}
+          root1={el.root1 || ""}
+          sub1={el.sub1}
+          root2={el.root2 || ""}
+          sub2={el.sub2}
+          meaning={el.meaning || ""}
+          tone={el.tone}
+          iconKind={el.iconKind}
+          x={el.x}
+          y={el.y}
+          startSec={s}
+          endSec={e}
+        />
+      );
     case "SceneImage":
       return (
         <SceneImage
@@ -688,6 +709,26 @@ function renderRefElement(
           shadow={el.shadow}
           border={el.border}
           zIndex={el.zIndex}
+        />
+      );
+    case "SceneVideo":
+      return (
+        <SceneVideo
+          key={idx}
+          src={el.src || ""}
+          x={el.x ?? 0.5}
+          y={el.y ?? 0.5}
+          width={el.width ?? 360}
+          height={el.height ?? 560}
+          startSec={s}
+          endSec={e}
+          tilt={el.tilt ?? -1.5}
+          radius={el.radius ?? 24}
+          fit={el.fit ?? "cover"}
+          shadow={el.shadow}
+          border={el.border}
+          zIndex={el.zIndex}
+          badge={el.badge}
         />
       );
     default:

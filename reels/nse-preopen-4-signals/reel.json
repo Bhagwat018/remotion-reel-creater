@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "slug": "nse-preopen-4-signals",
+    "topic": "9:15 AM Market Open: 4 Pre-Market Signals (GIFT Nifty, VIX, Breadth)",
+    "title": "9:15 Se Pehle Ye 4 Pre-Market Signals Dekho!",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverHeroTitle": "9:15 SE\nPEHLE\n4 SIGNALS",
+    "coverBadge": "PRE-MARKET CHECK",
+    "coverAlert": "GIFT NIFTY • VIX • NSE",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 34.51,
+    "voiceFile": "reels/nse-preopen-4-signals/voice.mp3",
+    "wordsFile": "reels/nse-preopen-4-signals/words.json"
+  },
+  "voiceover": {
+    "text": "9:15 se pehle smart traders kya dekhte hain? NSE subah 9:00 se 9:15 pre-open chalata hai. Is 15 minute mein ye 4 signals dekhiye. Pehla, Nasdaq aur Dow Jones dekhiye. Ye raat bhar ka global mood batate hain. Doosra, SGX Nifty ab GIFT Nifty hai. 2023 se ye Gujarat se opening sanket deta hai. Teesra, India VIX bazaar ka darr naapta hai. 15 ke upar matlab badi halchal, disha nahi. Chautha, NSE par badhte girte shares giniye. Zyada shares badhein toh tezi asli hoti hai. Ye us dost ko bhejiye jo 9:15 dekhta hai. Ye sirf jankari hai, koi salah nahi. Aap pehle kya dekhte hain? Follow kijiye techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-915",
+      "type": "refstyle",
+      "startWord": { "word": "9:15", "nth": 1 },
+      "caption": {
+        "text": "9:15 Se Pehle Kya Dekhte Hain?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "9:15 AM MARKET OPEN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 44,
+          "tilt": -1.5,
+          "at": { "word": "9:15", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "9:15",
+          "color": "red",
+          "x": 540,
+          "y": 620,
+          "size": 300,
+          "at": { "word": "pehle", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SMART TRADERS CHECKLIST",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 895,
+          "size": 44,
+          "tilt": 1.4,
+          "at": { "word": "smart", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "4 SIGNALS",
+          "color": "navy",
+          "x": 540,
+          "y": 1110,
+          "tilt": -4,
+          "at": { "word": "dekhte", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "nse-preopen-window",
+      "type": "refstyle",
+      "startWord": { "word": "NSE", "nth": 1 },
+      "caption": {
+        "text": "9:00-9:15 Pre-Open: 4 Signals",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "NSE PRE-OPEN SESSION",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "NSE", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "BigNumber",
+          "value": 15,
+          "suffix": " MIN",
+          "label": "9:00 AM SE 9:15 AM TAK",
+          "color": "navy",
+          "size": 185,
+          "x": 540,
+          "y": 540,
+          "at": { "word": "9:00", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "4 MORNING SIGNALS",
+          "pods": [
+            { "value": "1", "label": "US CUES", "color": "navy", "fill": "pblue" },
+            { "value": "2", "label": "GIFT NIFTY", "color": "green", "fill": "pgreen" },
+            { "value": "3-4", "label": "VIX & NSE", "color": "red", "fill": "ppink" }
+          ],
+          "x": 540,
+          "y": 925,
+          "at": { "word": "15", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "ROZ SUBAH 15 MINUTE",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 1195,
+          "size": 38,
+          "tilt": 1,
+          "at": { "word": "signals", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "signal-1-us-cues",
+      "type": "refstyle",
+      "startWord": { "word": "Pehla,", "nth": 1 },
+      "caption": {
+        "text": "#1 Nasdaq & Dow: Global Mood",
+        "tone": "navy",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SIGNAL #1 • US CUES",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Pehla,", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChartCard",
+          "x": 540,
+          "y": 625,
+          "w": 880,
+          "h": 380,
+          "badge": "NASDAQ & DOW JONES",
+          "at": { "word": "Nasdaq", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "LineChart",
+          "x": 540,
+          "y": 625,
+          "w": 880,
+          "h": 380,
+          "color": "green",
+          "drawDur": 1.6,
+          "points": [
+            [0.06, 0.72],
+            [0.25, 0.64],
+            [0.46, 0.45],
+            [0.68, 0.50],
+            [0.92, 0.20]
+          ],
+          "dots": [2, 4],
+          "overlay": true,
+          "at": { "word": "Dow", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 1030,
+          "rows": [
+            { "icon": "check", "text": "GREEN = POSITIVE MOOD", "status": "UP" },
+            { "icon": "x", "text": "RED = CAUTIOUS MOOD", "status": "DOWN" }
+          ],
+          "at": { "word": "raat", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "signal-2-gift-nifty",
+      "type": "refstyle",
+      "startWord": { "word": "Doosra,", "nth": 1 },
+      "caption": {
+        "text": "#2 GIFT Nifty: Gujarat Se Sanket",
+        "tone": "green",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SIGNAL #2 • GIFT NIFTY",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Doosra,", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 625,
+          "rows": [
+            { "icon": "x", "text": "OLD: SGX (SINGAPORE)", "status": "OLD" },
+            { "icon": "check", "text": "GIFT NIFTY (GUJARAT)", "status": "2023+" }
+          ],
+          "at": { "word": "SGX", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "GUJARAT SE OPENING SANKET",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 945,
+          "size": 42,
+          "tilt": 1.2,
+          "at": { "word": "Gujarat", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "LIVE 2023+",
+          "color": "green",
+          "x": 540,
+          "y": 1135,
+          "tilt": -3,
+          "at": { "word": "sanket", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "signal-3-india-vix",
+      "type": "refstyle",
+      "startWord": { "word": "Teesra,", "nth": 1 },
+      "caption": {
+        "text": "#3 India VIX: Halchal, Disha Nahi",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SIGNAL #3 • INDIA VIX",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Teesra,", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "INDIA VIX BASELINE",
+          "value": 15,
+          "max": 30,
+          "prefix": "",
+          "suffix": "+",
+          "sublabel": "15+ = Badi Halchal",
+          "color": "orange",
+          "x": 540,
+          "y": 610,
+          "at": { "word": "India", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "WarningSign",
+          "text": "15+ VIX",
+          "size": 170,
+          "x": 540,
+          "y": 925,
+          "at": { "word": "15", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "SIRF HALCHAL, DISHA NAHI",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 1140,
+          "size": 42,
+          "tilt": 1.2,
+          "at": { "word": "halchal,", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "signal-4-nse-breadth",
+      "type": "refstyle",
+      "startWord": { "word": "Chautha,", "nth": 1 },
+      "caption": {
+        "text": "#4 Advances > Declines = Asli Tezi",
+        "tone": "green",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SIGNAL #4 • NSE BREADTH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 335,
+          "size": 42,
+          "tilt": -1.2,
+          "at": { "word": "Chautha,", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 635,
+          "rows": [
+            { "icon": "check", "text": "ADVANCES (BADHTE)", "status": "UP" },
+            { "icon": "x", "text": "DECLINES (GIRTE)", "status": "DOWN" }
+          ],
+          "at": { "word": "NSE", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "StickyTag",
+          "text": "ZYADA BADHEIN = ASLI TEZI",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 955,
+          "size": 42,
+          "tilt": 1.1,
+          "at": { "word": "Zyada", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "REAL BREADTH",
+          "color": "navy",
+          "x": 540,
+          "y": 1140,
+          "tilt": -3,
+          "at": { "word": "tezi", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "send-disclaimer",
+      "type": "refstyle",
+      "startWord": { "word": "Ye", "nth": 3 },
+      "caption": {
+        "text": "Share Karo • Sirf Jankari, Salah Nahi",
+        "tone": "ink",
+        "tilt": -1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "9:15 WALE DOST KO BHEJO",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 44,
+          "tilt": -1.4,
+          "at": { "word": "Ye", "nth": 3, "offset": -0.3 }
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "SEND",
+          "color": "navy",
+          "x": 540,
+          "y": 615,
+          "size": 210,
+          "at": { "word": "us", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 990,
+          "rows": [
+            { "icon": "check", "text": "SIRF JANKARI (EDUCATION)", "status": "OK" },
+            { "icon": "x", "text": "KOI BUY / SELL SALAH NAHI", "status": "NOTE" }
+          ],
+          "at": { "word": "jo", "nth": 1, "offset": 0 }
+        }
+      ]
+    },
+    {
+      "id": "cta-poll",
+      "type": "refstyle",
+      "startWord": { "word": "Aap", "nth": 1 },
+      "caption": {
+        "text": "Aap Pehle Kya Dekhte Hain? 👇",
+        "tone": "navy",
+        "tilt": 1.0,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "POLL: PEHLE KYA DEKHTE HO?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 44,
+          "tilt": -1.4,
+          "at": { "word": "Aap", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 635,
+          "rows": [
+            { "icon": "check", "text": "US CUES & GIFT NIFTY", "status": "1-2" },
+            { "icon": "check", "text": "INDIA VIX & NSE SHARES", "status": "3-4" }
+          ],
+          "at": { "word": "pehle", "nth": 2, "offset": 0 }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 970,
+          "switchAt": 33.65,
+          "at": { "word": "Follow", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            { "x": 0.80, "y": 0.62, "t": 0 },
+            { "x": 0.56, "y": 0.51, "t": 0.70 }
+          ],
+          "clickAt": 33.65,
+          "at": { "word": "Follow", "nth": 1, "offset": 0 }
+        },
+        {
+          "type": "Stamp",
+          "text": "9:15 LOOP",
+          "color": "green",
+          "x": 540,
+          "y": 1150,
+          "tilt": -3,
+          "at": { "word": "kijiye", "nth": 2, "offset": 0 }
+        }
+      ]
+    }
+  ]
+}

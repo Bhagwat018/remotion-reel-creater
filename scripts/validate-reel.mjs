@@ -45,6 +45,8 @@ function size(el) {
     case "ChecklistCard": return [940, 60 + (el.rows?.length ?? 2) * 150];
     case "FreshIssueSplitCard": return [920, 410];
     case "CompareRows": return [880, 130 * (el.rows?.length ?? 2)];
+    case "SceneVideo": return [el.width ?? 360, el.height ?? 560];
+    case "SceneImage": return [el.width ?? 400, el.height ?? 280];
     case "CoinFlow": case "Cursor": return null; // decorative, may overlap
     default: return [920, 440];
   }

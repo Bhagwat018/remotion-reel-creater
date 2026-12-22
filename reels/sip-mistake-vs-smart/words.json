@@ -1,0 +1,367 @@
+[
+  {
+    "word": "Har",
+    "startSec": 0.2,
+    "endSec": 0.4
+  },
+  {
+    "word": "mahine",
+    "startSec": 0.4,
+    "endSec": 0.8
+  },
+  {
+    "word": "5000",
+    "startSec": 0.8,
+    "endSec": 1.6
+  },
+  {
+    "word": "rupaye",
+    "startSec": 1.6,
+    "endSec": 1.86
+  },
+  {
+    "word": "bachakar",
+    "startSec": 1.86,
+    "endSec": 2.2
+  },
+  {
+    "word": "aap",
+    "startSec": 2.2,
+    "endSec": 2.5
+  },
+  {
+    "word": "13",
+    "startSec": 2.5,
+    "endSec": 3
+  },
+  {
+    "word": "lakh",
+    "startSec": 3,
+    "endSec": 3.4
+  },
+  {
+    "word": "rupaye",
+    "startSec": 3.4,
+    "endSec": 3.6
+  },
+  {
+    "word": "ka",
+    "startSec": 3.6,
+    "endSec": 3.7
+  },
+  {
+    "word": "nuksan",
+    "startSec": 3.7,
+    "endSec": 4
+  },
+  {
+    "word": "kar",
+    "startSec": 4,
+    "endSec": 4.1
+  },
+  {
+    "word": "rahe",
+    "startSec": 4.1,
+    "endSec": 4.3
+  },
+  {
+    "word": "ho!",
+    "startSec": 4.3,
+    "endSec": 4.5
+  },
+  {
+    "word": "Dekho",
+    "startSec": 4.5,
+    "endSec": 4.8
+  },
+  {
+    "word": "kaise:",
+    "startSec": 4.8,
+    "endSec": 5.1
+  },
+  {
+    "word": "agar",
+    "startSec": 5.4,
+    "endSec": 5.7
+  },
+  {
+    "word": "aap",
+    "startSec": 5.7,
+    "endSec": 5.8
+  },
+  {
+    "word": "15",
+    "startSec": 5.8,
+    "endSec": 6.2
+  },
+  {
+    "word": "saal",
+    "startSec": 6.2,
+    "endSec": 6.4
+  },
+  {
+    "word": "tak",
+    "startSec": 6.4,
+    "endSec": 6.7
+  },
+  {
+    "word": "5000",
+    "startSec": 6.7,
+    "endSec": 6.98
+  },
+  {
+    "word": "rupaye",
+    "startSec": 6.98,
+    "endSec": 7.4
+  },
+  {
+    "word": "Savings",
+    "startSec": 7.4,
+    "endSec": 7.8
+  },
+  {
+    "word": "Account",
+    "startSec": 7.8,
+    "endSec": 8.1
+  },
+  {
+    "word": "mein",
+    "startSec": 8.1,
+    "endSec": 8.2
+  },
+  {
+    "word": "rakhte",
+    "startSec": 8.2,
+    "endSec": 8.5
+  },
+  {
+    "word": "ho,",
+    "startSec": 8.5,
+    "endSec": 8.7
+  },
+  {
+    "word": "toh",
+    "startSec": 8.7,
+    "endSec": 8.8
+  },
+  {
+    "word": "9",
+    "startSec": 8.8,
+    "endSec": 9.6
+  },
+  {
+    "word": "lakh",
+    "startSec": 9.6,
+    "endSec": 9.7
+  },
+  {
+    "word": "invest",
+    "startSec": 9.7,
+    "endSec": 10
+  },
+  {
+    "word": "hokar",
+    "startSec": 10,
+    "endSec": 10.4
+  },
+  {
+    "word": "sirf",
+    "startSec": 10.4,
+    "endSec": 10.8
+  },
+  {
+    "word": "11.8",
+    "startSec": 10.8,
+    "endSec": 11.9
+  },
+  {
+    "word": "lakh",
+    "startSec": 11.9,
+    "endSec": 12.1
+  },
+  {
+    "word": "banenge.",
+    "startSec": 12.1,
+    "endSec": 12.6
+  },
+  {
+    "word": "Wahi",
+    "startSec": 12.7,
+    "endSec": 13
+  },
+  {
+    "word": "5000",
+    "startSec": 13,
+    "endSec": 13.32
+  },
+  {
+    "word": "rupaye",
+    "startSec": 13.32,
+    "endSec": 13.8
+  },
+  {
+    "word": "agar",
+    "startSec": 13.8,
+    "endSec": 14.1
+  },
+  {
+    "word": "Index",
+    "startSec": 14.1,
+    "endSec": 14.5
+  },
+  {
+    "word": "Fund",
+    "startSec": 14.5,
+    "endSec": 14.7
+  },
+  {
+    "word": "SIP",
+    "startSec": 14.7,
+    "endSec": 15.1
+  },
+  {
+    "word": "mein",
+    "startSec": 15.1,
+    "endSec": 15.2
+  },
+  {
+    "word": "lagao,",
+    "startSec": 15.2,
+    "endSec": 15.6
+  },
+  {
+    "word": "toh",
+    "startSec": 15.6,
+    "endSec": 15.9
+  },
+  {
+    "word": "12",
+    "startSec": 15.9,
+    "endSec": 16.06
+  },
+  {
+    "word": "percent",
+    "startSec": 16.06,
+    "endSec": 16.6
+  },
+  {
+    "word": "average",
+    "startSec": 16.6,
+    "endSec": 17
+  },
+  {
+    "word": "return",
+    "startSec": 17,
+    "endSec": 17.3
+  },
+  {
+    "word": "par",
+    "startSec": 17.3,
+    "endSec": 17.5
+  },
+  {
+    "word": "25.2",
+    "startSec": 17.5,
+    "endSec": 18.8
+  },
+  {
+    "word": "lakh",
+    "startSec": 18.8,
+    "endSec": 19
+  },
+  {
+    "word": "ban",
+    "startSec": 19,
+    "endSec": 19.2
+  },
+  {
+    "word": "sakte",
+    "startSec": 19.2,
+    "endSec": 19.5
+  },
+  {
+    "word": "hain.",
+    "startSec": 19.5,
+    "endSec": 19.7
+  },
+  {
+    "word": "Matlab",
+    "startSec": 19.8,
+    "endSec": 20.3
+  },
+  {
+    "word": "same",
+    "startSec": 20.3,
+    "endSec": 20.9
+  },
+  {
+    "word": "paise",
+    "startSec": 20.9,
+    "endSec": 21.2
+  },
+  {
+    "word": "par",
+    "startSec": 21.2,
+    "endSec": 21.4
+  },
+  {
+    "word": "seedha",
+    "startSec": 21.4,
+    "endSec": 22.1
+  },
+  {
+    "word": "13.4",
+    "startSec": 22.1,
+    "endSec": 23.4
+  },
+  {
+    "word": "lakh",
+    "startSec": 23.4,
+    "endSec": 23.6
+  },
+  {
+    "word": "ka",
+    "startSec": 23.6,
+    "endSec": 23.7
+  },
+  {
+    "word": "farq!",
+    "startSec": 23.7,
+    "endSec": 24.1
+  },
+  {
+    "word": "Save",
+    "startSec": 24.1,
+    "endSec": 24.4
+  },
+  {
+    "word": "karo",
+    "startSec": 24.4,
+    "endSec": 24.7
+  },
+  {
+    "word": "aur",
+    "startSec": 24.7,
+    "endSec": 24.8
+  },
+  {
+    "word": "follow",
+    "startSec": 24.8,
+    "endSec": 25.1
+  },
+  {
+    "word": "karo",
+    "startSec": 25.1,
+    "endSec": 25.3
+  },
+  {
+    "word": "techwith",
+    "startSec": 25.3,
+    "endSec": 25.5
+  },
+  {
+    "word": "genz!",
+    "startSec": 25.5,
+    "endSec": 25.9
+  }
+]

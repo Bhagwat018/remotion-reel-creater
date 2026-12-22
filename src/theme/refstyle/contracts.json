@@ -422,8 +422,39 @@
       "y"
     ]
   },
+  "StateOriginCard": {
+    "props": [
+      "iconKind",
+      "meaning",
+      "originTag",
+      "root1",
+      "root2",
+      "stateName",
+      "sub1",
+      "sub2",
+      "tone",
+      "x",
+      "y"
+    ]
+  },
   "SceneImage": {
     "props": [
+      "border",
+      "fit",
+      "height",
+      "radius",
+      "shadow",
+      "src",
+      "tilt",
+      "width",
+      "x",
+      "y",
+      "zIndex"
+    ]
+  },
+  "SceneVideo": {
+    "props": [
+      "badge",
       "border",
       "fit",
       "height",

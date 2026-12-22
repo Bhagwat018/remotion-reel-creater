@@ -1,0 +1,962 @@
+[
+  {
+    "index": 0,
+    "word": "Aaj",
+    "start": 0,
+    "end": 0.4,
+    "startFrame": 0,
+    "endFrame": 12
+  },
+  {
+    "index": 1,
+    "word": "raat",
+    "start": 0.4,
+    "end": 0.7,
+    "startFrame": 12,
+    "endFrame": 21
+  },
+  {
+    "index": 2,
+    "word": "12:30",
+    "start": 0.7,
+    "end": 1.4,
+    "startFrame": 21,
+    "endFrame": 42
+  },
+  {
+    "index": 3,
+    "word": "baje",
+    "start": 1.4,
+    "end": 1.5,
+    "startFrame": 42,
+    "endFrame": 45
+  },
+  {
+    "index": 4,
+    "word": "gold",
+    "start": 1.5,
+    "end": 1.8,
+    "startFrame": 45,
+    "endFrame": 54
+  },
+  {
+    "index": 5,
+    "word": "kyun",
+    "start": 1.8,
+    "end": 2.1,
+    "startFrame": 54,
+    "endFrame": 63
+  },
+  {
+    "index": 6,
+    "word": "hil",
+    "start": 2.1,
+    "end": 2.3,
+    "startFrame": 63,
+    "endFrame": 69
+  },
+  {
+    "index": 7,
+    "word": "sakta",
+    "start": 2.3,
+    "end": 2.6,
+    "startFrame": 69,
+    "endFrame": 78
+  },
+  {
+    "index": 8,
+    "word": "hai?",
+    "start": 2.6,
+    "end": 2.8,
+    "startFrame": 78,
+    "endFrame": 84
+  },
+  {
+    "index": 9,
+    "word": "Aaj",
+    "start": 2.9,
+    "end": 3.2,
+    "startFrame": 87,
+    "endFrame": 96
+  },
+  {
+    "index": 10,
+    "word": "America",
+    "start": 3.2,
+    "end": 3.5,
+    "startFrame": 96,
+    "endFrame": 105
+  },
+  {
+    "index": 11,
+    "word": "ka",
+    "start": 3.5,
+    "end": 3.7,
+    "startFrame": 105,
+    "endFrame": 111
+  },
+  {
+    "index": 12,
+    "word": "Fed",
+    "start": 3.7,
+    "end": 4,
+    "startFrame": 111,
+    "endFrame": 120
+  },
+  {
+    "index": 13,
+    "word": "byaj",
+    "start": 4,
+    "end": 4.3,
+    "startFrame": 120,
+    "endFrame": 129
+  },
+  {
+    "index": 14,
+    "word": "dar",
+    "start": 4.3,
+    "end": 4.4,
+    "startFrame": 129,
+    "endFrame": 132
+  },
+  {
+    "index": 15,
+    "word": "batayega.",
+    "start": 4.4,
+    "end": 4.9,
+    "startFrame": 132,
+    "endFrame": 147
+  },
+  {
+    "index": 16,
+    "word": "Gold",
+    "start": 5.1,
+    "end": 5.4,
+    "startFrame": 153,
+    "endFrame": 162
+  },
+  {
+    "index": 17,
+    "word": "abhi",
+    "start": 5.4,
+    "end": 5.7,
+    "startFrame": 162,
+    "endFrame": 171
+  },
+  {
+    "index": 18,
+    "word": "3,800",
+    "start": 5.7,
+    "end": 6.22,
+    "startFrame": 171,
+    "endFrame": 187
+  },
+  {
+    "index": 19,
+    "word": "dollar",
+    "start": 6.22,
+    "end": 7,
+    "startFrame": 187,
+    "endFrame": 210
+  },
+  {
+    "index": 20,
+    "word": "ke",
+    "start": 7,
+    "end": 7.1,
+    "startFrame": 210,
+    "endFrame": 213
+  },
+  {
+    "index": 21,
+    "word": "neeche",
+    "start": 7.1,
+    "end": 7.5,
+    "startFrame": 213,
+    "endFrame": 225
+  },
+  {
+    "index": 22,
+    "word": "hai.",
+    "start": 7.5,
+    "end": 7.6,
+    "startFrame": 225,
+    "endFrame": 228
+  },
+  {
+    "index": 23,
+    "word": "Pehla,",
+    "start": 7.6,
+    "end": 7.9,
+    "startFrame": 228,
+    "endFrame": 237
+  },
+  {
+    "index": 24,
+    "word": "mehangai",
+    "start": 8.2,
+    "end": 8.7,
+    "startFrame": 246,
+    "endFrame": 261
+  },
+  {
+    "index": 25,
+    "word": "3.8",
+    "start": 8.7,
+    "end": 8.94,
+    "startFrame": 261,
+    "endFrame": 268
+  },
+  {
+    "index": 26,
+    "word": "percent",
+    "start": 8.94,
+    "end": 9.8,
+    "startFrame": 268,
+    "endFrame": 294
+  },
+  {
+    "index": 27,
+    "word": "par",
+    "start": 9.8,
+    "end": 9.9,
+    "startFrame": 294,
+    "endFrame": 297
+  },
+  {
+    "index": 28,
+    "word": "hai.",
+    "start": 9.9,
+    "end": 10.1,
+    "startFrame": 297,
+    "endFrame": 303
+  },
+  {
+    "index": 29,
+    "word": "Isliye",
+    "start": 10.4,
+    "end": 10.8,
+    "startFrame": 312,
+    "endFrame": 324
+  },
+  {
+    "index": 30,
+    "word": "0.25",
+    "start": 10.8,
+    "end": 11.13,
+    "startFrame": 324,
+    "endFrame": 334
+  },
+  {
+    "index": 31,
+    "word": "percent",
+    "start": 11.13,
+    "end": 11.9,
+    "startFrame": 334,
+    "endFrame": 357
+  },
+  {
+    "index": 32,
+    "word": "badhna",
+    "start": 11.9,
+    "end": 12.3,
+    "startFrame": 357,
+    "endFrame": 369
+  },
+  {
+    "index": 33,
+    "word": "lagbhag",
+    "start": 12.3,
+    "end": 12.8,
+    "startFrame": 369,
+    "endFrame": 384
+  },
+  {
+    "index": 34,
+    "word": "tay",
+    "start": 12.8,
+    "end": 13,
+    "startFrame": 384,
+    "endFrame": 390
+  },
+  {
+    "index": 35,
+    "word": "hai.",
+    "start": 13,
+    "end": 13.2,
+    "startFrame": 390,
+    "endFrame": 396
+  },
+  {
+    "index": 36,
+    "word": "Matlab",
+    "start": 13.3,
+    "end": 13.7,
+    "startFrame": 399,
+    "endFrame": 411
+  },
+  {
+    "index": 37,
+    "word": "95",
+    "start": 13.7,
+    "end": 13.94,
+    "startFrame": 411,
+    "endFrame": 418
+  },
+  {
+    "index": 38,
+    "word": "percent",
+    "start": 13.94,
+    "end": 14.8,
+    "startFrame": 418,
+    "endFrame": 444
+  },
+  {
+    "index": 39,
+    "word": "log",
+    "start": 14.8,
+    "end": 15,
+    "startFrame": 444,
+    "endFrame": 450
+  },
+  {
+    "index": 40,
+    "word": "tayar",
+    "start": 15,
+    "end": 15.4,
+    "startFrame": 450,
+    "endFrame": 462
+  },
+  {
+    "index": 41,
+    "word": "hain.",
+    "start": 15.4,
+    "end": 15.6,
+    "startFrame": 462,
+    "endFrame": 468
+  },
+  {
+    "index": 42,
+    "word": "Doosra,",
+    "start": 15.6,
+    "end": 16.2,
+    "startFrame": 468,
+    "endFrame": 486
+  },
+  {
+    "index": 43,
+    "word": "asli",
+    "start": 16.6,
+    "end": 17,
+    "startFrame": 498,
+    "endFrame": 510
+  },
+  {
+    "index": 44,
+    "word": "khel",
+    "start": 17,
+    "end": 17.2,
+    "startFrame": 510,
+    "endFrame": 516
+  },
+  {
+    "index": 45,
+    "word": "1",
+    "start": 17.2,
+    "end": 17.5,
+    "startFrame": 516,
+    "endFrame": 525
+  },
+  {
+    "index": 46,
+    "word": "baje",
+    "start": 17.5,
+    "end": 17.7,
+    "startFrame": 525,
+    "endFrame": 531
+  },
+  {
+    "index": 47,
+    "word": "Kevin",
+    "start": 17.7,
+    "end": 18,
+    "startFrame": 531,
+    "endFrame": 540
+  },
+  {
+    "index": 48,
+    "word": "Warsh",
+    "start": 18,
+    "end": 18.2,
+    "startFrame": 540,
+    "endFrame": 546
+  },
+  {
+    "index": 49,
+    "word": "ki",
+    "start": 18.2,
+    "end": 18.4,
+    "startFrame": 546,
+    "endFrame": 552
+  },
+  {
+    "index": 50,
+    "word": "baat",
+    "start": 18.4,
+    "end": 18.6,
+    "startFrame": 552,
+    "endFrame": 558
+  },
+  {
+    "index": 51,
+    "word": "hai.",
+    "start": 18.6,
+    "end": 18.8,
+    "startFrame": 558,
+    "endFrame": 564
+  },
+  {
+    "index": 52,
+    "word": "October",
+    "start": 18.9,
+    "end": 19.4,
+    "startFrame": 567,
+    "endFrame": 582
+  },
+  {
+    "index": 53,
+    "word": "mein",
+    "start": 19.4,
+    "end": 19.5,
+    "startFrame": 582,
+    "endFrame": 585
+  },
+  {
+    "index": 54,
+    "word": "rate",
+    "start": 19.5,
+    "end": 19.7,
+    "startFrame": 585,
+    "endFrame": 591
+  },
+  {
+    "index": 55,
+    "word": "rukne",
+    "start": 19.7,
+    "end": 20,
+    "startFrame": 591,
+    "endFrame": 600
+  },
+  {
+    "index": 56,
+    "word": "par",
+    "start": 20,
+    "end": 20.1,
+    "startFrame": 600,
+    "endFrame": 603
+  },
+  {
+    "index": 57,
+    "word": "bhi",
+    "start": 20.1,
+    "end": 20.3,
+    "startFrame": 603,
+    "endFrame": 609
+  },
+  {
+    "index": 58,
+    "word": "gold",
+    "start": 20.3,
+    "end": 20.6,
+    "startFrame": 609,
+    "endFrame": 618
+  },
+  {
+    "index": 59,
+    "word": "1",
+    "start": 20.6,
+    "end": 20.73,
+    "startFrame": 618,
+    "endFrame": 622
+  },
+  {
+    "index": 60,
+    "word": "percent",
+    "start": 20.73,
+    "end": 21.2,
+    "startFrame": 622,
+    "endFrame": 636
+  },
+  {
+    "index": 61,
+    "word": "gira.",
+    "start": 21.2,
+    "end": 21.5,
+    "startFrame": 636,
+    "endFrame": 645
+  },
+  {
+    "index": 62,
+    "word": "Teesra,",
+    "start": 21.7,
+    "end": 22.1,
+    "startFrame": 651,
+    "endFrame": 663
+  },
+  {
+    "index": 63,
+    "word": "byaj",
+    "start": 22.4,
+    "end": 22.7,
+    "startFrame": 672,
+    "endFrame": 681
+  },
+  {
+    "index": 64,
+    "word": "badhe",
+    "start": 22.7,
+    "end": 23,
+    "startFrame": 681,
+    "endFrame": 690
+  },
+  {
+    "index": 65,
+    "word": "to",
+    "start": 23,
+    "end": 23.1,
+    "startFrame": 690,
+    "endFrame": 693
+  },
+  {
+    "index": 66,
+    "word": "Dollar",
+    "start": 23.1,
+    "end": 23.4,
+    "startFrame": 693,
+    "endFrame": 702
+  },
+  {
+    "index": 67,
+    "word": "mazboot",
+    "start": 23.4,
+    "end": 23.8,
+    "startFrame": 702,
+    "endFrame": 714
+  },
+  {
+    "index": 68,
+    "word": "hota",
+    "start": 23.8,
+    "end": 24.1,
+    "startFrame": 714,
+    "endFrame": 723
+  },
+  {
+    "index": 69,
+    "word": "hai.",
+    "start": 24.1,
+    "end": 24.4,
+    "startFrame": 723,
+    "endFrame": 732
+  },
+  {
+    "index": 70,
+    "word": "Gold",
+    "start": 24.4,
+    "end": 24.7,
+    "startFrame": 732,
+    "endFrame": 741
+  },
+  {
+    "index": 71,
+    "word": "byaj",
+    "start": 24.7,
+    "end": 25,
+    "startFrame": 741,
+    "endFrame": 750
+  },
+  {
+    "index": 72,
+    "word": "nahi",
+    "start": 25,
+    "end": 25.2,
+    "startFrame": 750,
+    "endFrame": 756
+  },
+  {
+    "index": 73,
+    "word": "deta,",
+    "start": 25.2,
+    "end": 25.5,
+    "startFrame": 756,
+    "endFrame": 765
+  },
+  {
+    "index": 74,
+    "word": "isliye",
+    "start": 25.6,
+    "end": 26,
+    "startFrame": 768,
+    "endFrame": 780
+  },
+  {
+    "index": 75,
+    "word": "dabav",
+    "start": 26,
+    "end": 26.4,
+    "startFrame": 780,
+    "endFrame": 792
+  },
+  {
+    "index": 76,
+    "word": "padta",
+    "start": 26.4,
+    "end": 26.7,
+    "startFrame": 792,
+    "endFrame": 801
+  },
+  {
+    "index": 77,
+    "word": "hai.",
+    "start": 26.7,
+    "end": 26.8,
+    "startFrame": 801,
+    "endFrame": 804
+  },
+  {
+    "index": 78,
+    "word": "Toh",
+    "start": 26.8,
+    "end": 27.1,
+    "startFrame": 804,
+    "endFrame": 813
+  },
+  {
+    "index": 79,
+    "word": "jhatka",
+    "start": 27.3,
+    "end": 27.8,
+    "startFrame": 819,
+    "endFrame": 834
+  },
+  {
+    "index": 80,
+    "word": "2027",
+    "start": 27.8,
+    "end": 28.6,
+    "startFrame": 834,
+    "endFrame": 858
+  },
+  {
+    "index": 81,
+    "word": "ke",
+    "start": 28.6,
+    "end": 28.7,
+    "startFrame": 858,
+    "endFrame": 861
+  },
+  {
+    "index": 82,
+    "word": "plan",
+    "start": 28.7,
+    "end": 29,
+    "startFrame": 861,
+    "endFrame": 870
+  },
+  {
+    "index": 83,
+    "word": "se",
+    "start": 29,
+    "end": 29.1,
+    "startFrame": 870,
+    "endFrame": 873
+  },
+  {
+    "index": 84,
+    "word": "aayega.",
+    "start": 29.1,
+    "end": 29.5,
+    "startFrame": 873,
+    "endFrame": 885
+  },
+  {
+    "index": 85,
+    "word": "Sakht",
+    "start": 29.7,
+    "end": 30,
+    "startFrame": 891,
+    "endFrame": 900
+  },
+  {
+    "index": 86,
+    "word": "baat",
+    "start": 30,
+    "end": 30.3,
+    "startFrame": 900,
+    "endFrame": 909
+  },
+  {
+    "index": 87,
+    "word": "par",
+    "start": 30.3,
+    "end": 30.4,
+    "startFrame": 909,
+    "endFrame": 912
+  },
+  {
+    "index": 88,
+    "word": "dabav,",
+    "start": 30.4,
+    "end": 30.9,
+    "startFrame": 912,
+    "endFrame": 927
+  },
+  {
+    "index": 89,
+    "word": "naram",
+    "start": 31,
+    "end": 31.4,
+    "startFrame": 930,
+    "endFrame": 942
+  },
+  {
+    "index": 90,
+    "word": "par",
+    "start": 31.4,
+    "end": 31.6,
+    "startFrame": 942,
+    "endFrame": 948
+  },
+  {
+    "index": 91,
+    "word": "tezi",
+    "start": 31.6,
+    "end": 31.9,
+    "startFrame": 948,
+    "endFrame": 957
+  },
+  {
+    "index": 92,
+    "word": "aa",
+    "start": 31.9,
+    "end": 32,
+    "startFrame": 957,
+    "endFrame": 960
+  },
+  {
+    "index": 93,
+    "word": "sakti",
+    "start": 32,
+    "end": 32.3,
+    "startFrame": 960,
+    "endFrame": 969
+  },
+  {
+    "index": 94,
+    "word": "hai.",
+    "start": 32.3,
+    "end": 32.4,
+    "startFrame": 969,
+    "endFrame": 972
+  },
+  {
+    "index": 95,
+    "word": "Ye",
+    "start": 32.5,
+    "end": 32.8,
+    "startFrame": 975,
+    "endFrame": 984
+  },
+  {
+    "index": 96,
+    "word": "us",
+    "start": 32.8,
+    "end": 33,
+    "startFrame": 984,
+    "endFrame": 990
+  },
+  {
+    "index": 97,
+    "word": "dost",
+    "start": 33,
+    "end": 33.3,
+    "startFrame": 990,
+    "endFrame": 999
+  },
+  {
+    "index": 98,
+    "word": "ko",
+    "start": 33.3,
+    "end": 33.4,
+    "startFrame": 999,
+    "endFrame": 1002
+  },
+  {
+    "index": 99,
+    "word": "bhejo",
+    "start": 33.4,
+    "end": 33.7,
+    "startFrame": 1002,
+    "endFrame": 1011
+  },
+  {
+    "index": 100,
+    "word": "jo",
+    "start": 33.7,
+    "end": 33.9,
+    "startFrame": 1011,
+    "endFrame": 1017
+  },
+  {
+    "index": 101,
+    "word": "gold",
+    "start": 33.9,
+    "end": 34.3,
+    "startFrame": 1017,
+    "endFrame": 1029
+  },
+  {
+    "index": 102,
+    "word": "dekhta",
+    "start": 34.3,
+    "end": 34.6,
+    "startFrame": 1029,
+    "endFrame": 1038
+  },
+  {
+    "index": 103,
+    "word": "hai.",
+    "start": 34.6,
+    "end": 34.8,
+    "startFrame": 1038,
+    "endFrame": 1044
+  },
+  {
+    "index": 104,
+    "word": "Ye",
+    "start": 34.8,
+    "end": 35,
+    "startFrame": 1044,
+    "endFrame": 1050
+  },
+  {
+    "index": 105,
+    "word": "sirf",
+    "start": 35,
+    "end": 35.2,
+    "startFrame": 1050,
+    "endFrame": 1056
+  },
+  {
+    "index": 106,
+    "word": "jankari",
+    "start": 35.2,
+    "end": 35.7,
+    "startFrame": 1056,
+    "endFrame": 1071
+  },
+  {
+    "index": 107,
+    "word": "hai,",
+    "start": 35.7,
+    "end": 35.9,
+    "startFrame": 1071,
+    "endFrame": 1077
+  },
+  {
+    "index": 108,
+    "word": "koi",
+    "start": 36.1,
+    "end": 36.3,
+    "startFrame": 1083,
+    "endFrame": 1089
+  },
+  {
+    "index": 109,
+    "word": "salah",
+    "start": 36.3,
+    "end": 36.6,
+    "startFrame": 1089,
+    "endFrame": 1098
+  },
+  {
+    "index": 110,
+    "word": "nahi.",
+    "start": 36.6,
+    "end": 36.9,
+    "startFrame": 1098,
+    "endFrame": 1107
+  },
+  {
+    "index": 111,
+    "word": "Warsh",
+    "start": 36.9,
+    "end": 37.2,
+    "startFrame": 1107,
+    "endFrame": 1116
+  },
+  {
+    "index": 112,
+    "word": "sakht",
+    "start": 37.2,
+    "end": 37.4,
+    "startFrame": 1116,
+    "endFrame": 1122
+  },
+  {
+    "index": 113,
+    "word": "bolenge",
+    "start": 37.4,
+    "end": 38,
+    "startFrame": 1122,
+    "endFrame": 1140
+  },
+  {
+    "index": 114,
+    "word": "ya",
+    "start": 38,
+    "end": 38.1,
+    "startFrame": 1140,
+    "endFrame": 1143
+  },
+  {
+    "index": 115,
+    "word": "naram?",
+    "start": 38.1,
+    "end": 38.5,
+    "startFrame": 1143,
+    "endFrame": 1155
+  },
+  {
+    "index": 116,
+    "word": "Follow",
+    "start": 38.9,
+    "end": 39.2,
+    "startFrame": 1167,
+    "endFrame": 1176
+  },
+  {
+    "index": 117,
+    "word": "karo",
+    "start": 39.2,
+    "end": 39.5,
+    "startFrame": 1176,
+    "endFrame": 1185
+  },
+  {
+    "index": 118,
+    "word": "techwith",
+    "start": 39.5,
+    "end": 40,
+    "startFrame": 1185,
+    "endFrame": 1200
+  },
+  {
+    "index": 119,
+    "word": "genz!",
+    "start": 40,
+    "end": 40.4,
+    "startFrame": 1200,
+    "endFrame": 1212
+  }
+]

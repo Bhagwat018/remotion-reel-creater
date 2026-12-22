@@ -1,0 +1,769 @@
+{
+  "meta": {
+    "slug": "anjali-vs-carlsberg-ipo-truth",
+    "topic": "Anjali Labtech vs Carlsberg India IPO Reality Check",
+    "title": "₹15,000 Mein 2 IPO: ₹8,000 Profit Ka Asli Sach!",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": true,
+    "coverHeroTitle": "₹15,000 MEIN\n2 BADE IPO!",
+    "coverBadge": "₹8,000 PROFIT SACH?",
+    "coverAlert": "925 CR FRESH vs 100% OFS",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": true,
+      "overlayOpacity": 0.44
+    },
+    "durationSec": 42,
+    "voiceFile": "reels/anjali-vs-carlsberg-ipo-truth/voice.mp3",
+    "wordsFile": "reels/anjali-vs-carlsberg-ipo-truth/words.json"
+  },
+  "voiceover": {
+    "text": "15 hazaar ke do IPO, 8 hazaar profit sach? Viral reel mein Carlsberg aur Anjali Labtech compare ho rahe. Is video ka asli sach aapko hairaan kar dega! Anjali Labtech ka total issue 1,100 crore rupaye hai. Ismein 925 crore fresh issue seedha business mein jayega. Do saal mein company ka profit 201 crore pahuncha. Carlsberg India ka poora 3,673 crore issue sirf OFS hai. Matlab promoter shares bech rahe, company ko zero rupaye! Halaanki iska saal ka profit 535 crore rupaye raha. GMP sirf andaaza hai, listing profit guaranteed nahi hota. Ye sirf educational hai, koi investment advice nahi. Ye us dost ko bhejo jo IPO dekh raha hai! Har IPO ke sach ke liye follow karo techwith genz!"
+  },
+  "scenes": [
+    {
+      "id": "hook-viral-clip",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "15",
+        "nth": 1
+      },
+      "caption": {
+        "text": "15,000 mein 2 IPO — 8,000 profit?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "IS VIDEO KA ASLI SACH KYA HAI?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1.1,
+          "at": {
+            "word": "15",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "SceneVideo",
+          "src": "reels/anjali-vs-carlsberg-ipo-truth/hook.mp4",
+          "badge": "VIRAL CLIP",
+          "x": 310,
+          "y": 710,
+          "width": 330,
+          "height": 520,
+          "tilt": -1.5,
+          "at": {
+            "word": "15",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "2 IPOs: ~₹15,000",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 760,
+          "y": 545,
+          "size": 32,
+          "tilt": 1.2,
+          "at": {
+            "word": "15",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "₹8,000+ CLAIM?",
+          "fill": "ppink",
+          "color": "red",
+          "x": 760,
+          "y": 730,
+          "size": 32,
+          "tilt": -1,
+          "at": {
+            "word": "do",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "FACT CHECK",
+          "color": "red",
+          "x": 760,
+          "y": 915,
+          "size": 50,
+          "tilt": -4,
+          "at": {
+            "word": "profit",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "RHP DATA SE CHECK KARTE HAIN",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 1115,
+          "size": 34,
+          "tilt": 0.9,
+          "at": {
+            "word": "sach?",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-ipos-overview",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Viral",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Viral claim chhodo, RHP sach dekho!",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CARLSBERG VS ANJALI LABTECH",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1,
+          "at": {
+            "word": "Viral",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Carlsberg: ₹404-₹425",
+              "status": "17-21 DEC"
+            },
+            {
+              "icon": "check",
+              "text": "Anjali: ₹512-₹539",
+              "status": "18-22 DEC"
+            }
+          ],
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "Viral",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "35 SHARES VS 27 SHARES LOT",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 920,
+          "size": 36,
+          "tilt": 1.1,
+          "at": {
+            "word": "compare",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "ASLI SACH!",
+          "color": "navy",
+          "x": 540,
+          "y": 1115,
+          "size": 62,
+          "tilt": -3,
+          "at": {
+            "word": "sach",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "anjali-fresh-issue",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Anjali",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Anjali: ₹925 Cr seedha business mein",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ANJALI LABTECH: ₹1,100 CR IPO",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1,
+          "at": {
+            "word": "Anjali",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Fresh Issue: ₹925 Cr",
+              "status": "84%"
+            },
+            {
+              "icon": "x",
+              "text": "OFS Share: ₹175 Cr",
+              "status": "16%"
+            }
+          ],
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "Anjali",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "84% PAISA BUSINESS EXPANSION MEIN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 890,
+          "size": 34,
+          "tilt": 0.9,
+          "at": {
+            "word": "fresh",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "LAB-GROWN DIAMONDS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 300,
+          "y": 1015,
+          "size": 30,
+          "tilt": -1.1,
+          "at": {
+            "word": "business",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "MPCVD MACHINES",
+          "fill": "cream",
+          "color": "ink",
+          "x": 780,
+          "y": 1015,
+          "size": 30,
+          "tilt": 1.1,
+          "at": {
+            "word": "business",
+            "nth": 1,
+            "offset": 0.2
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "GROWTH CAPITAL",
+          "color": "green",
+          "x": 540,
+          "y": 1150,
+          "size": 54,
+          "tilt": -2.5,
+          "at": {
+            "word": "jayega.",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "anjali-profit-jump",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Do",
+        "nth": 1
+      },
+      "caption": {
+        "text": "2 saal mein profit ₹201 Cr!",
+        "tone": "green",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ANJALI LABTECH: PROFIT JUMP",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1,
+          "at": {
+            "word": "Do",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ProfitMultiplierCard",
+          "title": "FY24 TO FY26 PAT JUMP",
+          "badge": "2.2X JUMP",
+          "startVal": 90,
+          "endVal": 201,
+          "multiplierText": "2.2x",
+          "x": 540,
+          "y": 655,
+          "at": {
+            "word": "Do",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "REVENUE: ₹223 CR SE ₹615.5 CR",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 975,
+          "size": 34,
+          "tilt": 1,
+          "at": {
+            "word": "201",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "HIGH GROWTH",
+          "color": "green",
+          "x": 540,
+          "y": 1140,
+          "size": 56,
+          "tilt": -3,
+          "at": {
+            "word": "pahuncha.",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ofs-alert",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Carlsberg",
+        "nth": 1
+      },
+      "caption": {
+        "text": "₹3,673 Cr 100% OFS — Company ko ₹0!",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CARLSBERG INDIA: ₹3,672.8 CR IPO",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1.1,
+          "at": {
+            "word": "Carlsberg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "OfsSplitCard",
+          "title": "100% OFFER FOR SALE",
+          "ofsPct": 100,
+          "freshPct": 0,
+          "ofsValue": "100%",
+          "freshValue": "0%",
+          "ofsLabel": "OFS: PROMOTER EXIT",
+          "freshLabel": "COMPANY KO: ₹0",
+          "stripText": "NAYA PAISA COMPANY MEIN NAHI JAYEGA",
+          "x": 540,
+          "y": 695,
+          "at": {
+            "word": "Carlsberg",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "PROMOTER STAKE BECH RAHE HAIN",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 420,
+          "y": 1085,
+          "size": 32,
+          "tilt": 1,
+          "at": {
+            "word": "promoter",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "WarningSign",
+          "text": "₹0 FRESH",
+          "size": 165,
+          "x": 860,
+          "y": 1085,
+          "at": {
+            "word": "zero",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-profit-scale",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Halaanki",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Carlsberg FY26 profit ₹535 Cr!",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CARLSBERG: BADA BRAND & SCALE",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1,
+          "at": {
+            "word": "Halaanki",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "FY26 Rev: ₹3,892 Cr",
+              "status": "SCALE"
+            },
+            {
+              "icon": "check",
+              "text": "FY26 PAT: ₹535 Cr",
+              "status": "PROFIT"
+            }
+          ],
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "Halaanki",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "FY26 REV: ₹3,892 CR",
+          "fill": "cream",
+          "color": "ink",
+          "x": 300,
+          "y": 935,
+          "size": 30,
+          "tilt": -1,
+          "at": {
+            "word": "profit",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "ANJALI PAT: ₹201 CR",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 780,
+          "y": 935,
+          "size": 30,
+          "tilt": 1,
+          "at": {
+            "word": "535",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Stamp",
+          "text": "PROFITABLE GIANT",
+          "color": "navy",
+          "x": 540,
+          "y": 1125,
+          "size": 52,
+          "tilt": -2.5,
+          "at": {
+            "word": "raha.",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "gmp-reality-disclaimer",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "GMP",
+        "nth": 1
+      },
+      "caption": {
+        "text": "GMP andaaza hai, profit guaranteed nahi!",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GMP AUR PROFIT KA ASLI SACH",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1,
+          "at": {
+            "word": "GMP",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "x",
+              "text": "GMP = Unofficial Andaaza",
+              "status": "NO GUARANTEE"
+            },
+            {
+              "icon": "check",
+              "text": "Sirf Educational Analysis",
+              "status": "NO ADVICE"
+            }
+          ],
+          "x": 540,
+          "y": 640,
+          "at": {
+            "word": "GMP",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "WarningSign",
+          "text": "NO ADVICE",
+          "size": 155,
+          "x": 870,
+          "y": 1125,
+          "at": {
+            "word": "guaranteed",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "RHP AUR FINANCIALS KHUD CHECK KARO",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 34,
+          "tilt": 1.1,
+          "at": {
+            "word": "educational",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta-poll-follow",
+      "type": "refstyle",
+      "brollVideo": "reels/anjali-vs-carlsberg-ipo-truth/bg.mp4",
+      "startWord": {
+        "word": "Ye",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Dost ko bhejo & follow @techwith.genz!",
+        "tone": "green",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "AAPKA FOCUS KIS IPO PAR HAI?",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 340,
+          "size": 38,
+          "tilt": -1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "ChecklistCard",
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Anjali: 84% Fresh",
+              "status": "₹1,100 CR"
+            },
+            {
+              "icon": "check",
+              "text": "Carlsberg: 100% OFS",
+              "status": "₹3,673 CR"
+            }
+          ],
+          "x": 540,
+          "y": 605,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "StickyTag",
+          "text": "DOST KO BHEJO & COMMENT KARO!",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 870,
+          "size": 34,
+          "tilt": 0.9,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "switchAt": 3.55,
+          "x": 540,
+          "y": 1065,
+          "at": {
+            "word": "IPO",
+            "nth": 1,
+            "offset": 0
+          }
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 820,
+              "y": 1190,
+              "t": 2.5
+            },
+            {
+              "x": 560,
+              "y": 1070,
+              "t": 3.45
+            }
+          ],
+          "clickAt": 3.55,
+          "at": {
+            "word": "IPO",
+            "nth": 1,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  ]
+}

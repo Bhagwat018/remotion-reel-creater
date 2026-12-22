@@ -1,0 +1,931 @@
+{
+  "meta": {
+    "slug": "indian-states-name-meaning",
+    "topic": "Meaning Behind Indian States Names",
+    "title": "Bharat Ke 8 Famous States Ke Naam Ka Asli Matlab!",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1.15,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": true,
+    "coverHeroTitle": "INDIAN\nSTATES\nNAMES",
+    "coverBadge": "HISTORY & GEOGRAPHY",
+    "coverAlert": "ASLI MATLAB JAANO",
+    "coverFooter": "@techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "voiceFile": "reels/indian-states-name-meaning/voice.mp3",
+    "wordsFile": "reels/indian-states-name-meaning/words.json",
+    "durationSec": 48.99,
+    "voiceover": {
+      "text": "Kya aapko apne state ke naam ka matlab pata? Har naam ke peeche ek dilchasp history chhupi hai. Rajasthan bana Raja aur Sthan se, yaani Kings ki dharti. Punjab mein Panj matlab paanch, aur Aab matlab paanch nadiyan. Himachal bana Him aur Achal se, matlab barf ke pahaad. Haryana bana Hari aur Ayana se, matlab Bhagwan ka ghar. Uttar Pradesh matlab Northern state, aur Madhya Pradesh Central state. Telangana aaya Trilinga Desham se, yaani teen Shivling ki bhoomi. Aur Maharashtra bana Maha aur Rashtra se, yaani Great Nation. Ye reel doosre state wale dost ko zaroor bhejiye. Ye sirf educational aur historical jaankari hai. Aapke state ka kya matlab hai? Comment kijiye. Aise smart facts ke liye follow kijiye techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-state-meaning",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kya",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Har State Ke Naam Ka Asli Matlab",
+        "tone": "navy",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "INDIAN STATES NAME SECRET",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 5.85
+        },
+        {
+          "type": "BigNumber",
+          "value": 8,
+          "suffix": " STATES",
+          "label": "NAAM KA ASLI MATLAB",
+          "color": "navy",
+          "size": 210,
+          "countDur": 1,
+          "x": 540,
+          "y": 620,
+          "at": {
+            "word": "state",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.81,
+          "endSec": 5.85
+        },
+        {
+          "type": "WarningSign",
+          "x": 540,
+          "y": 890,
+          "size": 170,
+          "text": "?",
+          "overlay": true,
+          "at": {
+            "word": "matlab",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.68,
+          "endSec": 5.85
+        },
+        {
+          "type": "StickyTag",
+          "text": "DILCHASP HISTORY CHHUPI HAI",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 1105,
+          "size": 42,
+          "tilt": 1.4,
+          "at": {
+            "word": "naam",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 2.8,
+          "endSec": 5.85
+        }
+      ],
+      "startSec": 0,
+      "endSec": 5.85
+    },
+    {
+      "id": "rajasthan-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Rajasthan",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Raja + Sthan = Kings Ki Dharti",
+        "tone": "orange",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATE #1 • NORTH WEST INDIA",
+          "fill": "ppink",
+          "color": "orange",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "Rajasthan",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 5.85,
+          "endSec": 9.55
+        },
+        {
+          "type": "StateOriginCard",
+          "stateName": "RAJASTHAN",
+          "originTag": "SANSKRIT",
+          "root1": "RAJA",
+          "sub1": "King",
+          "root2": "STHAN",
+          "sub2": "Land / Abode",
+          "meaning": "THE LAND OF KINGS",
+          "tone": "orange",
+          "iconKind": "crown",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Rajasthan",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 6.05,
+          "endSec": 9.55
+        },
+        {
+          "type": "StickyTag",
+          "text": "SOURCE: BRITANNICA",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 36,
+          "tilt": 1.1,
+          "at": {
+            "word": "Sthan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.45,
+          "endSec": 9.55
+        },
+        {
+          "type": "Stamp",
+          "text": "LAND OF KINGS",
+          "color": "orange",
+          "x": 540,
+          "y": 1135,
+          "tilt": -3.5,
+          "at": {
+            "word": "Kings",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 8.37,
+          "endSec": 9.55
+        }
+      ],
+      "startSec": 5.85,
+      "endSec": 9.55
+    },
+    {
+      "id": "punjab-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Punjab",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Panj + Aab = Paanch Nadiyon Ki Dharti",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATE #2 • PERSIAN ROOTS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.3,
+          "at": {
+            "word": "Punjab",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 9.55,
+          "endSec": 14.13
+        },
+        {
+          "type": "StateOriginCard",
+          "stateName": "PUNJAB",
+          "originTag": "PERSIAN",
+          "root1": "PANJ",
+          "sub1": "Five (5)",
+          "root2": "AAB",
+          "sub2": "Water / River",
+          "meaning": "LAND OF FIVE RIVERS",
+          "tone": "navy",
+          "iconKind": "rivers",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Punjab",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 9.75,
+          "endSec": 14.13
+        },
+        {
+          "type": "StickyTag",
+          "text": "BEAS • CHENAB • JHELUM • RAVI • SUTLEJ",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 34,
+          "tilt": 1,
+          "at": {
+            "word": "Aab",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.08,
+          "endSec": 14.13
+        },
+        {
+          "type": "Stamp",
+          "text": "5 RIVERS",
+          "color": "navy",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "nadiyan",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 13.36,
+          "endSec": 14.13
+        }
+      ],
+      "startSec": 9.55,
+      "endSec": 14.13
+    },
+    {
+      "id": "himachal-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Himachal",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Him + Achal = Barfeele Pahaad",
+        "tone": "navy",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATE #3 • HIMALAYAS",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "Himachal",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 14.13,
+          "endSec": 17.77
+        },
+        {
+          "type": "StateOriginCard",
+          "stateName": "HIMACHAL",
+          "originTag": "SANSKRIT",
+          "root1": "HIM",
+          "sub1": "Snow / Ice",
+          "root2": "ACHAL",
+          "sub2": "Mountain",
+          "meaning": "SNOWY MOUNTAINS",
+          "tone": "navy",
+          "iconKind": "mountain",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Himachal",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 14.33,
+          "endSec": 17.77
+        },
+        {
+          "type": "StickyTag",
+          "text": "WESTERN HIMALAYAN RANGE",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 36,
+          "tilt": 1.2,
+          "at": {
+            "word": "Achal",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.61,
+          "endSec": 17.77
+        },
+        {
+          "type": "Stamp",
+          "text": "SNOWY PEAKS",
+          "color": "navy",
+          "x": 540,
+          "y": 1135,
+          "tilt": -3.5,
+          "at": {
+            "word": "pahaad",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17.13,
+          "endSec": 17.77
+        }
+      ],
+      "startSec": 14.13,
+      "endSec": 17.77
+    },
+    {
+      "id": "haryana-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Haryana",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Hari + Ayana = Bhagwan Ka Ghar",
+        "tone": "green",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATE #4 • ANCIENT ROOTS",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.3,
+          "at": {
+            "word": "Haryana",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 17.77,
+          "endSec": 21.46
+        },
+        {
+          "type": "StateOriginCard",
+          "stateName": "HARYANA",
+          "originTag": "SANSKRIT",
+          "root1": "HARI",
+          "sub1": "God / Vishnu",
+          "root2": "AYANA",
+          "sub2": "Home / Abode",
+          "meaning": "THE ABODE OF GOD",
+          "tone": "green",
+          "iconKind": "temple",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Haryana",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 17.97,
+          "endSec": 21.46
+        },
+        {
+          "type": "StickyTag",
+          "text": "SOURCE: BRITANNICA",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 36,
+          "tilt": 1.1,
+          "at": {
+            "word": "Ayana",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 19.24,
+          "endSec": 21.46
+        },
+        {
+          "type": "Stamp",
+          "text": "ABODE OF GOD",
+          "color": "green",
+          "x": 540,
+          "y": 1135,
+          "tilt": -3.5,
+          "at": {
+            "word": "ghar",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.98,
+          "endSec": 21.46
+        }
+      ],
+      "startSec": 17.77,
+      "endSec": 21.46
+    },
+    {
+      "id": "up-mp-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Uttar",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Uttar = North Aur Madhya = Central",
+        "tone": "navy",
+        "tilt": 1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATES #5 & #6 • GEOGRAPHY",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.3,
+          "at": {
+            "word": "Uttar",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 21.46,
+          "endSec": 25.67
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "UTTAR PRADESH",
+              "status": "NORTH"
+            },
+            {
+              "icon": "check",
+              "text": "MADHYA PRADESH",
+              "status": "CENTRAL"
+            }
+          ],
+          "at": {
+            "word": "Pradesh",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 21.85,
+          "endSec": 25.67
+        },
+        {
+          "type": "StickyTag",
+          "text": "DIRECTION BASED NAMES (1950 & 1956)",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 955,
+          "size": 36,
+          "tilt": 1.2,
+          "at": {
+            "word": "Madhya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23.81,
+          "endSec": 25.67
+        },
+        {
+          "type": "Stamp",
+          "text": "NORTH & HEART",
+          "color": "navy",
+          "x": 540,
+          "y": 1135,
+          "tilt": -4,
+          "at": {
+            "word": "Central",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.69,
+          "endSec": 25.67
+        }
+      ],
+      "startSec": 21.46,
+      "endSec": 25.67
+    },
+    {
+      "id": "telangana-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Telangana",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Trilinga Desham = Teen Shivlingon Ki Bhoomi",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATE #7 • SOUTH INDIA",
+          "fill": "ppink",
+          "color": "red",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.2,
+          "at": {
+            "word": "Telangana",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 25.67,
+          "endSec": 30.4
+        },
+        {
+          "type": "StateOriginCard",
+          "stateName": "TELANGANA",
+          "originTag": "TRILINGA",
+          "root1": "TRI-LINGA",
+          "sub1": "Three Shivlings",
+          "root2": "DESHAM",
+          "sub2": "Country / Land",
+          "meaning": "LAND OF 3 SHIVLINGS",
+          "tone": "red",
+          "iconKind": "trident",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Telangana",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 25.87,
+          "endSec": 30.4
+        },
+        {
+          "type": "StickyTag",
+          "text": "KALESHWARAM • SRISAILAM • DRAKSHARAMAM",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 33,
+          "tilt": 1.1,
+          "at": {
+            "word": "teen",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.42,
+          "endSec": 30.4
+        },
+        {
+          "type": "Stamp",
+          "text": "3 SHIVLINGS",
+          "color": "red",
+          "x": 540,
+          "y": 1135,
+          "tilt": -3.5,
+          "at": {
+            "word": "bhoomi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.53,
+          "endSec": 30.4
+        }
+      ],
+      "startSec": 25.67,
+      "endSec": 30.4
+    },
+    {
+      "id": "maharashtra-origin",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Maharashtra",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Maha + Rashtra = Great Nation",
+        "tone": "green",
+        "tilt": 1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "STATE #8 • WESTERN DECCAN",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 340,
+          "size": 40,
+          "tilt": -1.3,
+          "at": {
+            "word": "Maharashtra",
+            "nth": 1,
+            "offset": -0.05
+          },
+          "startSec": 30.4,
+          "endSec": 34.31
+        },
+        {
+          "type": "StateOriginCard",
+          "stateName": "MAHARASHTRA",
+          "originTag": "SANSKRIT",
+          "root1": "MAHA",
+          "sub1": "Great",
+          "root2": "RASHTRA",
+          "sub2": "Nation",
+          "meaning": "THE GREAT NATION",
+          "tone": "green",
+          "iconKind": "fort",
+          "x": 540,
+          "y": 670,
+          "at": {
+            "word": "Maharashtra",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 30.6,
+          "endSec": 34.31
+        },
+        {
+          "type": "StickyTag",
+          "text": "STATEHOOD: 1 MAY 1960",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 985,
+          "size": 36,
+          "tilt": 1.2,
+          "at": {
+            "word": "Rashtra",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.18,
+          "endSec": 34.31
+        },
+        {
+          "type": "Stamp",
+          "text": "GREAT NATION",
+          "color": "green",
+          "x": 540,
+          "y": 1135,
+          "tilt": -3.5,
+          "at": {
+            "word": "Great",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.27,
+          "endSec": 34.31
+        }
+      ],
+      "startSec": 30.4,
+      "endSec": 34.31
+    },
+    {
+      "id": "send-share-disclaimer",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Doosre State Wale Dost Ko Bhejein",
+        "tone": "green",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SHARE WITH ANOTHER STATE FRIEND",
+          "fill": "pgreen",
+          "color": "green",
+          "x": 540,
+          "y": 345,
+          "size": 38,
+          "tilt": -1.2,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.36,
+          "endSec": 41.92
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "SEND",
+          "color": "green",
+          "x": 540,
+          "y": 605,
+          "size": 215,
+          "at": {
+            "word": "reel",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.55,
+          "endSec": 41.92
+        },
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL • HISTORICAL JAANKARI",
+          "fill": "cream",
+          "color": "ink",
+          "x": 540,
+          "y": 895,
+          "size": 38,
+          "tilt": 1.2,
+          "at": {
+            "word": "educational",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 38.91,
+          "endSec": 41.92
+        },
+        {
+          "type": "Stamp",
+          "text": "SHARE NOW",
+          "color": "green",
+          "x": 540,
+          "y": 1105,
+          "tilt": -4,
+          "at": {
+            "word": "bhejiye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 37.53,
+          "endSec": 41.92
+        }
+      ],
+      "startSec": 34.31,
+      "endSec": 41.92
+    },
+    {
+      "id": "cta-poll-follow",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aapke",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Apne State Ka Matlab Comment Karein!",
+        "tone": "navy",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "YOUR STATE MEANING POLL",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 540,
+          "y": 345,
+          "size": 40,
+          "tilt": -1.1,
+          "at": {
+            "word": "Aapke",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 41.97,
+          "endSec": 48.99
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 540,
+          "y": 605,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "State Ka Matlab?",
+              "status": "COMMENT"
+            },
+            {
+              "icon": "check",
+              "text": "Part 2 Chahiye Kya?",
+              "status": "YES / NO"
+            }
+          ],
+          "at": {
+            "word": "state",
+            "nth": 5,
+            "offset": 0.1
+          },
+          "startSec": 42.42,
+          "endSec": 48.99
+        },
+        {
+          "type": "StickyTag",
+          "text": "COMMENT YOUR STATE BELOW",
+          "fill": "pblue",
+          "color": "navy",
+          "x": 540,
+          "y": 900,
+          "size": 40,
+          "tilt": 1.3,
+          "at": {
+            "word": "Comment",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 43.88,
+          "endSec": 48.99
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 540,
+          "y": 1105,
+          "switchAt": 47.2,
+          "at": {
+            "word": "Aise",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 45.05,
+          "endSec": 48.99
+        },
+        {
+          "type": "Cursor",
+          "clickAt": 47.2,
+          "path": [
+            {
+              "x": 0.78,
+              "y": 0.65,
+              "t": 0
+            },
+            {
+              "x": 0.56,
+              "y": 0.58,
+              "t": 0.8
+            }
+          ],
+          "at": {
+            "word": "Aise",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 45.05,
+          "endSec": 48.99
+        }
+      ],
+      "startSec": 41.92,
+      "endSec": 48.99
+    }
+  ]
+}

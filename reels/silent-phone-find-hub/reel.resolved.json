@@ -1,0 +1,864 @@
+{
+  "meta": {
+    "slug": "silent-phone-find-hub",
+    "title": "Silent Phone Kaise Dhoondhein? (Google Find Hub)",
+    "topic": "Google Find Hub Play Sound (5-Min Full Volume Override on Silent Phone via android.com/find)",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverBadge": "SILENT PHONE TRICK",
+    "coverHeroTitle": "FIND HUB\nPLAY SOUND",
+    "coverAlert": "5 MIN FULL VOLUME",
+    "coverFooter": "Ring Silent Phone via android.com/find",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 37.68,
+    "voiceFile": "reels/silent-phone-find-hub/voice.mp3",
+    "wordsFile": "reels/silent-phone-find-hub/words.json",
+    "instagramCaption": "Silent phone ghar mein kho jaaye toh kaise bajayein? 📱🔊\n\nGoogle ne Find My Device ko ab Find Hub bana diya hai! Iska Play Sound feature aapke silent ya vibrate phone ko bhi 5 minute tak FULL VOLUME par ring karta hai.\n\nKaise use karein:\n• Doosre phone ya laptop par android.com/find kholein (ya Find Hub app)\n• Apne Google account se login karein\n• Apna phone chunein aur Play Sound dabayein\n\nZaroori shart: Phone ON aur internet (Wi-Fi/data) se connected hona chahiye, aur Settings mein Find Hub ON hona zaroori hai! (Educational tech tip only)\n\nYe reel us dost ko bhejein jiska phone hamesha sofa ya takiye mein kho jaata hai! 😄👇\nKya aapka Find Hub ON hai? Comment mein YES ya NO likhein!\nFollow @techwith.genz daily smart tech tricks ke liye! 🔔\n\n#findhub #findmydevice #androidtricks #silentphone #techtips #googleandroid #techwithgenz #viralreels #reelsindia #smartphonetips #techhacks #androidindia",
+    "hashtags": "#findhub #findmydevice #androidtricks #silentphone #techtips #googleandroid #techwithgenz #viralreels #reelsindia #smartphonetips",
+    "voiceover": {
+      "text": "Phone silent pe kho jaaye toh kya karein? Aksar sofa ya takiye mein phone chup jaata hai. Call karne par bhi koi awaz nahi aati. Google ne Find My Device ko Find Hub banaya hai. Iska Play Sound button silent mode tod deta hai. Dabate hi phone paanch minute full volume pe bajega. Doosre phone ya laptop par android dot com slash find kholein. Google account login karke turant Play Sound dabayein. Par iske liye phone ON aur internet hona zaroori hai. Aaj hi Settings mein Find Hub zaroor ON rakhein. Ye sirf tech jankari hai. Ye us dost ko bhejein jiska phone hamesha kho jaata hai. Kya aapka Find Hub ON hai? Aisi hi tech tricks ke liye follow karein techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-silent-phone",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Phone",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Phone Silent Pe Kho Jaaye Toh?",
+        "tone": "red",
+        "tilt": -1.2,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "SILENT PHONE TRICK • FIND HUB",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 42,
+          "tilt": -1.4,
+          "at": {
+            "word": "Phone",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.1,
+          "endSec": 2.25
+        },
+        {
+          "type": "BigNumber",
+          "value": 100,
+          "from": 0,
+          "prefix": "",
+          "suffix": "%",
+          "label": "FULL VOLUME ON SILENT",
+          "color": "red",
+          "size": 190,
+          "countDur": 0.75,
+          "x": 0.5,
+          "y": 585,
+          "at": {
+            "word": "silent",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.4,
+          "endSec": 2.25
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 655,
+          "size": 130,
+          "overlay": true,
+          "at": {
+            "word": "kho",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.8,
+          "endSec": 2.25
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 900,
+          "rowGap": 130,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Silent / Vibrate Mode",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": -0.8
+            },
+            {
+              "icon": "check",
+              "text": "Phir Bhi Loud Ring Hoga!",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": 0.7
+            }
+          ],
+          "at": {
+            "word": "jaaye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1,
+          "endSec": 2.25
+        },
+        {
+          "type": "Stamp",
+          "text": "MUST KNOW!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -3.5,
+          "size": 56,
+          "overlay": true,
+          "at": {
+            "word": "kya",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 1.4,
+          "endSec": 2.25
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.25
+    },
+    {
+      "id": "sofa-takiye-problem",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Aksar",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Call Karne Par Bhi Awaz Nahi",
+        "tone": "ink",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ROJANA WALI DIKKAT",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": 1,
+          "at": {
+            "word": "Aksar",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.3,
+          "endSec": 7.35
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "PHONE KAHAN CHUP JAATA HAI?",
+          "x": 0.5,
+          "y": 625,
+          "pods": [
+            {
+              "value": "SOFA",
+              "label": "Cushion",
+              "sub": "Hidden",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "TAKIYA",
+              "label": "Bed",
+              "sub": "Silent",
+              "color": "orange",
+              "fill": "pyellow"
+            },
+            {
+              "value": "0 dB",
+              "label": "Call",
+              "sub": "No Ring",
+              "color": "red",
+              "fill": "ppink"
+            }
+          ],
+          "at": {
+            "word": "sofa",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.6,
+          "endSec": 7.35
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 950,
+          "rowGap": 130,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Normal Call = Koi Awaz Nahi",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": -0.6
+            }
+          ],
+          "at": {
+            "word": "Call",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 4.9,
+          "endSec": 7.35
+        },
+        {
+          "type": "Stamp",
+          "text": "ZERO SOUND!",
+          "color": "red",
+          "x": 0.5,
+          "y": 1150,
+          "tilt": -3,
+          "size": 58,
+          "overlay": true,
+          "at": {
+            "word": "awaz",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5.9,
+          "endSec": 7.35
+        }
+      ],
+      "startSec": 2.25,
+      "endSec": 7.35
+    },
+    {
+      "id": "find-hub-rebrand",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Google",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Find Hub Ka Play Sound Feature",
+        "tone": "navy",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "GOOGLE OFFICIAL UPDATE",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": -1.2,
+          "at": {
+            "word": "Google",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.4,
+          "endSec": 13.25
+        },
+        {
+          "type": "OrderBookTower",
+          "leftLabel": "OLD NAME",
+          "leftValue": "FIND DEVICE",
+          "rightLabel": "NEW NAME",
+          "rightValue": "FIND HUB",
+          "multiplierLabel": "GOOGLE",
+          "leftColor": "navy",
+          "rightColor": "green",
+          "x": 0.5,
+          "y": 650,
+          "at": {
+            "word": "ne",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 7.7,
+          "endSec": 13.25
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 980,
+          "rowGap": 130,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Play Sound = Silent Override",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "Play",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 10.9,
+          "endSec": 13.25
+        },
+        {
+          "type": "Stamp",
+          "text": "SILENT BREAK!",
+          "color": "green",
+          "x": 0.5,
+          "y": 1165,
+          "tilt": 3,
+          "size": 58,
+          "overlay": true,
+          "at": {
+            "word": "tod",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.5,
+          "endSec": 13.25
+        }
+      ],
+      "startSec": 7.35,
+      "endSec": 13.25
+    },
+    {
+      "id": "five-min-full-volume",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Dabate",
+        "nth": 1
+      },
+      "caption": {
+        "text": "5 Minute Full Volume Pe Bajega",
+        "tone": "green",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "1-TAP REMOTE RING",
+          "fill": "pgreen",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1,
+          "at": {
+            "word": "Dabate",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 13.3,
+          "endSec": 16.05
+        },
+        {
+          "type": "BigNumber",
+          "value": 5,
+          "from": 0,
+          "prefix": "",
+          "suffix": " MIN",
+          "label": "CONTINUOUS FULL VOLUME RING",
+          "color": "green",
+          "size": 185,
+          "countDur": 0.6,
+          "x": 0.5,
+          "y": 555,
+          "at": {
+            "word": "Dabate",
+            "nth": 1,
+            "offset": 0.1
+          },
+          "startSec": 13.4,
+          "endSec": 16.05
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "SPEAKER OUTPUT",
+          "value": 100,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "sublabel": "Silent Mode Bypassed",
+          "color": "green",
+          "x": 0.5,
+          "y": 905,
+          "at": {
+            "word": "paanch",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.1,
+          "endSec": 16.05
+        },
+        {
+          "type": "Stamp",
+          "text": "FULL LOUD!",
+          "color": "green",
+          "x": 0.5,
+          "y": 1185,
+          "tilt": -3,
+          "size": 56,
+          "overlay": true,
+          "at": {
+            "word": "bajega",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 15.3,
+          "endSec": 16.05
+        }
+      ],
+      "startSec": 13.25,
+      "endSec": 16.05
+    },
+    {
+      "id": "how-to-steps",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Doosre",
+        "nth": 1
+      },
+      "caption": {
+        "text": "android.com/find Pe Play Sound Dabayein",
+        "tone": "navy",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "KAISE KAREIN? • 3 STEPS",
+          "fill": "pyellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": 1,
+          "at": {
+            "word": "Doosre",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 16.1,
+          "endSec": 22.05
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 675,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Open android.com/find",
+              "status": "STEP 1"
+            },
+            {
+              "icon": "check",
+              "text": "Google Account Login",
+              "status": "STEP 2"
+            },
+            {
+              "icon": "check",
+              "text": "Tap Play Sound",
+              "status": "STEP 3"
+            }
+          ],
+          "at": {
+            "word": "phone",
+            "nth": 4,
+            "offset": 0
+          },
+          "startSec": 16.5,
+          "endSec": 22.05
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 0.87,
+          "y": 415,
+          "size": 96,
+          "overlay": true,
+          "at": {
+            "word": "turant",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20.9,
+          "endSec": 22.05
+        },
+        {
+          "type": "Stamp",
+          "text": "INSTANT RING!",
+          "color": "navy",
+          "x": 0.5,
+          "y": 1110,
+          "tilt": -2.5,
+          "size": 56,
+          "overlay": true,
+          "at": {
+            "word": "dabayein",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 21.7,
+          "endSec": 22.05
+        }
+      ],
+      "startSec": 16.05,
+      "endSec": 22.05
+    },
+    {
+      "id": "requirements-check",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Par",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Settings Mein Find Hub ON Rakhein",
+        "tone": "red",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ZAROORI CONDITIONS",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": -1,
+          "at": {
+            "word": "Par",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 22.05,
+          "endSec": 28.35
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 665,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Phone ON Hona Chahiye",
+              "status": "MUST"
+            },
+            {
+              "icon": "check",
+              "text": "Wi-Fi ya Mobile Data",
+              "status": "MUST"
+            },
+            {
+              "icon": "check",
+              "text": "Settings: Find Hub ON",
+              "status": "CHECK"
+            }
+          ],
+          "at": {
+            "word": "iske",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.4,
+          "endSec": 28.35
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.86,
+          "y": 415,
+          "size": 125,
+          "overlay": true,
+          "at": {
+            "word": "zaroori",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 24.7,
+          "endSec": 28.35
+        },
+        {
+          "type": "Stamp",
+          "text": "CHECK TODAY!",
+          "color": "orange",
+          "x": 0.5,
+          "y": 1110,
+          "tilt": 2.5,
+          "size": 56,
+          "overlay": true,
+          "at": {
+            "word": "Settings",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 26.2,
+          "endSec": 28.35
+        }
+      ],
+      "startSec": 22.05,
+      "endSec": 28.35
+    },
+    {
+      "id": "share-friend",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Ye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "Bhoolne Wale Dost Ko Bhejein!",
+        "tone": "green",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "EDUCATIONAL TECH TIP",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": 1,
+          "at": {
+            "word": "Ye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28.4,
+          "endSec": 32.8
+        },
+        {
+          "type": "Icon",
+          "kind": "check",
+          "x": 0.86,
+          "y": 420,
+          "size": 96,
+          "overlay": true,
+          "at": {
+            "word": "jankari",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.4,
+          "endSec": 32.8
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 615,
+          "rowGap": 140,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Sofa Mein Phone Kho Jaaye?",
+              "fill": "pyellow",
+              "color": "ink",
+              "tilt": -0.8
+            },
+            {
+              "icon": "check",
+              "text": "Us Dost Ko Abhi Bhejein!",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": 0.8
+            }
+          ],
+          "at": {
+            "word": "tech",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 29.2,
+          "endSec": 32.8
+        },
+        {
+          "type": "CoinFlow",
+          "from": 0.24,
+          "to": 0.76,
+          "fromSymbol": "TIP",
+          "toSymbol": "DM",
+          "y": 970,
+          "coinSize": 108,
+          "at": {
+            "word": "bhejein",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 30.7,
+          "endSec": 32.8
+        },
+        {
+          "type": "Stamp",
+          "text": "SHARE NOW!",
+          "color": "green",
+          "x": 0.5,
+          "y": 1145,
+          "tilt": -3,
+          "size": 58,
+          "overlay": true,
+          "at": {
+            "word": "hamesha",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 31.4,
+          "endSec": 32.8
+        }
+      ],
+      "startSec": 28.35,
+      "endSec": 32.8
+    },
+    {
+      "id": "cta-poll-follow",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kya",
+        "nth": 2
+      },
+      "caption": {
+        "text": "Kya Aapka Find Hub ON Hai?",
+        "tone": "green",
+        "tilt": -0.8,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "COMMENT YES OR NO",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 335,
+          "size": 44,
+          "tilt": -1,
+          "at": {
+            "word": "Kya",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 32.8,
+          "endSec": 37.68
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 565,
+          "rowGap": 135,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "YES — Find Hub ON Hai!",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": -0.6
+            },
+            {
+              "icon": "x",
+              "text": "NO — Abhi Check Karunga!",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "aapka",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 32.8,
+          "endSec": 37.68
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 910,
+          "switchAt": 36.2,
+          "at": {
+            "word": "Aisi",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 34.2,
+          "endSec": 37.68
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 0.82,
+              "y": 1090,
+              "t": 0
+            },
+            {
+              "x": 0.73,
+              "y": 935,
+              "t": 1.3
+            }
+          ],
+          "clickAt": 36.2,
+          "at": {
+            "word": "tricks",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 35,
+          "endSec": 37.68
+        },
+        {
+          "type": "Stamp",
+          "text": "@TECHWITH.GENZ",
+          "color": "green",
+          "x": 0.5,
+          "y": 1135,
+          "tilt": -2,
+          "size": 52,
+          "overlay": true,
+          "at": {
+            "word": "genz",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 36.8,
+          "endSec": 37.68
+        }
+      ],
+      "startSec": 32.8,
+      "endSec": 37.68
+    }
+  ]
+}

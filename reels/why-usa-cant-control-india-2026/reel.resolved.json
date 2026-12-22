@@ -1,0 +1,903 @@
+{
+  "meta": {
+    "slug": "why-usa-cant-control-india-2026",
+    "title": "America Sabko Dabata Hai, Par India Par Kyun Atka?",
+    "topic": "Why USA Can't Control India: 50% Tariff Pressure, Russian Oil, $4T Economy, $700B+ Forex & EU/UAE Deals",
+    "language": "Hinglish",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "theme": "refstyle",
+    "handle": "@techwith.genz",
+    "bgm": false,
+    "coverIntro": false,
+    "coverBadge": "INDIA VS US TARIFFS",
+    "coverHeroTitle": "50% -> 17%\nINDIA WIN",
+    "coverAlert": "$4T ECONOMY • $700B+ FOREX",
+    "coverFooter": "Full Facts • @techwith.genz",
+    "avatar": {
+      "enabled": false
+    },
+    "broll": {
+      "enabled": false
+    },
+    "durationSec": 36.28,
+    "voiceFile": "reels/why-usa-cant-control-india-2026/voice.mp3",
+    "wordsFile": "reels/why-usa-cant-control-india-2026/words.json",
+    "instagramCaption": "America sabko dabata hai, par India par kyun atak gaya? 🇮🇳⚡\n\nUS tariff pressure aur oil politics ke beech India ne apni strategic autonomy kaise bachayi? Real verified numbers dekho:\n• US ne 2025 mein India par 50% tak tariff lagaya (Russian oil penalty ke saath) — phir bhi 2026 mein Russia oil share 50%+ touch hua\n• Economic shield: ~$4 Trillion GDP (World #4 economy) + RBI ke paas $700B+ Forex Reserves\n• Trade options: India–UAE trade $101B+ aur Dec 2026 mein historic India–EU FTA sign — jiske baad US 17% interim deal par aaya!\n\n(Educational analysis only • Not investment or policy advice)\n\nYe reel us dost ko bhejo jo India ko kam samajhta hai! 👇\nIndia aage jhukega ya tikega? Comment karo!\nFollow @techwith.genz aise hi fact-checked finance & geopolitics breakdowns ke liye! 🔔\n\n#sharemarket #stockmarketindia #indianeconomy #geopolitics #usindia #rbi #forex #tradedeal #nifty50 #techwithgenz #viralreels #reelsindia #fintech #moneytips #indiagrowth",
+    "voiceover": {
+      "text": "America sabko dabata hai, par India par kyun atka? Pichhle saal US ne India par 50 percent tariff lagaya. Wajah thi Russia se sasta crude oil kharidna. Phir bhi India ne 50 percent oil Russia se liya. Kyunki India aaj 4 trillion dollar ki economy hai. RBI ke paas 700 billion dollar forex reserve hai. UAE trade bhi 101 billion dollar paar nikal gaya. December 2026 mein India EU trade deal sign hui. Isliye US ko 17 percent deal par aana pada. Ab India apni sharton par global trade karta hai. Yeh sirf educational analysis hai, investment advice nahi. Yeh us dost ko bhejo jo India ko kam samajhta hai. India jhukega ya tikega? Follow karo techwith genz!"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-usa-india",
+      "type": "refstyle",
+      "startWord": {
+        "word": "America",
+        "nth": 1
+      },
+      "caption": {
+        "text": "America India Par Kyun Atak Gaya?",
+        "tone": "red",
+        "tilt": -1.1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "USA VS INDIA REALITY",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1.3,
+          "at": {
+            "word": "America",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0,
+          "endSec": 2.65
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 585,
+          "rowGap": 135,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Baaki Desh: US Pressure",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": -0.7
+            },
+            {
+              "icon": "check",
+              "text": "India: Apna Stand!",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "sabko",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.4,
+          "endSec": 2.65
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 445,
+          "size": 125,
+          "at": {
+            "word": "dabata",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 0.7,
+          "endSec": 2.65
+        },
+        {
+          "type": "HeroGlyph",
+          "glyph": "WHY?",
+          "color": "navy",
+          "x": 0.5,
+          "y": 900,
+          "size": 250,
+          "at": {
+            "word": "India",
+            "nth": 1,
+            "offset": -0.2
+          },
+          "startSec": 1.2,
+          "endSec": 2.65
+        },
+        {
+          "type": "Stamp",
+          "text": "NO CONTROL",
+          "color": "red",
+          "x": 0.5,
+          "y": 1140,
+          "tilt": -2.2,
+          "size": 52,
+          "at": {
+            "word": "kyun",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2,
+          "endSec": 2.65
+        }
+      ],
+      "startSec": 0,
+      "endSec": 2.65
+    },
+    {
+      "id": "tariff-50-shock",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Pichhle",
+        "nth": 1
+      },
+      "caption": {
+        "text": "US Ne Lagaya 50% Tariff Pressure!",
+        "tone": "red",
+        "tilt": 1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "US TARIFF SHOCK",
+          "fill": "ppink",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": 1.1,
+          "at": {
+            "word": "Pichhle",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 2.7,
+          "endSec": 5.75
+        },
+        {
+          "type": "BigNumber",
+          "value": 50,
+          "from": 0,
+          "suffix": "%",
+          "label": "US TARIFF ON INDIA",
+          "color": "red",
+          "size": 210,
+          "countDur": 0.9,
+          "x": 0.5,
+          "y": 575,
+          "at": {
+            "word": "US",
+            "nth": 1,
+            "offset": -0.2
+          },
+          "startSec": 3,
+          "endSec": 5.75
+        },
+        {
+          "type": "WarningSign",
+          "x": 0.87,
+          "y": 445,
+          "size": 125,
+          "at": {
+            "word": "US",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.2,
+          "endSec": 5.75
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 915,
+          "rowGap": 130,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Heavy Export Tax Pressure",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": -0.6
+            },
+            {
+              "icon": "check",
+              "text": "India Ne Stand Nahi Badla",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "India",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 3.7,
+          "endSec": 5.75
+        },
+        {
+          "type": "Stamp",
+          "text": "TARIFF WALL",
+          "color": "red",
+          "x": 0.5,
+          "y": 1150,
+          "tilt": 1.8,
+          "size": 50,
+          "at": {
+            "word": "tariff",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5,
+          "endSec": 5.75
+        }
+      ],
+      "startSec": 2.65,
+      "endSec": 5.75
+    },
+    {
+      "id": "russian-oil-50",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Wajah",
+        "nth": 1
+      },
+      "caption": {
+        "text": "50% Crude Oil Russia Se Aaya!",
+        "tone": "orange",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "CRUDE OIL AUTONOMY",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1.1,
+          "at": {
+            "word": "Wajah",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 5.8,
+          "endSec": 11.15
+        },
+        {
+          "type": "GaugeMeter",
+          "label": "RUSSIA OIL SHARE",
+          "value": 50,
+          "max": 100,
+          "prefix": "",
+          "suffix": "%",
+          "sublabel": "2026 Peak Import Share",
+          "color": "orange",
+          "x": 0.5,
+          "y": 630,
+          "at": {
+            "word": "Russia",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 6.4,
+          "endSec": 11.15
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 985,
+          "rowGap": 125,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "Sasta Russian Crude Oil",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": -0.6
+            },
+            {
+              "icon": "check",
+              "text": "50% Share — Zero Backdown",
+              "fill": "pblue",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "50",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 9.1,
+          "endSec": 11.15
+        },
+        {
+          "type": "Stamp",
+          "text": "OWN CALL",
+          "color": "navy",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -2,
+          "size": 50,
+          "at": {
+            "word": "liya.",
+            "nth": 1,
+            "offset": -0.2
+          },
+          "startSec": 10.5,
+          "endSec": 11.15
+        }
+      ],
+      "startSec": 5.75,
+      "endSec": 11.15
+    },
+    {
+      "id": "economy-4-trillion",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Kyunki",
+        "nth": 1
+      },
+      "caption": {
+        "text": "India Ab $4 Trillion Economy Hai!",
+        "tone": "navy",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "ECONOMIC POWERHOUSE",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": 1,
+          "at": {
+            "word": "Kyunki",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.2,
+          "endSec": 14.05
+        },
+        {
+          "type": "BigNumber",
+          "value": 4,
+          "from": 0,
+          "prefix": "$",
+          "suffix": "T",
+          "label": "INDIA NOMINAL GDP",
+          "color": "navy",
+          "size": 215,
+          "countDur": 0.9,
+          "x": 0.5,
+          "y": 575,
+          "at": {
+            "word": "India",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 11.5,
+          "endSec": 14.05
+        },
+        {
+          "type": "ChartCard",
+          "x": 0.5,
+          "y": 970,
+          "w": 880,
+          "h": 320,
+          "badge": "WORLD #4 ECONOMY",
+          "at": {
+            "word": "4",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 12.1,
+          "endSec": 14.05
+        },
+        {
+          "type": "LineChart",
+          "points": [
+            [
+              0,
+              0.88
+            ],
+            [
+              0.25,
+              0.7
+            ],
+            [
+              0.5,
+              0.52
+            ],
+            [
+              0.75,
+              0.28
+            ],
+            [
+              1,
+              0.1
+            ]
+          ],
+          "x": 0.5,
+          "y": 990,
+          "w": 790,
+          "h": 240,
+          "color": "navy",
+          "drawDur": 1.2,
+          "dots": [
+            0,
+            4
+          ],
+          "overlay": true,
+          "at": {
+            "word": "4",
+            "nth": 1,
+            "offset": 0.15
+          },
+          "startSec": 12.25,
+          "endSec": 14.05
+        },
+        {
+          "type": "Stamp",
+          "text": "TOP 4 GDP",
+          "color": "green",
+          "x": 0.5,
+          "y": 1190,
+          "tilt": -2,
+          "size": 46,
+          "at": {
+            "word": "economy",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 13.3,
+          "endSec": 14.05
+        }
+      ],
+      "startSec": 11.15,
+      "endSec": 14.05
+    },
+    {
+      "id": "rbi-forex-700b",
+      "type": "refstyle",
+      "startWord": {
+        "word": "RBI",
+        "nth": 1
+      },
+      "caption": {
+        "text": "RBI Forex Shield: $700B+ Buffer!",
+        "tone": "green",
+        "tilt": -1,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "RBI FINANCIAL SHIELD",
+          "fill": "pgreen",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1.1,
+          "at": {
+            "word": "RBI",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 14.1,
+          "endSec": 16.95
+        },
+        {
+          "type": "BigNumber",
+          "value": 700,
+          "from": 0,
+          "prefix": "$",
+          "suffix": "B+",
+          "label": "RBI FOREX RESERVES",
+          "color": "green",
+          "size": 195,
+          "countDur": 1,
+          "x": 0.5,
+          "y": 575,
+          "at": {
+            "word": "700",
+            "nth": 1,
+            "offset": -0.5
+          },
+          "startSec": 14.4,
+          "endSec": 16.95
+        },
+        {
+          "type": "PieBar3D",
+          "x": 0.5,
+          "y": 965,
+          "data": [
+            {
+              "label": "Forex Reserve ($700B+)",
+              "value": 100,
+              "color": "green"
+            },
+            {
+              "label": "Import Cover (Safe)",
+              "value": 85,
+              "color": "navy"
+            }
+          ],
+          "at": {
+            "word": "forex",
+            "nth": 1,
+            "offset": -0.2
+          },
+          "startSec": 15.6,
+          "endSec": 16.95
+        },
+        {
+          "type": "Stamp",
+          "text": "SHOCK PROOF",
+          "color": "green",
+          "x": 0.5,
+          "y": 1170,
+          "tilt": -2,
+          "size": 50,
+          "at": {
+            "word": "hai.",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 16.6,
+          "endSec": 16.95
+        }
+      ],
+      "startSec": 14.05,
+      "endSec": 16.95
+    },
+    {
+      "id": "trade-uae-eu",
+      "type": "refstyle",
+      "startWord": {
+        "word": "UAE",
+        "nth": 1
+      },
+      "caption": {
+        "text": "UAE $101B + India-EU Deal Sign!",
+        "tone": "navy",
+        "tilt": 0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "NEW TRADE PARTNERS",
+          "fill": "pblue",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": 1,
+          "at": {
+            "word": "UAE",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 17,
+          "endSec": 22.95
+        },
+        {
+          "type": "MetricTrioCard",
+          "title": "GLOBAL TRADE OPTIONS",
+          "x": 0.5,
+          "y": 630,
+          "pods": [
+            {
+              "value": "$101B+",
+              "label": "UAE TRADE",
+              "sub": "CEPA Boom",
+              "color": "navy",
+              "fill": "pblue"
+            },
+            {
+              "value": "DEC '26",
+              "label": "EU FTA",
+              "sub": "Signed",
+              "color": "green",
+              "fill": "pgreen"
+            },
+            {
+              "value": "#4",
+              "label": "ECONOMY",
+              "sub": "$4T Scale",
+              "color": "orange",
+              "fill": "pyellow"
+            }
+          ],
+          "at": {
+            "word": "101",
+            "nth": 1,
+            "offset": -0.3
+          },
+          "startSec": 17.5,
+          "endSec": 22.95
+        },
+        {
+          "type": "ChecklistCard",
+          "x": 0.5,
+          "y": 1025,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "UAE Trade $101B+ Paar",
+              "status": "LIVE"
+            },
+            {
+              "icon": "check",
+              "text": "India–EU Deal (Dec 2026)",
+              "status": "SIGNED"
+            }
+          ],
+          "at": {
+            "word": "December",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 20,
+          "endSec": 22.95
+        },
+        {
+          "type": "Stamp",
+          "text": "DIVERSIFIED",
+          "color": "navy",
+          "x": 0.8,
+          "y": 445,
+          "tilt": 2.5,
+          "size": 42,
+          "at": {
+            "word": "sign",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 22.5,
+          "endSec": 22.95
+        }
+      ],
+      "startSec": 16.95,
+      "endSec": 22.95
+    },
+    {
+      "id": "us-deal-17-payoff",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Isliye",
+        "nth": 1
+      },
+      "caption": {
+        "text": "US 50% Se 17% Deal Par Aaya!",
+        "tone": "green",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "THE POWER SHIFT",
+          "fill": "pgreen",
+          "color": "ink",
+          "x": 0.5,
+          "y": 330,
+          "size": 44,
+          "tilt": -1.1,
+          "at": {
+            "word": "Isliye",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 23,
+          "endSec": 27.95
+        },
+        {
+          "type": "PriceCard",
+          "label": "US TARIFF",
+          "oldValue": 50,
+          "newValue": 17,
+          "unit": "%",
+          "currency": "",
+          "decimals": 0,
+          "countDur": 1.3,
+          "x": 0.5,
+          "y": 625,
+          "at": {
+            "word": "17",
+            "nth": 1,
+            "offset": -0.4
+          },
+          "startSec": 23.4,
+          "endSec": 27.95
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 985,
+          "rowGap": 125,
+          "rows": [
+            {
+              "icon": "x",
+              "text": "Pehle: 50% Tariff Dabaav",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": -0.6
+            },
+            {
+              "icon": "check",
+              "text": "Ab: 17% Deal & Own Terms!",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "Ab",
+            "nth": 1,
+            "offset": -0.3
+          },
+          "startSec": 25.2,
+          "endSec": 27.95
+        },
+        {
+          "type": "Stamp",
+          "text": "OWN TERMS",
+          "color": "green",
+          "x": 0.5,
+          "y": 1175,
+          "tilt": -2,
+          "size": 50,
+          "at": {
+            "word": "trade",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 27.3,
+          "endSec": 27.95
+        }
+      ],
+      "startSec": 22.95,
+      "endSec": 27.95
+    },
+    {
+      "id": "cta-poll-follow",
+      "type": "refstyle",
+      "startWord": {
+        "word": "Yeh",
+        "nth": 1
+      },
+      "caption": {
+        "text": "India Jhukega Ya Tikega? Comment!",
+        "tone": "green",
+        "tilt": -0.9,
+        "y": 1515
+      },
+      "elements": [
+        {
+          "type": "StickyTag",
+          "text": "POLL • INDIA JHUKEGA YA TIKEGA?",
+          "fill": "yellow",
+          "color": "ink",
+          "x": 0.5,
+          "y": 325,
+          "size": 40,
+          "tilt": -1,
+          "at": {
+            "word": "Yeh",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 28,
+          "endSec": 36.28
+        },
+        {
+          "type": "CompareRows",
+          "x": 0.55,
+          "y": 545,
+          "rowGap": 125,
+          "rows": [
+            {
+              "icon": "check",
+              "text": "TIKA RAHEGA — Own Terms!",
+              "fill": "pgreen",
+              "color": "ink",
+              "tilt": -0.6
+            },
+            {
+              "icon": "x",
+              "text": "JHUK JAYEGA — US Pressure",
+              "fill": "ppink",
+              "color": "ink",
+              "tilt": 0.6
+            }
+          ],
+          "at": {
+            "word": "Yeh",
+            "nth": 1,
+            "offset": 0.2
+          },
+          "startSec": 28.2,
+          "endSec": 36.28
+        },
+        {
+          "type": "FollowButton",
+          "handle": "@techwith.genz",
+          "x": 0.5,
+          "y": 865,
+          "switchAt": 34.7,
+          "at": {
+            "word": "dost",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 31.1,
+          "endSec": 36.28
+        },
+        {
+          "type": "Cursor",
+          "path": [
+            {
+              "x": 0.78,
+              "y": 1050,
+              "t": 0
+            },
+            {
+              "x": 0.54,
+              "y": 865,
+              "t": 1.3
+            }
+          ],
+          "clickAt": 34.7,
+          "at": {
+            "word": "India",
+            "nth": 2,
+            "offset": 0
+          },
+          "startSec": 33.1,
+          "endSec": 36.28
+        },
+        {
+          "type": "Stamp",
+          "text": "@TECHWITH.GENZ",
+          "color": "green",
+          "x": 0.5,
+          "y": 1105,
+          "tilt": -2,
+          "size": 52,
+          "at": {
+            "word": "jhukega",
+            "nth": 1,
+            "offset": 0
+          },
+          "startSec": 33.4,
+          "endSec": 36.28
+        }
+      ],
+      "startSec": 27.95,
+      "endSec": 36.28
+    }
+  ]
+}

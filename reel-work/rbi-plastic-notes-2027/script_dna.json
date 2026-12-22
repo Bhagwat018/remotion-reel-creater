@@ -1,0 +1,65 @@
+{
+  "slug": "rbi-plastic-notes-2027",
+  "genre": "Currency Policy & Consumer Myth-Buster",
+  "tone": "Urgent, Fact-First, Reassuring, Everyday Hinglish",
+  "emotionCurve": "curiosity_hook -> official_credibility -> timeline_reality -> scale_shock -> benefit_clarity -> 3x_caution_alert -> reassurance_payoff -> social_share_aha -> open_debate_loop",
+  "coreMessage": "RBI Governor Sanjay Malhotra targeted April 2027 (FY28) to start field trials of 200 crore polymer ₹10 & ₹20 notes; paper notes remain valid, while citizens must watch out for rumors, extreme heat shrinkage, and early counterfeits.",
+  "openQuestion": "India mein plastic note! Par abhi kahan hain?",
+  "ahaMoment": {
+    "timestampSec": 30.7,
+    "frame": 921,
+    "word": "Ye",
+    "reason": "Loudest RMS peak (-1.23 dB) after 0.29s pause pivoting from official verification into sharing truth with rumor-prone friends."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Central bank currency policy, counterfeit awareness, and public finance precautions require strict factual attribution and non-advisory disclaimer."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Ultra-Simple Roman Hinglish (consistent 'aap')",
+    "headingFont": "Montserrat (700, 800) with Poppins fallback for ₹",
+    "bodyFont": "Poppins (500, 600, 700, devanagari+latin)"
+  },
+  "entities": [
+    { "name": "RBI Plastic Notes (₹10 & ₹20)", "visualIdentity": "Sapphire-and-ochre custom polymer note SVGs with clear transparent window" },
+    { "name": "RBI Governor (Sanjay Malhotra)", "visualIdentity": "Sapphire sovereign podium badge + Dec 4 calendar leaf" },
+    { "name": "April 2027 Trial Window", "visualIdentity": "Horizontal timeline rail + April 2027 calendar tile + preparation gear" },
+    { "name": "200 Crore Trial Batch", "visualIdentity": "Rising vault tower + 100Cr ₹10 & 100Cr ₹20 twin split cards" },
+    { "name": "BOPP Polymer vs Cotton Paper", "visualIdentity": "Dual 3X lifespan tower + hydrophobic droplet shield" },
+    { "name": "Paper Currency Notes", "visualIdentity": "Jade 100% VALID legal tender stamp + WhatsApp forward rumor cross-out" },
+    { "name": "High Heat Hazard (>90-120°C)", "visualIdentity": "Vermilion glowing hot iron SVG + rising thermal mercury gauge + shrinking note demo" },
+    { "name": "Counterfeit / Fake Alert", "visualIdentity": "UV scanner beam sweeping note + RBI official security feature magnifier" },
+    { "name": "Tech With GenZ", "visualIdentity": "Sapphire-jade follow pill + animated tap cursor + loop connector" }
+  ],
+  "numbers": [
+    { "value": "4 Dec 2026", "meaning": "Date of RBI post-MPC press briefing" },
+    { "value": "April 2027", "meaning": "Targeted start window (FY28) for polymer field trials" },
+    { "value": "200 Crore", "meaning": "Total trial pieces (2 billion notes, ₹3,000 Cr face value)" },
+    { "value": "₹10", "meaning": "100 crore (50%) polymer trial notes" },
+    { "value": "₹20", "meaning": "100 crore (50%) polymer trial notes" },
+    { "value": "3X", "meaning": "Expected lifespan multiplier vs conventional paper notes" },
+    { "value": "3 Precautions", "meaning": "No ban on paper notes, avoid high heat, check official features against fakes" }
+  ],
+  "actionsAndStates": [
+    "kahan hain (curiosity search)",
+    "bataya (press statement)",
+    "tayari (April 2027 prep)",
+    "banenge (200Cr production)",
+    "tikega (3x durability)",
+    "nahi fatega (water/tear resistance)",
+    "band nahi honge (valid stamp)",
+    "mat badlein (anti-rumor block)",
+    "bachayein / sikud sakta hai (thermal warp)",
+    "bachein (counterfeit scanner)",
+    "bhejiye (paper plane share)",
+    "follow karein (CTA tap)"
+  ],
+  "relationships": [
+    "Viral Confusion -> Official April 2027 Timeline (myth->fact)",
+    "200 Crore Total -> 100 Cr ₹10 + 100 Cr ₹20 (50/50 split)",
+    "Paper (1X) vs Polymer (3X) (comparison)",
+    "Water Resistance vs High-Heat Shrinkage (benefit vs caveat)",
+    "Rumors vs Official RBI Feature Guide (warning->protection)",
+    "Plastic Note vs Paper Note (interactive audience poll)"
+  ]
+}

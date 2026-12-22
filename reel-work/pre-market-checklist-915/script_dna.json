@@ -1,0 +1,210 @@
+{
+  "slug": "pre-market-checklist-915",
+  "genre": "Stock Market Morning Literacy & Myth-Buster",
+  "tone": "Smart-Friend, Urgent, Fact-First, Neutral Educational",
+  "emotionCurve": "curiosity -> urgency -> global_clarity -> myth_shock -> dawn_interrupt -> fear_clarity -> breadth_payoff -> share_action -> loop_poll",
+  "coreMessage": "In the 15-minute NSE pre-open window before 9:15 AM, four factual cues—US Nasdaq/Dow, GIFT Nifty (which replaced SGX Nifty in 2023), India VIX (magnitude not direction), and 9:10 AM NSE Advances vs Declines—reveal true market mood.",
+  "openQuestion": "9:15 se pehle smart log kya dekhte hain?",
+  "ahaMoment": {
+    "timestampSec": 35.6,
+    "frame": 1068,
+    "word": "dost",
+    "reason": "Loudest peak in last 40% right after revealing real market breadth (Advances vs Declines) over headline stocks, prompting immediate sharing."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Indian equity market education; strictly non-advisory with zero buy/sell/target claims and full primary exchange sources."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Roman Hinglish",
+    "headingFont": "Montserrat (700, 800)",
+    "bodyFont": "Poppins (500, 600, 700)"
+  },
+  "entities": [
+    {
+      "name": "NSE Pre-Open (9:00-9:15 AM)",
+      "visualIdentity": "Dawn Tangerine radial clock dial + 15-min countdown gauge"
+    },
+    {
+      "name": "Nasdaq & Dow Jones",
+      "visualIdentity": "Twin Cerulean & Navy Wall Street vertical ticker towers"
+    },
+    {
+      "name": "SGX Nifty (Legacy)",
+      "visualIdentity": "Crossed-out muted berry card with legacy strike-through"
+    },
+    {
+      "name": "GIFT Nifty (NSE IX Gujarat)",
+      "visualIdentity": "Jade Mint Gujarat beacon badge + 2023 calendar & 6:30 AM sun dial"
+    },
+    {
+      "name": "India VIX",
+      "visualIdentity": "Berry Magenta fear-gauge needle speedometer + 15 baseline bar"
+    },
+    {
+      "name": "NSE Website (9:10 AM)",
+      "visualIdentity": "Clean browser card highlighting Pre-Open Advances vs Declines breadth"
+    },
+    {
+      "name": "Tech With GenZ",
+      "visualIdentity": "Dawn Tangerine & Deep Navy CTA pill with tap cursor & 9:15 loop ring"
+    }
+  ],
+  "numbers": [
+    {
+      "value": "9:15",
+      "meaning": "Normal continuous NSE market open time (IST)"
+    },
+    {
+      "value": "15",
+      "meaning": "Minutes in NSE pre-open window (9:00-9:15 AM)"
+    },
+    {
+      "value": "4",
+      "meaning": "Morning pre-market cues to check"
+    },
+    {
+      "value": "2023",
+      "meaning": "Year SGX Nifty shifted to GIFT Nifty in Gujarat (July 3, 2023)"
+    },
+    {
+      "value": "6:30",
+      "meaning": "GIFT Nifty Session 1 start time (AM IST)"
+    },
+    {
+      "value": "15",
+      "meaning": "India VIX reference threshold for expected daily volatility (~0.94%)"
+    },
+    {
+      "value": "9:10",
+      "meaning": "NSE pre-open matching window (~9:10-9:12 AM) showing Advances/Declines"
+    }
+  ],
+  "actionsAndStates": [
+    "dekhte hain",
+    "khulne se pehle",
+    "ab GIFT Nifty hai",
+    "shift/chalta hai",
+    "darr naapta hai",
+    "disha nahi",
+    "giniye",
+    "bhejiye",
+    "follow kijiye"
+  ],
+  "relationships": [
+    "9:00 -> 9:15 (15-min countdown)",
+    "SGX Nifty -> GIFT Nifty (2023 Gujarat shift)",
+    "India VIX > 15 vs Direction (magnitude vs NOT direction)",
+    "3 Heavyweights vs Advances/Declines (narrow trap vs broad rally)"
+  ],
+  "beats": [
+    {
+      "shot": 1,
+      "startFrame": 0,
+      "endFrame": 102,
+      "idea": "Mute-ready hook with instant 9:15 clock + motion on f0"
+    },
+    {
+      "shot": 2,
+      "startFrame": 102,
+      "endFrame": 174,
+      "idea": "Establish urgency of the 15-minute NSE pre-open window"
+    },
+    {
+      "shot": 3,
+      "startFrame": 174,
+      "endFrame": 258,
+      "idea": "Preview all 4 morning signals cleanly"
+    },
+    {
+      "shot": 4,
+      "startFrame": 258,
+      "endFrame": 334,
+      "idea": "Cue #1: Sequential US index towers entering word-by-word"
+    },
+    {
+      "shot": 5,
+      "startFrame": 334,
+      "endFrame": 394,
+      "idea": "Explain plain meaning: overnight global risk sentiment"
+    },
+    {
+      "shot": 6,
+      "startFrame": 394,
+      "endFrame": 478,
+      "idea": "Tension twist: correct outdated SGX Nifty to GIFT Nifty"
+    },
+    {
+      "shot": 7,
+      "startFrame": 478,
+      "endFrame": 541,
+      "idea": "Anchor July 2023 shift to NSE IX in GIFT City Gujarat"
+    },
+    {
+      "shot": 8,
+      "startFrame": 541,
+      "endFrame": 616,
+      "idea": "Midpoint Pattern Interrupt: 6:30 AM Session-1 cue"
+    },
+    {
+      "shot": 9,
+      "startFrame": 616,
+      "endFrame": 664,
+      "idea": "Introduce Cue #3 India VIX meter"
+    },
+    {
+      "shot": 10,
+      "startFrame": 664,
+      "endFrame": 724,
+      "idea": "Explain VIX as the market fear/uncertainty meter"
+    },
+    {
+      "shot": 11,
+      "startFrame": 724,
+      "endFrame": 808,
+      "idea": "Crucial insight: VIX > 15 means swing size, NOT direction"
+    },
+    {
+      "shot": 12,
+      "startFrame": 808,
+      "endFrame": 892,
+      "idea": "Introduce Cue #4: 9:10 AM pre-open matching on NSE website"
+    },
+    {
+      "shot": 13,
+      "startFrame": 892,
+      "endFrame": 973,
+      "idea": "Payoff reveal: filter fake heavyweight index moves via breadth"
+    },
+    {
+      "shot": 14,
+      "startFrame": 973,
+      "endFrame": 1048,
+      "idea": "Payoff climax: broad advances confirm real strength"
+    },
+    {
+      "shot": 15,
+      "startFrame": 1048,
+      "endFrame": 1120,
+      "idea": "Share prompt on loudest AHA peak dost @ 35.6s"
+    },
+    {
+      "shot": 16,
+      "startFrame": 1120,
+      "endFrame": 1190,
+      "idea": "SEBI-safe educational disclaimer & primary sources"
+    },
+    {
+      "shot": 17,
+      "startFrame": 1190,
+      "endFrame": 1238,
+      "idea": "Open morning routine poll looping back to hook"
+    },
+    {
+      "shot": 18,
+      "startFrame": 1238,
+      "endFrame": 1316,
+      "idea": "CTA tap + seamless visual loop to Frame 0 + clean post-speech source footer"
+    }
+  ]
+}

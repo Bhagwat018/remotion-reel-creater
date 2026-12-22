@@ -1,0 +1,85 @@
+{
+  "slug": "swp-vs-sip-salary",
+  "genre": "Personal Finance & Mutual Fund Mechanism Explainer",
+  "tone": "Curious, Clear, Fact-Grounded, Educational, Engaging",
+  "emotionCurve": "curiosity_question -> clear_contrast -> step_by_step_buildup -> cashflow_surprise -> midpoint_twist -> aha_math_payoff -> inflation_reality_shock -> tax_relief_clarity -> social_share -> open_debate_loop",
+  "coreMessage": "SIP accumulates a mutual fund corpus while SWP redeems fixed monthly payouts as remaining units stay invested—yet inflation erodes future value and FIFO capital-gains tax applies only to the profit portion (with ₹1.25L/yr equity LTCG exempt).",
+  "openQuestion": "Mutual fund se har mahine salary kaise milti hai, aur kya 2.4 crore nikalne ke baad bhi paise bach sakte hain?",
+  "ahaMoment": {
+    "timestampSec": 29.8,
+    "frame": 894,
+    "word": "Par",
+    "reason": "Loudest RMS peak (0.34576) right after the ₹5.6 Cr sustainability payoff—pivoting from compounding excitement to the two real-world caveats (inflation + FIFO tax)."
+  },
+  "riskyContent": {
+    "needsDisclaimer": true,
+    "reason": "Mutual fund returns, compounding scenarios, and capital gains tax rules require explicit non-guarantee, educational-only disclaimer and primary regulatory citations (AMFI, Income-tax Act Sec 112A, RBI CPI band)."
+  },
+  "languageNotes": {
+    "scriptLanguage": "Roman Hinglish",
+    "headingFont": "Montserrat (700, 800)",
+    "bodyFont": "Inter (500, 600, 700)"
+  },
+  "entities": [
+    { "name": "Mutual Fund Vault", "visualIdentity": "Ultramarine & gold concentric reservoir ring with rupee flow channels" },
+    { "name": "SIP (Systematic Investment Plan)", "visualIdentity": "Cobalt-blue upward coin-stack jar and auto-debit calendar badge" },
+    { "name": "SWP (Systematic Withdrawal Plan)", "visualIdentity": "Emerald-jade payout tap & monthly bank-credit salary envelope" },
+    { "name": "Mehangai (Inflation)", "visualIdentity": "Burnt-coral shrinking-note meter & 25-year purchasing-power drain gauge" },
+    { "name": "FIFO Tax & Sec 112A", "visualIdentity": "Split principal-vs-gain bar + emerald ₹1.25L tax-free exemption shield" },
+    { "name": "Tech With GenZ", "visualIdentity": "High-contrast deep-indigo pill CTA + macOS pointer tap + seamless loop arc" }
+  ],
+  "numbers": [
+    { "value": "₹10,000", "meaning": "Assumed monthly SIP installment" },
+    { "value": "25 saal", "meaning": "Assumed SIP accumulation duration (300 months)" },
+    { "value": "₹30 lakh", "meaning": "Total capital contributed by investor" },
+    { "value": "12%", "meaning": "Assumed nominal annual SIP return in mathematical example" },
+    { "value": "₹1.9 crore", "meaning": "Illustrative accumulated corpus after 25 years" },
+    { "value": "₹1 lakh", "meaning": "Assumed monthly SWP payout" },
+    { "value": "20 saal", "meaning": "Assumed SWP payout duration (240 months)" },
+    { "value": "₹2.4 crore", "meaning": "Total cash withdrawn via SWP over 20 years" },
+    { "value": "10%", "meaning": "Assumed effective annual growth on remaining SWP corpus" },
+    { "value": "₹5.6 crore", "meaning": "Illustrative remaining balance after ₹2.4 Cr withdrawals" },
+    { "value": "₹23,300", "meaning": "Today's purchasing power of ₹1L after 25 years at 6% annual inflation" },
+    { "value": "₹1.25 lakh", "meaning": "Annual tax-free equity LTCG exemption under Sec 112A" }
+  ],
+  "actionsAndStates": [
+    "milti hai (monthly salary payout)",
+    "jodti hai (SIP accumulation)",
+    "chali (25-yr compounding streak)",
+    "nikaliye (SWP monthly redemption)",
+    "bach sakte hain (5.6 Cr sustainability payoff)",
+    "ghatta hai (inflation purchasing-power erosion)",
+    "tax-free hai (Sec 112A exemption)",
+    "bhejiye (share with SIP friend)",
+    "follow kijiye (CTA tap & loop)"
+  ],
+  "relationships": [
+    "SIP Input -> Corpus -> SWP Output (pipeline)",
+    "₹30L Invested vs ₹1.9 Cr Built (6.3x growth)",
+    "₹1.9 Cr Start -> ₹2.4 Cr Out + ₹5.6 Cr Left (sustainability math)",
+    "Future ₹1,00,000 vs Today ₹23,300 (inflation erosion)",
+    "Principal (0% Tax) vs Profit Slice (12.5% > ₹1.25L) (FIFO split)"
+  ],
+  "beats": [
+    { "shot": 1, "startFrame": 0, "endFrame": 80, "idea": "Hook: Mutual fund se har mahine salary kaise milti hai?" },
+    { "shot": 2, "startFrame": 80, "endFrame": 134, "idea": "SIP builds money in" },
+    { "shot": 3, "startFrame": 134, "endFrame": 209, "idea": "SWP pays monthly salary out" },
+    { "shot": 4, "startFrame": 209, "endFrame": 302, "idea": "Example setup: ₹10,000/month SIP" },
+    { "shot": 5, "startFrame": 302, "endFrame": 362, "idea": "Duration: 25 years continuous" },
+    { "shot": 6, "startFrame": 362, "endFrame": 407, "idea": "Total invested: ₹30 lakh" },
+    { "shot": 7, "startFrame": 407, "endFrame": 461, "idea": "Assumed 12% growth curve" },
+    { "shot": 8, "startFrame": 461, "endFrame": 536, "idea": "Result: ~₹1.9 crore built" },
+    { "shot": 9, "startFrame": 536, "endFrame": 621, "idea": "SWP payout: ₹1 lakh/month" },
+    { "shot": 10, "startFrame": 621, "endFrame": 726, "idea": "20 years = ₹2.4 crore withdrawn" },
+    { "shot": 11, "startFrame": 726, "endFrame": 806, "idea": "Midpoint twist: remaining money grows at 10%" },
+    { "shot": 12, "startFrame": 806, "endFrame": 893, "idea": "Payoff: ₹5.6 crore can still remain" },
+    { "shot": 13, "startFrame": 893, "endFrame": 947, "idea": "AHA loud peak: 2 crucial truths & inflation" },
+    { "shot": 14, "startFrame": 947, "endFrame": 1001, "idea": "Future ₹1 lakh loses value" },
+    { "shot": 15, "startFrame": 1001, "endFrame": 1067, "idea": "Equals only ₹23,300 in today's money" },
+    { "shot": 16, "startFrame": 1067, "endFrame": 1121, "idea": "Tax applies only on profit slice (FIFO)" },
+    { "shot": 17, "startFrame": 1121, "endFrame": 1225, "idea": "Equity fund: ₹1.25 lakh annual gain tax-free" },
+    { "shot": 18, "startFrame": 1225, "endFrame": 1280, "idea": "Send to friend who runs a SIP" },
+    { "shot": 19, "startFrame": 1280, "endFrame": 1361, "idea": "Disclaimer & regulatory sources" },
+    { "shot": 20, "startFrame": 1361, "endFrame": 1466, "idea": "Open poll + Follow Tech With GenZ + Seamless Loop" }
+  ]
+}
