@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "slug": "morning-phone-dopamine",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 0.95,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "handle": "@techwith.genz",
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 31,
+    "voiceFile": "reels/morning-phone-dopamine/voice.mp3",
+    "wordsFile": "reels/morning-phone-dopamine/words.json"
+  },
+  "voiceover": {
+    "text": "Bhai, aankh khulte hi sabse pehle phone uthate ho? Pehle 5 minute mein hi tumhara brain hijack ho jata hai. Sokar uthte hi dimag shant aur clear state mein hota hai. Lekin jaise hi tum reels ya message dekhte ho, brain ko achanak dopamine ka bada jhatka milta hai. Ruko. Asli nuksan iske baad hota hai. Subah hi itna high stimulation milne se poora din normal kaam boring lagne lagte hain. Tumhara focus toot-ta hai aur aalas badhta hai. Sirf ek rule try karo. Uthne ke baad pehle 20 minute phone ko haath mat lagao. Kal subah try karoge?"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 5,
+      "caption": "Subah Phone = Brain Hijack!",
+      "captions": [
+        {
+          "text": "Subah Phone = Brain Hijack!",
+          "tone": "red"
+        }
+      ],
+      "tone": "red",
+      "elements": []
+    }
+  ]
+}

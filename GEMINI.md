@@ -335,18 +335,16 @@ This repository also houses **`clip-engine/`**, a dedicated, isolated curation a
    - Spliced seamlessly into the top 40% window to lock viewer retention and eliminate drop-off.
 1. **Multi-Game Peak Gameplay & Streamer Moments Mandate (Beyond GTA: Minecraft, Horror, Simulators & Story Games) [USER MANDATE]**:
    - **Expanded Game Diversity**: Content is not restricted to GTA alone. Diverse viral games from top creators are actively curated:
-     - *Minecraft Epic Moments & Fails*: Warden scares, Wither/Ender Dragon battles, hilarious deaths, redstone traps.
-     - *Horror Games & Jumpscares*: Fears to Fathom, Poppy Playtime, Granny, Resident Evil, Resident horror indie games with peak streamer screams.
-     - *Simulator & Comedy Games*: Internet Cafe Simulator, Ranch Sim, Supermarket Sim, funny NPC glitches.
-     - *AAA Story Games & RPGs*: Spider-Man, God of War, Hitman, RDR2 crazy action and fails.
-     - *GTA Universe Gameplay*: Stunts, high-speed chases, modded races, funny roleplay.
+     - _Minecraft Epic Moments & Fails_: Warden scares, Wither/Ender Dragon battles, hilarious deaths, redstone traps.
+     - _Horror Games & Jumpscares_: Fears to Fathom, Poppy Playtime, Granny, Resident Evil, Resident horror indie games with peak streamer screams.
+     - _Simulator & Comedy Games_: Internet Cafe Simulator, Ranch Sim, Supermarket Sim, funny NPC glitches.
+     - _AAA Story Games & RPGs_: Spider-Man, God of War, Hitman, RDR2 crazy action and fails.
+     - _GTA Universe Gameplay_: Stunts, high-speed chases, modded races, funny roleplay.
    - Every reel MUST showcase **active playable video game action in the bottom 60%** with genuine streamer excitement/reaction in top 40%!
 1. **Zero Duplicate & Re-Upload Mandate (100% Unique & Fresh Content Every Reel) [USER MANDATE]**:
    - Strictly FORBIDDEN to re-upload, re-queue, or re-render previously published clips or video moments. Every single reel MUST be completely fresh, unseen, and unique.
    - Maintain `clip-engine/data/posted_history.json` as the single source of truth for all historical Instagram posts on `@viralpod.in`.
    - Before scouting, rendering, or queuing, cross-check against `posted_history.json` and automatically block any duplicated video IDs or timestamps.
-
-
 
 ---
 
@@ -356,13 +354,11 @@ This repository also houses **`clip-engine/`**, a dedicated, isolated curation a
 - **Data-Packed Hero-Title Cover**: Every future reel MUST populate `meta.coverHeroTitle` (the IPO/topic name in **large, bold, highlighted uppercase letters** in the center), `meta.coverBadge`, `meta.coverAlert`, and `meta.coverFooter` (no generic `"Important Investing Rule"` placeholders).
 - **Vary Style & Position Per Reel**: Adapt highlight colors, badge placement, tilt, and visual hierarchy per topic so every reel's opening cover frame looks fresh and distinct.
 
-
 ---
 
 ### 25. Minimum 30–40 Second Informative Runtime (All Future Reels) [USER MANDATE]
 
 - **Minimum Duration**: Every future reel MUST be **at least 30–40 seconds** long (~90–125 spoken words) so the viewer gets genuine, actionable information and context — never rush a reel into 18–22 seconds.
-
 
 ---
 
@@ -396,9 +392,22 @@ Every reel is made **ONCE** and published **UNCHANGED** on Instagram, Facebook, 
    - Confirm last-frame disclaimer + source line exist, `title <= 100` chars, `<= 5` hashtags.
    - Run `node scripts/validate-reel.mjs reels/<slug>/reel.json`, render MP4, then run `node scripts/lint-video.mjs out/<slug>.mp4`. Report PASS/FAIL for each check before delivering.
 
-
 ---
 
 ### 27. Lead Publisher & Scheduler Protocol (`publisher/PUBLISHING_RULES.md`) [USER MANDATE]
 
 - Whenever the user asks to publish or schedule reels on YouTube (or prepare them for Instagram/Facebook), the Agent acts as Lead Publisher and follows [publisher/PUBLISHING_RULES.md](publisher/PUBLISHING_RULES.md): SEBI-safe `lint.mjs` check, `containsSyntheticMedia: true`, custom thumbnail (`thumbnails.set`), topic-based playlist (`playlistItems.insert`), first comment (`commentThreads.insert`), and IST `publishAt` scheduling via `publisher/`.
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/airplane-lightning-v35-dynamic.mp4
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/car-airbag-30ms-v35-clean.mp4
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/newyear-skyshot-fireworks-v3.mp4
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/petrol-pump-v3-cinema-hybrid.mp4
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/induction-cooktop-magnetic-science.mp4
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/demo1-hybrid-cinema-3d.mp4
+
+/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/electric-geyser-thermostat-science (1).mp4

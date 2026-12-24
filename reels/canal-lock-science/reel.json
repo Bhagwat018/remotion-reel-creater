@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "slug": "canal-lock-science",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 0.95,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "handle": "@techwith.genz",
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 38,
+    "voiceFile": "reels/canal-lock-science/voice.mp3",
+    "wordsFile": "reels/canal-lock-science/words.json"
+  },
+  "voiceover": {
+    "text": "Agar aap pachaas hazaar ton ka ship oonchi lake par le jana chahte hain, toh paani ka ramp bana dijiye. Lekin upar ka paani neeche beh kar ship ko peeche dhakel dega. Toh aap beech mein concrete chamber aur do steel gates lagate hain. Ship andar aata hai aur peeche ka gate band hota hai. Lekin bina pump ke ship upar kaise uthega? Toh aap neeche ka valve kholte hain jo upar wali lake se juda hai. Gravity se paani andar bharta hai aur ship upar uthta hai. Lekin aage ka gate dabav se khul nahi sakta. Toh aap dono taraf water level barabar hone dete hain. Ab gate khulta hai aur ship upar nikal jata hai. Aap ne abhi ek canal lock bana liya."
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 5,
+      "caption": "50,000 Ton Ship Bina Pump Upar Kaise Jata Hai?",
+      "captions": [
+        {
+          "text": "50,000 Ton Ship Bina Pump Upar Kaise Jata Hai?",
+          "tone": "red"
+        }
+      ],
+      "tone": "red",
+      "elements": []
+    }
+  ]
+}

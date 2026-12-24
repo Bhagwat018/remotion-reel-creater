@@ -13697,3 +13697,183 @@ Error: Timeout (30000ms) exceeded rendering the component initially. Open delayR
 ❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
 
 [2026-12-22 12:45:09] ❌ Error during render: Render failed for 3-ipo-closing-8-dec
+[2026-12-22 17:45:05] =======================================================
+[2026-12-22 17:45:05] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-22 17:45:05] ⏰ Current IST: 2026-12-22 05:45:05 PM (17:45)
+[2026-12-22 17:45:05] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-22 17:45:05] =======================================================
+[2026-12-22 17:45:05] 📊 Today's Progress: 0/2 reels posted
+[2026-12-22 17:45:05] 🎯 Selected next reel: 3-ipo-closing-8-dec
+[2026-12-22 17:45:05]    Title: None
+[2026-12-22 17:45:05]    Lead-in: None
+[2026-12-22 17:45:05] 🎬 Rendering reel 3-ipo-closing-8-dec via render-reel.mjs...
+[2026-12-22 17:45:09] ❌ Render failed:
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 0, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error  Could not play audio with src /public/bgm/cyber-groove.mp3: [object MediaError]. See https://remotion.dev/docs/media-playback-error for help.
+
+❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
+
+[2026-12-22 17:45:09] ❌ Error during render: Render failed for 3-ipo-closing-8-dec
+[2026-12-22 17:45:05] =======================================================
+[2026-12-22 17:45:05] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-22 17:45:05] ⏰ Current IST: 2026-12-22 05:45:05 PM (17:45)
+[2026-12-22 17:45:05] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-22 17:45:05] =======================================================
+[2026-12-22 17:45:05] 📊 Today's Progress: 0/2 reels posted
+[2026-12-22 17:45:05] 🎯 Selected next reel: 3-ipo-closing-8-dec
+[2026-12-22 17:45:05]    Title: None
+[2026-12-22 17:45:05]    Lead-in: None
+[2026-12-22 17:45:05] 🎬 Rendering reel 3-ipo-closing-8-dec via render-reel.mjs...
+[2026-12-22 17:45:09] ❌ Render failed:
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 0, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error  Could not play audio with src /public/bgm/cyber-groove.mp3: [object MediaError]. See https://remotion.dev/docs/media-playback-error for help.
+
+❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
+
+[2026-12-22 17:45:09] ❌ Error during render: Render failed for 3-ipo-closing-8-dec
+[2026-12-23 12:45:05] =======================================================
+[2026-12-23 12:45:05] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-23 12:45:05] ⏰ Current IST: 2026-12-23 12:45:05 PM (12:45)
+[2026-12-23 12:45:05] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-23 12:45:05] =======================================================
+[2026-12-23 12:45:05] 📊 Today's Progress: 0/2 reels posted
+[2026-12-23 12:45:05] 🎯 Selected next reel: 3-ipo-closing-8-dec
+[2026-12-23 12:45:05]    Title: None
+[2026-12-23 12:45:05]    Lead-in: None
+[2026-12-23 12:45:05] 🎬 Rendering reel 3-ipo-closing-8-dec via render-reel.mjs...
+[2026-12-23 12:45:09] ❌ Render failed:
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 1, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error  Could not play audio with src /public/bgm/cyber-groove.mp3: [object MediaError]. See https://remotion.dev/docs/media-playback-error for help.
+
+❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
+
+[2026-12-23 12:45:09] ❌ Error during render: Render failed for 3-ipo-closing-8-dec
+[2026-12-23 12:45:05] =======================================================
+[2026-12-23 12:45:05] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-23 12:45:05] ⏰ Current IST: 2026-12-23 12:45:05 PM (12:45)
+[2026-12-23 12:45:05] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-23 12:45:05] =======================================================
+[2026-12-23 12:45:05] 📊 Today's Progress: 0/2 reels posted
+[2026-12-23 12:45:05] 🎯 Selected next reel: 3-ipo-closing-8-dec
+[2026-12-23 12:45:05]    Title: None
+[2026-12-23 12:45:05]    Lead-in: None
+[2026-12-23 12:45:05] 🎬 Rendering reel 3-ipo-closing-8-dec via render-reel.mjs...
+[2026-12-23 12:45:09] ❌ Render failed:
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 1, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error  Could not play audio with src /public/bgm/cyber-groove.mp3: [object MediaError]. See https://remotion.dev/docs/media-playback-error for help.
+
+❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
+
+[2026-12-23 12:45:09] ❌ Error during render: Render failed for 3-ipo-closing-8-dec
+[2026-12-23 17:45:04] =======================================================
+[2026-12-23 17:45:04] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-23 17:45:04] ⏰ Current IST: 2026-12-23 05:45:04 PM (17:45)
+[2026-12-23 17:45:04] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-23 17:45:04] =======================================================
+[2026-12-23 17:45:04] 📊 Today's Progress: 0/2 reels posted
+[2026-12-23 17:45:04] 🎯 Selected next reel: 3-ipo-closing-8-dec
+[2026-12-23 17:45:04]    Title: None
+[2026-12-23 17:45:04]    Lead-in: None
+[2026-12-23 17:45:04] 🎬 Rendering reel 3-ipo-closing-8-dec via render-reel.mjs...
+[2026-12-23 17:45:08] ❌ Render failed:
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 1, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error  Could not play audio with src /public/bgm/cyber-groove.mp3: [object MediaError]. See https://remotion.dev/docs/media-playback-error for help.
+
+❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
+
+[2026-12-23 17:45:08] ❌ Error during render: Render failed for 3-ipo-closing-8-dec
+[2026-12-23 17:45:04] =======================================================
+[2026-12-23 17:45:04] 🤖 TECHWITHGENZ AUTONOMOUS SCHEDULER: EXECUTION TRIGGER
+[2026-12-23 17:45:04] ⏰ Current IST: 2026-12-23 05:45:04 PM (17:45)
+[2026-12-23 17:45:04] 🎯 Policy: Exactly 2 Reels/Day between 12:00 PM and 8:00 PM IST
+[2026-12-23 17:45:04] =======================================================
+[2026-12-23 17:45:04] 📊 Today's Progress: 0/2 reels posted
+[2026-12-23 17:45:04] 🎯 Selected next reel: 3-ipo-closing-8-dec
+[2026-12-23 17:45:04]    Title: None
+[2026-12-23 17:45:04]    Lead-in: None
+[2026-12-23 17:45:04] 🎬 Rendering reel 3-ipo-closing-8-dec via render-reel.mjs...
+[2026-12-23 17:45:08] ❌ Render failed:
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 28 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 1, node_modules/@remotion/google-fonts/dist/esm/ABeeZee-ay08gs2s.mjs:159] Made 52 network requests to load fonts for Plus Jakarta Sans. Consider loading fewer weights and subsets by passing options to loadFont(). Disable this warning by passing "ignoreTooManyRequestsWarning: true" to "options".
+[Tab 0, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 1, src/components/Headline.tsx:128] DEBUG_HEADLINE_TOKENS: {"text":"RUNTIME *VIDEO* ENGINE","list":[{"text":"RUNTIME "},{"text":"VIDEO","annotation":"highlight"},{"text":" ENGINE"}]}
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: "RUNTIME ", color: "#000000" }
+[Tab 1, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[Tab 0, src/components/Headline.tsx:160] DEBUG_TOKEN_0_RENDER: { tokenText: " ENGINE", color: "#000000" }
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+[http://localhost:3000/public/bgm/cyber-groove.mp3] Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error  Could not play audio with src /public/bgm/cyber-groove.mp3: [object MediaError]. See https://remotion.dev/docs/media-playback-error for help.
+
+❌ Remotion render failed: Command failed: npx remotion render Reel "/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/out/3-ipo-closing-8-dec.mp4" --props="/Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/reels/3-ipo-closing-8-dec/.props.resolved.json" --concurrency=2
+
+[2026-12-23 17:45:08] ❌ Error during render: Render failed for 3-ipo-closing-8-dec

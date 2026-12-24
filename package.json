@@ -9,6 +9,7 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
     "@remotion/animated-emoji": "4.0.538",
     "@remotion/cli": "4.0.538",
     "@remotion/gif": "4.0.538",
@@ -23,7 +24,9 @@
     "@remotion/sfx": "^4.0.538",
     "@remotion/shapes": "^4.0.538",
     "@remotion/starburst": "4.0.538",
+    "@remotion/three": "^4.0.538",
     "@remotion/transitions": "4.0.538",
+    "@types/three": "^0.188.0",
     "cloudinary": "^2.11.0",
     "hyperframes": "^0.9.33",
     "msedge-tts": "^2.1.1",
@@ -32,6 +35,7 @@
     "react-dom": "19.2.3",
     "react-icons": "^5.7.0",
     "remotion": "4.0.538",
+    "three": "^0.188.0",
     "zod": "4.5.4"
   },
   "devDependencies": {

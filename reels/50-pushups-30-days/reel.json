@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "slug": "50-pushups-30-days",
+    "theme": "refstyle",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 0.95,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "handle": "@techwith.genz",
+    "broll": {
+      "enabled": false
+    },
+    "avatar": {
+      "enabled": false
+    },
+    "durationSec": 26,
+    "voiceFile": "reels/50-pushups-30-days/voice.mp3",
+    "wordsFile": "reels/50-pushups-30-days/words.json"
+  },
+  "voiceover": {
+    "text": "Bhai, roz 50 push-ups aur 30 din, shareer sach mein badal jata hai. Pehle 7 din sirf dard aur thakan milegi. Tumhari chest aur triceps shock mein rahenge. Ruko. Asli khel 14ve din se shuru hota hai. Nasein bahar aane lagengi, aur stamina doguna mehsoos hoga. 30 din poore? Tumhara posture seedha, aur upper body lohe jaisi tight. Lekin ek galti mat karna. Kharab form se kandhon par load padega. Kal se shuru karoge?"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "refstyle",
+      "startSec": 0,
+      "endSec": 5,
+      "caption": "50 Push-Ups × 30 Din",
+      "captions": [
+        {
+          "text": "50 Push-Ups × 30 Din",
+          "tone": "red"
+        }
+      ],
+      "tone": "red",
+      "elements": []
+    }
+  ]
+}
