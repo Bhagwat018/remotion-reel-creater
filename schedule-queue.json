@@ -738,6 +738,23 @@
       "facebookVideoId": "1749005866897627",
       "instagramStatus": "pending",
       "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/touchscreen-electricity-v36.mp4"
+    },
+    {
+      "slug": "newyear-party-popper-v36",
+      "priority": "P0",
+      "reason": "New Year party popper science reel scheduled 3-4 days before New Year",
+      "title": "Party Popper Ek Second Mein Blast Kaise Karta Hai? 🎉🔬 #Shorts",
+      "caption": "New Year aane wala hai! 🎉 Par kya aapko pata hai party popper ke andar bina aag ke itna bada blast kaise hota hai? Dekho iske peeche ki amazing science! Follow @techwith.genz",
+      "hashtags": "#newyear #partypopper #science #engineering #facts #techwithgenz #viralreels #Shorts",
+      "youtubeStatus": "scheduled",
+      "youtubeVideoId": null,
+      "createdAt": "2026-12-24T12:12:13.358Z",
+      "publishAt": "2026-12-28T03:00:00.000Z",
+      "slotLabel": "2026-12-28 08:30 IST",
+      "facebookStatus": "scheduled",
+      "facebookVideoId": "1466935528487365",
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/newyear-party-popper-v36.mp4"
     }
   ]
 }
