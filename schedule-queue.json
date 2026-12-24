@@ -537,8 +537,9 @@
       "createdAt": "2026-12-24T11:05:28.889Z",
       "publishAt": "2026-12-24T13:00:00.000Z",
       "slotLabel": "2026-12-24 18:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/airplane-door-pressure-v36.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/airplane-door-pressure-v36.mp4",
+      "instagramMediaId": "18037215983681830"
     },
     {
       "slug": "bulletproof-glass-layers-v36",
