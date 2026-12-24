@@ -721,6 +721,23 @@
       "facebookVideoId": "1726453228827389",
       "instagramStatus": "pending",
       "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/submarine-ballast-tanks-v36.mp4"
+    },
+    {
+      "slug": "touchscreen-electricity-v36",
+      "priority": "P1",
+      "reason": "Auto-dropped reel",
+      "title": "touchscreen electricity v36 #Shorts",
+      "caption": "touchscreen electricity v36 — Poora science aur reality check! Follow @techwith.genz",
+      "hashtags": "#science #engineering #facts #techwithgenz #viralreels #Shorts",
+      "youtubeStatus": "scheduled",
+      "youtubeVideoId": null,
+      "createdAt": "2026-12-24T11:32:04.282Z",
+      "publishAt": "2026-12-27T16:00:00.000Z",
+      "slotLabel": "2026-12-27 21:30 IST",
+      "facebookStatus": "scheduled",
+      "facebookVideoId": "1749005866897627",
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/touchscreen-electricity-v36.mp4"
     }
   ]
 }
