@@ -674,6 +674,36 @@
       "slotLabel": "2026-12-26 21:30 IST",
       "instagramStatus": "pending",
       "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-thermos-v35-dynamic.mp4"
+    },
+    {
+      "slug": "atm-note-counter-v36",
+      "priority": "P1",
+      "reason": "Auto-dropped reel",
+      "title": "atm note counter v36 #Shorts",
+      "caption": "atm note counter v36 — Poora science aur reality check! Follow @techwith.genz",
+      "hashtags": "#science #engineering #facts #techwithgenz #viralreels #Shorts",
+      "youtubeStatus": "pending",
+      "youtubeVideoId": null,
+      "createdAt": "2026-12-24T11:30:37.900Z",
+      "publishAt": "2026-12-27T03:00:00.000Z",
+      "slotLabel": "2026-12-27 08:30 IST"
+    },
+    {
+      "slug": "noise-cancelling-headphones-v36",
+      "priority": "P1",
+      "reason": "Auto-dropped reel",
+      "title": "noise cancelling headphones v36 #Shorts",
+      "caption": "noise cancelling headphones v36 — Poora science aur reality check! Follow @techwith.genz",
+      "hashtags": "#science #engineering #facts #techwithgenz #viralreels #Shorts",
+      "youtubeStatus": "scheduled",
+      "youtubeVideoId": null,
+      "createdAt": "2026-12-24T11:31:14.266Z",
+      "publishAt": "2026-12-27T07:00:00.000Z",
+      "slotLabel": "2026-12-27 12:30 IST",
+      "facebookStatus": "scheduled",
+      "facebookVideoId": "1527388072648711",
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/noise-cancelling-headphones-v36.mp4"
     }
   ]
 }
