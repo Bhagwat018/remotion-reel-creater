@@ -1,0 +1,627 @@
+[
+  {
+    "word": "Agar",
+    "startSec": 0,
+    "endSec": 0.29
+  },
+  {
+    "word": "aap",
+    "startSec": 0.29,
+    "endSec": 0.51
+  },
+  {
+    "word": "pachaas",
+    "startSec": 0.51,
+    "endSec": 1.03
+  },
+  {
+    "word": "hazaar",
+    "startSec": 1.03,
+    "endSec": 1.47
+  },
+  {
+    "word": "ton",
+    "startSec": 1.47,
+    "endSec": 1.69
+  },
+  {
+    "word": "ka",
+    "startSec": 1.69,
+    "endSec": 1.83
+  },
+  {
+    "word": "ship",
+    "startSec": 1.83,
+    "endSec": 2.13
+  },
+  {
+    "word": "oonchi",
+    "startSec": 2.13,
+    "endSec": 2.57
+  },
+  {
+    "word": "lake",
+    "startSec": 2.57,
+    "endSec": 2.86
+  },
+  {
+    "word": "par",
+    "startSec": 2.86,
+    "endSec": 3.08
+  },
+  {
+    "word": "le",
+    "startSec": 3.08,
+    "endSec": 3.23
+  },
+  {
+    "word": "jana",
+    "startSec": 3.23,
+    "endSec": 3.52
+  },
+  {
+    "word": "chahte",
+    "startSec": 3.52,
+    "endSec": 3.96
+  },
+  {
+    "word": "hain,",
+    "startSec": 3.96,
+    "endSec": 4.26
+  },
+  {
+    "word": "toh",
+    "startSec": 4.26,
+    "endSec": 4.48
+  },
+  {
+    "word": "paani",
+    "startSec": 4.48,
+    "endSec": 4.84
+  },
+  {
+    "word": "ka",
+    "startSec": 4.84,
+    "endSec": 4.99
+  },
+  {
+    "word": "ramp",
+    "startSec": 4.99,
+    "endSec": 5.28
+  },
+  {
+    "word": "bana",
+    "startSec": 5.28,
+    "endSec": 5.58
+  },
+  {
+    "word": "dijiye.",
+    "startSec": 5.58,
+    "endSec": 6.02
+  },
+  {
+    "word": "Lekin",
+    "startSec": 6.02,
+    "endSec": 6.38
+  },
+  {
+    "word": "upar",
+    "startSec": 6.38,
+    "endSec": 6.68
+  },
+  {
+    "word": "ka",
+    "startSec": 6.68,
+    "endSec": 6.82
+  },
+  {
+    "word": "paani",
+    "startSec": 6.82,
+    "endSec": 7.19
+  },
+  {
+    "word": "neeche",
+    "startSec": 7.19,
+    "endSec": 7.63
+  },
+  {
+    "word": "beh",
+    "startSec": 7.63,
+    "endSec": 7.85
+  },
+  {
+    "word": "kar",
+    "startSec": 7.85,
+    "endSec": 8.07
+  },
+  {
+    "word": "ship",
+    "startSec": 8.07,
+    "endSec": 8.36
+  },
+  {
+    "word": "ko",
+    "startSec": 8.36,
+    "endSec": 8.51
+  },
+  {
+    "word": "peeche",
+    "startSec": 8.51,
+    "endSec": 8.95
+  },
+  {
+    "word": "dhakel",
+    "startSec": 8.95,
+    "endSec": 9.39
+  },
+  {
+    "word": "dega.",
+    "startSec": 9.39,
+    "endSec": 9.69
+  },
+  {
+    "word": "Toh",
+    "startSec": 9.69,
+    "endSec": 9.91
+  },
+  {
+    "word": "aap",
+    "startSec": 9.91,
+    "endSec": 10.13
+  },
+  {
+    "word": "beech",
+    "startSec": 10.13,
+    "endSec": 10.49
+  },
+  {
+    "word": "mein",
+    "startSec": 10.49,
+    "endSec": 10.79
+  },
+  {
+    "word": "concrete",
+    "startSec": 10.79,
+    "endSec": 11.37
+  },
+  {
+    "word": "chamber",
+    "startSec": 11.37,
+    "endSec": 11.89
+  },
+  {
+    "word": "aur",
+    "startSec": 11.89,
+    "endSec": 12.11
+  },
+  {
+    "word": "do",
+    "startSec": 12.11,
+    "endSec": 12.25
+  },
+  {
+    "word": "steel",
+    "startSec": 12.25,
+    "endSec": 12.62
+  },
+  {
+    "word": "gates",
+    "startSec": 12.62,
+    "endSec": 12.99
+  },
+  {
+    "word": "lagate",
+    "startSec": 12.99,
+    "endSec": 13.43
+  },
+  {
+    "word": "hain.",
+    "startSec": 13.43,
+    "endSec": 13.72
+  },
+  {
+    "word": "Ship",
+    "startSec": 13.72,
+    "endSec": 14.01
+  },
+  {
+    "word": "andar",
+    "startSec": 14.01,
+    "endSec": 14.38
+  },
+  {
+    "word": "aata",
+    "startSec": 14.38,
+    "endSec": 14.67
+  },
+  {
+    "word": "hai",
+    "startSec": 14.67,
+    "endSec": 14.89
+  },
+  {
+    "word": "aur",
+    "startSec": 14.89,
+    "endSec": 15.11
+  },
+  {
+    "word": "peeche",
+    "startSec": 15.11,
+    "endSec": 15.56
+  },
+  {
+    "word": "ka",
+    "startSec": 15.56,
+    "endSec": 15.7
+  },
+  {
+    "word": "gate",
+    "startSec": 15.7,
+    "endSec": 16
+  },
+  {
+    "word": "band",
+    "startSec": 16,
+    "endSec": 16.29
+  },
+  {
+    "word": "hota",
+    "startSec": 16.29,
+    "endSec": 16.58
+  },
+  {
+    "word": "hai.",
+    "startSec": 16.58,
+    "endSec": 16.8
+  },
+  {
+    "word": "Lekin",
+    "startSec": 16.8,
+    "endSec": 17.17
+  },
+  {
+    "word": "bina",
+    "startSec": 17.17,
+    "endSec": 17.46
+  },
+  {
+    "word": "pump",
+    "startSec": 17.46,
+    "endSec": 17.76
+  },
+  {
+    "word": "ke",
+    "startSec": 17.76,
+    "endSec": 17.9
+  },
+  {
+    "word": "ship",
+    "startSec": 17.9,
+    "endSec": 18.2
+  },
+  {
+    "word": "upar",
+    "startSec": 18.2,
+    "endSec": 18.49
+  },
+  {
+    "word": "kaise",
+    "startSec": 18.49,
+    "endSec": 18.86
+  },
+  {
+    "word": "uthega?",
+    "startSec": 18.86,
+    "endSec": 19.3
+  },
+  {
+    "word": "Toh",
+    "startSec": 19.3,
+    "endSec": 19.52
+  },
+  {
+    "word": "aap",
+    "startSec": 19.52,
+    "endSec": 19.74
+  },
+  {
+    "word": "neeche",
+    "startSec": 19.74,
+    "endSec": 20.18
+  },
+  {
+    "word": "ka",
+    "startSec": 20.18,
+    "endSec": 20.32
+  },
+  {
+    "word": "valve",
+    "startSec": 20.32,
+    "endSec": 20.69
+  },
+  {
+    "word": "kholte",
+    "startSec": 20.69,
+    "endSec": 21.13
+  },
+  {
+    "word": "hain",
+    "startSec": 21.13,
+    "endSec": 21.42
+  },
+  {
+    "word": "jo",
+    "startSec": 21.42,
+    "endSec": 21.57
+  },
+  {
+    "word": "upar",
+    "startSec": 21.57,
+    "endSec": 21.87
+  },
+  {
+    "word": "wali",
+    "startSec": 21.87,
+    "endSec": 22.16
+  },
+  {
+    "word": "lake",
+    "startSec": 22.16,
+    "endSec": 22.45
+  },
+  {
+    "word": "se",
+    "startSec": 22.45,
+    "endSec": 22.6
+  },
+  {
+    "word": "juda",
+    "startSec": 22.6,
+    "endSec": 22.89
+  },
+  {
+    "word": "hai.",
+    "startSec": 22.89,
+    "endSec": 23.11
+  },
+  {
+    "word": "Gravity",
+    "startSec": 23.11,
+    "endSec": 23.63
+  },
+  {
+    "word": "se",
+    "startSec": 23.63,
+    "endSec": 23.77
+  },
+  {
+    "word": "paani",
+    "startSec": 23.77,
+    "endSec": 24.14
+  },
+  {
+    "word": "andar",
+    "startSec": 24.14,
+    "endSec": 24.51
+  },
+  {
+    "word": "bharta",
+    "startSec": 24.51,
+    "endSec": 24.95
+  },
+  {
+    "word": "hai",
+    "startSec": 24.95,
+    "endSec": 25.17
+  },
+  {
+    "word": "aur",
+    "startSec": 25.17,
+    "endSec": 25.39
+  },
+  {
+    "word": "ship",
+    "startSec": 25.39,
+    "endSec": 25.68
+  },
+  {
+    "word": "upar",
+    "startSec": 25.68,
+    "endSec": 25.97
+  },
+  {
+    "word": "uthta",
+    "startSec": 25.97,
+    "endSec": 26.34
+  },
+  {
+    "word": "hai.",
+    "startSec": 26.34,
+    "endSec": 26.56
+  },
+  {
+    "word": "Lekin",
+    "startSec": 26.56,
+    "endSec": 26.93
+  },
+  {
+    "word": "aage",
+    "startSec": 26.93,
+    "endSec": 27.22
+  },
+  {
+    "word": "ka",
+    "startSec": 27.22,
+    "endSec": 27.37
+  },
+  {
+    "word": "gate",
+    "startSec": 27.37,
+    "endSec": 27.66
+  },
+  {
+    "word": "dabav",
+    "startSec": 27.66,
+    "endSec": 28.03
+  },
+  {
+    "word": "se",
+    "startSec": 28.03,
+    "endSec": 28.18
+  },
+  {
+    "word": "khul",
+    "startSec": 28.18,
+    "endSec": 28.47
+  },
+  {
+    "word": "nahi",
+    "startSec": 28.47,
+    "endSec": 28.76
+  },
+  {
+    "word": "sakta.",
+    "startSec": 28.76,
+    "endSec": 29.13
+  },
+  {
+    "word": "Toh",
+    "startSec": 29.13,
+    "endSec": 29.35
+  },
+  {
+    "word": "aap",
+    "startSec": 29.35,
+    "endSec": 29.57
+  },
+  {
+    "word": "dono",
+    "startSec": 29.57,
+    "endSec": 29.86
+  },
+  {
+    "word": "taraf",
+    "startSec": 29.86,
+    "endSec": 30.23
+  },
+  {
+    "word": "water",
+    "startSec": 30.23,
+    "endSec": 30.6
+  },
+  {
+    "word": "level",
+    "startSec": 30.6,
+    "endSec": 30.96
+  },
+  {
+    "word": "barabar",
+    "startSec": 30.96,
+    "endSec": 31.48
+  },
+  {
+    "word": "hone",
+    "startSec": 31.48,
+    "endSec": 31.77
+  },
+  {
+    "word": "dete",
+    "startSec": 31.77,
+    "endSec": 32.06
+  },
+  {
+    "word": "hain.",
+    "startSec": 32.06,
+    "endSec": 32.36
+  },
+  {
+    "word": "Ab",
+    "startSec": 32.36,
+    "endSec": 32.5
+  },
+  {
+    "word": "gate",
+    "startSec": 32.5,
+    "endSec": 32.8
+  },
+  {
+    "word": "khulta",
+    "startSec": 32.8,
+    "endSec": 33.24
+  },
+  {
+    "word": "hai",
+    "startSec": 33.24,
+    "endSec": 33.46
+  },
+  {
+    "word": "aur",
+    "startSec": 33.46,
+    "endSec": 33.68
+  },
+  {
+    "word": "ship",
+    "startSec": 33.68,
+    "endSec": 33.97
+  },
+  {
+    "word": "upar",
+    "startSec": 33.97,
+    "endSec": 34.27
+  },
+  {
+    "word": "nikal",
+    "startSec": 34.27,
+    "endSec": 34.63
+  },
+  {
+    "word": "jata",
+    "startSec": 34.63,
+    "endSec": 34.93
+  },
+  {
+    "word": "hai.",
+    "startSec": 34.93,
+    "endSec": 35.15
+  },
+  {
+    "word": "Aap",
+    "startSec": 35.15,
+    "endSec": 35.37
+  },
+  {
+    "word": "ne",
+    "startSec": 35.37,
+    "endSec": 35.51
+  },
+  {
+    "word": "abhi",
+    "startSec": 35.51,
+    "endSec": 35.81
+  },
+  {
+    "word": "ek",
+    "startSec": 35.81,
+    "endSec": 35.95
+  },
+  {
+    "word": "canal",
+    "startSec": 35.95,
+    "endSec": 36.32
+  },
+  {
+    "word": "lock",
+    "startSec": 36.32,
+    "endSec": 36.61
+  },
+  {
+    "word": "bana",
+    "startSec": 36.61,
+    "endSec": 36.91
+  },
+  {
+    "word": "liya.",
+    "startSec": 36.91,
+    "endSec": 37.2
+  }
+]
