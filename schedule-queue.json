@@ -553,8 +553,9 @@
       "createdAt": "2026-12-24T11:06:17.843Z",
       "publishAt": "2026-12-24T16:00:00.000Z",
       "slotLabel": "2026-12-24 21:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/bulletproof-glass-layers-v36.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/bulletproof-glass-layers-v36.mp4",
+      "instagramMediaId": "18141403567657597"
     },
     {
       "slug": "car-seatbelt-lock-v36",
