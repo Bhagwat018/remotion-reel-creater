@@ -1,0 +1,65 @@
+name: Cloud Instagram Publisher
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-ig:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Publish due Instagram Reels
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          node -e '
+          import fs from "fs";
+          import { publishInstagramReel } from "./publisher/lib/meta.mjs";
+
+          const q = JSON.parse(fs.readFileSync("schedule-queue.json", "utf8"));
+          const now = Date.now();
+          let changed = false;
+
+          for (const item of q.items) {
+            if (item.instagramStatus !== "pending" || !item.instagramVideoUrl) continue;
+            if (new Date(item.publishAt).getTime() > now) continue;
+
+            console.log(`Publishing due IG reel: ${item.slug} (${item.slotLabel})...`);
+            const caption = `${item.caption || ""}\n\n${item.hashtags || "#techwithgenz"}`.trim();
+            const res = await publishInstagramReel({
+              accessToken: process.env.META_ACCESS_TOKEN,
+              igUserId: process.env.META_IG_USER_ID,
+              videoUrl: item.instagramVideoUrl,
+              caption,
+            });
+            item.instagramStatus = "published";
+            item.instagramMediaId = res.mediaId;
+            changed = true;
+            console.log(`✅ Instagram Published: ${res.mediaId}`);
+          }
+
+          if (changed) {
+            fs.writeFileSync("schedule-queue.json", JSON.stringify(q, null, 2) + "\n");
+          } else {
+            console.log("No due Instagram reels right now.");
+          }
+          ' --input-type=module
+
+      - name: Commit updated queue
+        run: |
+          git config user.name "techwithgenz-bot"
+          git config user.email "bot@techwithgenz.local"
+          git add schedule-queue.json || true
+          git commit -m "chore: mark published IG reels" || echo "No changes"
+          git push || true
