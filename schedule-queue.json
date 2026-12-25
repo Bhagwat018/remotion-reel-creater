@@ -617,8 +617,9 @@
       "createdAt": "2026-12-24T11:07:25.785Z",
       "publishAt": "2026-12-25T16:00:00.000Z",
       "slotLabel": "2026-12-25 21:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/pressure-cooker-safety-v36.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/pressure-cooker-safety-v36.mp4",
+      "instagramMediaId": "18083241443757319"
     },
     {
       "slug": "skyscraper-damper-ball-v36",
