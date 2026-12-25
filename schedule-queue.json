@@ -585,8 +585,9 @@
       "createdAt": "2026-12-24T11:06:49.546Z",
       "publishAt": "2026-12-25T07:00:00.000Z",
       "slotLabel": "2026-12-25 12:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/elevator-safety-v35-dynamic.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/elevator-safety-v35-dynamic.mp4",
+      "instagramMediaId": "17920680108575333"
     },
     {
       "slug": "microwave-metal-spark-v36",
@@ -600,8 +601,9 @@
       "createdAt": "2026-12-24T11:07:08.672Z",
       "publishAt": "2026-12-25T13:00:00.000Z",
       "slotLabel": "2026-12-25 18:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/microwave-metal-spark-v36.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/microwave-metal-spark-v36.mp4",
+      "instagramMediaId": "17995782990081371"
     },
     {
       "slug": "pressure-cooker-safety-v36",
