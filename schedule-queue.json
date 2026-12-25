@@ -569,8 +569,9 @@
       "createdAt": "2026-12-24T11:06:35.321Z",
       "publishAt": "2026-12-25T03:00:00.000Z",
       "slotLabel": "2026-12-25 08:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/car-seatbelt-lock-v36.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/car-seatbelt-lock-v36.mp4",
+      "instagramMediaId": "18234201139337276"
     },
     {
       "slug": "elevator-safety-v35-dynamic",
