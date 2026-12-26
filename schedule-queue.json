@@ -633,8 +633,9 @@
       "createdAt": "2026-12-24T11:07:41.401Z",
       "publishAt": "2026-12-26T03:00:00.000Z",
       "slotLabel": "2026-12-26 08:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/skyscraper-damper-ball-v36.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/skyscraper-damper-ball-v36.mp4",
+      "instagramMediaId": "18346414486302579"
     },
     {
       "slug": "train-conical-wheel-v36-trial",
@@ -648,8 +649,9 @@
       "createdAt": "2026-12-24T11:07:58.536Z",
       "publishAt": "2026-12-26T07:00:00.000Z",
       "slotLabel": "2026-12-26 12:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/train-conical-wheel-v36-trial.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/train-conical-wheel-v36-trial.mp4",
+      "instagramMediaId": "18124637128785864"
     },
     {
       "slug": "winter-fog-light-v36-trial",
