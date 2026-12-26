@@ -681,8 +681,9 @@
       "createdAt": "2026-12-24T11:08:28.441Z",
       "publishAt": "2026-12-26T16:00:00.000Z",
       "slotLabel": "2026-12-26 21:30 IST",
-      "instagramStatus": "pending",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-thermos-v35-dynamic.mp4"
+      "instagramStatus": "published",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-thermos-v35-dynamic.mp4",
+      "instagramMediaId": "18121848329026112"
     },
     {
       "slug": "atm-note-counter-v36",
