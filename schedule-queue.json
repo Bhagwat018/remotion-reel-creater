@@ -553,9 +553,8 @@
       "createdAt": "2026-12-24T11:06:17.843Z",
       "publishAt": "2026-12-24T16:00:00.000Z",
       "slotLabel": "2026-12-24 21:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/bulletproof-glass-layers-v36.mp4",
-      "instagramMediaId": "18141403567657597"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/bulletproof-glass-layers-v36.mp4"
     },
     {
       "slug": "car-seatbelt-lock-v36",
@@ -569,9 +568,8 @@
       "createdAt": "2026-12-24T11:06:35.321Z",
       "publishAt": "2026-12-25T03:00:00.000Z",
       "slotLabel": "2026-12-25 08:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/car-seatbelt-lock-v36.mp4",
-      "instagramMediaId": "18234201139337276"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/car-seatbelt-lock-v36.mp4"
     },
     {
       "slug": "elevator-safety-v35-dynamic",
@@ -585,9 +583,8 @@
       "createdAt": "2026-12-24T11:06:49.546Z",
       "publishAt": "2026-12-25T07:00:00.000Z",
       "slotLabel": "2026-12-25 12:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/elevator-safety-v35-dynamic.mp4",
-      "instagramMediaId": "17920680108575333"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/elevator-safety-v35-dynamic.mp4"
     },
     {
       "slug": "microwave-metal-spark-v36",
@@ -601,9 +598,8 @@
       "createdAt": "2026-12-24T11:07:08.672Z",
       "publishAt": "2026-12-25T13:00:00.000Z",
       "slotLabel": "2026-12-25 18:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/microwave-metal-spark-v36.mp4",
-      "instagramMediaId": "17995782990081371"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/microwave-metal-spark-v36.mp4"
     },
     {
       "slug": "pressure-cooker-safety-v36",
@@ -617,9 +613,8 @@
       "createdAt": "2026-12-24T11:07:25.785Z",
       "publishAt": "2026-12-25T16:00:00.000Z",
       "slotLabel": "2026-12-25 21:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/pressure-cooker-safety-v36.mp4",
-      "instagramMediaId": "18083241443757319"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/pressure-cooker-safety-v36.mp4"
     },
     {
       "slug": "skyscraper-damper-ball-v36",
@@ -633,9 +628,8 @@
       "createdAt": "2026-12-24T11:07:41.401Z",
       "publishAt": "2026-12-26T03:00:00.000Z",
       "slotLabel": "2026-12-26 08:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/skyscraper-damper-ball-v36.mp4",
-      "instagramMediaId": "18346414486302579"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/skyscraper-damper-ball-v36.mp4"
     },
     {
       "slug": "train-conical-wheel-v36-trial",
@@ -649,9 +643,8 @@
       "createdAt": "2026-12-24T11:07:58.536Z",
       "publishAt": "2026-12-26T07:00:00.000Z",
       "slotLabel": "2026-12-26 12:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/train-conical-wheel-v36-trial.mp4",
-      "instagramMediaId": "18124637128785864"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/train-conical-wheel-v36-trial.mp4"
     },
     {
       "slug": "winter-fog-light-v36-trial",
@@ -665,9 +658,8 @@
       "createdAt": "2026-12-24T11:08:14.031Z",
       "publishAt": "2026-12-26T13:00:00.000Z",
       "slotLabel": "2026-12-26 18:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-fog-light-v36-trial.mp4",
-      "instagramMediaId": "17919531771487940"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-fog-light-v36-trial.mp4"
     },
     {
       "slug": "winter-thermos-v35-dynamic",
@@ -681,9 +673,8 @@
       "createdAt": "2026-12-24T11:08:28.441Z",
       "publishAt": "2026-12-26T16:00:00.000Z",
       "slotLabel": "2026-12-26 21:30 IST",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-thermos-v35-dynamic.mp4",
-      "instagramMediaId": "18121848329026112"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/winter-thermos-v35-dynamic.mp4"
     },
     {
       "slug": "atm-note-counter-v36",
@@ -712,9 +703,8 @@
       "slotLabel": "2026-12-27 12:30 IST",
       "facebookStatus": "scheduled",
       "facebookVideoId": "1527388072648711",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/noise-cancelling-headphones-v36.mp4",
-      "instagramMediaId": "18106783181652765"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/noise-cancelling-headphones-v36.mp4"
     },
     {
       "slug": "submarine-ballast-tanks-v36",
@@ -730,9 +720,8 @@
       "slotLabel": "2026-12-27 18:30 IST",
       "facebookStatus": "scheduled",
       "facebookVideoId": "1726453228827389",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/submarine-ballast-tanks-v36.mp4",
-      "instagramMediaId": "17962550793290101"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/submarine-ballast-tanks-v36.mp4"
     },
     {
       "slug": "touchscreen-electricity-v36",
@@ -748,9 +737,8 @@
       "slotLabel": "2026-12-27 21:30 IST",
       "facebookStatus": "scheduled",
       "facebookVideoId": "1749005866897627",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/touchscreen-electricity-v36.mp4",
-      "instagramMediaId": "18132054589999402"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/touchscreen-electricity-v36.mp4"
     },
     {
       "slug": "newyear-party-popper-v36",
@@ -766,9 +754,25 @@
       "slotLabel": "2026-12-28 08:30 IST",
       "facebookStatus": "scheduled",
       "facebookVideoId": "1466935528487365",
-      "instagramStatus": "published",
-      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/newyear-party-popper-v36.mp4",
-      "instagramMediaId": "17971021355986075"
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/newyear-party-popper-v36.mp4"
+    },
+    {
+      "slug": "rbi-25000-fraud-refund-v60-lab",
+      "priority": "P0",
+      "reason": "RBI 25000 fraud refund rule",
+      "title": "RBI New Rule: ₹25,000 Tak Fraud Refund Milega! 🚨💸 #Shorts",
+      "caption": "Agar aapke saath online fraud hota hai, toh RBI ke naye rule ke hisaab se ₹25,000 tak ka refund kaise mil sakta hai? Poora process jaan lo! Follow @techwith.genz",
+      "hashtags": "#rbi #fraud #banking #personalfinance #india #techwithgenz #viralreels #Shorts",
+      "youtubeStatus": "scheduled",
+      "youtubeVideoId": null,
+      "createdAt": "2026-12-28T07:08:33.011Z",
+      "publishAt": "2026-12-28T13:00:00.000Z",
+      "slotLabel": "2026-12-28 18:30 IST",
+      "facebookStatus": "scheduled",
+      "facebookVideoId": "1524593386254478",
+      "instagramStatus": "pending",
+      "instagramVideoUrl": "https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/rbi-25000-fraud-refund-v60-lab.mp4"
     }
   ]
 }
