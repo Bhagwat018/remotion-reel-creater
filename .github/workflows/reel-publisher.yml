@@ -33,17 +33,21 @@ jobs:
     timeout-minutes: 25
 
     steps:
-      - name: Checkout repository
+      - name: Checkout publisher files only
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            publish-from-drive.mjs
+            meta.mjs
+            youtube.mjs
 
       - name: Setup Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-          cache: "npm"
 
-      - name: Install dependencies
-        run: npm install --omit=dev
+      - name: Install googleapis
+        run: npm init -y >/dev/null && npm pkg set type=module && npm install --no-save googleapis@^144.0.0
 
       - name: Check Google Drive Queue & Publish Reels
         env:
