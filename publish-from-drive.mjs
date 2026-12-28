@@ -277,6 +277,10 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
     // Download post.json first to verify chunk count & schedule gate before heavy video download
     await downloadDriveFile(drive, postFile.id, localPost);
     const post = JSON.parse(fs.readFileSync(localPost, "utf8"));
+    const isBreaking = post.priority === "breaking" || /^breaking-/i.test(folder.name);
+    if (isBreaking) {
+      console.log(`⚡ FAST-LANE BREAKING REEL DETECTED: "${folder.name}" — publishing with top priority!`);
+    }
 
     if (!mp4File && post.videoChunkCount && chunkFiles.length < Number(post.videoChunkCount)) {
       console.log(
@@ -452,6 +456,14 @@ async function main() {
 
   const drive = getDriveClient();
   const queuedFolders = await listFolderChildren(drive, queueFolderId, true);
+
+  // Fast-Lane Priority Sort: breaking-* folders jump straight to #1 in the queue
+  queuedFolders.sort((a, b) => {
+    const aBreaking = /^breaking-/i.test(a.name) ? 0 : 1;
+    const bBreaking = /^breaking-/i.test(b.name) ? 0 : 1;
+    if (aBreaking !== bBreaking) return aBreaking - bBreaking;
+    return a.name.localeCompare(b.name);
+  });
 
   if (queuedFolders.length === 0) {
     console.log("✨ Google Drive Queue is empty. Nothing to publish.");
