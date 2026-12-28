@@ -77,19 +77,55 @@ export async function checkMetaTokenHealth() {
 }
 
 /**
- * Publishes or schedules a Facebook Page Reel with optional custom cover thumbnail.
+ * Posts a best-effort first/debate comment on a published Facebook Reel or Instagram Reel.
+ * Non-fatal: logs a warning instead of failing the reel publish if comment permissions are missing.
+ */
+async function postMetaFirstComment({ platformLabel, targetId, comment, accessToken }) {
+  const message = String(comment || "").trim();
+  if (!message || !targetId) return false;
+
+  const maxAttempts = 3;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    await sleep(attempt === 1 ? 4000 : 5000);
+    try {
+      const params = new URLSearchParams({
+        message,
+        access_token: accessToken,
+      });
+      const res = await fetch(`${GRAPH_BASE}/${targetId}/comments`, {
+        method: "POST",
+        body: params,
+      });
+      const data = await parseJsonResponse(res, `${platformLabel} first comment`);
+      console.log(`💬 [${platformLabel}] First comment posted (comment_id=${data.id || "ok"})`);
+      return true;
+    } catch (err) {
+      if (attempt < maxAttempts) {
+        console.log(`⏳ [${platformLabel}] First comment attempt ${attempt}/${maxAttempts} retrying (${err.message})`);
+      } else {
+        console.warn(`⚠️  [${platformLabel}] First comment skipped (non-fatal): ${err.message}`);
+      }
+    }
+  }
+  return false;
+}
+
+/**
+ * Publishes or schedules a Facebook Page Reel with optional custom cover thumbnail and first comment.
  *
  * @param {object} opts
  * @param {string} opts.videoPath - Local path to .mp4 file
  * @param {string} [opts.coverPath] - Local path to cover .jpg/.png thumbnail
  * @param {string} opts.caption - Reel description including hashtags
  * @param {number|null} [opts.publishAtUnix] - Optional Unix timestamp (seconds) to schedule instead of publishing live
+ * @param {string|null} [opts.pinnedComment] - Optional debate/CTA first comment posted right after publish
  */
 export async function publishFacebookReel({
   videoPath,
   coverPath = null,
   caption,
   publishAtUnix = null,
+  pinnedComment = null,
 }) {
   const accessToken = getRequiredEnv("META_ACCESS_TOKEN");
   const pageId = getRequiredEnv("META_PAGE_ID");
@@ -133,6 +169,7 @@ export async function publishFacebookReel({
   await parseJsonResponse(uploadRes, "FB Reels binary upload");
 
   // Step 3: Finish and publish (or schedule)
+  const isScheduled = Boolean(publishAtUnix && Number(publishAtUnix) > Math.floor(Date.now() / 1000) + 600);
   const finishParams = new URLSearchParams({
     access_token: accessToken,
     video_id: videoId,
@@ -140,7 +177,7 @@ export async function publishFacebookReel({
     description: caption,
   });
 
-  if (publishAtUnix && Number(publishAtUnix) > Math.floor(Date.now() / 1000) + 600) {
+  if (isScheduled) {
     finishParams.set("video_state", "SCHEDULED");
     finishParams.set("scheduled_publish_time", String(Math.floor(publishAtUnix)));
   } else {
@@ -160,11 +197,23 @@ export async function publishFacebookReel({
     thumbnailApplied = await setFacebookThumbnail({ videoId, coverPath, accessToken });
   }
 
+  // Step 5: Post first debate/CTA comment (only for live-published reels)
+  let commentPosted = false;
+  if (!isScheduled && pinnedComment) {
+    commentPosted = await postMetaFirstComment({
+      platformLabel: "Facebook",
+      targetId: videoId,
+      comment: pinnedComment,
+      accessToken,
+    });
+  }
+
   return {
     platform: "facebook",
     videoId,
     thumbnailApplied,
-    scheduled: Boolean(publishAtUnix),
+    commentPosted,
+    scheduled: isScheduled,
   };
 }
 
@@ -175,7 +224,6 @@ async function setFacebookThumbnail({ videoId, coverPath, accessToken }) {
   const imageBytes = fs.readFileSync(coverPath);
 
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    // Wait briefly so Facebook registers the finished reel before thumbnail upload
     await sleep(attempt === 1 ? 5000 : 6000);
 
     try {
@@ -207,19 +255,21 @@ async function setFacebookThumbnail({ videoId, coverPath, accessToken }) {
 }
 
 /**
- * Publishes an Instagram Reel with public video_url and optional custom cover_url.
+ * Publishes an Instagram Reel with public video_url, optional custom cover_url, and optional first comment.
  *
  * @param {object} opts
  * @param {string} opts.videoUrl - Public HTTPS URL to .mp4 (e.g., GitHub Release asset)
  * @param {string|null} [opts.coverUrl] - Public HTTPS URL to cover .jpg (e.g., GitHub Release asset)
  * @param {string} opts.caption - Reel caption including hashtags
  * @param {boolean} [opts.shareToFeed=true] - Show reel on main profile grid
+ * @param {string|null} [opts.pinnedComment] - Optional debate/CTA first comment posted right after publish
  */
 export async function publishInstagramReel({
   videoUrl,
   coverUrl = null,
   caption,
   shareToFeed = true,
+  pinnedComment = null,
 }) {
   const accessToken = getRequiredEnv("META_ACCESS_TOKEN");
   const igUserId = getRequiredEnv("META_IG_USER_ID");
@@ -285,12 +335,25 @@ export async function publishInstagramReel({
     body: publishParams,
   });
   const publishData = await parseJsonResponse(publishRes, "IG media_publish");
-  console.log(`✅ [Instagram] Reel published live (media_id=${publishData.id}, customCover=${Boolean(coverUrl)})`);
+  const mediaId = publishData.id;
+  console.log(`✅ [Instagram] Reel published live (media_id=${mediaId}, customCover=${Boolean(coverUrl)})`);
+
+  // Step 4: Post first debate/CTA comment
+  let commentPosted = false;
+  if (pinnedComment && mediaId) {
+    commentPosted = await postMetaFirstComment({
+      platformLabel: "Instagram",
+      targetId: mediaId,
+      comment: pinnedComment,
+      accessToken,
+    });
+  }
 
   return {
     platform: "instagram",
-    mediaId: publishData.id,
+    mediaId,
     creationId,
     coverApplied: Boolean(coverUrl),
+    commentPosted,
   };
 }

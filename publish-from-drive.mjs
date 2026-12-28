@@ -30,7 +30,6 @@ function parseServiceAccountCredentials(raw) {
   if (trimmed.startsWith("{")) {
     return JSON.parse(trimmed);
   }
-  // Also support base64-encoded JSON if stored that way
   const decoded = Buffer.from(trimmed, "base64").toString("utf8");
   return JSON.parse(decoded);
 }
@@ -56,7 +55,7 @@ async function listFolderChildren(drive, folderId, onlyFolders = false) {
     q,
     fields: "files(id, name, mimeType, createdTime, size)",
     orderBy: "createdTime asc",
-    pageSize: 50,
+    pageSize: 100,
     supportsAllDrives: true,
     includeItemsFromAllDrives: true,
   });
@@ -76,6 +75,38 @@ async function downloadDriveFile(drive, fileId, destPath) {
     writer.on("finish", resolve);
     res.data.pipe(writer);
   });
+}
+
+/**
+ * Downloads and joins split binary chunks (*.mp4.part001..N) into a single full-quality .mp4 file.
+ */
+async function downloadAndJoinChunks(drive, chunkFiles, workDir, outputMp4Path) {
+  const outStream = fs.createWriteStream(outputMp4Path);
+  let totalBytes = 0;
+
+  try {
+    for (let i = 0; i < chunkFiles.length; i++) {
+      const chunk = chunkFiles[i];
+      const tempChunkPath = path.join(workDir, `__chunk_${i}.bin`);
+      await downloadDriveFile(drive, chunk.id, tempChunkPath);
+      const buf = fs.readFileSync(tempChunkPath);
+      totalBytes += buf.length;
+      outStream.write(buf);
+      fs.unlinkSync(tempChunkPath);
+    }
+    await new Promise((resolve, reject) => {
+      outStream.on("error", reject);
+      outStream.end(resolve);
+    });
+  } catch (err) {
+    outStream.destroy();
+    throw err;
+  }
+
+  console.log(
+    `🧩 Joined ${chunkFiles.length} chunk(s) into ${path.basename(outputMp4Path)} (${(totalBytes / (1024 * 1024)).toFixed(2)} MB full master)`
+  );
+  return outputMp4Path;
 }
 
 async function upsertDriveJson(drive, folderId, filename, data, existingFileId = null) {
@@ -179,12 +210,15 @@ function deleteAssetsFromGitHubRelease(repo, tag, assetNames) {
 function buildFullCaption(post) {
   const baseCaption = String(post.caption || post.description || "").trim();
   const hashtags = Array.isArray(post.hashtags)
-    ? post.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ")
-    : String(post.hashtags || "").trim();
+    ? post.hashtags
+        .map((h) => String(h).trim().toLowerCase())
+        .filter(Boolean)
+        .map((h) => (h.startsWith("#") ? h : `#${h}`))
+        .join(" ")
+    : String(post.hashtags || "").trim().toLowerCase();
 
   if (!hashtags) return baseCaption;
-  // Avoid duplicating hashtags if already appended to caption
-  if (baseCaption.includes(hashtags)) return baseCaption;
+  if (baseCaption.toLowerCase().includes(hashtags)) return baseCaption;
   return `${baseCaption}\n\n${hashtags}`.trim();
 }
 
@@ -203,6 +237,16 @@ function buildYouTubeDescription(post) {
   return parts.filter(Boolean).join("\n\n").trim();
 }
 
+function findSortedChunkFiles(files) {
+  return files
+    .filter((f) => /\.mp4\.part\d+$/i.test(f.name))
+    .sort((a, b) => {
+      const na = parseInt(a.name.match(/\.part(\d+)$/i)[1], 10);
+      const nb = parseInt(b.name.match(/\.part(\d+)$/i)[1], 10);
+      return na - nb;
+    });
+}
+
 async function processReelFolder(drive, folder, queueFolderId, publishedFolderId) {
   console.log(`\n============================================================`);
   console.log(`🚀 Processing queued reel folder: ${folder.name}`);
@@ -210,51 +254,46 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
 
   const files = await listFolderChildren(drive, folder.id, false);
   const mp4File = files.find((f) => f.name.toLowerCase().endsWith(".mp4"));
+  const chunkFiles = findSortedChunkFiles(files);
   const postFile = files.find((f) => f.name.toLowerCase() === "post.json");
   const coverFile =
     files.find((f) => /cover.*\.(jpg|jpeg|png)$/i.test(f.name)) ||
     files.find((f) => /\.(jpg|jpeg|png)$/i.test(f.name));
   const statusFile = files.find((f) => f.name.toLowerCase() === "publish-status.json");
 
-  if (!mp4File || !postFile) {
+  if ((!mp4File && chunkFiles.length === 0) || !postFile) {
     console.log(
-      `⏭️  Skipping "${folder.name}" — waiting for required files (mp4=${Boolean(mp4File)}, post.json=${Boolean(postFile)}).`
+      `⏭️  Skipping "${folder.name}" — waiting for required files (mp4=${Boolean(mp4File)}, chunks=${chunkFiles.length}, post.json=${Boolean(postFile)}).`
     );
     return { skipped: true };
   }
 
   const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "twgz-reel-"));
-  const localVideo = path.join(workDir, mp4File.name);
   const localPost = path.join(workDir, "post.json");
   const localCover = coverFile ? path.join(workDir, coverFile.name) : null;
   const localStatus = path.join(workDir, "publish-status.json");
 
   try {
-    console.log(`⬇️  Downloading ${mp4File.name}, post.json${coverFile ? `, ${coverFile.name}` : ""}...`);
-    await downloadDriveFile(drive, mp4File.id, localVideo);
+    // Download post.json first to verify chunk count & schedule gate before heavy video download
     await downloadDriveFile(drive, postFile.id, localPost);
-    if (coverFile && localCover) {
-      await downloadDriveFile(drive, coverFile.id, localCover);
-    }
-
     const post = JSON.parse(fs.readFileSync(localPost, "utf8"));
-    let status = {
-      slug: post.slug || folder.name,
-      youtube: { done: false },
-      facebook: { done: false },
-      instagram: { done: false },
-    };
 
-    if (statusFile) {
-      await downloadDriveFile(drive, statusFile.id, localStatus);
-      status = { ...status, ...JSON.parse(fs.readFileSync(localStatus, "utf8")) };
+    if (!mp4File && post.videoChunkCount && chunkFiles.length < Number(post.videoChunkCount)) {
+      console.log(
+        `⏭️  Skipping "${folder.name}" — waiting for all chunks (${chunkFiles.length}/${post.videoChunkCount} uploaded so far).`
+      );
+      return { skipped: true };
     }
 
-    // Check optional scheduled slot gate in post.json (if publishAfterIso is in the future, wait)
     if (post.publishAfterIso && Date.parse(post.publishAfterIso) > Date.now()) {
       console.log(`⏰ Deferring "${folder.name}" until ${post.publishAfterIso}`);
       return { deferred: true };
     }
+
+    const assembledName = mp4File
+      ? mp4File.name
+      : chunkFiles[0].name.replace(/\.part\d+$/i, "");
+    const localVideo = path.join(workDir, assembledName);
 
     const fullCaption = buildFullCaption(post);
     const ytDescription = buildYouTubeDescription(post);
@@ -270,10 +309,40 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
 
     if (DRY_RUN) {
       console.log(`🧪 [DRY_RUN] Would publish "${post.title || folder.name}":`);
-      console.log(`   - Video: ${mp4File.name} | Cover: ${coverFile?.name || "none"}`);
+      console.log(
+        `   - Video: ${mp4File ? mp4File.name : `${assembledName} (${chunkFiles.length} chunks)`} | Cover: ${coverFile?.name || "none"}`
+      );
       console.log(`   - Targets: YT=${wantYT}, FB=${wantFB}, IG=${wantIG}`);
+      console.log(`   - Pinned comment: ${post.pinnedComment ? "yes" : "none"}`);
       console.log(`   - Caption preview: ${fullCaption.slice(0, 120)}...`);
       return { dryRun: true };
+    }
+
+    // Download video (either single .mp4 or auto-join chunks) + cover thumbnail
+    if (mp4File) {
+      console.log(`⬇️  Downloading ${mp4File.name}${coverFile ? ` + ${coverFile.name}` : ""}...`);
+      await downloadDriveFile(drive, mp4File.id, localVideo);
+    } else {
+      console.log(
+        `⬇️  Downloading & joining ${chunkFiles.length} chunks into ${assembledName}${coverFile ? ` + ${coverFile.name}` : ""}...`
+      );
+      await downloadAndJoinChunks(drive, chunkFiles, workDir, localVideo);
+    }
+
+    if (coverFile && localCover) {
+      await downloadDriveFile(drive, coverFile.id, localCover);
+    }
+
+    let status = {
+      slug: post.slug || folder.name,
+      youtube: { done: false },
+      facebook: { done: false },
+      instagram: { done: false },
+    };
+
+    if (statusFile) {
+      await downloadDriveFile(drive, statusFile.id, localStatus);
+      status = { ...status, ...JSON.parse(fs.readFileSync(localStatus, "utf8")) };
     }
 
     let statusFileId = statusFile?.id || null;
@@ -302,7 +371,7 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
       }
     }
 
-    // 2. Facebook Reels
+    // 2. Facebook Reels (with custom thumbnail + auto first comment)
     if (wantFB && !status.facebook?.done) {
       try {
         const fbRes = await publishFacebookReel({
@@ -310,6 +379,7 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
           coverPath: localCover,
           caption: fullCaption,
           publishAtUnix: post.facebookPublishAtUnix || null,
+          pinnedComment: post.pinnedComment || null,
         });
         status.facebook = { done: true, ...fbRes, publishedAt: new Date().toISOString() };
         statusFileId = await upsertDriveJson(drive, folder.id, "publish-status.json", status, statusFileId);
@@ -320,7 +390,7 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
       }
     }
 
-    // 3. Instagram Reels (via GitHub Release public URLs)
+    // 3. Instagram Reels (via GitHub Release public URLs + cover_url + auto first comment)
     if (wantIG && !status.instagram?.done) {
       const repo = getRequiredEnv("GITHUB_REPOSITORY");
       const uploadedAssetNames = [];
@@ -339,6 +409,7 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
           coverUrl: coverAssetName ? urls[coverAssetName] : null,
           caption: fullCaption,
           shareToFeed: post.shareToFeed !== false,
+          pinnedComment: post.pinnedComment || null,
         });
         status.instagram = { done: true, ...igRes, publishedAt: new Date().toISOString() };
         statusFileId = await upsertDriveJson(drive, folder.id, "publish-status.json", status, statusFileId);
@@ -353,7 +424,6 @@ async function processReelFolder(drive, folder, queueFolderId, publishedFolderId
       }
     }
 
-    // Save latest status
     statusFileId = await upsertDriveJson(drive, folder.id, "publish-status.json", status, statusFileId);
 
     const allDone =
