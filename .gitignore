@@ -16,3 +16,6 @@ scratch/
 .instagram-session*/
 clip-engine/.instagram-session*/
 .claude-session/
+# Google Cloud Service Account keys
+wise-splicer-519110-u7-*.json
+*service-account*.json
