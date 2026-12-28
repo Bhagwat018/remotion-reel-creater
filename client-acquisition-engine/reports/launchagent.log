@@ -5371,3 +5371,77 @@ Call log:
 📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-12-28.md
 
 🎉 [Pipeline Completed] Processed 0 outreaches successfully!
+[dotenv@17.3.1] injecting env (17) from ../.env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+======================================================
+🚀 [Client Acquisition Engine] Launching Daily Pipeline
+⏰ Time Check: Active window is 12:00 to 20:00 IST
+📊 Today's Status: 0/12 DMs sent. Remaining Quota: 12
+🔍 Pending queue is low (0 available). Launching discovery for fresh local businesses...
+[Discover] Launching Chrome session from: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/.instagram-session
+
+[Discover] Scanning niche: Gyms & Fitness Centers
+[Discover] Exploring hashtag: #crossfitindia...
+[Discover] Error exploring tag #crossfitindia: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.instagram.com/explore/tags/crossfitindia/
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/crossfitindia/", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #hyderabadfitness...
+[Discover] Error exploring tag #hyderabadfitness: page.goto: Navigation to "https://www.instagram.com/explore/tags/hyderabadfitness/" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/hyderabadfitness/", waiting until "domcontentloaded"
+
+
+[Discover] Scanning niche: Doctors, Dentists & Clinics
+[Discover] Exploring hashtag: #indoreclinic...
+[Discover] Error exploring tag #indoreclinic: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.instagram.com/explore/tags/indoreclinic/
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/indoreclinic/", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #punedental...
+[Discover] Error exploring tag #punedental: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.instagram.com/explore/tags/punedental/
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/punedental/", waiting until "domcontentloaded"
+
+
+[Discover] Scanning niche: Real Estate Brokers & Realtors
+[Discover] Exploring hashtag: #mumbairealtor...
+[Discover] Error exploring tag #mumbairealtor: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.instagram.com/explore/tags/mumbairealtor/
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/mumbairealtor/", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #delhirealestate...
+[Discover] Error exploring tag #delhirealestate: page.goto: Navigation to "https://www.instagram.com/explore/tags/delhirealestate/" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/delhirealestate/", waiting until "domcontentloaded"
+
+
+[Discover] Scanning niche: Cafes & Dining Lounges
+[Discover] Exploring hashtag: #delhicafe...
+[Discover] Error exploring tag #delhicafe: page.goto: Navigation to "https://www.instagram.com/explore/tags/delhicafe/" is interrupted by another navigation to "https://www.instagram.com/popular/delhirealestate/?utm_source=explore_tag"
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/delhicafe/", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #mumbaicafe...
+[Discover] Error exploring tag #mumbaicafe: page.goto: Navigation to "https://www.instagram.com/explore/tags/mumbaicafe/" is interrupted by another navigation to "https://www.instagram.com/popular/delhicafe/?utm_source=explore_tag"
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/mumbaicafe/", waiting until "domcontentloaded"
+
+
+[Discover] Scanning niche: Coaching Classes & Tutors
+[Discover] Exploring hashtag: #iitjeeprep...
+[Discover] Error exploring tag #iitjeeprep: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.instagram.com/explore/tags/iitjeeprep/
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/iitjeeprep/", waiting until "domcontentloaded"
+
+[Discover] Exploring hashtag: #punecoaching...
+[Discover] Error exploring tag #punecoaching: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.instagram.com/explore/tags/punecoaching/
+Call log:
+  - navigating to "https://www.instagram.com/explore/tags/punecoaching/", waiting until "domcontentloaded"
+
+
+[Discover] Completed! Found 0 new qualified local business prospects.
+📋 Total Pending Prospects Ready: 0
+📄 Daily report saved to: /Users/5exceptionsdev/Development/PU/status-saver-pro/remotion-reel/client-acquisition-engine/reports/report-2026-12-28.md
+
+🎉 [Pipeline Completed] Processed 0 outreaches successfully!
