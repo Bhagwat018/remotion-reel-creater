@@ -119,17 +119,25 @@ async function upsertDriveJson(drive, folderId, filename, data, existingFileId =
     });
     return existingFileId;
   }
-  const res = await drive.files.create({
-    requestBody: {
-      name: filename,
-      parents: [folderId],
-      mimeType: "application/json",
-    },
-    media: { mimeType: "application/json", body },
-    fields: "id",
-    supportsAllDrives: true,
-  });
-  return res.data.id;
+  try {
+    const res = await drive.files.create({
+      requestBody: {
+        name: filename,
+        parents: [folderId],
+        mimeType: "application/json",
+      },
+      media: { mimeType: "application/json", body },
+      fields: "id",
+      supportsAllDrives: true,
+    });
+    return res.data.id;
+  } catch (err) {
+    if (String(err?.message || "").includes("storage quota") || err?.code === 403) {
+      console.warn(`⚠️ Skipping ${filename} write (Service Account has no personal Drive storage quota)`);
+      return null;
+    }
+    throw err;
+  }
 }
 
 async function moveDriveFolder(drive, folderId, fromParentId, toParentId) {
