@@ -28,6 +28,7 @@
     "@remotion/transitions": "4.0.538",
     "@types/three": "^0.188.0",
     "cloudinary": "^2.11.0",
+    "googleapis": "^144.0.0",
     "hyperframes": "^0.9.33",
     "msedge-tts": "^2.1.1",
     "playwright": "^1.64.1",
