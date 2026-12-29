@@ -1,9 +1,9 @@
-name: TechWithGenZ Cloud Reel Publisher
+name: Drive Reel Auto-Publisher
 
 on:
   schedule:
-    # Runs every 30 minutes at off-peak :07/:37 UTC (:37/:07 IST), 24x7
-    - cron: "7,37 * * * *"
+    # Off-peak every 30 minutes (:11 and :41 UTC)
+    - cron: "11,41 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -24,7 +24,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: techwithgenz-reel-publisher
+  group: drive-reel-autopublish
   cancel-in-progress: false
 
 jobs:
@@ -58,21 +58,17 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
           PLATFORMS: ${{ inputs.platforms || 'youtube,facebook,instagram' }}
 
-          # Google Drive Service Account & Folder IDs
           GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
           GDRIVE_QUEUE_FOLDER_ID: ${{ secrets.GDRIVE_QUEUE_FOLDER_ID }}
           GDRIVE_PUBLISHED_FOLDER_ID: ${{ secrets.GDRIVE_PUBLISHED_FOLDER_ID }}
 
-          # YouTube Data API v3 OAuth
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
 
-          # Meta Graph API (Facebook Reels + Instagram Reels)
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
-          # Optional: enables automatic 60-day Meta token expiry warnings in logs
           META_APP_ID: ${{ secrets.META_APP_ID }}
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
         run: node publish-from-drive.mjs
