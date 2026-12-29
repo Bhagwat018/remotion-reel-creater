@@ -146,7 +146,10 @@ export async function publishYouTubeShort({
     requestBody: {
       snippet: {
         title: safeTitle,
-        description: String(description || "").trim(),
+        description: String(description || "")
+          .replace(/[<>]/g, "")
+          .trim()
+          .slice(0, 4900),
         tags: safeTags,
         categoryId: String(categoryId),
         defaultLanguage,
