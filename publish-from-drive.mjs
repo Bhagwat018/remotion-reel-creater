@@ -481,7 +481,8 @@ async function main() {
   console.log(`📂 Found ${queuedFolders.length} queued reel folder(s). Enabled platforms: ${[...ENABLED_PLATFORMS].join(", ")}`);
 
   let hadFailure = false;
-  for (const folder of queuedFolders) {
+  const maxPerRun = Number(process.env.MAX_REELS_PER_RUN || 1);
+  for (const folder of queuedFolders.slice(0, maxPerRun)) {
     const result = await processReelFolder(drive, folder, queueFolderId, publishedFolderId);
     if (result?.partial) {
       hadFailure = true;
