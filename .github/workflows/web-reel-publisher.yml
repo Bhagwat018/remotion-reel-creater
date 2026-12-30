@@ -64,7 +64,7 @@ jobs:
         run: |
           node -e '
           import fs from "node:fs";
-          import { uploadToYouTube } from "./youtube.mjs";
+          import { publishYouTubeShort } from "./youtube.mjs";
           import { publishFacebookReel, publishInstagramReel } from "./meta.mjs";
 
           const slug = process.env.SLUG;
@@ -77,9 +77,9 @@ jobs:
           console.log(`🚀 ${isSched ? "Scheduling" : "Publishing"} ${slug} (${publishAt || "now"})`);
 
           try {
-            const yt = await uploadToYouTube({
+            const yt = await publishYouTubeShort({
               videoPath: mp4,
-              thumbnailPath: cover,
+              coverPath: cover,
               title: process.env.TITLE,
               description: process.env.CAPTION,
               publishAt,
