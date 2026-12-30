@@ -1,0 +1,75 @@
+name: Drive Reel Auto-Publisher (Cross-Slot)
+
+on:
+  schedule:
+    # Cross-slot schedule: :26 and :56 UTC (15-min offset from 11,41)
+    - cron: "26,56 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (verify Drive Queue without publishing)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      platforms:
+        description: "Comma-separated platforms (youtube,facebook,instagram)"
+        required: false
+        default: "youtube,facebook,instagram"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: drive-reel-autopublish
+  cancel-in-progress: false
+
+jobs:
+  publish-from-drive-cross:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout publisher files only
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            publish-from-drive.mjs
+            meta.mjs
+            youtube.mjs
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install googleapis
+        run: npm init -y >/dev/null && npm pkg set type=module && npm install --no-save googleapis@^144.0.0
+
+      - name: Check Google Drive Queue & Publish 1 Reel
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RELEASE_TAG: reel-assets
+          CLEANUP_RELEASE_ASSETS: "true"
+          MAX_REELS_PER_RUN: "1"
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          PLATFORMS: ${{ inputs.platforms || 'youtube,facebook,instagram' }}
+
+          GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+          GDRIVE_QUEUE_FOLDER_ID: ${{ secrets.GDRIVE_QUEUE_FOLDER_ID }}
+          GDRIVE_PUBLISHED_FOLDER_ID: ${{ secrets.GDRIVE_PUBLISHED_FOLDER_ID }}
+
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: node publish-from-drive.mjs
