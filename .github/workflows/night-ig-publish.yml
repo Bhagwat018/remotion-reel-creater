@@ -1,0 +1,46 @@
+name: Night Instagram Auto-Publish (One-Night)
+
+on:
+  schedule:
+    - cron: "0 17 30 12 *" # 22:30 IST Dec 30 -> differential-gear-3d-cel
+    - cron: "0 19 30 12 *" # 00:30 IST Dec 31 -> helicopter-3d-cel-v3
+    - cron: "0 22 30 12 *" # 03:30 IST Dec 31 -> watch-escapement-3d-cel
+    - cron: "0 2 31 12 *"  # 07:30 IST Dec 31 -> virat-kohli-kabini-car-3d-cel
+  workflow_dispatch:
+
+jobs:
+  publish-ig:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            meta.mjs
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Publish due night reel to Instagram
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          node -e '
+          import { publishInstagramReel } from "./meta.mjs";
+          const istHour = (new Date().getUTCHours() + 5 + (new Date().getUTCMinutes() >= 30 ? 1 : 0)) % 24;
+          const map = [
+            { h: 22, slug: "differential-gear-3d-cel", caption: "Differential Gear ka kamaal! Dekho kaise ek chhota sa gear system modte waqt gaadi ko palatne se bachata hai. Follow @techwith.genz\n\n#engineering #automobile #mechanical #science #facts #techwithgenz #viralreels #shorts" },
+            { h: 0, slug: "helicopter-3d-cel-v3", caption: "Helicopter bina aage badhe hawa mein ek jagah hover kaise karta hai? Dekho iske peeche ki amazing aerodynamics! Follow @techwith.genz\n\n#helicopter #aviation #engineering #science #facts #techwithgenz #viralreels #shorts" },
+            { h: 3, slug: "watch-escapement-3d-cel", caption: "Mechanical watch ke andar ka Escapement mechanism kisi jaadu se kam nahi! Dekho har second tik-tik kaise kaam karti hai. Follow @techwith.genz\n\n#watches #mechanical #engineering #science #facts #techwithgenz #viralreels #shorts" },
+            { h: 7, slug: "virat-kohli-kabini-car-3d-cel", caption: "Virat Kohli aur Kabini forest safari ke peeche ki kahani aur engineering jaante ho? Dekho ye reel! Follow @techwith.genz\n\n#viratkohli #kabini #wildlife #engineering #facts #techwithgenz #viralreels #shorts" },
+          ];
+          const pick = map.find((m) => Math.abs(m.h - istHour) <= 1) || map[0];
+          const videoUrl = `https://github.com/Bhagwat018/remotion-reel-creater/releases/download/reel-assets/${pick.slug}.mp4`;
+          console.log("📸 Publishing to Instagram:", pick.slug);
+          const res = await publishInstagramReel({
+            accessToken: process.env.META_ACCESS_TOKEN,
+            igUserId: process.env.META_IG_USER_ID,
+            videoUrl,
+            caption: pick.caption,
+          });
+          console.log("✅ Instagram Published:", res);
+          '
