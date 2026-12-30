@@ -1,0 +1,482 @@
+[
+  {
+    "word": "Bina",
+    "startSec": 0.1,
+    "endSec": 0.4
+  },
+  {
+    "word": "pankh",
+    "startSec": 0.4,
+    "endSec": 0.69
+  },
+  {
+    "word": "ke,",
+    "startSec": 0.69,
+    "endSec": 0.8
+  },
+  {
+    "word": "ye",
+    "startSec": 0.9,
+    "endSec": 1.1
+  },
+  {
+    "word": "machine",
+    "startSec": 1.1,
+    "endSec": 1.4
+  },
+  {
+    "word": "hawa",
+    "startSec": 1.4,
+    "endSec": 1.6
+  },
+  {
+    "word": "mein",
+    "startSec": 1.6,
+    "endSec": 1.7
+  },
+  {
+    "word": "kaise",
+    "startSec": 1.7,
+    "endSec": 2
+  },
+  {
+    "word": "tikti",
+    "startSec": 2,
+    "endSec": 2.3
+  },
+  {
+    "word": "hai?",
+    "startSec": 2.3,
+    "endSec": 2.5
+  },
+  {
+    "word": "Isme",
+    "startSec": 2.5,
+    "endSec": 3
+  },
+  {
+    "word": "hain",
+    "startSec": 3,
+    "endSec": 3.1
+  },
+  {
+    "word": "chaar",
+    "startSec": 3.1,
+    "endSec": 3.4
+  },
+  {
+    "word": "motor,",
+    "startSec": 3.4,
+    "endSec": 3.9
+  },
+  {
+    "word": "chaar",
+    "startSec": 4,
+    "endSec": 4.2
+  },
+  {
+    "word": "propeller,",
+    "startSec": 4.2,
+    "endSec": 4.7
+  },
+  {
+    "word": "ek",
+    "startSec": 4.8,
+    "endSec": 5
+  },
+  {
+    "word": "battery,",
+    "startSec": 5,
+    "endSec": 5.4
+  },
+  {
+    "word": "aur",
+    "startSec": 5.4,
+    "endSec": 5.7
+  },
+  {
+    "word": "ek",
+    "startSec": 5.7,
+    "endSec": 5.8
+  },
+  {
+    "word": "chhota",
+    "startSec": 5.8,
+    "endSec": 6.2
+  },
+  {
+    "word": "sa",
+    "startSec": 6.2,
+    "endSec": 6.3
+  },
+  {
+    "word": "dimaag.",
+    "startSec": 6.3,
+    "endSec": 6.7
+  },
+  {
+    "word": "Propeller",
+    "startSec": 6.8,
+    "endSec": 7.3
+  },
+  {
+    "word": "hawa",
+    "startSec": 7.3,
+    "endSec": 7.6
+  },
+  {
+    "word": "ko",
+    "startSec": 7.6,
+    "endSec": 7.7
+  },
+  {
+    "word": "neeche",
+    "startSec": 7.7,
+    "endSec": 8
+  },
+  {
+    "word": "dhakelte",
+    "startSec": 8,
+    "endSec": 8.4
+  },
+  {
+    "word": "hain,",
+    "startSec": 8.4,
+    "endSec": 8.5
+  },
+  {
+    "word": "aur",
+    "startSec": 8.5,
+    "endSec": 8.7
+  },
+  {
+    "word": "hawa",
+    "startSec": 8.7,
+    "endSec": 9.1
+  },
+  {
+    "word": "drone",
+    "startSec": 9.1,
+    "endSec": 9.4
+  },
+  {
+    "word": "ko",
+    "startSec": 9.4,
+    "endSec": 9.5
+  },
+  {
+    "word": "upar.",
+    "startSec": 9.5,
+    "endSec": 9.9
+  },
+  {
+    "word": "Yahi",
+    "startSec": 9.9,
+    "endSec": 10.3
+  },
+  {
+    "word": "hai",
+    "startSec": 10.3,
+    "endSec": 10.4
+  },
+  {
+    "word": "lift!",
+    "startSec": 10.4,
+    "endSec": 10.9
+  },
+  {
+    "word": "Do",
+    "startSec": 10.9,
+    "endSec": 11.2
+  },
+  {
+    "word": "propeller",
+    "startSec": 11.2,
+    "endSec": 11.6
+  },
+  {
+    "word": "seedhe",
+    "startSec": 11.6,
+    "endSec": 11.8
+  },
+  {
+    "word": "ghoomte",
+    "startSec": 11.8,
+    "endSec": 12.2
+  },
+  {
+    "word": "hain,",
+    "startSec": 12.2,
+    "endSec": 12.3
+  },
+  {
+    "word": "do",
+    "startSec": 12.3,
+    "endSec": 12.5
+  },
+  {
+    "word": "ulte.",
+    "startSec": 12.5,
+    "endSec": 12.9
+  },
+  {
+    "word": "Isliye",
+    "startSec": 12.9,
+    "endSec": 13.3
+  },
+  {
+    "word": "drone",
+    "startSec": 13.3,
+    "endSec": 13.6
+  },
+  {
+    "word": "khud",
+    "startSec": 13.6,
+    "endSec": 13.8
+  },
+  {
+    "word": "gol-gol",
+    "startSec": 13.8,
+    "endSec": 14.2
+  },
+  {
+    "word": "nahi",
+    "startSec": 14.2,
+    "endSec": 14.4
+  },
+  {
+    "word": "ghoomta.",
+    "startSec": 14.4,
+    "endSec": 14.9
+  },
+  {
+    "word": "Aage",
+    "startSec": 15,
+    "endSec": 15.3
+  },
+  {
+    "word": "jaana",
+    "startSec": 15.3,
+    "endSec": 15.6
+  },
+  {
+    "word": "hai?",
+    "startSec": 15.6,
+    "endSec": 15.7
+  },
+  {
+    "word": "Peeche",
+    "startSec": 15.7,
+    "endSec": 16.1
+  },
+  {
+    "word": "wali",
+    "startSec": 16.1,
+    "endSec": 16.3
+  },
+  {
+    "word": "motor",
+    "startSec": 16.3,
+    "endSec": 16.7
+  },
+  {
+    "word": "tez",
+    "startSec": 16.7,
+    "endSec": 16.9
+  },
+  {
+    "word": "karo.",
+    "startSec": 16.9,
+    "endSec": 17.3
+  },
+  {
+    "word": "Drone",
+    "startSec": 17.4,
+    "endSec": 17.7
+  },
+  {
+    "word": "aage",
+    "startSec": 17.7,
+    "endSec": 18
+  },
+  {
+    "word": "jhukega,",
+    "startSec": 18,
+    "endSec": 18.3
+  },
+  {
+    "word": "aur",
+    "startSec": 18.3,
+    "endSec": 18.5
+  },
+  {
+    "word": "ud",
+    "startSec": 18.5,
+    "endSec": 18.6
+  },
+  {
+    "word": "chalega!",
+    "startSec": 18.6,
+    "endSec": 19.1
+  },
+  {
+    "word": "Ghoomna",
+    "startSec": 19.2,
+    "endSec": 19.6
+  },
+  {
+    "word": "hai?",
+    "startSec": 19.6,
+    "endSec": 19.8
+  },
+  {
+    "word": "Ek",
+    "startSec": 19.8,
+    "endSec": 20.1
+  },
+  {
+    "word": "tirchi",
+    "startSec": 20.1,
+    "endSec": 20.5
+  },
+  {
+    "word": "jodi",
+    "startSec": 20.5,
+    "endSec": 20.8
+  },
+  {
+    "word": "tez,",
+    "startSec": 20.8,
+    "endSec": 21.2
+  },
+  {
+    "word": "doosri",
+    "startSec": 21.2,
+    "endSec": 21.6
+  },
+  {
+    "word": "dheemi.",
+    "startSec": 21.6,
+    "endSec": 22
+  },
+  {
+    "word": "Hawa",
+    "startSec": 22.1,
+    "endSec": 22.4
+  },
+  {
+    "word": "ka",
+    "startSec": 22.4,
+    "endSec": 22.5
+  },
+  {
+    "word": "jhatka",
+    "startSec": 22.5,
+    "endSec": 22.8
+  },
+  {
+    "word": "lage,",
+    "startSec": 22.8,
+    "endSec": 23.1
+  },
+  {
+    "word": "toh",
+    "startSec": 23.1,
+    "endSec": 23.3
+  },
+  {
+    "word": "sensor",
+    "startSec": 23.3,
+    "endSec": 23.7
+  },
+  {
+    "word": "har",
+    "startSec": 23.7,
+    "endSec": 24
+  },
+  {
+    "word": "second",
+    "startSec": 24,
+    "endSec": 24.4
+  },
+  {
+    "word": "sainkdon",
+    "startSec": 24.4,
+    "endSec": 24.9
+  },
+  {
+    "word": "baar",
+    "startSec": 24.9,
+    "endSec": 25.1
+  },
+  {
+    "word": "balance",
+    "startSec": 25.1,
+    "endSec": 25.4
+  },
+  {
+    "word": "theek",
+    "startSec": 25.4,
+    "endSec": 25.6
+  },
+  {
+    "word": "karte",
+    "startSec": 25.6,
+    "endSec": 25.9
+  },
+  {
+    "word": "hain.",
+    "startSec": 25.9,
+    "endSec": 26.1
+  },
+  {
+    "word": "Drone",
+    "startSec": 26.1,
+    "endSec": 26.5
+  },
+  {
+    "word": "sirf",
+    "startSec": 26.5,
+    "endSec": 26.7
+  },
+  {
+    "word": "udta",
+    "startSec": 26.7,
+    "endSec": 27
+  },
+  {
+    "word": "nahi,",
+    "startSec": 27,
+    "endSec": 27.3
+  },
+  {
+    "word": "har",
+    "startSec": 27.3,
+    "endSec": 27.6
+  },
+  {
+    "word": "pal",
+    "startSec": 27.6,
+    "endSec": 27.9
+  },
+  {
+    "word": "khud",
+    "startSec": 27.9,
+    "endSec": 28.1
+  },
+  {
+    "word": "ko",
+    "startSec": 28.1,
+    "endSec": 28.2
+  },
+  {
+    "word": "sambhalta",
+    "startSec": 28.2,
+    "endSec": 28.7
+  },
+  {
+    "word": "hai!",
+    "startSec": 28.7,
+    "endSec": 28.8
+  }
+]

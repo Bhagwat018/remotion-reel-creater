@@ -1,0 +1,113 @@
+name: Web Studio Reel Publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: string
+      title:
+        required: true
+        type: string
+      caption:
+        required: true
+        type: string
+      mode:
+        required: false
+        default: "now"
+        type: string
+      publish_at:
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish-web-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            meta.mjs
+            youtube.mjs
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install googleapis
+        run: npm init -y >/dev/null && npm pkg set type=module && npm install --no-save googleapis@^144.0.0
+
+      - name: Download reel & cover from reel-assets
+        run: |
+          BASE="https://github.com/${{ github.repository }}/releases/download/reel-assets"
+          curl -fL -o "${{ inputs.slug }}.mp4" "$BASE/${{ inputs.slug }}.mp4"
+          curl -fL -o "${{ inputs.slug }}-cover.jpg" "$BASE/${{ inputs.slug }}-cover.jpg" || true
+
+      - name: Publish or Schedule on YouTube, Facebook, Instagram
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          SLUG: ${{ inputs.slug }}
+          TITLE: ${{ inputs.title }}
+          CAPTION: ${{ inputs.caption }}
+          MODE: ${{ inputs.mode }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+          REPO: ${{ github.repository }}
+        run: |
+          node -e '
+          import fs from "node:fs";
+          import { uploadToYouTube } from "./youtube.mjs";
+          import { publishFacebookReel, publishInstagramReel } from "./meta.mjs";
+
+          const slug = process.env.SLUG;
+          const mp4 = `${slug}.mp4`;
+          const cover = fs.existsSync(`${slug}-cover.jpg`) ? `${slug}-cover.jpg` : null;
+          const isSched = process.env.MODE === "schedule" && process.env.PUBLISH_AT;
+          const publishAt = isSched ? new Date(process.env.PUBLISH_AT).toISOString() : undefined;
+          const base = `https://github.com/${process.env.REPO}/releases/download/reel-assets`;
+
+          console.log(`🚀 ${isSched ? "Scheduling" : "Publishing"} ${slug} (${publishAt || "now"})`);
+
+          try {
+            const yt = await uploadToYouTube({
+              videoPath: mp4,
+              thumbnailPath: cover,
+              title: process.env.TITLE,
+              description: process.env.CAPTION,
+              publishAt,
+              privacyStatus: isSched ? "private" : "public",
+            });
+            console.log("✅ YouTube:", yt.videoId || yt.url);
+          } catch (e) { console.error("❌ YouTube:", e.message); }
+
+          try {
+            const fb = await publishFacebookReel({
+              videoPath: mp4,
+              coverPath: cover,
+              description: process.env.CAPTION,
+              scheduledPublishTime: publishAt ? Math.floor(Date.parse(publishAt) / 1000) : undefined,
+            });
+            console.log("✅ Facebook:", fb.videoId || fb.id);
+          } catch (e) { console.error("❌ Facebook:", e.message); }
+
+          if (!isSched) {
+            try {
+              const ig = await publishInstagramReel({
+                videoUrl: `${base}/${slug}.mp4`,
+                coverUrl: cover ? `${base}/${slug}-cover.jpg` : undefined,
+                caption: process.env.CAPTION,
+              });
+              console.log("✅ Instagram:", ig.id || "ok");
+            } catch (e) { console.error("❌ Instagram:", e.message); }
+          } else {
+            console.log("ℹ️ Instagram scheduled slot:", publishAt);
+          }
+          '

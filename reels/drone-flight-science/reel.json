@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "slug": "drone-flight-science",
+    "voice": "en-in-commercial-1",
+    "voiceSpeed": 1,
+    "durationSec": 29,
+    "voiceFile": "reels/drone-flight-science/voice.mp3",
+    "wordsFile": "reels/drone-flight-science/words.json"
+  },
+  "voiceover": {
+    "text": "Bina pankh ke, ye machine hawa mein kaise tikti hai? Isme hain chaar motor, chaar propeller, ek battery, aur ek chhota sa dimaag. Propeller hawa ko neeche dhakelte hain, aur hawa drone ko upar. Yahi hai lift! Do propeller seedhe ghoomte hain, do ulte. Isliye drone khud gol-gol nahi ghoomta. Aage jaana hai? Peeche wali motor tez karo. Drone aage jhukega, aur ud chalega! Ghoomna hai? Ek tirchi jodi tez, doosri dheemi. Hawa ka jhatka lage, toh sensor har second sainkdon baar balance theek karte hain. Drone sirf udta nahi, har pal khud ko sambhalta hai!"
+  }
+}
